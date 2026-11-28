@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T11:38:12.687Z",
- "nextUpdateAt": "2026-11-28T23:38:12.687Z",
+ "updatedAt": "2026-11-28T22:07:30.316Z",
+ "nextUpdateAt": "2026-11-29T10:07:30.316Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,15 +10,51 @@
  },
  "sources": [
   {
-   "name": "Premium Beauty News",
+   "name": "Vietnam.vn",
+   "count": 3
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 2
+  },
+  {
+   "name": "Dosya Haber",
+   "count": 1
+  },
+  {
+   "name": "الراي",
+   "count": 1
+  },
+  {
+   "name": "البيان",
+   "count": 1
+  },
+  {
+   "name": "صحيفة الخليج",
+   "count": 1
+  },
+  {
+   "name": "المشهد العربي",
+   "count": 1
+  },
+  {
+   "name": "Now Smell This",
+   "count": 1
+  },
+  {
+   "name": "News of Bahrain",
+   "count": 1
+  },
+  {
+   "name": "Le Figaro",
+   "count": 1
+  },
+  {
+   "name": "laclepublique.fr",
    "count": 1
   },
   {
    "name": "Fresh Mag Paris",
-   "count": 1
-  },
-  {
-   "name": "FashionUnited",
    "count": 1
   },
   {
@@ -38,6 +74,14 @@
    "count": 1
   },
   {
+   "name": "Paris Select Book",
+   "count": 1
+  },
+  {
+   "name": "Premium Beauty News",
+   "count": 1
+  },
+  {
    "name": "Industries Cosmétiques",
    "count": 1
   },
@@ -47,10 +91,6 @@
   },
   {
    "name": "Jagran",
-   "count": 1
-  },
-  {
-   "name": "الجمهور الإخباري",
    "count": 1
   },
   {
@@ -76,77 +116,241 @@
   {
    "name": "جريدة الراية",
    "count": 1
-  },
-  {
-   "name": "جريدة العدد الاول",
-   "count": 1
-  },
-  {
-   "name": "الخلاصة نت",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "Fugues",
-   "count": 1
-  },
-  {
-   "name": "Wisevoter",
-   "count": 1
-  },
-  {
-   "name": "2M.ma",
-   "count": 1
-  },
-  {
-   "name": "NEWS.am STYLE",
-   "count": 1
-  },
-  {
-   "name": "التلفزيون العربي",
-   "count": 1
-  },
-  {
-   "name": "JAMnews",
-   "count": 1
-  },
-  {
-   "name": "قناة الغد",
-   "count": 1
-  },
-  {
-   "name": "El Watan",
-   "count": 1
-  },
-  {
-   "name": "Morning Ag Clips",
-   "count": 1
-  },
-  {
-   "name": "العربي الجديد",
-   "count": 1
   }
  ],
  "items": [
   {
-   "id": "nqlkb37",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlRMRjlwSmRTMF9Pd0UwYWM1N0xZNGRUZjBlWXVUUDh4V19YZWx3UXltcU1IN3U3ZUx3MnprQXE3S0FtOEJNTG5JWkN5QmdSckt2eWRwQlZ5aGlIQ21vX2RPQjVIb1k2WkJGMkF2d1J4WldZdmlwamdoeGt4V0Nicw?oc=5",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-11-28T11:13:46.000Z",
-   "original": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
+   "id": "n1xgu0hg",
+   "url": "https://cafleurebon.com/niche-show-london-third-edition-2026-event-report/?utm_source=rss&utm_medium=rss&utm_campaign=niche-show-london-third-edition-2026-event-report",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-28T20:46:56.000Z",
+   "original": "Niche Show London Third Edition 2026: Event Report",
    "lang": "en",
    "category": "market",
    "importance": 2,
    "title": {
-    "ar": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
-    "en": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion"
+    "ar": "Niche Show London Third Edition 2026: Event Report",
+    "en": "Niche Show London Third Edition 2026: Event Report"
    },
    "summary": {
-    "ar": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
-    "en": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion"
+    "ar": "The Third Edition of Niche Show London at the Bomb Factory gallery space featured 40+ new and established brands presenting to the UK market The post Niche Show London Third Edition 2026: Event Report appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The Third Edition of Niche Show London at the Bomb Factory gallery space featured 40+ new and established brands presenting to the UK market The post Niche Show London Third Edition 2026: Event Report appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nizqy4c",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3otbXY1TzNyYkpDQ0xUbDdNdGlhWUYzbmFkdzdsdWV4LTNUTGwzZ0lBR3duUkNITGpqcDdLeUhOT0VzVmd1ZXhNcGJyT25zaXN6TnhrMS1ZazZKU0pBZTRZem5HZjBsVVpEanE1a1ZTUkJCdjhyZGJTSktHYzkyU2N4WW1QSG5fUXZ4Vl94eHB3Z1pkNldUaDNBYmJuRUNQNmhkd2FpTkphejZCR0E?oc=5",
+   "source": "Dosya Haber",
+   "publishedAt": "2026-11-28T19:49:37.000Z",
+   "original": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
+    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
+   },
+   "summary": {
+    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
+    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
+   }
+  },
+  {
+   "id": "nk364oi",
+   "url": "https://cafleurebon.com/lilith-by-darren-alan-perfumes-winner/?utm_source=rss&utm_medium=rss&utm_campaign=lilith-by-darren-alan-perfumes-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-28T19:16:36.000Z",
+   "original": "Lilith by Darren Alan Perfumes Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lilith by Darren Alan Perfumes Winner",
+    "en": "Lilith by Darren Alan Perfumes Winner"
+   },
+   "summary": {
+    "ar": "Lilith by Darren Alan Perfumes is inspired by the biblical figure cast from Eden who stands at the boundary between danger and autonomy. The post Lilith by Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Lilith by Darren Alan Perfumes is inspired by the biblical figure cast from Eden who stands at the boundary between danger and autonomy. The post Lilith by Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n3joc7x",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5makNBN1VMSk5faWJKbGk3X0YwWF9lMmNwN1A4dExyc1RtQkFTQzRESnk1X2MzS19TRWVQa0cwVnRGYU50Y3B2NTZYZmkzRXBmT3lZcWoxdXJ0d9IBWkFVX3lxTE5makNBN1VMSk5faWJKbGk3X0YwWF9lMmNwN1A4dExyc1RtQkFTQzRESnk1X2MzS19TRWVQa0cwVnRGYU50Y3B2NTZYZmkzRXBmT3lZcWoxdXJ0dw?oc=5",
+   "source": "الراي",
+   "publishedAt": "2026-11-28T19:00:00.000Z",
+   "original": "العود العربي على قائمة التراث غير المادي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "العود العربي على قائمة التراث غير المادي",
+    "en": "العود العربي على قائمة التراث غير المادي"
+   },
+   "summary": {
+    "ar": "العود العربي على قائمة التراث غير المادي",
+    "en": "العود العربي على قائمة التراث غير المادي"
+   }
+  },
+  {
+   "id": "n15k3qsw",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fc3pHdDNSOVQ5YWFpUlhGdTM1UEZTbVNDX2ltOGRaV2hoeVBMcmh0UnBwM0pJWkZMZTFqeWZrRmxoTmxYQnZfZXMwNGFGcTNxN3BJenJTMEo1aHFpTmhUNzFPWUlLanM?oc=5",
+   "source": "البيان",
+   "publishedAt": "2026-11-28T17:02:00.000Z",
+   "original": "العود العربي يقترب من قائمة «اليونيسكو» للتراث",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "العود العربي يقترب من قائمة «اليونيسكو» للتراث",
+    "en": "العود العربي يقترب من قائمة «اليونيسكو» للتراث"
+   },
+   "summary": {
+    "ar": "العود العربي يقترب من قائمة «اليونيسكو» للتراث",
+    "en": "العود العربي يقترب من قائمة «اليونيسكو» للتراث"
+   }
+  },
+  {
+   "id": "n1jlv3sj",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOdUF0ZDBMVGF6dms3WjVDeGNOcGFFRE5WaGtkUWJGNV9NOW5OdnhqcHMyUkN6c1o4a2pVaTNFVE9SNXBVbHFsUmRORHpqSmhBUkxYY0xCYXRSeXZUaTJ4Q0s0OFhJblF1RVlKREFuSkdHQXZ6Q0JJaXpzc3JzN3FORXJBMVltUkJONXk0bVhMNENQbHQyZnZoNElWbHIyTDMxejY0MkZyS2RkOHEyTXB6M3NVSkk1bE1mX1pPWVpDZUstZTdHRWFPSzBwUkNpOEk5Sl9IV1JpczlDRXNnaXUzRi1jblRJc0dXNDZ3d2pKbndyNGNCSmYxU3B6YWJzQ3lWV3dfWEJ6ZEhvYm8zZTRSWTNoLThRRGR6MUx1OGdJbDdRSlhTWWRISnRiWkNWalJNTy1qdTlxMWpOeEtLWGgyQ2hkWjJWRlBYR1REZk5hQnBselV6dEFpRjN3QkFMZDg5aGZuUXNvNXBvOVEwcnV6bGRnMFI1U1RsWnNpR29B?oc=5",
+   "source": "صحيفة الخليج",
+   "publishedAt": "2026-11-28T15:43:00.000Z",
+   "original": "أسرار العطور تفوح في واحة العين",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "أسرار العطور تفوح في واحة العين",
+    "en": "أسرار العطور تفوح في واحة العين"
+   },
+   "summary": {
+    "ar": "أسرار العطور تفوح في واحة العين",
+    "en": "أسرار العطور تفوح في واحة العين"
+   }
+  },
+  {
+   "id": "n10uqdhf",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6TVV2VDFpM0dTeHNwRnVNVHRPdXY0NktSUDBpQ0p4QmRRZFVTQmEyM2RQRVZQc3g4LXBoWDRIaVVrcjBtNlBqWHJmcnR5clAx0gFQQVVfeXFMUHpNVXZUMWkzR1N4c3BGdU1UdE91djQ2S1JQMGlDSnhCZFFkVVNCYTIzZFBFVlBzeDgtcGhYNEhpVWtyMG02UGpYcmZydHlyUDE?oc=5",
+   "source": "المشهد العربي",
+   "publishedAt": "2026-11-28T14:12:05.000Z",
+   "original": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
+    "en": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين"
+   },
+   "summary": {
+    "ar": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
+    "en": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين"
+   }
+  },
+  {
+   "id": "no3dznp",
+   "url": "https://nstperfume.com/2026/11/28/lazy-3-day-weekend-poll-whispering-to-santa-or-the-gift-giving-entity-of-your-choice-2026-edition/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-28T14:08:19.000Z",
+   "original": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition",
+    "en": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition"
+   },
+   "summary": {
+    "ar": "Our nineteenth annual holiday gift poll. Here are the three questions: What is the fragrance-related gift you’d most like to receive this year? Let’s say you were going to ask for just one unsniffed fragrance this year, what would it be? Are you giving any fragrance items for gifts this year, and if so, what? Or, as always, just talk about something else...",
+    "en": "Our nineteenth annual holiday gift poll. Here are the three questions: What is the fragrance-related gift you’d most like to receive this year? Let’s say you were going to ask for just one unsniffed fragrance this year, what would it be? Are you giving any fragrance items for gifts this year, and if so, what? Or, as always, just talk about something else..."
+   }
+  },
+  {
+   "id": "n1e68dzp",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWh3M3FOV0JDRkNnSnhHV1J0S1pfTkhVY3lmaVpDVHVvSEwxYWNma1VORm1YUUFtdWhBbG9DYUphZUd2R3p0Q25VeFRpYlhORl85amJNWFZJMFVHa2xVYU5XcC1mSWlxT1ptOHY5ZWdEZ3lleFJrdjdPZDhyWmpVQkNXZGlsenVZYWpOZFZkYXc2UmxLZTJ5YlVfbzE?oc=5",
+   "source": "News of Bahrain",
+   "publishedAt": "2026-11-28T13:59:18.000Z",
+   "original": "Scent Arabia 2026: Where the Stories of Fragrance Unfold",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Scent Arabia 2026: Where the Stories of Fragrance Unfold",
+    "en": "Scent Arabia 2026: Where the Stories of Fragrance Unfold"
+   },
+   "summary": {
+    "ar": "Scent Arabia 2026: Where the Stories of Fragrance Unfold",
+    "en": "Scent Arabia 2026: Where the Stories of Fragrance Unfold"
+   }
+  },
+  {
+   "id": "n1btjnnd",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelJSYUZ3Q2tBT0ZTQ1RnZU5lOHdVQzFqbGpEcU92dUZyUU5jWVR3WnBieUdIby1aRTR5RTMyTHFncFhKVUx3QzFwUnkwcVlrdzdFR0ZTZlFkZndMMjdZSkpwVUNrRHdXZERnX1hhbVZwRS14MzZ1VXUxbU9VbVU3NlZUWl9vanluTldIbW1IVzRpNEcteW9qdk9QLVg4ZXpaaElFTTJuNmdjbWJRcEtMYW9DRUpjZXVh?oc=5",
+   "source": "Le Figaro",
+   "publishedAt": "2026-11-28T13:30:00.000Z",
+   "original": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville",
+    "en": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville"
+   },
+   "summary": {
+    "ar": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville",
+    "en": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville"
+   }
+  },
+  {
+   "id": "nmirzul",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUXdlUWN0bDdGQTVnSEY0Ql9ldlpQNGhOeDBrd0lvMG1PTjB1eUktaUtpdDBfRDdSQUQzdU9kWm5kdmhxY1ZtLXJkMlFiZHdianZFQURPbXhrczhwNnh5YzkwYThIMk5OVnlkeG5XUDJOQWl2YXpmSGVOUDRYekdZdVJ6Yl9XSE55WG1LdlJ3?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-11-28T13:15:55.000Z",
+   "original": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine.",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine.",
+    "en": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine."
+   },
+   "summary": {
+    "ar": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine.",
+    "en": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine."
+   }
+  },
+  {
+   "id": "n16wpjg7",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVG0ybWY3dThQZl9LRVRnOUJXSEktNEYyNTlBVDZlNHJBTVdSR3lLNHNOY3lRMXYxbDFrWUFQMnZYWjJpby1YMWc2bWtYbmRXaGJRLVlHYVJSOUhvQWhuUEhmZEhNdk54ZURHNEVneFZGNVhMaWc4S3B5Qms5R1RyYnRVNG14Y2ktcXd1Q1R3?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-11-28T13:07:59.000Z",
+   "original": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China.",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China.",
+    "en": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China."
+   },
+   "summary": {
+    "ar": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China.",
+    "en": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China."
+   }
+  },
+  {
+   "id": "n15by8e6",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2FJOUJ6ZDFnblFCVDhDd2pyRjZpb2wtVUEtVkU3alFISnVuRjJ6TVJ5ekJld1BBRGVoSlZGWldWc180MkljTXJMT3U4SzVNc0RuNWpEQVZRNURmejgtSWxWNGdOM2pRWkJ2NENRT0RjbW83TlU4RlZrRG9UTFJXUW1MRzkxem9ZX0c0?oc=5",
+   "source": "laclepublique.fr",
+   "publishedAt": "2026-11-28T11:13:39.000Z",
+   "original": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
+    "en": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons"
+   },
+   "summary": {
+    "ar": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
+    "en": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons"
    }
   },
   {
@@ -168,21 +372,21 @@
    }
   },
   {
-   "id": "n14k1jaj",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmtmeXYxOVZFQ1B0NkZjQWdQVlpxU0xDd1JSWmhCLTBxaVloMGNSWkFCaDBKYzNRTndIaXl5QlB2MDQxdXVVNVlha0dpT3R6eGRXNjhNaDh1MzVpcURfd1UzeFpRbmpISFBWZWRRLVFQY3VDSjNQTVhxU1Nfd2Ria1pacnhvNlZ2azhzdndlQ3ZzaXRJbElZSmRSaHdsMHFXZjBKZi1MelV3azNVUXJsUkFpemk4MDh6WVRUTmg0Q2dlRjdXZXdoUkhR?oc=5",
-   "source": "FashionUnited",
-   "publishedAt": "2026-11-28T10:40:32.000Z",
-   "original": "Puig acquiert 75 % de Parfums de Marly et d'Initio pour 1,2 milliard d'euros",
-   "lang": "fr",
-   "category": "market",
+   "id": "n9j3gg0",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzJpS3d0ZEdjZVhDMk9rcDlRX2h5dF9IT0l0VlJobHRMOVVSVzVTZE92MGFJbzk5RzdNX3lSWm1MY3BIZFhwNWh5VzQwQkt3V2ZiT3F0SXpIVjI0WER1Q3BOMnlORU5lU3dVbVlOZUpEWW5MQThlaENvVFNRMjBsOWcyQld5ZHVtaFR1QTloMUtsZUNYZDVtSjdyR3F0aGVmSzdjOWFPM0JyaVQ1VGN0dEFPRF93MjMtaWlTR0EtZXM5VFp6UXJsV2EwX3B1NFBjWkMydlZ0TkFEZ2RNaWM4Tw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-11-28T10:15:07.000Z",
+   "original": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه.",
+   "lang": "ar",
+   "category": "culture",
    "importance": 2,
    "title": {
-    "ar": "Puig acquiert 75 % de Parfums de Marly et d'Initio pour 1,2 milliard d'euros",
-    "en": "Puig acquiert 75 % de Parfums de Marly et d'Initio pour 1,2 milliard d'euros"
+    "ar": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه.",
+    "en": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه."
    },
    "summary": {
-    "ar": "Puig acquiert 75 % de Parfums de Marly et d'Initio pour 1,2 milliard d'euros",
-    "en": "Puig acquiert 75 % de Parfums de Marly et d'Initio pour 1,2 milliard d'euros"
+    "ar": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه.",
+    "en": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه."
    }
   },
   {
@@ -258,6 +462,42 @@
    }
   },
   {
+   "id": "n1ccwo8c",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd1QwR0NaNGF3d25OWENieFRicl9WQ0FnRXFiUTNEdGRRYmY0Q0NIWkszNDdKVVV2V0JQUkFiMUNmTWlfMlBXZVhWTkFibTZiVkRpOEluVjZkTnk2TGt3b1M5YjJDMnRHUDhWRjNsQ29LbVlNWDloaDIyRjNPRmpvbEpfYzROdFoyNXplVGdhbXo3WkMyR1ZlcWxoWUdvNGFLYnlodjhfZ19CdFN2Q1JLdjRBcGxzRlZxeGszR2hQelNVTndrSW0xY3RoOVhmZw?oc=5",
+   "source": "Paris Select Book",
+   "publishedAt": "2026-11-28T07:00:23.000Z",
+   "original": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50",
+    "en": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50"
+   },
+   "summary": {
+    "ar": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50",
+    "en": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50"
+   }
+  },
+  {
+   "id": "nqlkb37",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlRMRjlwSmRTMF9Pd0UwYWM1N0xZNGRUZjBlWXVUUDh4V19YZWx3UXltcU1IN3U3ZUx3MnprQXE3S0FtOEJNTG5JWkN5QmdSckt2eWRwQlZ5aGlIQ21vX2RPQjVIb1k2WkJGMkF2d1J4WldZdmlwamdoeGt4V0Nicw?oc=5",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-11-28T11:13:46.000Z",
+   "original": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
+    "en": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion"
+   },
+   "summary": {
+    "ar": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
+    "en": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion"
+   }
+  },
+  {
    "id": "n8b7m8p",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGNXN0VaaU41dTlGY21ZSmRqd2NLTnBlZVB6WGNvRmpfZjIybjlvSW9BTTR1LVktVzRCcndZRkRNWFlWcGdNQnV1MkUwemZ3US1ZMmJTcEhpRjd3LVhrN1VGQWVvQ3VUeGhaRXVSbmlzd3ZpUTlxcTdWYVN3QVNuX09JNURVWHV4Z21ibXhRZzJsbTJTSmNLLVZkby0?oc=5",
    "source": "Industries Cosmétiques",
@@ -309,24 +549,6 @@
    "summary": {
     "ar": "Majees Titans vs Mustafa Fragrance House Strikers",
     "en": "Majees Titans vs Mustafa Fragrance House Strikers"
-   }
-  },
-  {
-   "id": "nxj928j",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12c1RjRzd2RHRuRWM2bGxTU2JSOFlkRFIzZmtNcjk2cmNyTlpjOTBuTGhkLVdlU013ZkFaLUMwTWdFUFlNRXc?oc=5",
-   "source": "الجمهور الإخباري",
-   "publishedAt": "2026-11-28T05:00:50.000Z",
-   "original": "اليونسكو تدرس إدراج العود العربي ضمن قائمة التراث غير المادي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "اليونسكو تدرس إدراج العود العربي ضمن قائمة التراث غير المادي",
-    "en": "اليونسكو تدرس إدراج العود العربي ضمن قائمة التراث غير المادي"
-   },
-   "summary": {
-    "ar": "اليونسكو تدرس إدراج العود العربي ضمن قائمة التراث غير المادي",
-    "en": "اليونسكو تدرس إدراج العود العربي ضمن قائمة التراث غير المادي"
    }
   },
   {
@@ -435,240 +657,6 @@
    "summary": {
     "ar": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»",
     "en": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»"
-   }
-  },
-  {
-   "id": "n1vz8nvy",
-   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOUmxOZ21hOFR6VWEyc1R6aVRaZ2EyV0J0RzNhbkVycHFNLXZwTjVtUkJzY052cDZrTHJhRWhWWWdGWXVPWFNfUEhFbS1hcHB1bEJjZExRT01NclVaanhacFExZjdfXzJ2YnV6RVJldmV2bVpvbHFQTFM5M1NwQ0RWTnlXTHBIZE9SQTFmSW9EMGZGdDJRSEE0UXB3VUNKM1dDZTF1TmlwWWZWMUlneEtqaVgtakIxLXhpbmdJc0pjNGlyWUJTYTJBZ0RNMjhUYlQwTEVuYk5LN3pyTkJDV2djQ0RFMkVtNzliU1BZY2dHTlNONEdzZFZXSDVZNlI4OEpRTEU1TUx2cVlMQjN1cVZGS2NhRE4wdE9WU1dFR1ZWZjRjYXhRdG1aa3pmTHluUFY3WVVKMWdLRlBhMEF6TWdEUFR5cjJTNlZSazl2U1VmcVF0MThrcWc?oc=5",
-   "source": "جريدة العدد الاول",
-   "publishedAt": "2026-11-27T22:10:40.000Z",
-   "original": "العود العربي على أعتاب اليونسكو.. و16 دولة تسعى لتسجيله تراثًا",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود العربي على أعتاب اليونسكو.. و16 دولة تسعى لتسجيله تراثًا",
-    "en": "العود العربي على أعتاب اليونسكو.. و16 دولة تسعى لتسجيله تراثًا"
-   },
-   "summary": {
-    "ar": "العود العربي على أعتاب اليونسكو.. و16 دولة تسعى لتسجيله تراثًا",
-    "en": "العود العربي على أعتاب اليونسكو.. و16 دولة تسعى لتسجيله تراثًا"
-   }
-  },
-  {
-   "id": "n1hcxe17",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14VGJINjgyVHVCVHdQTlZhcWEtMWlKbFRPUmVjOURZV0xfT25JQTFFak5CZjFuZGpqMkktTlg1TGJMRVR3WHc?oc=5",
-   "source": "الخلاصة نت",
-   "publishedAt": "2026-11-27T21:42:26.000Z",
-   "original": "اليونسكو تستعد لإدراج العود العربي في التراث الثقافي غير المادي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "اليونسكو تستعد لإدراج العود العربي في التراث الثقافي غير المادي",
-    "en": "اليونسكو تستعد لإدراج العود العربي في التراث الثقافي غير المادي"
-   },
-   "summary": {
-    "ar": "اليونسكو تستعد لإدراج العود العربي في التراث الثقافي غير المادي",
-    "en": "اليونسكو تستعد لإدراج العود العربي في التراث الثقافي غير المادي"
-   }
-  },
-  {
-   "id": "n72rvog",
-   "url": "https://cafleurebon.com/kajal-v-review-sidonie-grandperret-2026-plus-a-transformative-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=kajal-v-review-sidonie-grandperret-2026-plus-a-transformative-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-11-27T21:07:44.000Z",
-   "original": "KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway",
-    "en": "KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway"
-   },
-   "summary": {
-    "ar": "Kajal V is an oud to kick-start a transformation. Its fruity dark sweetness is beautifully balanced by bold leather. The post KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Kajal V is an oud to kick-start a transformation. Its fruity dark sweetness is beautifully balanced by bold leather. The post KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1icnbpc",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzVOaVJsSjJHX1JWU2pfZ0JMRmhKTnVqVDFGbTY0aDhMV3BJUTJKZWRGOGRWNFBkSzJycVFxX0FkQjlMYXh6NkpVV2VxS29XVURsNGZSZ1Z5TVJsUWtzc0R3ZUEzRDhfeHFUdm1CcjFlLWVjWGNBRzNYeXNtd3JXcUZiaGFjNVJJVEMxYnFOZkY1dXVkdTZZQlY3WUJIQTZzVlpKMV9fbWxQNXBjYmJnamJWc2VRR01GRE1BeW1B?oc=5",
-   "source": "Fugues",
-   "publishedAt": "2026-11-27T21:38:05.000Z",
-   "original": "Le couturier gai des papes crée des parfums inspirés du sacré, de la mémoire et du sexe",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le couturier gai des papes crée des parfums inspirés du sacré, de la mémoire et du sexe",
-    "en": "Le couturier gai des papes crée des parfums inspirés du sacré, de la mémoire et du sexe"
-   },
-   "summary": {
-    "ar": "Le couturier gai des papes crée des parfums inspirés du sacré, de la mémoire et du sexe",
-    "en": "Le couturier gai des papes crée des parfums inspirés du sacré, de la mémoire et du sexe"
-   }
-  },
-  {
-   "id": "n13136i1",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnZGaEh1OXpMa3RucGVNeGVVTHZ1bDczcjBFTXFaY2daM1dEMEJrMEVoc1VBeUhMTEszeXY3N3Rpd2J1dVRSZ0pjOXlPYzZteDhxQlVUcWtLY19URm54dXBEZ0dMejhHZ3ZtbXF0a0F1UnFvQUdzNTc4eTJSbWxvRjFMcmdkaWpCbl9DNkVqMFFIck02b0pkOXBn?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-11-27T19:48:59.000Z",
-   "original": "Zabar's Launches Deli-Scented Candles With Literie",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Zabar's Launches Deli-Scented Candles With Literie",
-    "en": "Zabar's Launches Deli-Scented Candles With Literie"
-   },
-   "summary": {
-    "ar": "Zabar's Launches Deli-Scented Candles With Literie",
-    "en": "Zabar's Launches Deli-Scented Candles With Literie"
-   }
-  },
-  {
-   "id": "ngelm9f",
-   "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPck9mZFpoSldyZWdhWUttNFFBUmozME41Zkk4eUVQZlR0aUtaU1FIWXZzRDBBa3FrdnJ1SWpYQVlubkFNLU9tbllfRVhmbUlXT2pIbjN0dkotU0c3TlpKZWp5dkQ5XzNnRTZMNmFremVYVXRjQTZaVzRSS181dVBIdm5wM2RtVkMta1k0UEVSS25pbXFJNEhaejlrX0NINmMzUkJPVElUc3ZxTXlfN28yRVdDbHRCYldKb1UyVUVrY2lnaWY4ZVNMczFDemF5YnNjdGt1c1B6VXJ0SmpacnFyeElkeU9VZlZSTFp6SzFpblZEX2w1WnJxU29pbkNuY1h4cWMtdmdGUk1taG1UY0phUGVPX2oxNUxJdE1CZHY2emlIcjFtemc5ZzUwNmRJczJQTzhhekR2NE05aEl6amhKbDlCczJTTDI0V01rWVh4Y0NfRHhvcEwwYnlnUVB0VDZraDlrWXlDNWVDQk9zRHdBR3FQYmx3ODE4SHpQSjhjTVJlbFJvMkJ0ZXRFMmJqVWNKeHNKNUl6M1BRVXBHM0ZLVXlVZmlqaWxHT3VUaV8zX19hWV9NS3RpcGR2TWtxZ2lsb2ZNV0Z3ZEJ2SUhOTi1IYVlaYWYxdktGcl9jb1BrZEI2OVZBUkQyYWtKVGd5bTkzdVlDRzRkTFVSZU0?oc=5",
-   "source": "2M.ma",
-   "publishedAt": "2026-11-27T19:23:00.000Z",
-   "original": "حسن برما يصدر ديوان \"أزهارٌ بعطر الندم\" ويتناول فيه الفقد والخذلان وقضايا الوطن",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "حسن برما يصدر ديوان \"أزهارٌ بعطر الندم\" ويتناول فيه الفقد والخذلان وقضايا الوطن",
-    "en": "حسن برما يصدر ديوان \"أزهارٌ بعطر الندم\" ويتناول فيه الفقد والخذلان وقضايا الوطن"
-   },
-   "summary": {
-    "ar": "حسن برما يصدر ديوان \"أزهارٌ بعطر الندم\" ويتناول فيه الفقد والخذلان وقضايا الوطن",
-    "en": "حسن برما يصدر ديوان \"أزهارٌ بعطر الندم\" ويتناول فيه الفقد والخذلان وقضايا الوطن"
-   }
-  },
-  {
-   "id": "nhlcebl",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWlFOd0dkc1pQUTZiWlFFNm4xZUIzOFI4Wmsyb0xTZTBMaDVKR1lpNFpYOUppUDV1WlVSMGRSRE1qeFRsN0F5NEtqbVFISkR6dmotWWhuY3F1azZIeEVpVnBxbDhNNFZURTR3NmdtTjhXTDN5WkxXNmRJY3ByTlFna3Z6T0I3YVo5V3Z2aGhsRFl2UFlUZzEtN0k5c1oxTTl4SjlXQlREbFJ2QVh5REdyd0lMTlAyUVFGblNTb0F3U3NTLTdXRTJXOXFNdUtiUnRqODZaQUh5RTR0RlE4bXE1alRGT3VrS1RvMWF0OE45VQ?oc=5",
-   "source": "NEWS.am STYLE",
-   "publishedAt": "2026-11-27T19:01:00.000Z",
-   "original": "Neymar Swaps the Football Pitch for the Fragrance Business: Brazilian Star to Create a Perfume for Dubai-Based Brand",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Neymar Swaps the Football Pitch for the Fragrance Business: Brazilian Star to Create a Perfume for Dubai-Based Brand",
-    "en": "Neymar Swaps the Football Pitch for the Fragrance Business: Brazilian Star to Create a Perfume for Dubai-Based Brand"
-   },
-   "summary": {
-    "ar": "Neymar Swaps the Football Pitch for the Fragrance Business: Brazilian Star to Create a Perfume for Dubai-Based Brand",
-    "en": "Neymar Swaps the Football Pitch for the Fragrance Business: Brazilian Star to Create a Perfume for Dubai-Based Brand"
-   }
-  },
-  {
-   "id": "nt4c3gr",
-   "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxQenNPd0xHOHE3MWJFemtXNFlST05TdFV1aENlYWE5Z2lTZGNSX3RjWkRjMDNOdDdiS3lFWmZFemp6aWMzcmhOMWJfcFp6cElBSUFESm1rM0Z0TWdyU1EtNFA1S1QtdWw1Q056UjBZUnppWU5wbmJMd3JSajJtTTB3aWxwVnZQWHJGUkVVTGtkMk1EVHFJMXYzVU5VVEdIZlprVmlGZTNTZkp5eWI5RGxyWnJxMWRCZHFhaUU3NkxiWU5HYUdyYWdEcUgwMWxjclJidTl5Z25fWWVyWThkanFCUUJDNENuY2tDWXZ4OTFkWklsWmUyQ1Z5dmNURGlhblc3czE1Ml92TG8xSE1ZTTFjdl93WVdjQlJ3bUhYTnIyNnF3WXJwLXJMcTh1akVjaWNzQkU2VFA3Zzl0a2Ryem9nMlI0YnoyZHhqMk1qUjNMV0NodXF4dGFnSWxlYjRicVlkR3h0Y1dGVFlya2FQMkZSaFF0UVJab3ZkbGpzU1ZDSU03VS1oWkZaUzltS2hSc3VONlQxaGM5eUxNYjFZazJWUjRUTWhFYVR5Mk42LUI4YlVzM01Fak9CdzZJQ1Y3QVhkMG9wMkVmQ3VwRGl4ZXhfUnlwaGptT2RRMnU2OUdPLXVlbW5lS25oQ09PV29IUmxraEpickFvcjFTbXYyTGZScGxybDVpZGJYZ2040gGQBEFVX3lxTFBMNVJ3RjEzVUxDaFpqWm1SUUlVaGV2V3dnYWJGR2hPVl9sWEpNM2tJNkY1enJYVzh5TVBnXzJ5d3FvZ014SVBlbTlxZWJtRFkwUlhJamNVM251Q3VCVmxrby1FR20yUFc3MzV0cjdFQWdCT1dyRVlmOUZKR0JhM0x0VEtPektodXMwdW54d0FENE9SYmZsbkdMN3pMM3U4ZTBieXZoZTQ1aFl3X3kzUjhmbm9QWks1eHBneVlpMU5RWWJCcXQwbUxVLUJ3TEdkTU1DdTZtVkRzZjA2RnZWVGJUNHlZTWZCVEZyNFM1QWxqODFFOU14dnl1THd0TDdtZk10RmN6bjloempja2FxWjNOcUVPaF9mdWF2d2NoUE5naTNCMjAydEpQR28wVTV2cFV6cjdoYnFabmNYNWdsV2ZYejNLZWFsZDBpdUNCazFxeGxXOVBCVlBvNFBVcFJtdDBNeFJsa3Z1elNQREc3YmNycTcyLW1FaGVqLTFGSDBROE4yNVpHSENCQWp4ek1hU18ydXFRR2hFcTFlSEJiQlUzTkdmMU5PcUFIODZtS2RVNTlJOFQxMjY4Uzc2eG9DMjdUblF4TkcyWEVtd0NvZksxQ3lNWVpsZ0g5RGNubWFKWFlLaUhRTEZFdmJSVlp0QmNtRnVlbzBzemhVOUNkNF9wM2hqc0I1VDIxWGxGRjJmOQ?oc=5",
-   "source": "التلفزيون العربي",
-   "publishedAt": "2026-11-27T18:57:17.000Z",
-   "original": "بينها العود العربي وكعك القدس.. اليونسكو تدرس إدراج 62 عنصرًا تراثيًا | التلفزيون العربي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بينها العود العربي وكعك القدس.. اليونسكو تدرس إدراج 62 عنصرًا تراثيًا | التلفزيون العربي",
-    "en": "بينها العود العربي وكعك القدس.. اليونسكو تدرس إدراج 62 عنصرًا تراثيًا | التلفزيون العربي"
-   },
-   "summary": {
-    "ar": "بينها العود العربي وكعك القدس.. اليونسكو تدرس إدراج 62 عنصرًا تراثيًا | التلفزيون العربي",
-    "en": "بينها العود العربي وكعك القدس.. اليونسكو تدرس إدراج 62 عنصرًا تراثيًا | التلفزيون العربي"
-   }
-  },
-  {
-   "id": "nufomfa",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkJ4dnBuc3NSZHVHenhVX21JTHlvSTF3a1RuSVFtVVlFNTlKWG5nOElFNVl4akFVR2hpb2lUQVh4RXBnTi1weWhOQXNwM1pxbHZVakxkNUk4eU1RNDcxby05aGpmWUF4TGVTLUNDN3Z1Q0lMZkNOM0o0QkhOWlFrcVFxbUZnUlFfUkl2X0tkTnc1dlg5Vl90VW9fQS1NY0E?oc=5",
-   "source": "JAMnews",
-   "publishedAt": "2026-11-27T18:38:55.000Z",
-   "original": "How man who knew nothing about fine fragrances became perfumer: a video story",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "How man who knew nothing about fine fragrances became perfumer: a video story",
-    "en": "How man who knew nothing about fine fragrances became perfumer: a video story"
-   },
-   "summary": {
-    "ar": "How man who knew nothing about fine fragrances became perfumer: a video story",
-    "en": "How man who knew nothing about fine fragrances became perfumer: a video story"
-   }
-  },
-  {
-   "id": "n1kd58nq",
-   "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPY05qTnExZHprZVNkeGlwWDN5RU9ZVjVBZFV3MUNjbWNjcTlQRU1oNXpjSFZadTY0SWZtS2VYMm01QTlSUFdUQ2k1TTRPUGVFajBWeTY1NXQwTGdxNVNsZ3U4dDhES0U3em44RUc2RVQwUHNvQXZmOHpFbE52NGpBRlVIQnBwaV9XaEFkTWlPZzJSNW1OTXZic2hPOGt3M3JRamVmTmNUaXVCaVVXLTVqRDhQbC1aenZuUE9ncGdfZ0JEX1ZuTllkS0l3QkRzVkh5Q2dXS19INDdXZjBNU2VSR3psb2hOSmVKQXlWXzNrSWlHaC14THFTeFBKUHMyN28tRklabFdXamVXRFNYN0RaRGdraHcxX3BUX1QzbHAxSnl6c2pwMWt2ZU1aVFBNeWNIdDRyd2xSajItVkV6aUsxcU43NzVuTGRWZldRQm1GNUVlMFA3cHpjZllkeGhVV2wxMU5uLTF6U2ppQUVuQlFrcWRpQ0NpY241azJlbWJycmdGUTAwMEo2YXZLNWNkZG1NNVdHZExZdzFVc3diODJtcDlrOWNsbS1SN2tyY1o1MHEySUJRdm91N3c4TTBXNy1MNzNQbVJ1dkh6NndVelMxVldlaW0tV3FscXh3VERYWGQ0a1o5T1kwb2YxaFZaZ25KWXVaVVdUamw0VUYxZkhQXy1uN2VIYzhGQTFwYmlTQXFFSjJ0WWFUWGhocUR5bC1HYVNIWU95SzgxMTNCSHQ4?oc=5",
-   "source": "قناة الغد",
-   "publishedAt": "2026-11-27T18:30:51.000Z",
-   "original": "اليونسكو تبحث إدراج العود العربي وكعك القدس على قائمة التراث",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "اليونسكو تبحث إدراج العود العربي وكعك القدس على قائمة التراث",
-    "en": "اليونسكو تبحث إدراج العود العربي وكعك القدس على قائمة التراث"
-   },
-   "summary": {
-    "ar": "اليونسكو تبحث إدراج العود العربي وكعك القدس على قائمة التراث",
-    "en": "اليونسكو تبحث إدراج العود العربي وكعك القدس على قائمة التراث"
-   }
-  },
-  {
-   "id": "nwgcpuj",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTBHckoyaENyalY5clZyUUlYQ3NGRGswSS0wLUd4UzFkQjRIVjBjbndFck8zOERINXBhaTlNMUI4ZS1BaFNDXzRyaVNKTjFrb1JUMmo0aVlTbUlTRGRPUng1UG5obXhBa1ZaZVlibV8xRnFiSWZsNm9EcFpuLVBvOE5BbFljRVdyTlo4cTk2enplcmxBYWh4QlVFNEJGVVlJRkJ3OXdR?oc=5",
-   "source": "El Watan",
-   "publishedAt": "2026-11-27T17:51:43.000Z",
-   "original": "Patrimoine immatériel de l’Unesco : l’oud arabe en route vers une consécration mondiale",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Patrimoine immatériel de l’Unesco : l’oud arabe en route vers une consécration mondiale",
-    "en": "Patrimoine immatériel de l’Unesco : l’oud arabe en route vers une consécration mondiale"
-   },
-   "summary": {
-    "ar": "Patrimoine immatériel de l’Unesco : l’oud arabe en route vers une consécration mondiale",
-    "en": "Patrimoine immatériel de l’Unesco : l’oud arabe en route vers une consécration mondiale"
-   }
-  },
-  {
-   "id": "n1k4p0c9",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMUxSUUlUZzQ2S2FxVnlUMEJHeF9jeDFpTlN6MkZJamVrR3dCZXJjOXZZSXRWeHQ4Z1hGTmQ0LThlb2dtcnJwRFN4S2k1MVByc3o3TkY3N2dRTzBBSFRzNVFBT3lwQ1ptQW43VVlJaHdXX3pHSVdvMThTaG1BRWRsM0xuSTlfRjB6d3prcDdR?oc=5",
-   "source": "Morning Ag Clips",
-   "publishedAt": "2026-11-27T17:39:53.000Z",
-   "original": "The Hidden Link Between a Flower’s Color and Its Scent",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Hidden Link Between a Flower’s Color and Its Scent",
-    "en": "The Hidden Link Between a Flower’s Color and Its Scent"
-   },
-   "summary": {
-    "ar": "The Hidden Link Between a Flower’s Color and Its Scent",
-    "en": "The Hidden Link Between a Flower’s Color and Its Scent"
-   }
-  },
-  {
-   "id": "n6na7ax",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQOU5KdmgwRExYVHBGdUQ0UFZPQzFHUWc5bVlFNlBlQW95dVk5Z2NERGVxaEpSTEU0YkpRY1ctaTJGcFJaNThkaHBxcWpBOFBkOG5XSThITl9WenpOUDdtYy1yQU1valhvcmZVRTA2Qi1yWjk1TFJlZ3RFYjROdXhZbUFCa2VrTVlKRXFsV0FPVThSTFNyMDItT2JsQnp0OVdvNVR6LW84TnNCRkZWMFpjMXpoX3RVTjdfSkFONkotdEJIZDlVY3MtUkswOHBrTndzc2YyX1lWNHVWTzJWYkVNOF9jaHkzbmJjWXVGUnA3ZjJBdDdJYmNDU3prZFdIdU9lMkh3ZDRKV1pDUEVnTzFnMzhoYXBkdFJweFQxU0tCc2VnQXJIMi1fQk0taVpwa0hBNVY1RzM1bk5DRURwc2tYRzFZNkVWTkpYNS1jeHBzeDRjVTlET0RTcS00ODlsRVlMSS1JXzd1NnBxNVBH0gH3AkFVX3lxTE1fR3A3RmVEcndFSUR6aGNlLVIyVjNKRExQNUE2TFpRMWQ1TTdVTERlY0dHM2M4TVBlNExYLTdRMDdfckpJOUdVUkcta2w2ajZ2eVFUVmRmUnlGcWVEM0NfRFRtZ184SzB2YkJSd0o4Q3dVTkVqMUZFMEhIYlBWMGlOUHhxd2xzdGFVMkJZUkJobk1XcUZNc2trTGk1aFRPZlFKajNiQmR2SnZrZ0VmWlhVbHpZNlhOQUVmZDF3ejBoTWd3cUI0ZTg1bFFmOS1KUzR4UUhzSzlxNFluVEo4SVFhRi1wem91c1lLQURZdVd3TGJEM0dLUUdlaHgzZ05fWWJNdHhPdDNDSGJWZzRmb0NERTFGeXZHMGl6RFltdXJORzNrVzRXV05zTjBuWE5RNzlSY0s0enp5bERoLTYxWjJQTi1LQXFEV1Q1Q2VycUE2a3BpdjJVelI0NjJneGZSY3pWUjZISll3ZFVhcEFrR3U4UU0yRkZ5dw?oc=5",
-   "source": "العربي الجديد",
-   "publishedAt": "2026-11-27T16:44:05.000Z",
-   "original": "من عطر إشبيلية إلى غبار أغمات في مرآة الزمان",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "من عطر إشبيلية إلى غبار أغمات في مرآة الزمان",
-    "en": "من عطر إشبيلية إلى غبار أغمات في مرآة الزمان"
-   },
-   "summary": {
-    "ar": "من عطر إشبيلية إلى غبار أغمات في مرآة الزمان",
-    "en": "من عطر إشبيلية إلى غبار أغمات في مرآة الزمان"
    }
   }
  ]
