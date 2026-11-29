@@ -43,6 +43,8 @@ export interface ServiceDef {
   updatedAt: string;
 }
 
+export const DEFAULT_REORDER_LEVEL = 5;
+
 export interface Product {
   id: string;
   sku: string;
@@ -52,6 +54,8 @@ export interface Product {
   price: number;
   currency: string;
   stock: number;
+  /** Per-product low-stock alert threshold; defaults to DEFAULT_REORDER_LEVEL when omitted. */
+  reorderLevel?: number;
   unit: string;
   descriptionAr: string;
   descriptionEn: string;

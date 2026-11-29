@@ -120,3 +120,18 @@ test('AdminApp low-stock and out-of-stock alerts use Framer Motion gentle shake 
   assert.match(cssSrc, /\.critical-stock-row\s*\{[\s\S]*animation:\s*critical-stock-pulse/);
 });
 
+test('Product admin panels allow individual alert level configuration and show warning icon when approaching zero', () => {
+  const adminSrc = readFileSync(new URL('../src/admin/AdminApp.tsx', import.meta.url), 'utf8');
+  assert.match(adminSrc, /ProductAlertThresholdInput/);
+  assert.match(adminSrc, /function ProductsPanel\(\)[\s\S]*p\.reorderLevel \?\? DEFAULT_REORDER_LEVEL/);
+  assert.match(adminSrc, /isApproachingZero[\s\S]*<TriangleAlert[\s\S]*\{T\('قارب على النفاد'\)\}/);
+  assert.match(adminSrc, /T\('مستوى التنبيه \(حد المخزون\)'\)/);
+
+  const merchantAdminSrc = readFileSync(new URL('../src/components/AdminMerchantManagement.tsx', import.meta.url), 'utf8');
+  assert.match(merchantAdminSrc, /approaching_stockout:\s*\{\s*ar:'قارب على النفاد'/);
+  assert.match(merchantAdminSrc, /alert_level:\s*\{\s*ar:'مستوى التنبيه'/);
+  assert.match(merchantAdminSrc, /updateProductAlertLevel/);
+  assert.match(merchantAdminSrc, /isApproachingZero[\s\S]*<AlertTriangle[\s\S]*\{L\('approaching_stockout'\)\}/);
+});
+
+

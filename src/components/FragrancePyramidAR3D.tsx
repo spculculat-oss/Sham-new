@@ -9,6 +9,12 @@ import { AR3DSpatialStage } from './AR3DSpatialStage';
 
 export type PyramidTierFilter = 'all' | 'top' | 'heart' | 'base';
 
+export interface PyramidTierNoteSummary {
+  name: string;
+  pct: number;
+  grams: number;
+}
+
 interface FragrancePyramidAR3DProps {
   currentLang: SupportedLanguage;
   topPct: number;
@@ -21,6 +27,11 @@ interface FragrancePyramidAR3DProps {
   isBaseActive: boolean;
   activeSillagePercent: number;
   currentMinutes: number;
+  tierNotes?: {
+    top: PyramidTierNoteSummary[];
+    heart: PyramidTierNoteSummary[];
+    base: PyramidTierNoteSummary[];
+  };
 }
 
 const PYR_STRINGS = {
@@ -424,6 +435,7 @@ export const FragrancePyramidAR3D: React.FC<FragrancePyramidAR3DProps> = ({
   isBaseActive,
   activeSillagePercent,
   currentMinutes,
+  tierNotes,
 }) => {
   const L = makeT(currentLang, PYR_STRINGS);
   const [exploded, setExploded] = useState(false);
@@ -433,6 +445,16 @@ export const FragrancePyramidAR3D: React.FC<FragrancePyramidAR3DProps> = ({
     : isHeartActive
     ? `${L('heart_lbl')} (${formatNum(heartPct, 1)}%)`
     : `${L('base_lbl')} (${formatNum(basePct, 1)}%)`;
+
+  const visibleSummaryTier: 'top' | 'heart' | 'base' =
+    selectedTier === 'top' || selectedTier === 'heart' || selectedTier === 'base'
+      ? selectedTier
+      : isTopActive
+      ? 'top'
+      : isHeartActive
+      ? 'heart'
+      : 'base';
+  const visibleNotes = tierNotes?.[visibleSummaryTier]?.slice(0, 3) ?? [];
 
   return (
     <AR3DSpatialStage
@@ -446,13 +468,25 @@ export const FragrancePyramidAR3D: React.FC<FragrancePyramidAR3DProps> = ({
       onToggleExploded={() => setExploded((v) => !v)}
       groundRadius={1.85}
       topLeftOverlay={
-        <div className="px-3 py-1.5 rounded-xl bg-stone-950/90 border border-stone-800 text-[11px] font-mono text-amber-300 space-y-0.5">
-          <div>
+        <div className="px-3 py-2 rounded-xl bg-stone-950/90 border border-stone-800 text-[11px] font-mono text-amber-300 space-y-1 max-w-[230px]">
+          <div className="font-bold">
             {currentMinutes}m · {activeTierTitle}
           </div>
           <div className="text-[10px] text-stone-400">
             {L('sillage_lbl')}: {activeSillagePercent}%
           </div>
+          {visibleNotes.length > 0 && (
+            <div className="pt-1 border-t border-stone-800/90 space-y-0.5 text-[10px] text-stone-200">
+              {visibleNotes.map((n) => (
+                <div key={n.name} className="flex items-center justify-between gap-2 truncate">
+                  <span className="truncate">{n.name}</span>
+                  <span className="text-amber-300 shrink-0 tabular-nums">
+                    {formatNum(n.pct, 0)}% · {formatNum(n.grams, 1)}g
+                  </span>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       }
       bottomExtraControls={

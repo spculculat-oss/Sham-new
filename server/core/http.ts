@@ -16,7 +16,7 @@ import { probeEngines } from '../shaheen';
 import { SHAHEEN_ENGINES, SHAHEEN_SITE_SETTINGS } from '../config/shaheen';
 import { engineStatuses } from './engines';
 import { activeSeats, councilAvailable, publicTranscript } from './council';
-import type { CollectionName, RequestStatus, ServiceRequest } from './types';
+import { DEFAULT_REORDER_LEVEL, type CollectionName, type RequestStatus, type ServiceRequest } from './types';
 import { MAINTENANCE_ACTIONS, ShaheenRuntime, runningVersion, type MaintenanceAction } from './maintenance';
 import {
   sendCustomerStatusEmail,
@@ -241,7 +241,6 @@ export function createShamCore(options: CoreOptions = {}) {
     }
     const revenue: Record<string, number> = {};
     for (const r of requests) if (r.total !== undefined && r.currency && r.status !== 'cancelled' && r.serviceId !== 'purchase-order') revenue[r.currency] = Math.round(((revenue[r.currency] || 0) + r.total) * 100) / 100;
-    const reorderThreshold = 5;
     const openPoByProduct: Record<string, number> = {};
     for (const r of requests) {
       if (r.serviceId === 'purchase-order' && r.status !== 'cancelled' && r.status !== 'completed') {
@@ -250,8 +249,9 @@ export function createShamCore(options: CoreOptions = {}) {
         }
       }
     }
+    const getAlertLevel = (p: { reorderLevel?: number }) => p.reorderLevel ?? DEFAULT_REORDER_LEVEL;
     const lowStockItems = products
-      .filter((p) => p.active && p.stock <= reorderThreshold)
+      .filter((p) => p.active && p.stock <= getAlertLevel(p))
       .sort((a, b) => a.stock - b.stock)
       .map((p) => ({
         id: p.id,
@@ -263,7 +263,7 @@ export function createShamCore(options: CoreOptions = {}) {
         unit: p.unit,
         price: p.price,
         currency: p.currency,
-        reorderLevel: reorderThreshold,
+        reorderLevel: getAlertLevel(p),
         openPoCount: openPoByProduct[p.id] || 0,
       }));
     res.json({

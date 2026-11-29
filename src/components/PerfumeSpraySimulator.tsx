@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import {
   Wind,
   Sparkles,
@@ -12,17 +12,16 @@ import {
   Flame,
   Thermometer,
   Eye,
-  Maximize2,
-  Minimize2,
   Waves,
   Crosshair,
   Volume2,
   VolumeX,
   Info,
-  Sliders,
   CheckCircle2,
   Atom,
+  TrendingUp,
 } from 'lucide-react';
+import { MotionConfig, motion } from 'motion/react';
 import { PyramidNote, CalculationResult } from '../types/perfume';
 import { SupportedLanguage } from '../types/i18n';
 import { formatNum } from '../utils/calculations';
@@ -432,6 +431,92 @@ const S = {
     tr: '{h} sa {m} dk',
     fa: '{h} ساعت و {m} دقیقه',
   },
+  engine_physics: {
+    ar: 'محرك الفيزياء التفاعلي (HD)',
+    en: 'Interactive Physics Stage',
+    fr: 'Moteur physique interactif',
+    es: 'Motor físico interactivo',
+    it: 'Motore fisico interattivo',
+    de: 'Interaktive Physik-Bühne',
+    ru: 'Интерактивная физика',
+    zh: '交互式物理舞台',
+    tr: 'Etkileşimli fizik sahnesi',
+    fa: 'موتور فیزیک تعاملی',
+  },
+  engine_3d_ar: {
+    ar: 'عرض 3D / واقع معزز',
+    en: '3D / AR View',
+    fr: 'Vue 3D / RA',
+    es: 'Vista 3D / RA',
+    it: 'Vista 3D / AR',
+    de: '3D / AR-Ansicht',
+    ru: '3D / AR вид',
+    zh: '3D / AR 视图',
+    tr: '3D / AR Görünüm',
+    fa: 'نمای 3D / AR',
+  },
+  play_sim: {
+    ar: 'تشغيل المحاكاة',
+    en: 'Play Simulation',
+    fr: 'Lancer la simulation',
+    es: 'Iniciar simulación',
+    it: 'Avvia simulazione',
+    de: 'Simulation starten',
+    ru: 'Запустить симуляцию',
+    zh: '播放模拟',
+    tr: 'Simülasyonu başlat',
+    fa: 'پخش شبیه‌سازی',
+  },
+  pause_sim: {
+    ar: 'إيقاف مؤقت',
+    en: 'Pause',
+    fr: 'Pause',
+    es: 'Pausa',
+    it: 'Pausa',
+    de: 'Pause',
+    ru: 'Пауза',
+    zh: '暂停',
+    tr: 'Duraklat',
+    fa: 'توقف',
+  },
+  preset_0m: { ar: '0د رذاذ أولي', en: '0m Initial Mist', fr: '0m Brume', es: '0m Rocío', it: '0m Spruzzo', de: '0m Sprühnebel', ru: '0м Распыление', zh: '0分 初喷雾化', tr: '0d İlk SİS', fa: '۰د پاشش اولیه' },
+  preset_15m: { ar: '15د فوران القمة', en: '15m Top Flash', fr: '15m Tête', es: '15m Salida', it: '15m Testa', de: '15m Kopf', ru: '15м Верх', zh: '15分 前调迸发', tr: '15d Üst Nota', fa: '۱۵د اوج ابتدایی' },
+  preset_60m: { ar: '1س تفتح القلب', en: '1h Heart Bloom', fr: '1h Cœur', es: '1h Corazón', it: '1h Cuore', de: '1h Herz', ru: '1ч Сердце', zh: '1时 中调绽放', tr: '1s Kalp Açılımı', fa: '۱س شکوفایی قلب' },
+  preset_180m: { ar: '3س رسو القاعدة', en: '3h Base Lock', fr: '3h Fond', es: '3h Fondo', it: '3h Fondo', de: '3h Basis', ru: '3ч База', zh: '3时 基底锚定', tr: '3s Dip Tutunma', fa: '۳س تثبیت پایه' },
+  preset_480m: { ar: '8س دراي داون', en: '8h Drydown', fr: '8h Séchage', es: '8h Secado', it: '8h Drydown', de: '8h Drydown', ru: '8ч Шлейф', zh: '8时 醇厚尾调', tr: '8s Kuruma', fa: '۸س درای داون' },
+  preset_720m: { ar: '12س+ أثر جلدي', en: '12h+ Skin Trail', fr: '12h+ Peau', es: '12h+ Piel', it: '12h+ Pelle', de: '12h+ Hautspur', ru: '12ч+ Кожа', zh: '12时+ 贴肤余韵', tr: '12s+ Ten İzi', fa: '۱۲س+ رد پوستی' },
+  curve_title: {
+    ar: 'منحنى تبخر الطبقات الثلاث لحظياً (0 – 12 ساعة)',
+    en: 'Live 3-Layer Evaporation Kinetics Curve (0 – 12h)',
+    fr: 'Courbe cinétique d’évaporation en 3 couches (0 – 12 h)',
+    es: 'Curva cinética de evaporación en 3 capas (0 – 12 h)',
+    it: 'Curva cinetica di evaporazione a 3 strati (0 – 12 h)',
+    de: 'Echtzeit-Verdunstungskurve der 3 Schichten (0 – 12 Std.)',
+    ru: 'Кинетическая кривая испарения 3 слоёв (0 – 12 ч)',
+    zh: '三层香调实时挥发动力学曲线（0 – 12 小时）',
+    tr: 'Canlı 3 katmanlı buharlaşma eğrisi (0 – 12 sa)',
+    fa: 'منحنی زنده تبخیر سه لایه عطر (۰ تا ۱۲ ساعت)',
+  },
+  curve_subtitle: {
+    ar: 'انقر على أي نقطة زمنية على الرسم لمتابعة تراجع القمة وصعود القلب وثبات القاعدة',
+    en: 'Click any timestamp on the chart to inspect top flash, heart bloom & base fixation persistence',
+    fr: 'Cliquez sur un instant pour observer tête, cœur et fond',
+    es: 'Haz clic en cualquier instante para ver salida, corazón y fondo',
+    it: 'Clicca su un istante per seguire testa, cuore e fondo',
+    de: 'Auf einen Zeitpunkt klicken, um Kopf, Herz und Basis zu vergleichen',
+    ru: 'Нажмите на любую точку графика для анализа верхних, сердечных и базовых нот',
+    zh: '点击图表任意时刻，查看前调衰减、中调过渡与后调驻留曲线',
+    tr: 'Üst, kalp ve dip katmanlarını görmek için grafikteki zamana tıklayın',
+    fa: 'روی هر نقطه نمودار کلیک کنید تا افت نت ابتدایی و ماندگاری پایه را ببینید',
+  },
+  curve_top: { ar: 'القمة', en: 'Top', fr: 'Tête', es: 'Salida', it: 'Testa', de: 'Kopf', ru: 'Верх', zh: '前调', tr: 'Üst', fa: 'ابتدایی' },
+  curve_heart: { ar: 'القلب', en: 'Heart', fr: 'Cœur', es: 'Corazón', it: 'Cuore', de: 'Herz', ru: 'Сердце', zh: '中调', tr: 'Kalp', fa: 'میانی' },
+  curve_base: { ar: 'القاعدة', en: 'Base', fr: 'Fond', es: 'Fondo', it: 'Fondo', de: 'Basis', ru: 'База', zh: '后调', tr: 'Dip', fa: 'پایه' },
+  callout_nozzle: { ar: 'ضغط فوهة ~50µm', en: '~50µm Atomizer', fr: 'Buse ~50µm', es: 'Boquilla ~50µm', it: 'Ugello ~50µm', de: 'Düse ~50µm', ru: 'Сопло ~50мкм', zh: '雾化喷嘴 ~50µm', tr: 'Nozul ~50µm', fa: 'نازل ~۵۰ میکرون' },
+  callout_flash: { ar: 'تبخر الكحول الحامل', en: 'Ethanol Flash-Off', fr: 'Flash éthanol', es: 'Flash etanol', it: 'Flash etanolo', de: 'Ethanol-Flash', ru: 'Испарение этанола', zh: '乙醇载体闪蒸', tr: 'Etanol uçuşu', fa: 'تبخیر الکل حامل' },
+  callout_skin: { ar: 'تثبيت المسام والدهون', en: 'Lipid Barrier Lock', fr: 'Ancrage lipidique', es: 'Anclaje lipídico', it: 'Ancoraggio lipidico', de: 'Lipid-Fixierung', ru: 'Фиксация на липидах', zh: '皮脂膜锁香附着', tr: 'Lipit tutunması', fa: 'تثبیت در چربی پوست' },
+  callout_aura_dist: { ar: 'نطاق الفوحان', en: 'Sillage Reach', fr: 'Portée sillage', es: 'Alcance estela', it: 'Raggio scia', de: 'Sillage-Reichweite', ru: 'Радиус шлейфа', zh: '扩散半径', tr: 'Yayılım menzili', fa: 'شعاع پخش بو' },
+  temp_slider_label: { ar: 'حرارة الجلد:', en: 'Skin Temp:', fr: 'Temp. peau :', es: 'Temp. piel:', it: 'Temp. pelle:', de: 'Hauttemp.:', ru: 'Темп. кожи:', zh: '肤温：', tr: 'Cilt ısısı:', fa: 'دمای پوست:' },
 } satisfies Record<string, LText>;
 
 // Physical particle in the simulation canvas
@@ -473,11 +558,13 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
   const [isAtomizerPressed, setIsAtomizerPressed] = useState<boolean>(false);
   const [soundEnabled, setSoundEnabled] = useState<boolean>(true);
   const [isContinuous, setIsContinuous] = useState<boolean>(false);
-  const [visualEngine, setVisualEngine] = useState<'3d_ar' | '2d_canvas'>('3d_ar');
+  const [visualEngine, setVisualEngine] = useState<'3d_ar' | '2d_canvas'>('2d_canvas');
   const [sprayBurstSeq, setSprayBurstSeq] = useState<number>(1);
 
-  // Canvas Ref
+  // Canvas & HiDPI Responsive Refs
+  const stageContainerRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const canvasLogicalSizeRef = useRef<{ w: number; h: number }>({ w: 840, h: 360 });
   const particlesRef = useRef<SprayParticle[]>([]);
   const animFrameRef = useRef<number | null>(null);
   const audioCtxRef = useRef<AudioContext | null>(null);
@@ -564,29 +651,27 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
 
     const canvas = canvasRef.current;
     if (!canvas) return;
-    const w = canvas.width;
-    const h = canvas.height;
+    const w = canvasLogicalSizeRef.current.w || 840;
+    const h = canvasLogicalSizeRef.current.h || 360;
 
-    // Origin: nozzle position
-    // RTL: bottle at right (w - 70), spraying leftward (-vx)
-    // LTR: bottle at left (70), spraying rightward (+vx)
-    const originX = isRTL ? w - 85 : 85;
-    const originY = h * 0.48;
+    // Origin: nozzle position (matched cleanly to drawn flacon tip)
+    const bottleX = isRTL ? Math.max(w - 118, w * 0.84) : Math.min(118, w * 0.16);
+    const originX = bottleX + (isRTL ? -14 : 14);
+    const originY = h * 0.52 - 42;
     const direction = isRTL ? -1 : 1;
 
-    // Create 70 aerosol particles per burst
+    // Create 72 aerosol droplets per burst
     const newParticles: SprayParticle[] = [];
-    const burstCount = 65;
+    const burstCount = 72;
 
     for (let i = 0; i < burstCount; i++) {
-      const spreadAngle = (Math.random() - 0.5) * 0.52; // ~30 deg spray cone
-      const speed = 4.5 + Math.random() * 6.5;
+      const spreadAngle = (Math.random() - 0.5) * 0.46; // ~26 deg calibrated spray cone
+      const speed = 5.2 + Math.random() * 6.8;
 
       // Tier allocation based on formulation
       const roll = Math.random() * 100;
       let tier: 'alcohol' | 'top' | 'heart' | 'base' = 'alcohol';
-      // 80% alcohol carrier in 20% perfume
-      const alcoholPct = Math.max(50, 100 - concentrationPercent);
+      const alcoholPct = Math.max(45, 100 - concentrationPercent);
       if (roll < alcoholPct) {
         tier = 'alcohol';
       } else {
@@ -601,19 +686,71 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
         x: originX,
         y: originY,
         vx: Math.cos(spreadAngle) * speed * direction,
-        vy: Math.sin(spreadAngle) * speed + (Math.random() - 0.5) * 1.2,
-        size: tier === 'alcohol' ? 1.5 + Math.random() * 1.5 : tier === 'base' ? 3.0 + Math.random() * 2 : 2.2 + Math.random() * 1.8,
+        vy: Math.sin(spreadAngle) * speed + (Math.random() - 0.5) * 0.9,
+        size:
+          tier === 'alcohol'
+            ? 1.4 + Math.random() * 1.3
+            : tier === 'base'
+            ? 3.1 + Math.random() * 1.9
+            : 2.2 + Math.random() * 1.6,
         tier,
-        alpha: 0.95,
-        maxLife: 70 + Math.random() * 40,
+        alpha: 0.96,
+        maxLife: 75 + Math.random() * 45,
         life: 0,
         landed: false,
         evaporating: false,
       });
     }
 
-    particlesRef.current = [...particlesRef.current, ...newParticles];
+    particlesRef.current = [...particlesRef.current.slice(-220), ...newParticles];
   }, [concentrationPercent, isRTL, playSprayAudio, topRatio, heartRatio, baseRatio]);
+
+  // Seed initial aerosol spray on mount so stage communicates trajectory right away
+  useEffect(() => {
+    if (visualEngine === '2d_canvas' && particlesRef.current.length === 0) {
+      const t = setTimeout(() => {
+        triggerSprayBurst();
+      }, 120);
+      return () => clearTimeout(t);
+    }
+  }, [visualEngine, triggerSprayBurst]);
+
+  // HiDPI Canvas Sizing via ResizeObserver
+  useEffect(() => {
+    if (visualEngine !== '2d_canvas') return;
+    const container = stageContainerRef.current;
+    const canvas = canvasRef.current;
+    if (!container || !canvas) return;
+
+    const syncSize = () => {
+      const rect = container.getBoundingClientRect();
+      const logicalW = Math.max(320, Math.round(rect.width || 840));
+      const logicalH = Math.max(280, Math.round(rect.height || 360));
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(logicalW * dpr);
+      canvas.height = Math.round(logicalH * dpr);
+      canvasLogicalSizeRef.current = { w: logicalW, h: logicalH };
+    };
+
+    syncSize();
+    const ro = new ResizeObserver(syncSize);
+    ro.observe(container);
+    return () => ro.disconnect();
+  }, [visualEngine]);
+
+  // Compute live 3-Layer Evaporation Curve Points (0m -> 720m)
+  const curveSeries = useMemo(() => {
+    const stepMinutes = [0, 5, 15, 30, 45, 60, 90, 120, 180, 240, 300, 360, 420, 480, 540, 600, 660, 720];
+    return stepMinutes.map((m) => {
+      const k = calculateEvaporationKinetics(m, concentrationPercent, skinTemp, topRatio, heartRatio, baseRatio);
+      return {
+        m,
+        top: k.topActivePct,
+        heart: k.heartActivePct,
+        base: k.baseActivePct,
+      };
+    });
+  }, [concentrationPercent, skinTemp, topRatio, heartRatio, baseRatio]);
 
   // Continuous spray interval
   useEffect(() => {
@@ -649,8 +786,9 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
     };
   }, [isPlaying, playbackSpeed]);
 
-  // Main Canvas Rendering Loop
+  // Main HiDPI Canvas Rendering Loop
   useEffect(() => {
+    if (visualEngine !== '2d_canvas') return;
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
@@ -661,27 +799,29 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
     const render = () => {
       if (!isRunning) return;
 
-      const w = canvas.width;
-      const h = canvas.height;
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      const w = canvasLogicalSizeRef.current.w || Math.max(320, canvas.width / dpr);
+      const h = canvasLogicalSizeRef.current.h || Math.max(280, canvas.height / dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      // Clear Canvas with rich dark gradient
+      // Rich atelier dark gradient stage
       const bgGrad = ctx.createLinearGradient(0, 0, w, h);
-      bgGrad.addColorStop(0, '#0c0a09');
-      bgGrad.addColorStop(0.5, '#141210');
-      bgGrad.addColorStop(1, '#080706');
+      bgGrad.addColorStop(0, '#090807');
+      bgGrad.addColorStop(0.5, '#151210');
+      bgGrad.addColorStop(1, '#0b0908');
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, w, h);
 
-      // Decorative subtle grid
-      ctx.strokeStyle = 'rgba(217, 119, 6, 0.05)';
+      // Calibrated technical blueprint grid
+      ctx.strokeStyle = 'rgba(245, 158, 11, 0.06)';
       ctx.lineWidth = 1;
-      for (let x = 0; x < w; x += 40) {
+      for (let x = 0; x < w; x += 44) {
         ctx.beginPath();
         ctx.moveTo(x, 0);
         ctx.lineTo(x, h);
         ctx.stroke();
       }
-      for (let y = 0; y < h; y += 40) {
+      for (let y = 0; y < h; y += 44) {
         ctx.beginPath();
         ctx.moveTo(0, y);
         ctx.lineTo(w, y);
@@ -689,137 +829,220 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
       }
 
       // -----------------------------------------------------------------------
-      // VIEW MODE 1: PANORAMIC (BOTTLE ➔ ATOMIZER MIST CONE ➔ SKIN PULSE POINT)
+      // VIEW MODE 1: PANORAMIC (FLACON ➔ AEROSOL CONE ➔ SKIN TARGET ➔ SILLAGE)
       // -----------------------------------------------------------------------
       if (activeView === 'panoramic') {
-        const bottleX = isRTL ? w - 90 : 90;
-        const bottleY = h * 0.48;
-        const skinX = isRTL ? 110 : w - 110;
-        const skinY = h * 0.48;
+        const bottleX = isRTL ? Math.max(w - 118, w * 0.84) : Math.min(118, w * 0.16);
+        const bottleY = h * 0.52;
+        const nozzleWorldX = bottleX + (isRTL ? -14 : 14);
+        const nozzleWorldY = bottleY - 42;
+        const skinX = isRTL ? Math.min(155, w * 0.22) : Math.max(w - 155, w * 0.78);
+        const skinY = h * 0.52;
 
-        // 1. Draw Perfume Flacon & Atomizer
+        // 0. Calibrated Aerosol Spray Cone Guidance Lines
+        ctx.save();
+        const coneGrad = ctx.createLinearGradient(nozzleWorldX, nozzleWorldY, skinX, skinY);
+        coneGrad.addColorStop(0, 'rgba(56, 189, 248, 0.18)');
+        coneGrad.addColorStop(0.45, 'rgba(251, 191, 36, 0.10)');
+        coneGrad.addColorStop(1, 'rgba(244, 63, 94, 0.05)');
+        ctx.fillStyle = coneGrad;
+        ctx.beginPath();
+        ctx.moveTo(nozzleWorldX, nozzleWorldY);
+        ctx.lineTo(skinX, skinY - 68);
+        ctx.lineTo(skinX, skinY + 68);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.strokeStyle = 'rgba(251, 191, 36, 0.22)';
+        ctx.setLineDash([4, 5]);
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(nozzleWorldX, nozzleWorldY);
+        ctx.lineTo(skinX, skinY - 68);
+        ctx.moveTo(nozzleWorldX, nozzleWorldY);
+        ctx.lineTo(skinX, skinY + 68);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Subtle moving velocity chevrons inside spray corridor
+        const flowPhase = (Date.now() / 42) % 60;
+        const dirSign = isRTL ? -1 : 1;
+        const span = Math.abs(skinX - nozzleWorldX);
+        ctx.strokeStyle = 'rgba(253, 224, 71, 0.35)';
+        ctx.lineWidth = 1.5;
+        for (let d = 55 + flowPhase; d < span - 45; d += 60) {
+          const cx = nozzleWorldX + dirSign * d;
+          const cy = nozzleWorldY + (skinY - nozzleWorldY) * (d / span);
+          ctx.beginPath();
+          ctx.moveTo(cx - dirSign * 5, cy - 5);
+          ctx.lineTo(cx + dirSign * 2, cy);
+          ctx.lineTo(cx - dirSign * 5, cy + 5);
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        // 1. Luxury Faceted Crystal Flacon & Animated Pump Actuator
         ctx.save();
         ctx.translate(bottleX, bottleY);
 
-        // Flacon Glass Body
-        const bottleGrad = ctx.createLinearGradient(-30, 0, 30, 0);
-        bottleGrad.addColorStop(0, 'rgba(217, 119, 6, 0.35)');
-        bottleGrad.addColorStop(0.5, 'rgba(245, 158, 11, 0.65)');
-        bottleGrad.addColorStop(1, 'rgba(180, 83, 9, 0.4)');
-
+        // Glass Shadow & Outer Bevel
+        ctx.shadowColor = 'rgba(245, 158, 11, 0.25)';
+        ctx.shadowBlur = 18;
+        const bottleGrad = ctx.createLinearGradient(-30, -24, 30, 64);
+        bottleGrad.addColorStop(0, 'rgba(251, 191, 36, 0.32)');
+        bottleGrad.addColorStop(0.5, 'rgba(217, 119, 6, 0.58)');
+        bottleGrad.addColorStop(1, 'rgba(120, 53, 15, 0.45)');
         ctx.fillStyle = bottleGrad;
-        ctx.strokeStyle = 'rgba(251, 191, 36, 0.6)';
-        ctx.lineWidth = 2;
+        ctx.strokeStyle = 'rgba(253, 224, 71, 0.72)';
+        ctx.lineWidth = 1.75;
         ctx.beginPath();
-        ctx.roundRect(-24, -20, 48, 80, 10);
+        ctx.roundRect(-28, -22, 56, 86, [14, 14, 8, 8]);
         ctx.fill();
         ctx.stroke();
+        ctx.shadowBlur = 0;
 
-        // Liquid level inside bottle
-        ctx.fillStyle = 'rgba(245, 158, 11, 0.5)';
+        // Inner Concentrate Fill + Glass Meniscus Highlight
+        ctx.fillStyle = 'rgba(245, 158, 11, 0.52)';
         ctx.beginPath();
-        ctx.roundRect(-20, 0, 40, 56, 6);
+        ctx.roundRect(-23, -4, 46, 62, 6);
         ctx.fill();
 
-        // Glass reflection stripe
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.35)';
-        ctx.lineWidth = 1.5;
-        ctx.beginPath();
-        ctx.moveTo(-14, -12);
-        ctx.lineTo(-14, 52);
-        ctx.stroke();
-
-        // Metallic Collar & Pump
-        ctx.fillStyle = '#d4af37'; // Gold collar
-        ctx.fillRect(-12, -32, 24, 12);
-
-        // Atomizer Push Actuator (depresses when pressed)
-        const pressOffset = isAtomizerPressed ? 6 : 0;
-        ctx.fillStyle = '#f3f4f6';
-        ctx.strokeStyle = '#9ca3af';
+        // Atelier Label Plate
+        ctx.fillStyle = 'rgba(12, 10, 9, 0.82)';
+        ctx.strokeStyle = 'rgba(212, 175, 55, 0.65)';
         ctx.lineWidth = 1;
         ctx.beginPath();
-        ctx.roundRect(-8, -46 + pressOffset, 16, 14, [4, 4, 1, 1]);
+        ctx.roundRect(-18, 10, 36, 30, 4);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'bold 9px monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(`${concentrationPercent}%`, 0, 28);
+
+        // Crystal Reflection Line
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.4)';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(-18, -14);
+        ctx.lineTo(-18, 56);
+        ctx.stroke();
+
+        // Metallic Gold Crimp Collar
+        const collarGrad = ctx.createLinearGradient(-13, 0, 13, 0);
+        collarGrad.addColorStop(0, '#92400e');
+        collarGrad.addColorStop(0.5, '#fde68a');
+        collarGrad.addColorStop(1, '#b45309');
+        ctx.fillStyle = collarGrad;
+        ctx.beginPath();
+        ctx.roundRect(-13, -34, 26, 12, 3);
+        ctx.fill();
+
+        // Depressing Atomizer Actuator
+        const pressOffset = isAtomizerPressed ? 6 : 0;
+        ctx.fillStyle = '#e7e5e4';
+        ctx.strokeStyle = '#a8a29e';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.roundRect(-10, -49 + pressOffset, 20, 15, [5, 5, 2, 2]);
         ctx.fill();
         ctx.stroke();
 
-        // Nozzle Hole & Spray Sparkle
-        const nozzleX = isRTL ? -8 : 8;
-        ctx.fillStyle = '#111827';
+        // Precision Nozzle Orifice + Shock Halo
+        const nLocalX = isRTL ? -10 : 10;
+        ctx.fillStyle = '#09090b';
         ctx.beginPath();
-        ctx.arc(nozzleX, -38 + pressOffset, 1.8, 0, Math.PI * 2);
+        ctx.arc(nLocalX, -42 + pressOffset, 2.2, 0, Math.PI * 2);
         ctx.fill();
-
         if (isAtomizerPressed) {
-          ctx.strokeStyle = 'rgba(251, 191, 36, 0.8)';
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.9)';
+          ctx.lineWidth = 1.5;
           ctx.beginPath();
-          ctx.arc(nozzleX, -38 + pressOffset, 8, 0, Math.PI * 2);
+          ctx.arc(nLocalX, -42 + pressOffset, 10, 0, Math.PI * 2);
           ctx.stroke();
         }
-
         ctx.restore();
 
-        // 2. Draw Target Anatomy: Wrist / Arm / Skin Barrier
+        // 2. Contoured Anatomical Pulse Target (Wrist / Neck / Elbow)
         ctx.save();
         ctx.translate(skinX, skinY);
 
-        // Skin Tone Gradient (Warm organic tone)
-        const skinGrad = ctx.createLinearGradient(-40, 0, 40, 0);
-        skinGrad.addColorStop(0, '#e29d78');
-        skinGrad.addColorStop(0.5, '#f4b896');
-        skinGrad.addColorStop(1, '#cb835d');
-
-        // Arm / Wrist Column
+        const skinGrad = ctx.createLinearGradient(-44, 0, 44, 0);
+        skinGrad.addColorStop(0, '#b97856');
+        skinGrad.addColorStop(0.5, '#e8ae8c');
+        skinGrad.addColorStop(1, '#a96444');
         ctx.fillStyle = skinGrad;
-        ctx.shadowColor = 'rgba(0, 0, 0, 0.4)';
-        ctx.shadowBlur = 12;
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+        ctx.shadowBlur = 16;
+
         ctx.beginPath();
-        ctx.roundRect(-30, -75, 60, 150, 20);
+        if (pulsePoint === 'neck') {
+          // Sculpted neck / collarbone silhouette
+          ctx.moveTo(-26, -78);
+          ctx.quadraticCurveTo(-18, -10, -36, 78);
+          ctx.lineTo(36, 78);
+          ctx.quadraticCurveTo(18, -10, 26, -78);
+          ctx.closePath();
+        } else if (pulsePoint === 'elbow') {
+          // Inner elbow flex curve
+          ctx.roundRect(-34, -76, 68, 152, [28, 28, 28, 28]);
+        } else {
+          // Tapered wrist / forearm silhouette
+          ctx.moveTo(-26, -78);
+          ctx.quadraticCurveTo(-32, 0, -29, 78);
+          ctx.lineTo(29, 78);
+          ctx.quadraticCurveTo(32, 0, 26, -78);
+          ctx.closePath();
+        }
         ctx.fill();
         ctx.shadowBlur = 0;
 
-        // Subcutaneous Pulse Wave (Radial pulsation)
-        const pulseCycle = (Date.now() / 600) % 1;
-        const pulseAlpha = Math.max(0, 1 - pulseCycle);
-        ctx.strokeStyle = `rgba(239, 68, 68, ${pulseAlpha * 0.45})`;
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.arc(0, 0, 12 + pulseCycle * 28, 0, Math.PI * 2);
+        // Dermal Edge Rim Highlight
+        ctx.strokeStyle = 'rgba(254, 215, 170, 0.35)';
+        ctx.lineWidth = 1.25;
         ctx.stroke();
 
-        // Pulse Center point (Artery)
-        ctx.fillStyle = '#dc2626';
+        // Subcutaneous Arterial Pulse Waves (faster with warmer skinTemp)
+        const bpmFactor = 1 + (skinTemp - 36.5) * 0.12;
+        const pulseCycle = ((Date.now() * bpmFactor) / 680) % 1;
+        const pulseAlpha = Math.max(0, 1 - pulseCycle);
+        ctx.strokeStyle = `rgba(244, 63, 94, ${pulseAlpha * 0.6})`;
+        ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.arc(0, 0, 3.5, 0, Math.PI * 2);
+        ctx.arc(0, 0, 10 + pulseCycle * 34, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Artery Center Beacon
+        ctx.fillStyle = '#e11d48';
+        ctx.beginPath();
+        ctx.arc(0, 0, 4, 0, Math.PI * 2);
         ctx.fill();
 
-        // Skin Surface Temperature Heat Shimmer
-        if (skinTemp > 36.5) {
-          ctx.strokeStyle = 'rgba(249, 115, 22, 0.3)';
-          ctx.lineWidth = 1.5;
+        // Thermal Shimmer Contour
+        if (skinTemp > 36) {
+          ctx.strokeStyle = 'rgba(251, 146, 60, 0.42)';
+          ctx.lineWidth = 1.4;
           ctx.beginPath();
-          ctx.arc(0, 0, 22, -Math.PI * 0.4, Math.PI * 0.4);
+          ctx.arc(0, 0, 26, -Math.PI * 0.42, Math.PI * 0.42);
           ctx.stroke();
         }
 
-        // Wet Oil Film Glistening on Skin
+        // Wet Lipid & Essential Oil Film Sheen
         const wetSheenAlpha = kinetics.oilRemainingOnSkinPct / 100;
-        if (wetSheenAlpha > 0.05) {
-          ctx.fillStyle = `rgba(245, 158, 11, ${wetSheenAlpha * 0.35})`;
+        if (wetSheenAlpha > 0.04) {
+          ctx.fillStyle = `rgba(245, 158, 11, ${wetSheenAlpha * 0.36})`;
           ctx.beginPath();
-          ctx.ellipse(0, 0, 26, 45, 0, 0, Math.PI * 2);
+          ctx.ellipse(0, 0, 24, 48, 0, 0, Math.PI * 2);
           ctx.fill();
 
-          // Specular highlights
-          ctx.fillStyle = `rgba(255, 255, 255, ${wetSheenAlpha * 0.4})`;
+          ctx.fillStyle = `rgba(255, 255, 255, ${wetSheenAlpha * 0.38})`;
           ctx.beginPath();
-          ctx.ellipse(-6, -10, 4, 8, Math.PI * 0.2, 0, Math.PI * 2);
+          ctx.ellipse(-7, -12, 4, 10, Math.PI * 0.15, 0, Math.PI * 2);
           ctx.fill();
         }
-
         ctx.restore();
 
-        // 3. Update & Draw Particles in Flight + Landing
+        // 3. Physics Particles: Spray Flight, Ethanol Flash-Off, Lipid Lock & Evaporation
         const currentParticles = particlesRef.current;
         const remainingParticles: SprayParticle[] = [];
 
@@ -827,67 +1050,65 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           const p = currentParticles[i];
           p.life++;
 
-          // Physics update
           if (!p.landed) {
             p.x += p.vx;
             p.y += p.vy;
-            p.vx *= 0.985; // Air drag
-            p.vy += 0.04;  // Slight gravity
+            p.vx *= 0.985;
+            p.vy += 0.032;
 
-            // Collision check with skin surface
+            // Ethanol starts flashing off mid-flight
+            if (p.tier === 'alcohol' && p.life > 16) {
+              p.vy -= 0.09;
+              p.alpha -= 0.018;
+            }
+
             const distToSkin = Math.hypot(p.x - skinX, p.y - skinY);
-            if (distToSkin < 38) {
+            if (distToSkin < 40) {
               p.landed = true;
               p.vx = 0;
               p.vy = 0;
-              // Stick to skin surface with small random offset
-              p.x = skinX + (Math.random() - 0.5) * 28;
-              p.y = skinY + (Math.random() - 0.5) * 65;
+              p.x = skinX + (Math.random() - 0.5) * 30;
+              p.y = skinY + (Math.random() - 0.5) * 70;
             }
           } else {
-            // Once landed, particles behave according to temporal evaporation rate
-            // Alcohol flashes off very fast
             if (p.tier === 'alcohol') {
-              p.alpha -= 0.04;
+              p.y -= 0.75;
+              p.alpha -= 0.045;
             } else if (p.tier === 'top') {
-              // Top notes evaporate steadily, creating rising vapor
-              p.y -= 0.4 * (skinTemp / 36.5);
-              p.x += (Math.random() - 0.5) * 0.6;
-              p.alpha -= 0.008;
+              p.y -= 0.45 * (skinTemp / 36.5);
+              p.x += (Math.random() - 0.5) * 0.7;
+              p.alpha -= 0.0085;
             } else if (p.tier === 'heart') {
-              p.y -= 0.25 * (skinTemp / 36.5);
+              p.y -= 0.24 * (skinTemp / 36.5);
               p.alpha -= 0.004;
             } else {
-              // Base notes anchor firmly and linger
-              p.alpha -= 0.0015;
+              // Heavy base molecules lock & persist warmly on skin
+              p.alpha -= 0.0014;
             }
           }
 
-          if (p.life < p.maxLife * 3 && p.alpha > 0.02) {
+          if (p.life < p.maxLife * 3.2 && p.alpha > 0.025) {
             remainingParticles.push(p);
 
-            // Render Particle
             ctx.save();
             ctx.globalAlpha = Math.max(0, Math.min(1, p.alpha));
-
             if (p.tier === 'alcohol') {
-              ctx.fillStyle = '#67e8f9'; // Translucent cyan/white
+              ctx.fillStyle = '#67e8f9';
               ctx.shadowColor = '#38bdf8';
-              ctx.shadowBlur = 4;
-            } else if (p.tier === 'top') {
-              ctx.fillStyle = '#fde047'; // Radiant gold/citrus
-              ctx.shadowColor = '#eab308';
-              ctx.shadowBlur = 6;
-            } else if (p.tier === 'heart') {
-              ctx.fillStyle = '#f43f5e'; // Rose / warm spice
-              ctx.shadowColor = '#fb7185';
               ctx.shadowBlur = 5;
-            } else {
-              ctx.fillStyle = '#d97706'; // Rich amber/wood base
-              ctx.shadowColor = '#b45309';
+            } else if (p.tier === 'top') {
+              ctx.fillStyle = '#fde047';
+              ctx.shadowColor = '#eab308';
+              ctx.shadowBlur = 7;
+            } else if (p.tier === 'heart') {
+              ctx.fillStyle = '#fb7185';
+              ctx.shadowColor = '#f43f5e';
               ctx.shadowBlur = 6;
+            } else {
+              ctx.fillStyle = '#f59e0b';
+              ctx.shadowColor = '#b45309';
+              ctx.shadowBlur = 7;
             }
-
             ctx.beginPath();
             ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
             ctx.fill();
@@ -896,11 +1117,11 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
         }
         particlesRef.current = remainingParticles;
 
-        // 4. Rising Evaporation Vapor Plumes from Skin into Air
-        const plumeAlpha = (kinetics.evaporationRateMgPerHour / 3.0) * 0.45;
+        // 4. Rising Scent Aura Vapor Plume Above Skin
+        const plumeAlpha = Math.min(0.55, (kinetics.evaporationRateMgPerHour / 2.6) * 0.48);
         if (plumeAlpha > 0.02) {
           ctx.save();
-          const vaporGrad = ctx.createRadialGradient(skinX, skinY - 30, 5, skinX, skinY - 80, 75);
+          const vaporGrad = ctx.createRadialGradient(skinX, skinY - 35, 8, skinX, skinY - 90, 92);
           if (kinetics.dominantVaporTier === 'top') {
             vaporGrad.addColorStop(0, `rgba(253, 224, 71, ${plumeAlpha})`);
             vaporGrad.addColorStop(1, 'rgba(253, 224, 71, 0)');
@@ -913,10 +1134,44 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           }
           ctx.fillStyle = vaporGrad;
           ctx.beginPath();
-          ctx.ellipse(skinX, skinY - 60, 45, 70, 0, 0, Math.PI * 2);
+          ctx.ellipse(skinX, skinY - 68, 54, 84, 0, 0, Math.PI * 2);
           ctx.fill();
           ctx.restore();
         }
+
+        // 5. Crisp Localized On-Canvas Callouts Explaining Physics Directly
+        const drawCallout = (tx: number, ty: number, label: string, sub: string, color: string) => {
+          ctx.save();
+          ctx.font = 'bold 10.5px sans-serif';
+          const textW = Math.max(ctx.measureText(label).width, ctx.measureText(sub).width) + 18;
+          const bx = Math.max(10, Math.min(w - textW - 10, tx - textW / 2));
+          const by = Math.max(10, Math.min(h - 40, ty));
+          ctx.fillStyle = 'rgba(12, 10, 9, 0.84)';
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.roundRect(bx, by, textW, 30, 6);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = color;
+          ctx.textAlign = 'center';
+          ctx.fillText(label, bx + textW / 2, by + 13);
+          ctx.fillStyle = '#d6d3d1';
+          ctx.font = '10px monospace';
+          ctx.fillText(sub, bx + textW / 2, by + 24);
+          ctx.restore();
+        };
+
+        const midX = (nozzleWorldX + skinX) / 2;
+        drawCallout(bottleX, h * 0.52 + 78, L('callout_nozzle'), `${bottleVolumeMl} ml · ${concentrationPercent}%`, '#fbbf24');
+        drawCallout(midX, Math.max(58, h * 0.16), L('callout_flash'), `EtOH ${kinetics.alcoholRemainingPct}%`, '#38bdf8');
+        drawCallout(
+          skinX,
+          h * 0.52 + 86,
+          L('callout_skin'),
+          `${kinetics.oilRemainingOnSkinPct}% · ${kinetics.sillageRadiusMeters}m`,
+          '#fb7185'
+        );
       }
 
       // -----------------------------------------------------------------------
@@ -924,128 +1179,158 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
       // -----------------------------------------------------------------------
       else if (activeView === 'micro') {
         const centerX = w / 2;
-        const centerY = h * 0.65;
+        const centerY = h * 0.62;
 
-        // Stratum Corneum Cellular Matrix (Skin surface cross-section)
+        // Stratum Corneum Cellular Matrix
         ctx.fillStyle = '#292524';
         ctx.fillRect(0, centerY, w, h - centerY);
 
-        // Cellular tile bricks
         ctx.strokeStyle = '#44403c';
-        ctx.lineWidth = 1.5;
+        ctx.lineWidth = 1.4;
         for (let row = 0; row < 5; row++) {
-          const y = centerY + row * 26;
-          const offset = (row % 2) * 35;
-          for (let x = -40; x < w + 40; x += 70) {
-            ctx.strokeRect(x + offset, y, 68, 24);
+          const y = centerY + row * 25;
+          const offset = (row % 2) * 38;
+          for (let x = -40; x < w + 40; x += 76) {
+            ctx.strokeRect(x + offset, y, 72, 23);
           }
         }
 
-        // Pores & Sebaceous lipid ducts
-        const porePositions = [w * 0.25, w * 0.5, w * 0.75];
+        // Funnel Sebaceous Pores & Fixative Pockets
+        const porePositions = [w * 0.24, w * 0.5, w * 0.76];
         porePositions.forEach((px) => {
-          ctx.fillStyle = '#1c1917';
+          ctx.fillStyle = '#0c0a09';
           ctx.beginPath();
-          ctx.ellipse(px, centerY + 10, 16, 25, 0, 0, Math.PI * 2);
+          ctx.moveTo(px - 22, centerY);
+          ctx.quadraticCurveTo(px - 8, centerY + 34, px, centerY + 42);
+          ctx.quadraticCurveTo(px + 8, centerY + 34, px + 22, centerY);
+          ctx.closePath();
           ctx.fill();
+          ctx.strokeStyle = 'rgba(245, 158, 11, 0.35)';
+          ctx.stroke();
         });
 
-        // Lipidic Sebum Layer (Natural oils on skin)
-        const lipidAlpha = Math.min(0.7, 0.25 + (kinetics.skinAdsorptionPercent / 100) * 0.45);
-        ctx.fillStyle = `rgba(245, 158, 11, ${lipidAlpha})`;
-        ctx.fillRect(0, centerY - 14, w, 14);
+        // Natural Hydro-Lipid Sebum Film
+        const lipidAlpha = Math.min(0.76, 0.25 + (kinetics.skinAdsorptionPercent / 100) * 0.5);
+        const lipidGrad = ctx.createLinearGradient(0, centerY - 16, 0, centerY + 2);
+        lipidGrad.addColorStop(0, `rgba(251, 191, 36, ${lipidAlpha * 0.55})`);
+        lipidGrad.addColorStop(1, `rgba(217, 119, 6, ${lipidAlpha})`);
+        ctx.fillStyle = lipidGrad;
+        ctx.fillRect(0, centerY - 16, w, 17);
 
-        // Perfume Oil Molecules Anchored inside Lipids
-        const moleculeCount = Math.round(kinetics.oilRemainingOnSkinPct * 0.8);
+        // Anchored & Migrating Fragrance Molecules
+        const moleculeCount = Math.max(12, Math.round(kinetics.oilRemainingOnSkinPct * 0.9));
         for (let i = 0; i < moleculeCount; i++) {
-          const mx = (i * 37 + (currentMinutes * 3)) % (w - 40) + 20;
-          const my = centerY - 6 + Math.sin(i * 1.5) * 8;
+          const mx = ((i * 41 + currentMinutes * 3) % (w - 40)) + 20;
+          const my = centerY - 7 + Math.sin(i * 1.4) * 9;
 
-          // Base note fixatives anchor deepest
           if (i % 3 === 0) {
-            ctx.fillStyle = '#d97706'; // Base fixative anchor
+            ctx.fillStyle = '#d97706';
             ctx.beginPath();
-            ctx.arc(mx, my + 4, 3.5, 0, Math.PI * 2);
+            ctx.arc(mx, my + 6, 4.2, 0, Math.PI * 2);
             ctx.fill();
-            // Anchor lock symbol
             ctx.strokeStyle = '#fef3c7';
-            ctx.lineWidth = 1;
-            ctx.strokeRect(mx - 2, my + 2, 4, 4);
+            ctx.lineWidth = 1.2;
+            ctx.strokeRect(mx - 2.4, my + 3.6, 4.8, 4.8);
           } else if (i % 3 === 1) {
-            ctx.fillStyle = '#f43f5e'; // Heart
+            ctx.fillStyle = '#fb7185';
             ctx.beginPath();
-            ctx.arc(mx, my, 3, 0, Math.PI * 2);
+            ctx.arc(mx, my, 3.4, 0, Math.PI * 2);
             ctx.fill();
           } else {
-            ctx.fillStyle = '#fde047'; // Top
+            ctx.fillStyle = '#fde047';
             ctx.beginPath();
-            ctx.arc(mx, my - 4, 2.5, 0, Math.PI * 2);
+            ctx.arc(mx, my - 6, 2.8, 0, Math.PI * 2);
             ctx.fill();
           }
         }
 
-        // Escaping Vapor Molecules ascending into atmosphere
-        const escapingRate = Math.min(45, Math.round(kinetics.evaporationRateMgPerHour * 18));
+        // Escaping Vapor Flux Ascending Into Air
+        const escapingRate = Math.max(8, Math.min(48, Math.round(kinetics.evaporationRateMgPerHour * 18)));
         for (let j = 0; j < escapingRate; j++) {
-          const ex = (j * 53 + (Date.now() / 30)) % w;
-          const ey = centerY - 25 - ((Date.now() / 25 + j * 45) % (centerY - 40));
-          ctx.fillStyle = kinetics.dominantVaporTier === 'top' ? '#fde047' : kinetics.dominantVaporTier === 'heart' ? '#f43f5e' : '#d97706';
-          ctx.globalAlpha = 0.75;
+          const ex = (j * 59 + Date.now() / 32) % w;
+          const ey = centerY - 26 - ((Date.now() / 22 + j * 42) % Math.max(40, centerY - 48));
+          ctx.fillStyle =
+            kinetics.dominantVaporTier === 'top'
+              ? '#fde047'
+              : kinetics.dominantVaporTier === 'heart'
+              ? '#fb7185'
+              : '#f59e0b';
+          ctx.globalAlpha = 0.8;
           ctx.beginPath();
-          ctx.arc(ex, ey, 2.2, 0, Math.PI * 2);
+          ctx.arc(ex, ey, 2.4, 0, Math.PI * 2);
           ctx.fill();
           ctx.globalAlpha = 1.0;
         }
 
-        // Label annotation in canvas
-        ctx.fillStyle = '#f3f4f6';
-        ctx.font = '12px sans-serif';
+        // Clear Histological Caption Bar
+        ctx.fillStyle = 'rgba(12, 10, 9, 0.86)';
+        ctx.strokeStyle = 'rgba(245, 158, 11, 0.45)';
+        ctx.beginPath();
+        ctx.roundRect(centerX - 180, centerY + 52, 360, 28, 8);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = '#fef3c7';
+        ctx.font = 'bold 11.5px sans-serif';
         ctx.textAlign = 'center';
         ctx.fillText(
-          pickArEn(
-            effectiveLang,
-            `الطبقة الدهنية والمسامات · نسبة الامتصاص والرسو: ${kinetics.skinAdsorptionPercent}%`,
-            `Skin Lipid Barrier & Pores · Anchoring: ${kinetics.skinAdsorptionPercent}%`
-          ),
+          `${L('callout_skin')} · ${kinetics.skinAdsorptionPercent}% · ${kinetics.evaporationRateMgPerHour} mg/cm²/h`,
           centerX,
           centerY + 70
         );
       }
 
       // -----------------------------------------------------------------------
-      // VIEW MODE 3: SILLAGE AURA (SPATIAL 3D PROJECTION BUBBLE)
+      // VIEW MODE 3: SILLAGE AURA (CALIBRATED SPATIAL RADAR PROJECTION)
       // -----------------------------------------------------------------------
       else if (activeView === 'aura') {
         const centerX = w / 2;
-        const centerY = h / 2;
+        const centerY = h / 2 + 6;
+        const maxRadarR = Math.min(w, h) * 0.42;
 
-        // Human Silhouette in Center
-        ctx.fillStyle = '#44403c';
+        // Reference Polar Distance Rings (0.5m, 1.5m, 3.0m)
+        const refRings = [
+          { meters: '0.5m', frac: 0.28 },
+          { meters: '1.5m', frac: 0.62 },
+          { meters: '3.0m', frac: 0.96 },
+        ];
+        refRings.forEach((ring) => {
+          const rr = maxRadarR * ring.frac;
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
+          ctx.setLineDash([4, 4]);
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.arc(centerX, centerY, rr, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.fillStyle = 'rgba(214, 211, 209, 0.55)';
+          ctx.font = '10px monospace';
+          ctx.textAlign = 'left';
+          ctx.fillText(ring.meters, centerX + rr + 4, centerY + 3);
+        });
+
+        // Wearer Center Silhouette
+        ctx.fillStyle = '#d97706';
         ctx.beginPath();
-        // Head
-        ctx.arc(centerX, centerY - 32, 14, 0, Math.PI * 2);
+        ctx.arc(centerX, centerY - 12, 8, 0, Math.PI * 2);
         ctx.fill();
-        // Torso
         ctx.beginPath();
-        ctx.roundRect(centerX - 18, centerY - 14, 36, 65, [14, 14, 6, 6]);
+        ctx.roundRect(centerX - 11, centerY - 2, 22, 24, 6);
         ctx.fill();
 
-        // Radiating 3D Scent Bubbles scaled to sillageRadiusMeters
-        const radiusPixels = Math.min(w * 0.46, kinetics.sillageRadiusMeters * 55);
-
-        // Concentric Rings
-        [0.35, 0.65, 1.0].forEach((ratio, idx) => {
+        // Active Sillage Aura Bubbles
+        const radiusPixels = Math.min(maxRadarR, Math.max(22, (kinetics.sillageRadiusMeters / 3.5) * maxRadarR));
+        [0.42, 0.72, 1.0].forEach((ratio, idx) => {
           const r = radiusPixels * ratio;
-          const auraGrad = ctx.createRadialGradient(centerX, centerY, r * 0.6, centerX, centerY, r);
-
+          const auraGrad = ctx.createRadialGradient(centerX, centerY, r * 0.35, centerX, centerY, r);
           if (kinetics.dominantVaporTier === 'top') {
-            auraGrad.addColorStop(0, `rgba(253, 224, 71, ${0.15 / (idx + 1)})`);
+            auraGrad.addColorStop(0, `rgba(253, 224, 71, ${0.22 / (idx + 1)})`);
             auraGrad.addColorStop(1, 'rgba(253, 224, 71, 0)');
           } else if (kinetics.dominantVaporTier === 'heart') {
-            auraGrad.addColorStop(0, `rgba(244, 63, 94, ${0.18 / (idx + 1)})`);
+            auraGrad.addColorStop(0, `rgba(244, 63, 94, ${0.24 / (idx + 1)})`);
             auraGrad.addColorStop(1, 'rgba(244, 63, 94, 0)');
           } else {
-            auraGrad.addColorStop(0, `rgba(217, 119, 6, ${0.22 / (idx + 1)})`);
+            auraGrad.addColorStop(0, `rgba(217, 119, 6, ${0.28 / (idx + 1)})`);
             auraGrad.addColorStop(1, 'rgba(217, 119, 6, 0)');
           }
 
@@ -1054,19 +1339,24 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
           ctx.fill();
 
-          ctx.strokeStyle = idx === 2 ? 'rgba(251, 191, 36, 0.4)' : 'rgba(255, 255, 255, 0.15)';
-          ctx.setLineDash([4, 4]);
-          ctx.beginPath();
-          ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
-          ctx.stroke();
-          ctx.setLineDash([]);
+          if (idx === 2) {
+            ctx.strokeStyle = 'rgba(251, 191, 36, 0.72)';
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
+            ctx.stroke();
+          }
         });
 
-        // Radius meter tag
+        // Bold Active Sillage Reach Badge
         ctx.fillStyle = '#fde047';
-        ctx.font = 'bold 13px monospace';
+        ctx.font = 'bold 12px monospace';
         ctx.textAlign = 'center';
-        ctx.fillText(`${kinetics.sillageRadiusMeters}m Radius`, centerX, centerY - radiusPixels - 8);
+        ctx.fillText(
+          `${L('callout_aura_dist')}: ${kinetics.sillageRadiusMeters}m`,
+          centerX,
+          Math.max(28, centerY - radiusPixels - 10)
+        );
       }
 
       animFrameRef.current = requestAnimationFrame(render);
@@ -1078,7 +1368,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
       isRunning = false;
       if (animFrameRef.current) cancelAnimationFrame(animFrameRef.current);
     };
-  }, [activeView, currentMinutes, isAtomizerPressed, isRTL, kinetics, skinTemp, effectiveLang]);
+  }, [activeView, bottleVolumeMl, concentrationPercent, currentMinutes, isAtomizerPressed, isRTL, kinetics, pulsePoint, skinTemp, visualEngine, L]);
 
   // Stage narrative texts
   const currentStageInfo =
@@ -1089,6 +1379,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
       : { title: L('stage_base_title'), desc: L('stage_base_desc'), icon: Activity, color: 'text-amber-300 bg-amber-950/40 border-amber-800/40' };
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="bg-stone-950 text-white rounded-3xl border border-amber-500/30 shadow-2xl overflow-hidden space-y-6 p-5 sm:p-7 relative font-sans">
       
       {/* Background ambient light */}
@@ -1098,8 +1389,8 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
       {/* Header bar */}
       <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-5 border-b border-white/10">
         <div className="space-y-1.5 max-w-2xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs font-semibold">
-            <Atom className="w-3.5 h-3.5 animate-spin" />
+          <div className="inline-flex items-center gap-2 text-amber-300 text-xs font-bold tracking-wide uppercase">
+            <Atom className="w-3.5 h-3.5 shrink-0" />
             <span>{L('sim_badge')}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-black font-serif-luxury text-white tracking-wide">
@@ -1110,13 +1401,13 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           </p>
         </div>
 
-        {/* View Perspective Switcher & Audio Toggle */}
+        {/* View Perspective Switcher & Engine Selector & Audio Toggle */}
         <div className="flex flex-wrap items-center gap-2">
           <div className="inline-flex p-1 bg-stone-900 border border-stone-800 rounded-xl text-xs">
             <button
               type="button"
               onClick={() => setActiveView('panoramic')}
-              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${
                 activeView === 'panoramic' ? 'bg-amber-600 text-white font-bold shadow-xs' : 'text-stone-400 hover:text-white'
               }`}
             >
@@ -1126,7 +1417,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             <button
               type="button"
               onClick={() => setActiveView('micro')}
-              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${
                 activeView === 'micro' ? 'bg-amber-600 text-white font-bold shadow-xs' : 'text-stone-400 hover:text-white'
               }`}
             >
@@ -1136,7 +1427,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             <button
               type="button"
               onClick={() => setActiveView('aura')}
-              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${
                 activeView === 'aura' ? 'bg-amber-600 text-white font-bold shadow-xs' : 'text-stone-400 hover:text-white'
               }`}
             >
@@ -1148,21 +1439,21 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           <div className="inline-flex p-1 bg-stone-900 border border-stone-800 rounded-xl text-xs">
             <button
               type="button"
-              onClick={() => setVisualEngine('3d_ar')}
-              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer font-bold ${
-                visualEngine === '3d_ar' ? 'bg-amber-400 text-stone-950 shadow-xs' : 'text-stone-400 hover:text-white'
+              onClick={() => setVisualEngine('2d_canvas')}
+              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer font-bold whitespace-nowrap ${
+                visualEngine === '2d_canvas' ? 'bg-amber-400 text-stone-950 shadow-xs' : 'text-stone-400 hover:text-white'
               }`}
             >
-              {pickArEn(effectiveLang, '3D / واقع معزز', '3D / AR')}
+              {L('engine_physics')}
             </button>
             <button
               type="button"
-              onClick={() => setVisualEngine('2d_canvas')}
-              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer font-bold ${
-                visualEngine === '2d_canvas' ? 'bg-stone-700 text-white shadow-xs' : 'text-stone-400 hover:text-white'
+              onClick={() => setVisualEngine('3d_ar')}
+              className={`px-3 py-1.5 rounded-lg transition-all cursor-pointer font-bold whitespace-nowrap ${
+                visualEngine === '3d_ar' ? 'bg-stone-700 text-amber-300 shadow-xs' : 'text-stone-400 hover:text-white'
               }`}
             >
-              2D Canvas
+              {L('engine_3d_ar')}
             </button>
           </div>
 
@@ -1179,7 +1470,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
         </div>
       </div>
 
-      {/* Main Interactive Stage: 3D/AR Spatial Engine or 2D Physics Canvas */}
+      {/* Main Interactive Stage: Interactive Physics Stage (Default) or 3D/AR Spatial Engine */}
       {visualEngine === '3d_ar' ? (
         <SprayKineticsAR3D
           currentLang={effectiveLang}
@@ -1196,51 +1487,53 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           onToggleContinuous={() => setIsContinuous((v) => !v)}
         />
       ) : (
-      <div className="relative rounded-2xl overflow-hidden border border-amber-500/25 bg-stone-950 shadow-inner">
+      <div
+        ref={stageContainerRef}
+        className="relative rounded-2xl overflow-hidden border border-amber-500/25 bg-stone-950 shadow-inner h-[310px] sm:h-[360px]"
+      >
         <canvas
           ref={canvasRef}
-          width={840}
-          height={340}
-          className="w-full h-[280px] sm:h-[340px] block cursor-crosshair"
+          className="w-full h-full block cursor-crosshair"
           onClick={triggerSprayBurst}
         />
 
         {/* Floating Direct Spray Action HUD */}
-        <div className="absolute top-4 start-4 flex flex-wrap items-center gap-2.5 z-20">
-          <button
+        <div className="absolute top-3.5 start-3.5 flex flex-wrap items-center gap-2 z-20">
+          <motion.button
             type="button"
+            whileTap={{ scale: 0.94 }}
             onClick={triggerSprayBurst}
-            className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 active:scale-95 text-stone-950 font-black text-xs sm:text-sm shadow-lg shadow-amber-500/30 transition-all flex items-center gap-2 cursor-pointer"
+            className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-stone-950 font-black text-xs sm:text-sm shadow-lg shadow-amber-500/25 transition-colors flex items-center gap-2 cursor-pointer whitespace-nowrap"
           >
-            <Wind className="w-4 h-4 animate-pulse" />
+            <Wind className="w-4 h-4" />
             <span>{L('btn_spray')}</span>
-          </button>
+          </motion.button>
 
           <button
             type="button"
             onClick={() => setIsContinuous(!isContinuous)}
-            className={`px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer flex items-center gap-1.5 ${
+            className={`px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${
               isContinuous
-                ? 'bg-rose-600 text-white border-rose-400 shadow-md shadow-rose-600/30 animate-pulse'
-                : 'bg-stone-900/80 hover:bg-stone-800 text-stone-200 border-stone-700'
+                ? 'bg-rose-600 text-white border-rose-400 shadow-md shadow-rose-600/30'
+                : 'bg-stone-900/85 hover:bg-stone-800 text-stone-200 border-stone-700'
             }`}
           >
             <Flame className="w-3.5 h-3.5 text-amber-400" />
             <span>{L('btn_continuous')}</span>
           </button>
 
-          <span className="text-[11px] font-mono-numbers px-2.5 py-1 rounded-lg bg-black/60 border border-white/10 text-stone-300">
+          <span className="text-[11px] font-mono-numbers tabular-nums px-2.5 py-1.5 rounded-lg bg-black/70 border border-white/10 text-stone-200">
             {fmt(L('sprays_applied_tpl'), { n: sprayCount })}
           </span>
         </div>
 
         {/* Floating Anatomical Pulse Point Selector */}
-        <div className="absolute bottom-4 start-4 flex items-center gap-1.5 z-20 bg-black/70 backdrop-blur-md px-2.5 py-1.5 rounded-xl border border-white/10 text-[11px]">
-          <span className="text-stone-400 font-semibold">{L('skin_temp_lbl')}</span>
+        <div className="absolute bottom-3 start-3.5 flex flex-wrap items-center gap-1.5 z-20 bg-black/75 backdrop-blur-md px-2.5 py-1.5 rounded-xl border border-white/10 text-[11px]">
+          <span className="text-stone-400 font-semibold hidden sm:inline">{L('skin_temp_lbl')}</span>
           <button
             type="button"
             onClick={() => setPulsePoint('wrist')}
-            className={`px-2 py-0.5 rounded-md cursor-pointer transition-colors ${
+            className={`px-2 py-0.5 rounded-md cursor-pointer transition-colors whitespace-nowrap ${
               pulsePoint === 'wrist' ? 'bg-amber-600 text-white font-bold' : 'text-stone-300 hover:bg-white/10'
             }`}
           >
@@ -1249,7 +1542,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           <button
             type="button"
             onClick={() => setPulsePoint('neck')}
-            className={`px-2 py-0.5 rounded-md cursor-pointer transition-colors ${
+            className={`px-2 py-0.5 rounded-md cursor-pointer transition-colors whitespace-nowrap ${
               pulsePoint === 'neck' ? 'bg-amber-600 text-white font-bold' : 'text-stone-300 hover:bg-white/10'
             }`}
           >
@@ -1258,7 +1551,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           <button
             type="button"
             onClick={() => setPulsePoint('elbow')}
-            className={`px-2 py-0.5 rounded-md cursor-pointer transition-colors ${
+            className={`px-2 py-0.5 rounded-md cursor-pointer transition-colors whitespace-nowrap ${
               pulsePoint === 'elbow' ? 'bg-amber-600 text-white font-bold' : 'text-stone-300 hover:bg-white/10'
             }`}
           >
@@ -1266,22 +1559,148 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
           </button>
         </div>
 
-        {/* Floating Skin Temperature Slider */}
-        <div className="absolute bottom-4 end-4 flex items-center gap-2 z-20 bg-black/70 backdrop-blur-md px-3 py-1.5 rounded-xl border border-white/10 text-[11px]">
-          <Thermometer className="w-3.5 h-3.5 text-rose-400" />
-          <span className="font-mono-numbers font-bold text-amber-300">{skinTemp.toFixed(1)}°C</span>
+        {/* Floating Skin Temperature Slider with Explicit Label & Unit */}
+        <div className="absolute bottom-3 end-3.5 flex items-center gap-2 z-20 bg-black/75 backdrop-blur-md px-3 py-1.5 rounded-xl border border-white/10 text-[11px]">
+          <Thermometer className="w-3.5 h-3.5 text-rose-400 shrink-0" />
+          <label htmlFor="spray-skin-temp-slider" className="text-stone-300 hidden md:inline">
+            {L('temp_slider_label')}
+          </label>
+          <span className="font-mono-numbers tabular-nums font-bold text-amber-300">
+            {skinTemp.toFixed(1)}°C
+          </span>
           <input
+            id="spray-skin-temp-slider"
             type="range"
             min="33"
             max="39"
             step="0.5"
             value={skinTemp}
             onChange={(e) => setSkinTemp(parseFloat(e.target.value))}
-            className="w-16 accent-amber-500 cursor-pointer h-1.5 bg-stone-700 rounded-lg"
+            aria-label={`${L('temp_slider_label')} ${skinTemp.toFixed(1)}°C`}
+            className="w-16 sm:w-20 accent-amber-500 cursor-pointer h-1.5 bg-stone-700 rounded-lg"
           />
         </div>
       </div>
       )}
+
+      {/* LIVE 3-LAYER EVAPORATION KINETIC CURVE (SVG + Interactive Playhead Scrubbing) */}
+      <div className="bg-stone-900/80 rounded-2xl border border-stone-800 p-4 sm:p-5 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h4 className="text-xs sm:text-sm font-extrabold text-amber-300 flex items-center gap-1.5">
+              <TrendingUp className="w-4 h-4 text-amber-400" />
+              <span>{L('curve_title')}</span>
+            </h4>
+            <p className="text-[11px] text-stone-400 mt-0.5">{L('curve_subtitle')}</p>
+          </div>
+          <div className="flex items-center gap-3 text-[11px] font-mono-numbers tabular-nums">
+            <span className="flex items-center gap-1.5 text-amber-300 font-bold">
+              <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
+              {L('curve_top')}: {kinetics.topActivePct}%
+            </span>
+            <span className="flex items-center gap-1.5 text-rose-300 font-bold">
+              <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
+              {L('curve_heart')}: {kinetics.heartActivePct}%
+            </span>
+            <span className="flex items-center gap-1.5 text-amber-500 font-bold">
+              <span className="w-2.5 h-2.5 rounded-full bg-amber-600" />
+              {L('curve_base')}: {kinetics.baseActivePct}%
+            </span>
+          </div>
+        </div>
+
+        <div className="relative w-full">
+          <svg
+            viewBox="0 0 640 148"
+            className="w-full h-36 sm:h-40 cursor-pointer select-none overflow-visible"
+            onClick={(e) => {
+              const rect = e.currentTarget.getBoundingClientRect();
+              const relX = Math.max(0, Math.min(1, (e.clientX - rect.left - 34) / Math.max(1, rect.width - 50)));
+              setIsPlaying(false);
+              setCurrentMinutes(Math.round((relX * 720) / 5) * 5);
+            }}
+          >
+            {/* Grid Horizontal Lines */}
+            {[25, 50, 75, 100].map((pctVal) => {
+              const y = 122 - (pctVal / 100) * 102;
+              return (
+                <g key={pctVal}>
+                  <line x1="34" y1={y} x2="624" y2={y} stroke="rgba(255,255,255,0.08)" strokeDasharray="3 3" />
+                  <text x="28" y={y + 3} textAnchor="end" fill="#78716c" fontSize="9" fontFamily="monospace">
+                    {pctVal}%
+                  </text>
+                </g>
+              );
+            })}
+
+            {/* Axis Baseline & Time Labels */}
+            <line x1="34" y1="122" x2="624" y2="122" stroke="rgba(255,255,255,0.2)" />
+            {[
+              { m: 0, lbl: '0m' },
+              { m: 120, lbl: '2h' },
+              { m: 240, lbl: '4h' },
+              { m: 360, lbl: '6h' },
+              { m: 480, lbl: '8h' },
+              { m: 600, lbl: '10h' },
+              { m: 720, lbl: '12h' },
+            ].map((tick) => {
+              const tx = 34 + (tick.m / 720) * 590;
+              return (
+                <text key={tick.m} x={tx} y="138" textAnchor="middle" fill="#a8a29e" fontSize="9.5" fontFamily="monospace">
+                  {tick.lbl}
+                </text>
+              );
+            })}
+
+            {/* Curves: Base, Heart, Top */}
+            {(['base', 'heart', 'top'] as const).map((tierKey) => {
+              const pts = curveSeries
+                .map((pt) => {
+                  const x = 34 + (pt.m / 720) * 590;
+                  const y = 122 - (pt[tierKey] / 100) * 102;
+                  return `${x.toFixed(1)},${y.toFixed(1)}`;
+                })
+                .join(' ');
+              const strokeColor = tierKey === 'top' ? '#fbbf24' : tierKey === 'heart' ? '#f43f5e' : '#d97706';
+              return (
+                <polyline
+                  key={tierKey}
+                  fill="none"
+                  stroke={strokeColor}
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  points={pts}
+                />
+              );
+            })}
+
+            {/* Live Playhead Cursor */}
+            {(() => {
+              const curX = 34 + (currentMinutes / 720) * 590;
+              const yTop = 122 - (kinetics.topActivePct / 100) * 102;
+              const yHeart = 122 - (kinetics.heartActivePct / 100) * 102;
+              const yBase = 122 - (kinetics.baseActivePct / 100) * 102;
+              return (
+                <g>
+                  <line
+                    x1={curX}
+                    y1="14"
+                    x2={curX}
+                    y2="122"
+                    stroke="#fde68a"
+                    strokeWidth="1.5"
+                    strokeDasharray="3 2"
+                  />
+                  <circle cx={curX} cy={yTop} r="4.5" fill="#fbbf24" stroke="#0c0a09" strokeWidth="1.5" />
+                  <circle cx={curX} cy={yHeart} r="4.5" fill="#f43f5e" stroke="#0c0a09" strokeWidth="1.5" />
+                  <circle cx={curX} cy={yBase} r="4.5" fill="#d97706" stroke="#0c0a09" strokeWidth="1.5" />
+                </g>
+              );
+            })()}
+          </svg>
+        </div>
+      </div>
 
       {/* 5-Column Live Telemetry Dashboard */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
@@ -1296,9 +1715,10 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             {kinetics.alcoholRemainingPct}%
           </div>
           <div className="w-full bg-stone-800 h-1.5 rounded-full overflow-hidden">
-            <div
-              className="bg-cyan-400 h-full transition-all duration-300"
-              style={{ width: `${kinetics.alcoholRemainingPct}%` }}
+            <motion.div
+              animate={{ scaleX: Math.max(0.02, kinetics.alcoholRemainingPct / 100) }}
+              transition={{ duration: 0.35 }}
+              className="bg-cyan-400 h-full w-full origin-left rtl:origin-right"
             />
           </div>
           <span className="text-[10px] text-stone-500 block">
@@ -1316,9 +1736,10 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             {kinetics.oilRemainingOnSkinPct}%
           </div>
           <div className="w-full bg-stone-800 h-1.5 rounded-full overflow-hidden">
-            <div
-              className="bg-amber-500 h-full transition-all duration-300"
-              style={{ width: `${kinetics.oilRemainingOnSkinPct}%` }}
+            <motion.div
+              animate={{ scaleX: Math.max(0.02, kinetics.oilRemainingOnSkinPct / 100) }}
+              transition={{ duration: 0.35 }}
+              className="bg-amber-500 h-full w-full origin-left rtl:origin-right"
             />
           </div>
           <span className="text-[10px] text-stone-500 block">
@@ -1336,9 +1757,10 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             {kinetics.evaporationRateMgPerHour} <span className="text-xs font-normal text-stone-400">mg/cm²/h</span>
           </div>
           <div className="w-full bg-stone-800 h-1.5 rounded-full overflow-hidden">
-            <div
-              className="bg-rose-500 h-full transition-all duration-300"
-              style={{ width: `${Math.min(100, kinetics.evaporationRateMgPerHour * 35)}%` }}
+            <motion.div
+              animate={{ scaleX: Math.max(0.02, Math.min(1, (kinetics.evaporationRateMgPerHour * 35) / 100)) }}
+              transition={{ duration: 0.35 }}
+              className="bg-rose-500 h-full w-full origin-left rtl:origin-right"
             />
           </div>
           <span className="text-[10px] text-stone-500 block">
@@ -1356,9 +1778,10 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             {kinetics.sillageRadiusMeters} <span className="text-xs font-normal text-stone-400">m</span>
           </div>
           <div className="w-full bg-stone-800 h-1.5 rounded-full overflow-hidden">
-            <div
-              className="bg-gradient-to-r from-amber-500 to-amber-700 h-full transition-all duration-300"
-              style={{ width: `${Math.min(100, (kinetics.sillageRadiusMeters / 3.5) * 100)}%` }}
+            <motion.div
+              animate={{ scaleX: Math.max(0.02, Math.min(1, kinetics.sillageRadiusMeters / 3.5)) }}
+              transition={{ duration: 0.35 }}
+              className="bg-gradient-to-r from-amber-500 to-amber-700 h-full w-full origin-left rtl:origin-right"
             />
           </div>
           <span className="text-[10px] text-stone-500 block">
@@ -1416,10 +1839,10 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
             <button
               type="button"
               onClick={() => setIsPlaying(!isPlaying)}
-              className="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold transition-all cursor-pointer flex items-center gap-1 text-xs"
+              className="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold transition-all cursor-pointer flex items-center gap-1 text-xs whitespace-nowrap"
             >
               {isPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-              <span>{isPlaying ? 'إيقاف' : 'تشغيل المحاكاة'}</span>
+              <span>{isPlaying ? L('pause_sim') : L('play_sim')}</span>
             </button>
 
             <button
@@ -1442,7 +1865,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
               <option value={1}>1x</option>
               <option value={2}>2x</option>
               <option value={5}>5x</option>
-              <option value={15}>15x Fast</option>
+              <option value={15}>15x</option>
             </select>
           </div>
         </div>
@@ -1459,6 +1882,7 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
               setIsPlaying(false);
               setCurrentMinutes(Number(e.target.value));
             }}
+            aria-label={L('timeline_lbl')}
             className="w-full accent-amber-500 cursor-pointer h-2 bg-stone-800 rounded-lg appearance-none"
           />
           <div className="flex justify-between text-[10px] text-stone-400 font-mono-numbers">
@@ -1474,12 +1898,12 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
         {/* Quick Jump Buttons */}
         <div className="grid grid-cols-2 sm:grid-cols-6 gap-2 pt-1">
           {[
-            { m: 0, label: '0m رذاذ أولي' },
-            { m: 15, label: '15m فوران القمة' },
-            { m: 60, label: '1h تفتح القلب' },
-            { m: 180, label: '3h رسو القاعدة' },
-            { m: 480, label: '8h دراي داون' },
-            { m: 720, label: '12h+ أثر جلدي' },
+            { m: 0, label: L('preset_0m') },
+            { m: 15, label: L('preset_15m') },
+            { m: 60, label: L('preset_60m') },
+            { m: 180, label: L('preset_180m') },
+            { m: 480, label: L('preset_480m') },
+            { m: 720, label: L('preset_720m') },
           ].map((preset) => (
             <button
               key={preset.m}
@@ -1536,5 +1960,6 @@ export const PerfumeSpraySimulator: React.FC<PerfumeSpraySimulatorProps> = ({
       </div>
 
     </div>
+    </MotionConfig>
   );
 };

@@ -175,6 +175,16 @@ export class Repository {
     const stock = Number(input.stock ?? existing?.stock ?? 0);
     if (!Number.isFinite(price) || price < 0) throw new ValidationError('INVALID_PRICE', 'Price must be a non-negative number');
     if (!Number.isInteger(stock) || stock < 0) throw new ValidationError('INVALID_STOCK', 'Stock must be a non-negative integer');
+    let reorderLevel: number | undefined = existing?.reorderLevel;
+    if (input.reorderLevel === null || (input.reorderLevel as unknown) === '') {
+      reorderLevel = undefined;
+    } else if (input.reorderLevel !== undefined) {
+      const parsedLevel = Number(input.reorderLevel);
+      if (!Number.isInteger(parsedLevel) || parsedLevel < 0 || parsedLevel > 100_000) {
+        throw new ValidationError('INVALID_REORDER_LEVEL', 'Alert level must be a non-negative integer');
+      }
+      reorderLevel = parsedLevel;
+    }
     const categories: Product['category'][] = ['perfume', 'oil', 'raw_material', 'packaging', 'kit', 'other'];
     const product: Product = {
       id: existing?.id || randomUUID(),
@@ -185,6 +195,7 @@ export class Repository {
       price: Math.round(price * 100) / 100,
       currency: str(input.currency ?? existing?.currency, 8).toUpperCase() || settings.currency,
       stock,
+      ...(reorderLevel !== undefined ? { reorderLevel } : {}),
       unit: str(input.unit ?? existing?.unit, 30) || 'piece',
       descriptionAr: str(input.descriptionAr ?? existing?.descriptionAr, 2000),
       descriptionEn: str(input.descriptionEn ?? existing?.descriptionEn, 2000),

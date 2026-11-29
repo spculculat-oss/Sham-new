@@ -106,6 +106,8 @@ const S: Record<string, LText> = {
   order_status_completed: { ar:'مكتمل', en:'Completed', fr:'Terminé', es:'Completado', it:'Completato', de:'Abgeschlossen', ru:'Завершен', zh:'已完成', tr:'Tamamlandı', fa:'تکمیل شده' },
   order_status_cancelled: { ar:'ملغى', en:'Cancelled', fr:'Annulé', es:'Cancelado', it:'Annullato', de:'Storniert', ru:'Отменен', zh:'已取消', tr:'İptal Edildi', fa:'لغو شده' },
   out_of_stock: { ar:'نفد المخزون', en:'Out of stock', fr:'Rupture de stock', es:'Agotado', it:'Esaurito', de:'Ausverkauft', ru:'Нет в наличии', zh:'缺货', tr:'Stok tükendi', fa:'ناموجود' },
+  approaching_stockout: { ar:'قارب على النفاد', en:'Low stock alert', fr:'Stock bas', es:'Stock bajo', it:'Scorte basse', de:'Niedriger Bestand', ru:'Мало на складе', zh:'库存预警', tr:'Düşük stok uyarısı', fa:'هشدار موجودی' },
+  alert_level: { ar:'مستوى التنبيه', en:'Alert level', fr:"Seuil d'alerte", es:'Nivel de alerta', it:'Soglia di avviso', de:'Warnschwelle', ru:'Порог тревоги', zh:'预警阈值', tr:'Uyarı seviyesi', fa:'سطح هشدار' },
   stock_label: { ar:'المخزون', en:'Stock', fr:'Stock', es:'Stock', it:'Scorte', de:'Bestand', ru:'Склад', zh:'库存', tr:'Stok', fa:'موجودی' },
 };
 
@@ -124,6 +126,7 @@ export const AdminMerchantManagement: React.FC<{
   const [newNote, setNewNote] = useState('');
   const [confirmDelete, setConfirmDelete] = useState<string|null>(null);
   const [confirmSuspend, setConfirmSuspend] = useState<string|null>(null);
+  const [productRefreshTick, setProductRefreshTick] = useState(0);
 
   const filteredMerchants = useMemo(() => {
     let list = getAllMerchants();
@@ -139,7 +142,10 @@ export const AdminMerchantManagement: React.FC<{
 
   const stats = useMemo(() => getPlatformStats(), []);
   const merchant = selectedMerchantId ? getMerchantById(selectedMerchantId) : null;
-  const products = selectedMerchantId ? getMerchantProducts(selectedMerchantId) : [];
+  const products = useMemo(
+    () => (selectedMerchantId ? getMerchantProducts(selectedMerchantId) : []),
+    [selectedMerchantId, productRefreshTick],
+  );
   const orders = selectedMerchantId ? getOrdersByMerchant(selectedMerchantId) : [];
 
   const handleApprove = () => {
@@ -207,8 +213,23 @@ export const AdminMerchantManagement: React.FC<{
     setShowProductModal(false);
   };
 
-  const approveProduct = (id: string) => updateMerchantProduct(id, { approvalStatus: 'approved' });
-  const rejectProduct = (id: string) => updateMerchantProduct(id, { approvalStatus: 'rejected' });
+  const approveProduct = (id: string) => {
+    updateMerchantProduct(id, { approvalStatus: 'approved' });
+    setProductRefreshTick((v) => v + 1);
+  };
+  const rejectProduct = (id: string) => {
+    updateMerchantProduct(id, { approvalStatus: 'rejected' });
+    setProductRefreshTick((v) => v + 1);
+  };
+  const updateProductAlertLevel = (id: string, level: number) => {
+    const clean = Math.max(0, Math.floor(Number.isFinite(level) ? level : 0));
+    updateMerchantProduct(id, { reorderLevel: clean });
+    setProductRefreshTick((v) => v + 1);
+  };
+  const removeProduct = (id: string) => {
+    deleteMerchantProduct(id);
+    setProductRefreshTick((v) => v + 1);
+  };
 
   const updateOrderStatusHandler = (id: string, status: any) => updateOrderStatus(id, status);
 
@@ -517,16 +538,28 @@ export const AdminMerchantManagement: React.FC<{
                     {products.length===0 ? (
                       <p className="text-xs text-stone-400 text-center py-3">{L('no_data')}</p>
                     ) : (
-                      <div className="max-h-48 overflow-auto rounded-lg border border-stone-200">
+                      <div className="max-h-56 overflow-auto rounded-lg border border-stone-200">
                         {products.map(p=>{
-                          const isOutOfStock = (p.stock ?? 0) <= 0;
+                          const stock = p.stock ?? 0;
+                          const alertLevel = p.reorderLevel ?? 5;
+                          const isOutOfStock = stock <= 0;
+                          const isApproachingZero = stock > 0 && stock <= alertLevel;
                           return (
-                          <div key={p.id} className={`flex items-center justify-between px-4 py-2 border-b text-xs ${isOutOfStock ? 'critical-stock-row border-rose-400' : 'border-stone-100'}`}>
+                          <div key={p.id} className={`flex flex-wrap items-center justify-between gap-2 px-4 py-2 border-b text-xs ${isOutOfStock ? 'critical-stock-row border-rose-400' : isApproachingZero ? 'border-amber-300 bg-amber-50/40' : 'border-stone-100'}`}>
                             <div className="flex flex-wrap items-center gap-2">
                               <span className={`px-1.5 py-0.5 rounded text-[10px] font-bold ${
                                 p.approvalStatus==='approved'?'bg-emerald-100 text-emerald-800':
                                 p.approvalStatus==='rejected'?'bg-red-100 text-red-800':'bg-amber-100 text-amber-800'
                               }`}>{p.approvalStatus}</span>
+                              {isApproachingZero && (
+                                <span
+                                  role="status"
+                                  title={`${L('approaching_stockout')} (${stock} ≤ ${alertLevel})`}
+                                  className="inline-flex items-center justify-center rounded-full bg-amber-100 p-0.5 text-amber-700"
+                                >
+                                  <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
+                                </span>
+                              )}
                               <span className="font-medium text-stone-800">{p.nameAr||p.sku}</span>
                               {isOutOfStock ? (
                                 <motion.span
@@ -537,22 +570,50 @@ export const AdminMerchantManagement: React.FC<{
                                   <AlertTriangle className="w-3 h-3 shrink-0" />
                                   {L('out_of_stock')}
                                 </motion.span>
+                              ) : isApproachingZero ? (
+                                <>
+                                  <span className="text-[10px] text-amber-800 font-semibold">
+                                    {L('stock_label')}: <b>{stock}</b>
+                                  </span>
+                                  <span
+                                    role="alert"
+                                    className="inline-flex items-center gap-1 rounded-md border border-amber-300 bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-900"
+                                  >
+                                    <AlertTriangle className="w-3 h-3 shrink-0 text-amber-700" />
+                                    {L('approaching_stockout')}
+                                  </span>
+                                </>
                               ) : (
                                 <span className="text-[10px] text-stone-500">
-                                  {L('stock_label')}: <b className={(p.stock ?? 0) <= 3 ? 'text-red-700' : 'text-stone-700'}>{p.stock}</b>
+                                  {L('stock_label')}: <b className="text-stone-700">{stock}</b>
                                 </span>
                               )}
                             </div>
-                            <div className="text-right font-mono">
-                              <div className="text-stone-500">{L('margin_to_merchant')}: {p.costPrice}</div>
-                              <div className="text-amber-800 font-bold">{L('margin_to_customer')}: {p.retailPrice}</div>
-                            </div>
-                            <div className="flex items-center gap-1">
-                              {p.approvalStatus==='pending' && <>
-                                <button onClick={()=>approveProduct(p.id)} className="p-1 rounded hover:bg-emerald-100"><CheckCircle className="w-3 h-3 text-emerald-600"/></button>
-                                <button onClick={()=>rejectProduct(p.id)} className="p-1 rounded hover:bg-red-100"><XCircle className="w-3 h-3 text-red-600"/></button>
-                              </>}
-                              <button onClick={()=>deleteMerchantProduct(p.id)} className="p-1 rounded hover:bg-red-100"><Trash2 className="w-3 h-3 text-red-600"/></button>
+                            <div className="flex items-center gap-3">
+                              <label className="inline-flex items-center gap-1 rounded-md border border-stone-200 bg-stone-50 px-2 py-0.5 text-[10px] text-stone-600">
+                                <span>{L('alert_level')}:</span>
+                                <input
+                                  type="number"
+                                  min={0}
+                                  step={1}
+                                  dir="ltr"
+                                  aria-label={L('alert_level')}
+                                  value={alertLevel}
+                                  onChange={(e) => updateProductAlertLevel(p.id, Number(e.target.value))}
+                                  className="w-11 rounded border border-stone-300 bg-white px-1 py-0.5 text-center text-[10px] font-bold text-stone-800 focus:outline-none focus:ring-1 focus:ring-amber-400"
+                                />
+                              </label>
+                              <div className="text-right font-mono">
+                                <div className="text-stone-500">{L('margin_to_merchant')}: {p.costPrice}</div>
+                                <div className="text-amber-800 font-bold">{L('margin_to_customer')}: {p.retailPrice}</div>
+                              </div>
+                              <div className="flex items-center gap-1">
+                                {p.approvalStatus==='pending' && <>
+                                  <button onClick={()=>approveProduct(p.id)} className="p-1 rounded hover:bg-emerald-100"><CheckCircle className="w-3 h-3 text-emerald-600"/></button>
+                                  <button onClick={()=>rejectProduct(p.id)} className="p-1 rounded hover:bg-red-100"><XCircle className="w-3 h-3 text-red-600"/></button>
+                                </>}
+                                <button onClick={()=>removeProduct(p.id)} className="p-1 rounded hover:bg-red-100"><Trash2 className="w-3 h-3 text-red-600"/></button>
+                              </div>
                             </div>
                           </div>
                           );

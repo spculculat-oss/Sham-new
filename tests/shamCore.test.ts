@@ -307,3 +307,48 @@ test('admin overview highlights low-stock items and creates purchase orders with
   }
 });
 
+test('per-product reorderLevel customizes low-stock alert threshold individually', async () => {
+  const core = createShamCore({ env: { SHAM_STORE: 'memory', SHAM_SEED_DEMO: 'false', SHAM_ADMIN_TOKEN: 'correct-horse-battery' } });
+  const app = express();
+  app.use(express.json());
+  app.use('/api/admin', core.admin);
+  const server = app.listen(0, '127.0.0.1');
+  await new Promise((r) => server.once('listening', r));
+  const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}/api`;
+  const auth = { Authorization: 'Bearer correct-horse-battery', 'content-type': 'application/json' };
+  try {
+    // Stock 8 is above the default threshold (5), so not flagged until its individual reorderLevel is set to 10.
+    const highAlert = await core.repo.saveProduct({ nameAr: 'مسك أبيض فاخر', nameEn: 'White Musk', stock: 8, reorderLevel: 10, price: 320, currency: 'EGP', unit: 'ml' });
+    const quietItem = await core.repo.saveProduct({ nameAr: 'عنبر ملكي', nameEn: 'Royal Amber', stock: 4, reorderLevel: 2, price: 450, currency: 'EGP', unit: 'ml' });
+
+    const overview = await (await fetch(`${base}/admin/overview`, { headers: auth })).json();
+    const flagged = overview.lowStockItems.find((p: { id: string }) => p.id === highAlert.id);
+    assert.ok(flagged, 'product with stock 8 <= custom reorderLevel 10 should trigger low-stock alert');
+    assert.equal(flagged.reorderLevel, 10);
+    assert.equal(overview.lowStockItems.some((p: { id: string }) => p.id === quietItem.id), false, 'product above its lower reorderLevel 2 should not alert');
+
+    // Update via PUT /admin/products/:id and verify validation rejects negative alert levels
+    const badRes = await fetch(`${base}/admin/products/${quietItem.id}`, {
+      method: 'PUT',
+      headers: auth,
+      body: JSON.stringify({ ...quietItem, reorderLevel: -1 }),
+    });
+    assert.equal(badRes.status, 400);
+
+    const updateRes = await fetch(`${base}/admin/products/${quietItem.id}`, {
+      method: 'PUT',
+      headers: auth,
+      body: JSON.stringify({ ...quietItem, reorderLevel: 6 }),
+    });
+    assert.equal(updateRes.status, 200);
+    const updated = await updateRes.json();
+    assert.equal(updated.item.reorderLevel, 6);
+
+    const overviewAfter = await (await fetch(`${base}/admin/overview`, { headers: auth })).json();
+    assert.ok(overviewAfter.lowStockItems.some((p: { id: string; reorderLevel: number }) => p.id === quietItem.id && p.reorderLevel === 6));
+  } finally {
+    server.close();
+  }
+});
+
+

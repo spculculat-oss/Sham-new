@@ -188,6 +188,7 @@ export interface MerchantProductRecord {
   platformMargin: number;      // = costPrice × 0.25
   costCurrency: string;
   stock: number;
+  reorderLevel?: number;
   minOrderQty: number;
   descriptionAr: string;
   descriptionEn: string;

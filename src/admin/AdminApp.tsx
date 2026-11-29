@@ -11,8 +11,9 @@ import UpdatesPanel from './UpdatesPanel';
 import SupervisorPanel from './SupervisorPanel';
 import CommunityPanel from './CommunityPanel';
 import { ErrorBoundary } from '../utils/lazyRetry';
-import type {
-  Conversation, CoreSettings, CouncilMember, CouncilRole, CouncilTranscript, EngineId, KnowledgeDoc, KnowledgeGap, ModelEngineId, Product, RequestStatus, ServiceDef, ServiceRequest, ShaheenSettings,
+import {
+  DEFAULT_REORDER_LEVEL,
+  type Conversation, type CoreSettings, type CouncilMember, type CouncilRole, type CouncilTranscript, type EngineId, type KnowledgeDoc, type KnowledgeGap, type ModelEngineId, type Product, type RequestStatus, type ServiceDef, type ServiceRequest, type ShaheenSettings,
 } from '../../server/core/types';
 import type { AgentResult } from '../../server/core/adminAgent';
 import { AdminApiError, adminRequest, getToken, send, setToken } from './adminApi';
@@ -389,7 +390,7 @@ function OverviewPanel({ go }: { go: (t: Tab) => void }) {
                   </h2>
                   <p className="text-xs text-stone-600 mt-0.5">
                     {lowItems.length
-                      ? TP('منتجات وصل مخزونها إلى حد الطلب (≤ {level} وحدات) وتحتاج إعادة توريد', { level: lowItems[0]?.reorderLevel ?? 5 })
+                      ? T('منتجات وصل مخزونها إلى مستوى التنبيه المحدد وتحتاج إعادة توريد')
                       : T('كل المنتجات النشطة فوق حد الطلب حالياً ✅')}
                   </p>
                 </div>
@@ -485,6 +486,9 @@ function OverviewPanel({ go }: { go: (t: Tab) => void }) {
                                 {severityLabel}
                               </motion.span>
                               <span className="font-mono text-[11px] text-stone-400" dir="ltr">{item.sku}</span>
+                              <span className="rounded-md bg-stone-100 px-1.5 py-0.5 text-[10px] font-medium text-stone-600">
+                                {TP('حد التنبيه: {level}', { level: item.reorderLevel })}
+                              </span>
                               {item.openPoCount > 0 && (
                                 <span className="rounded-md bg-sky-100 px-2 py-0.5 text-[10px] font-bold text-sky-800">
                                   {TP('طلب شراء مفتوح ({n})', { n: item.openPoCount })}
@@ -1545,10 +1549,11 @@ function ConversationsPanel() {
 }
 
 /** Generic list + editor used by products, knowledge and services. */
-function CollectionPanel<T extends { id: string }>({ path, title, subtitle, empty, blank, summary, Editor, itemClassName }: {
+function CollectionPanel<T extends { id: string }>({ path, title, subtitle, empty, blank, summary, Editor, itemClassName, rowActions }: {
   path: 'products' | 'knowledge' | 'services'; title: string; subtitle: string; empty: string; blank: Partial<T>;
   summary: (item: T) => React.ReactNode; Editor: React.FC<{ value: Partial<T>; onChange: (v: Partial<T>) => void }>;
   itemClassName?: (item: T) => string;
+  rowActions?: (item: T, reload: () => void) => React.ReactNode;
 }) {
   const { data, error, loading, reload } = useLoad<{ items: T[] }>(`/${path}`);
   const [editing, setEditing] = useState<Partial<T> | null>(null);
@@ -1575,9 +1580,12 @@ function CollectionPanel<T extends { id: string }>({ path, title, subtitle, empt
         <div className="lg:col-span-3 space-y-2">
           {data?.items.length === 0 && <p className="text-sm text-stone-500">{empty}</p>}
           {data?.items.map((item) => (
-            <div key={item.id} className={`${card} flex items-start gap-3 p-3 ${itemClassName ? itemClassName(item) : ''} ${editing?.id === item.id ? 'border-amber-500' : ''}`}>
+            <div key={item.id} className={`${card} flex flex-wrap items-center gap-3 p-3 ${itemClassName ? itemClassName(item) : ''} ${editing?.id === item.id ? 'border-amber-500' : ''}`}>
               <button className="flex-1 text-start min-w-0" onClick={() => setEditing(structuredClone(item))}>{summary(item)}</button>
-              <button onClick={() => void remove(item.id)} aria-label={T('حذف')} className="p-1.5 rounded-lg text-red-600 hover:bg-red-50"><Trash2 className="w-4 h-4" /></button>
+              <div className="flex items-center gap-1.5 shrink-0">
+                {rowActions && rowActions(item, reload)}
+                <button onClick={() => void remove(item.id)} aria-label={T('حذف')} className="p-1.5 rounded-lg text-red-600 hover:bg-red-50"><Trash2 className="w-4 h-4" /></button>
+              </div>
             </div>
           ))}
         </div>
@@ -1603,27 +1611,122 @@ const Field = ({ label, children }: { label: string; children: React.ReactNode }
 const csv = (v?: string[]) => (v || []).join(listSep());
 const fromCsv = (s: string) => s.split(/[,،]/).map((x) => x.trim()).filter(Boolean);
 
+function ProductAlertThresholdInput({ product, onSaved }: { product: Product; onSaved: () => void }) {
+  const effectiveLevel = product.reorderLevel ?? DEFAULT_REORDER_LEVEL;
+  const [draft, setDraft] = useState(String(effectiveLevel));
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    setDraft(String(product.reorderLevel ?? DEFAULT_REORDER_LEVEL));
+  }, [product.id, product.reorderLevel]);
+
+  const commit = async () => {
+    const parsed = Math.max(0, Math.floor(Number(draft) || 0));
+    if (parsed === effectiveLevel && product.reorderLevel !== undefined) return;
+    setSaving(true);
+    try {
+      await adminRequest(`/products/${product.id}`, send('PUT', { ...product, reorderLevel: parsed }));
+      onSaved();
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const dirty = draft.trim() !== '' && Math.max(0, Math.floor(Number(draft) || 0)) !== effectiveLevel;
+
+  return (
+    <div className="inline-flex items-center gap-1 rounded-lg border border-stone-200 bg-stone-50 px-2 py-1 text-[11px] text-stone-700">
+      <BellRing className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+      <label className="inline-flex items-center gap-1 cursor-pointer">
+        <span className="text-[10px] font-medium text-stone-500">{T('مستوى التنبيه')}</span>
+        <input
+          type="number"
+          min={0}
+          step={1}
+          dir="ltr"
+          aria-label={T('مستوى التنبيه')}
+          value={draft}
+          onChange={(e) => setDraft(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter') {
+              e.preventDefault();
+              void commit();
+            }
+          }}
+          className="w-12 rounded border border-stone-300 bg-white px-1.5 py-0.5 text-center text-[11px] font-bold text-stone-800 focus:outline-none focus:ring-1 focus:ring-amber-400"
+        />
+      </label>
+      {dirty && (
+        <button
+          type="button"
+          disabled={saving}
+          onClick={() => void commit()}
+          aria-label={T('حفظ مستوى التنبيه')}
+          title={T('حفظ مستوى التنبيه')}
+          className="rounded bg-amber-600 p-1 text-white hover:bg-amber-700 disabled:opacity-50"
+        >
+          {saving ? <Loader2 className="w-3 h-3 animate-spin" /> : <Check className="w-3 h-3" />}
+        </button>
+      )}
+    </div>
+  );
+}
+
 function ProductsPanel() {
   return (
     <CollectionPanel<Product> path="products" title={T('المنتجات')} subtitle={T('الكتالوج الوحيد الذي يقتبس منه المساعد الأسعار والمخزون')} empty={T('الكتالوج فارغ — المساعد لن يذكر أي أسعار حتى تضيف منتجات.')}
-      blank={{ nameAr: '', nameEn: '', price: 0, stock: 0, unit: 'piece', category: 'perfume', active: true, tags: [] }}
-      itemClassName={(p) => (p.stock <= 0 ? 'critical-stock-row border-rose-500 ring-1 ring-rose-300/80' : '')}
-      summary={(p) => (<>
-        <p className="text-sm font-semibold truncate">{p.nameAr || p.nameEn} {p.demo && <span className="text-[10px] bg-stone-200 rounded px-1">{T('تجريبي')}</span>} {!p.active && <span className="text-[10px] bg-red-100 text-red-800 rounded px-1">{T('مخفي')}</span>}</p>
-        <p className="text-xs text-stone-500 flex flex-wrap items-center gap-x-1 gap-y-1">
-          <span dir="ltr">{p.sku}</span> · {p.price} {p.currency} / {p.unit} · {T('مخزون')} <b className={p.stock <= 3 ? 'text-red-700' : ''}>{p.stock}</b>
-          {p.stock <= 0 && (
-            <motion.span
-              role="alert"
-              animate={STOCKOUT_BADGE_PERIODIC_SHAKE}
-              className="inline-flex items-center gap-1 ms-1 rounded-md border border-rose-300 bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800 shadow-2xs origin-center"
-            >
-              <TriangleAlert className="w-3 h-3 shrink-0" />
-              {T('نفد المخزون')}
-            </motion.span>
-          )}
-        </p>
-      </>)}
+      blank={{ nameAr: '', nameEn: '', price: 0, stock: 0, reorderLevel: DEFAULT_REORDER_LEVEL, unit: 'piece', category: 'perfume', active: true, tags: [] }}
+      itemClassName={(p) => {
+        const alertLevel = p.reorderLevel ?? DEFAULT_REORDER_LEVEL;
+        if (p.stock <= 0) return 'critical-stock-row border-rose-500 ring-1 ring-rose-300/80';
+        if (p.stock <= alertLevel) return 'border-amber-400 bg-amber-50/40 ring-1 ring-amber-200/70';
+        return '';
+      }}
+      rowActions={(p, reload) => <ProductAlertThresholdInput product={p} onSaved={reload} />}
+      summary={(p) => {
+        const alertLevel = p.reorderLevel ?? DEFAULT_REORDER_LEVEL;
+        const isOutOfStock = p.stock <= 0;
+        const isApproachingZero = p.stock > 0 && p.stock <= alertLevel;
+        return (<>
+          <p className="text-sm font-semibold truncate flex items-center gap-1.5">
+            {isApproachingZero && (
+              <span
+                role="status"
+                title={TP('تنبيه اقتراب نفاد المخزون ({stock} ≤ {level})', { stock: p.stock, level: alertLevel })}
+                aria-label={TP('تنبيه اقتراب نفاد المخزون ({stock} ≤ {level})', { stock: p.stock, level: alertLevel })}
+                className="inline-flex items-center justify-center rounded-full bg-amber-100 p-0.5 text-amber-700 shrink-0"
+              >
+                <TriangleAlert className="w-3.5 h-3.5" />
+              </span>
+            )}
+            <span className="truncate">{p.nameAr || p.nameEn}</span>
+            {p.demo && <span className="text-[10px] bg-stone-200 rounded px-1">{T('تجريبي')}</span>}
+            {!p.active && <span className="text-[10px] bg-red-100 text-red-800 rounded px-1">{T('مخفي')}</span>}
+          </p>
+          <p className="text-xs text-stone-500 flex flex-wrap items-center gap-x-1 gap-y-1">
+            <span dir="ltr">{p.sku}</span> · {p.price} {p.currency} / {p.unit} · {T('مخزون')} <b className={isOutOfStock ? 'text-red-700' : isApproachingZero ? 'text-amber-800' : ''}>{p.stock}</b> · <span className="text-[11px] text-stone-400">{TP('حد التنبيه: {level}', { level: alertLevel })}</span>
+            {isOutOfStock && (
+              <motion.span
+                role="alert"
+                animate={STOCKOUT_BADGE_PERIODIC_SHAKE}
+                className="inline-flex items-center gap-1 ms-1 rounded-md border border-rose-300 bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800 shadow-2xs origin-center"
+              >
+                <TriangleAlert className="w-3 h-3 shrink-0" />
+                {T('نفد المخزون')}
+              </motion.span>
+            )}
+            {isApproachingZero && (
+              <span
+                role="alert"
+                className="inline-flex items-center gap-1 ms-1 rounded-md border border-amber-300 bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-900"
+              >
+                <TriangleAlert className="w-3 h-3 shrink-0 text-amber-700" />
+                {T('قارب على النفاد')}
+              </span>
+            )}
+          </p>
+        </>);
+      }}
       Editor={({ value: p, onChange }) => (
         <div className="space-y-2">
           <div className="grid grid-cols-2 gap-2">
@@ -1637,6 +1740,19 @@ function ProductsPanel() {
             <Field label={T('المخزون')}><input className={input} type="number" min={0} step={1} value={p.stock ?? 0} onChange={(e) => onChange({ ...p, stock: Math.floor(Number(e.target.value)) })} /></Field>
             <Field label={T('الوحدة')}><input className={input} value={p.unit || ''} onChange={(e) => onChange({ ...p, unit: e.target.value })} /></Field>
           </div>
+          <Field label={T('مستوى التنبيه (حد المخزون)')}>
+            <input
+              className={input}
+              type="number"
+              min={0}
+              step={1}
+              value={p.reorderLevel ?? DEFAULT_REORDER_LEVEL}
+              onChange={(e) => onChange({ ...p, reorderLevel: e.target.value === '' ? undefined : Math.max(0, Math.floor(Number(e.target.value))) })}
+            />
+            <p className="text-[11px] font-normal text-stone-400">
+              {TP('تنبيه عند وصول المخزون إلى هذا الحد أو أقل (الافتراضي {n})', { n: DEFAULT_REORDER_LEVEL })}
+            </p>
+          </Field>
           <Field label={T('الوصف بالعربية')}><textarea className={input} rows={2} value={p.descriptionAr || ''} onChange={(e) => onChange({ ...p, descriptionAr: e.target.value })} /></Field>
           <Field label="Description (English)"><textarea className={input} dir="ltr" rows={2} value={p.descriptionEn || ''} onChange={(e) => onChange({ ...p, descriptionEn: e.target.value })} /></Field>
           <Field label={T('كلمات البحث (مفصولة بفواصل)')}><input className={input} value={csv(p.tags)} onChange={(e) => onChange({ ...p, tags: fromCsv(e.target.value) })} /></Field>

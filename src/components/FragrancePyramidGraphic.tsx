@@ -19,7 +19,10 @@ import {
   Share2,
   Sliders,
   Scale,
+  ArrowUpRight,
+  Flame,
 } from 'lucide-react';
+import { MotionConfig, motion, AnimatePresence } from 'motion/react';
 import { PyramidNote, CalculationResult } from '../types/perfume';
 import { SupportedLanguage } from '../types/i18n';
 import { formatNum } from '../utils/calculations';
@@ -252,6 +255,16 @@ Piramit dağılımı:
   chemistry_lbl: { ar: 'ماذا يحدث كيميائياً وفي الأجواء؟', en: 'What happens chemically & in the air?', fr: 'Que se passe-t-il chimiquement ?', es: '¿Qué ocurre químicamente?', it: 'Cosa accade chimicamente?', de: 'Was geschieht chemisch?', ru: 'Что происходит химически?', zh: '化学层面发生了什么？', tr: 'Kimyasal olarak ne oluyor?', fa: 'از نظر شیمیایی چه می‌گذرد؟' },
   perception_lbl: { ar: 'الانطباع الشمي للمحيطين بك (ما يشمه الأنف الآن):', en: 'Olfactory Perception (What observers perceive):', fr: 'Perception olfactive (ce que les autres sentent) :', es: 'Percepción olfativa (lo que otros perciben):', it: 'Percezione olfattiva (ciò che gli altri avvertono):', de: 'Olfaktorische Wahrnehmung (was andere riechen):', ru: 'Восприятие окружающих (что чувствуют носы):', zh: '嗅觉印象（旁人此刻所闻）：', tr: 'Koku algısı (etrafındakilerin duyduğu):', fa: 'ادراک بویایی اطرافیان (آنچه بینی‌ها اکنون می‌بوید):' },
   advice_lbl: { ar: 'نصيحة العطار لهذه المرحلة:', en: 'Master Perfumer Advice for this phase:', fr: 'Conseil du parfumeur pour cette phase :', es: 'Consejo del perfumista para esta fase:', it: 'Consiglio del profumiere per questa fase:', de: 'Parfümeurrat für diese Phase:', ru: 'Совет парфюмера для этой фазы:', zh: '此阶段的调香师建议：', tr: 'Bu faz için usta parfümör tavsiyesi:', fa: 'توصیه عطرساز برای این مرحله:' },
+  toggle_sim_hide: { ar: 'تصغير شاشة المحاكاة', en: 'Collapse Spray Simulator', fr: 'Réduire le simulateur', es: 'Contraer simulador', it: 'Comprimi simulatore', de: 'Simulator ausblenden', ru: 'Свернуть симулятор', zh: '收起喷雾模拟器', tr: 'Simülatörü küçült', fa: 'بستن نمای شبیه‌ساز' },
+  toggle_sim_open: { ar: 'فتح شاشة محاكاة الرش المباشرة', en: 'Open Live Spray Simulator', fr: 'Ouvrir le simulateur de spray', es: 'Abrir simulador de spray', it: 'Apri simulatore spray', de: 'Sprüh-Simulator öffnen', ru: 'Открыть симулятор спрея', zh: '打开实时喷雾模拟器', tr: 'Canlı püskürtme simülatörünü aç', fa: 'باز کردن شبیه‌ساز زنده اسپری' },
+  view_interactive_pyramid: { ar: 'الهرم التفاعلي ومقادير الخلطة', en: 'Interactive Blend Pyramid', fr: 'Pyramide interactive & doses', es: 'Pirámide interactiva y dosis', it: 'Piramide interattiva e dosi', de: 'Interaktive Mischpyramide', ru: 'Пирамида и дозировки', zh: '交互式香调配方金字塔', tr: 'Etkileşimli karışım piramidi', fa: 'هرم تعاملی و مقادیر ترکیب' },
+  view_3d_ar_pyramid: { ar: 'مجسم 3D / واقع معزز', en: '3D / AR Sculpture', fr: 'Sculpture 3D / RA', es: 'Escultura 3D / RA', it: 'Scultura 3D / AR', de: '3D / AR Skulptur', ru: '3D / AR модель', zh: '3D / AR 立体模型', tr: '3D / AR Heykel', fa: 'مدل سه‌بعدی / AR' },
+  inside_blend_title: { ar: 'مقادير الخلطة الحية داخل الهرم العطري', en: 'Live Blend Quantities Inside Pyramid', fr: 'Dosages du mélange dans la pyramide', es: 'Cantidades de la mezcla en la pirámide', it: 'Dosi della miscela nella piramide', de: 'Mischungsverhältnis in der Pyramide', ru: 'Дозировки смеси внутри пирамиды', zh: '金字塔内部实时配方比例与克重', tr: 'Piramit içi canlı karışım ölçüleri', fa: 'مقادیر زنده ترکیب در درون هرم' },
+  blend_qty_inside_desc: { ar: 'توزيع تفاعلي متحرك يوضح نسبة ووزن (جم) وحجم (مل) كل مكون داخل طبقته، متزامناً مع تبخر العطر', en: 'Animated tier architecture displaying each note’s live share (%), mass (g), volume (ml) & evaporation vitality', fr: 'Architecture animée affichant %, masse (g), volume (ml) et activité en direct', es: 'Arquitectura animada con %, peso (g), volumen (ml) y actividad en vivo', it: 'Architettura animata con %, peso (g), volume (ml) e attività live', de: 'Animierte Struktur mit %, Masse (g), Volumen (ml) & Aktivität', ru: 'Анимированная структура с %, массой (г), объёмом (мл) и активностью', zh: '动态分层结构：实时呈现各香材占比（%）、克重（g）、体积（ml）与挥发活力', tr: 'Her katmanda %, gram (g), ml ve buharlaşma canlılığını gösteren animasyonlu yapı', fa: 'ساختار متحرک نمایش‌دهنده درصد، وزن (گرم)، حجم (میلی‌لیتر) و فعالیت تبخیر هر ماده' },
+  active_beacon: { ar: 'الطبقة النشطة الآن', en: 'ACTIVE NOW', fr: 'ACTIF', es: 'ACTIVO', it: 'ATTIVO', de: 'AKTIV', ru: 'АКТИВНО', zh: '当前活跃', tr: 'ŞİMDİ AKTİF', fa: 'اکنون فعال' },
+  empty_tier_short: { ar: 'لا توجد مكونات في هذه الطبقة بعد', en: 'No notes placed in this tier yet', fr: 'Aucune note dans ce niveau', es: 'Sin notas en este nivel', it: 'Nessuna nota in questo livello', de: 'Noch keine Noten in dieser Ebene', ru: 'В этом ярусе пока нет нот', zh: '此层级暂无香材', tr: 'Bu katmanda henüz nota yok', fa: 'هنوز ماده‌ای در این طبقه نیست' },
+  oil_total_lbl: { ar: 'إجمالي الزيت بالخلطة', en: 'Total Concentrate', fr: 'Concentré total', es: 'Concentrado total', it: 'Concentrato totale', de: 'Gesamtkonzentrat', ru: 'Всего концентрата', zh: '总香精含量', tr: 'Toplam esans', fa: 'کل اسانس ترکیب' },
+  evap_flow_lbl: { ar: 'اتجاه تطاير الجزيئات', en: 'Volatility Ascent', fr: 'Ascension volatile', es: 'Ascenso volátil', it: 'Ascesa volatile', de: 'Flüchtigkeitsaufstieg', ru: 'Вектор испарения', zh: '分子挥发上升方向', tr: 'Uçuculuk yönü', fa: 'مسیر صعودی تبخیر' },
 } satisfies Record<string, LText>;
 
 interface FragrancePyramidGraphicProps {
@@ -292,7 +305,7 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
 
   // Selected tier for inspection
   const [selectedTier, setSelectedTier] = useState<'all' | 'top' | 'heart' | 'base'>('all');
-  const [pyramidViewMode, setPyramidViewMode] = useState<'3d_ar' | '2d_svg'>('3d_ar');
+  const [pyramidViewMode, setPyramidViewMode] = useState<'3d_ar' | '2d_svg'>('2d_svg');
 
   // Simulation state: minutes elapsed (0 to 720)
   const [currentMinutes, setCurrentMinutes] = useState<number>(0);
@@ -431,6 +444,7 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
   const isBaseActive = currentMinutes >= 120;
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="space-y-8">
       {/* Visual Pyramid Top Banner & Interactive Controls */}
       <div className="bg-gradient-to-r from-stone-950 via-stone-900 to-amber-950 text-white p-6 sm:p-8 rounded-3xl border border-amber-500/30 shadow-xl relative overflow-hidden">
@@ -438,33 +452,40 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-orange-600/10 rounded-full blur-3xl pointer-events-none" />
 
         {/* Spray Particle Mist Effect */}
+        <AnimatePresence>
         {sprayAnimationActive && (
-          <div className="absolute inset-0 bg-stone-950/85 backdrop-blur-sm flex items-center justify-center z-30 animate-in fade-in zoom-in-95 duration-200 pointer-events-none">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.98 }}
+            transition={{ duration: 0.25 }}
+            className="absolute inset-0 bg-stone-950/90 backdrop-blur-sm flex items-center justify-center z-30 pointer-events-none"
+          >
             <div className="text-center space-y-3 p-6 max-w-md">
-              <div className="flex items-center justify-center gap-2 text-4xl animate-bounce">
-                <span>💨</span>
-                <span className="animate-spin text-amber-300">✨</span>
-                <span>💧</span>
-              </div>
+              <motion.div
+                animate={{ y: [0, -6, 0], scale: [1, 1.08, 1] }}
+                transition={{ duration: 1.1, repeat: Infinity, ease: 'easeInOut' }}
+                className="flex items-center justify-center gap-3 text-3xl text-amber-300"
+              >
+                <Wind className="w-8 h-8 text-cyan-300" />
+                <Sparkles className="w-9 h-9 text-amber-300" />
+                <Droplets className="w-8 h-8 text-amber-400" />
+              </motion.div>
               <div className="text-amber-300 font-extrabold text-xl font-serif-luxury tracking-wide drop-shadow-md">
                 {L('atomized')}
               </div>
               <p className="text-xs text-stone-200 leading-relaxed font-sans">
                 {fmt(L('atomized_desc_tpl'), { n: pickArEn(effectiveLang, scenario.fastestFlyerName, scenario.fastestFlyerNameEn || scenario.fastestFlyerName) })}
               </p>
-              <div className="flex justify-center gap-1.5 pt-1">
-                <span className="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping" />
-                <span className="w-2.5 h-2.5 rounded-full bg-amber-300 animate-pulse" />
-                <span className="w-2.5 h-2.5 rounded-full bg-amber-200" />
-              </div>
             </div>
-          </div>
+          </motion.div>
         )}
+        </AnimatePresence>
 
         <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs font-semibold">
-              <Sparkles className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-2 text-amber-300 text-xs font-bold tracking-wide uppercase">
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
               <span>
                 {L('badge_top')}
               </span>
@@ -559,15 +580,15 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
       <div id="perfume-spray-simulator-section" className="scroll-mt-6 space-y-3">
         <div className="flex items-center justify-between px-2">
           <div className="flex items-center gap-2 text-xs font-bold text-stone-800">
-            <span className="w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-amber-500 shrink-0" />
             <span>{uiLabel('sim_tagline', effectiveLang)}</span>
           </div>
           <button
             type="button"
             onClick={() => setShowSpraySimulator(!showSpraySimulator)}
-            className="text-xs font-semibold text-amber-700 hover:text-amber-900 cursor-pointer flex items-center gap-1 bg-amber-500/10 px-3 py-1.5 rounded-xl border border-amber-300/40 transition-colors"
+            className="text-xs font-semibold text-amber-800 hover:text-amber-950 cursor-pointer flex items-center gap-1.5 bg-amber-500/10 px-3 py-1.5 rounded-xl border border-amber-400/40 transition-colors whitespace-nowrap"
           >
-            <span>{showSpraySimulator ? 'تصغير شاشة المحاكاة' : 'فتح شاشة محاكاة الرش المباشرة'}</span>
+            <span>{showSpraySimulator ? L('toggle_sim_hide') : L('toggle_sim_open')}</span>
             {showSpraySimulator ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
           </button>
         </div>
@@ -658,7 +679,7 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
             {/* THE VISUAL GRAPHIC PYRAMID STRUCTURE */}
             <div className="space-y-5">
 
-              {/* 3D / AR Olfactory Pyramid Showcase + Classic 2D Switch */}
+              {/* Animated Architectural Blend Pyramid Showcase + 3D / AR Switch */}
               <div className="space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                   <span className="font-bold text-stone-700 flex items-center gap-1.5">
@@ -668,25 +689,25 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                   <div className="inline-flex p-1 bg-stone-100 rounded-xl border border-stone-200 text-[11px] font-bold">
                     <button
                       type="button"
-                      onClick={() => setPyramidViewMode('3d_ar')}
-                      className={`px-3 py-1 rounded-lg cursor-pointer transition-colors ${
-                        pyramidViewMode === '3d_ar'
-                          ? 'bg-stone-900 text-amber-300 shadow-xs'
-                          : 'text-stone-600 hover:text-stone-900'
-                      }`}
-                    >
-                      {pickArEn(effectiveLang, 'هرم 3D / واقع معزز', '3D / AR Pyramid')}
-                    </button>
-                    <button
-                      type="button"
                       onClick={() => setPyramidViewMode('2d_svg')}
-                      className={`px-3 py-1 rounded-lg cursor-pointer transition-colors ${
+                      className={`px-3 py-1 rounded-lg cursor-pointer transition-colors whitespace-nowrap ${
                         pyramidViewMode === '2d_svg'
                           ? 'bg-amber-600 text-white shadow-xs'
                           : 'text-stone-600 hover:text-stone-900'
                       }`}
                     >
-                      {pickArEn(effectiveLang, 'المخطط ثنائي الأبعاد', '2D Architecture')}
+                      {L('view_interactive_pyramid')}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setPyramidViewMode('3d_ar')}
+                      className={`px-3 py-1 rounded-lg cursor-pointer transition-colors whitespace-nowrap ${
+                        pyramidViewMode === '3d_ar'
+                          ? 'bg-stone-900 text-amber-300 shadow-xs'
+                          : 'text-stone-600 hover:text-stone-900'
+                      }`}
+                    >
+                      {L('view_3d_ar_pyramid')}
                     </button>
                   </div>
                 </div>
@@ -704,98 +725,348 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                     isBaseActive={isBaseActive}
                     activeSillagePercent={activeStage.sillagePercent}
                     currentMinutes={currentMinutes}
+                    tierNotes={{
+                      top: topNotes.map((n) => ({
+                        name: pickArEn(effectiveLang, n.nameAr, n.nameEn || n.nameAr),
+                        pct: n.percentageOfOil,
+                        grams: getNoteWeightGrams(n.percentageOfOil),
+                      })),
+                      heart: heartNotes.map((n) => ({
+                        name: pickArEn(effectiveLang, n.nameAr, n.nameEn || n.nameAr),
+                        pct: n.percentageOfOil,
+                        grams: getNoteWeightGrams(n.percentageOfOil),
+                      })),
+                      base: baseNotes.map((n) => ({
+                        name: pickArEn(effectiveLang, n.nameAr, n.nameEn || n.nameAr),
+                        pct: n.percentageOfOil,
+                        grams: getNoteWeightGrams(n.percentageOfOil),
+                      })),
+                    }}
                   />
                 ) : (
-                  <div className="bg-gradient-to-b from-stone-900 via-stone-950 to-stone-900 p-4 sm:p-5 rounded-2xl border border-amber-500/25 shadow-lg relative overflow-hidden text-center">
-                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-stone-300 pb-3 mb-2 border-b border-stone-800">
-                      <span className="font-bold text-amber-300 flex items-center gap-1.5">
-                        <Sparkles className="w-3.5 h-3.5" />
-                        <span>{L('layers_lbl')}</span>
-                      </span>
-                      <span className="text-[11px] text-stone-400 font-mono-numbers">
-                        {fmt(L('active_phase_tpl'), { m: currentMinutes })}
-                        <span className="text-amber-400 font-bold">
-                          {isTopActive
-                            ? L('apex_lbl')
-                            : isHeartActive
-                            ? L('core_lbl')
-                            : L('deep_lbl')}
+                  <div className="bg-gradient-to-b from-stone-950 via-stone-900 to-stone-950 p-4 sm:p-6 rounded-2xl border border-amber-500/30 shadow-xl relative overflow-hidden">
+                    {/* Subtle Architectural Blueprint Triangle Guides Behind Tiers */}
+                    <svg
+                      viewBox="0 0 600 500"
+                      preserveAspectRatio="none"
+                      aria-hidden="true"
+                      className="absolute inset-0 w-full h-full pointer-events-none opacity-25"
+                    >
+                      <defs>
+                        <linearGradient id="pyrWire" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stopColor="#fbbf24" stopOpacity="0.65" />
+                          <stop offset="50%" stopColor="#f43f5e" stopOpacity="0.45" />
+                          <stop offset="100%" stopColor="#d97706" stopOpacity="0.55" />
+                        </linearGradient>
+                      </defs>
+                      <polygon
+                        points="300,18 575,482 25,482"
+                        fill="none"
+                        stroke="url(#pyrWire)"
+                        strokeWidth="1.5"
+                        strokeDasharray="6 6"
+                      />
+                      <line x1="300" y1="18" x2="300" y2="482" stroke="#fbbf24" strokeOpacity="0.18" strokeWidth="1" />
+                    </svg>
+
+                    {/* Top Chamber Header */}
+                    <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-stone-800">
+                      <div className="space-y-0.5 text-start">
+                        <div className="text-xs font-extrabold text-amber-300 flex items-center gap-1.5">
+                          <Layers className="w-3.5 h-3.5 text-amber-400" />
+                          <span>{L('inside_blend_title')}</span>
+                        </div>
+                        <p className="text-[11px] text-stone-400 leading-snug max-w-md">
+                          {L('blend_qty_inside_desc')}
+                        </p>
+                      </div>
+
+                      <div className="flex flex-col items-end font-mono-numbers text-end">
+                        <span className="text-[10px] text-stone-400 uppercase tracking-wider">
+                          {L('oil_total_lbl')}
                         </span>
-                      </span>
+                        <span className="text-xs font-bold text-white tabular-nums">
+                          {formatNum(result.oilWeightGrams)} g · {formatNum(result.oilVolumeMl)} ml
+                        </span>
+                        <span className="text-[10px] text-amber-400 font-semibold tabular-nums">
+                          {fmt(L('active_phase_tpl'), { m: currentMinutes })}
+                          {isTopActive ? L('apex_lbl') : isHeartActive ? L('core_lbl') : L('deep_lbl')}
+                        </span>
+                      </div>
                     </div>
 
-                    <div className="relative max-w-[340px] mx-auto py-2">
-                      <svg viewBox="0 0 320 230" className="w-full h-auto drop-shadow-2xl select-none">
-                    <defs>
-                      <linearGradient id="apexGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#fbbf24" />
-                        <stop offset="100%" stopColor="#d97706" />
-                      </linearGradient>
-                      <linearGradient id="heartGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#f472b6" />
-                        <stop offset="100%" stopColor="#be185d" />
-                      </linearGradient>
-                      <linearGradient id="baseGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#d97706" />
-                        <stop offset="100%" stopColor="#78350f" />
-                      </linearGradient>
-                      <filter id="glowGold" x="-20%" y="-20%" width="140%" height="140%">
-                        <feGaussianBlur stdDeviation="5" result="blur" />
-                        <feComposite in="SourceGraphic" in2="blur" operator="over" />
-                      </filter>
-                    </defs>
+                    {/* Stacked Tapered Pyramid Chambers Showing Inside Blend Quantities */}
+                    <div className="relative z-10 space-y-3 flex flex-col items-center">
+                      {(
+                        [
+                          {
+                            tier: 'top' as const,
+                            widthClass: 'w-full sm:w-[76%] lg:w-[74%]',
+                            title: L('top_notes_lbl'),
+                            desc: L('top_notes_desc'),
+                            pct: topPct,
+                            notes: topNotes,
+                            active: isTopActive,
+                            fallbackRank: 2,
+                            shellClass: isTopActive
+                              ? 'border-amber-400/90 bg-gradient-to-b from-amber-500/20 via-amber-950/60 to-stone-950/90 shadow-lg shadow-amber-500/15'
+                              : 'border-amber-500/35 bg-stone-900/80 hover:border-amber-400/70',
+                            fillClass: 'from-amber-400/25 via-amber-500/15 to-transparent',
+                            barColor: 'bg-gradient-to-r from-amber-300 to-amber-500',
+                            accentText: 'text-amber-300',
+                            badgeDot: 'bg-amber-400',
+                            moteColor: 'bg-amber-300',
+                          },
+                          {
+                            tier: 'heart' as const,
+                            widthClass: 'w-full sm:w-[88%] lg:w-[87%]',
+                            title: L('heart_notes_lbl'),
+                            desc: L('heart_notes_desc'),
+                            pct: heartPct,
+                            notes: heartNotes,
+                            active: isHeartActive,
+                            fallbackRank: 5,
+                            shellClass: isHeartActive
+                              ? 'border-rose-400/90 bg-gradient-to-b from-rose-500/20 via-rose-950/50 to-stone-950/90 shadow-lg shadow-rose-500/15'
+                              : 'border-rose-400/30 bg-stone-900/80 hover:border-rose-400/70',
+                            fillClass: 'from-rose-400/25 via-rose-500/15 to-transparent',
+                            barColor: 'bg-gradient-to-r from-rose-400 to-pink-500',
+                            accentText: 'text-rose-300',
+                            badgeDot: 'bg-rose-400',
+                            moteColor: 'bg-rose-300',
+                          },
+                          {
+                            tier: 'base' as const,
+                            widthClass: 'w-full',
+                            title: L('base_notes_lbl'),
+                            desc: L('base_notes_desc'),
+                            pct: basePct,
+                            notes: baseNotes,
+                            active: isBaseActive,
+                            fallbackRank: 9,
+                            shellClass: isBaseActive
+                              ? 'border-amber-500/90 bg-gradient-to-b from-amber-700/25 via-stone-900/80 to-stone-950/95 shadow-lg shadow-amber-700/20'
+                              : 'border-amber-700/40 bg-stone-900/85 hover:border-amber-500/70',
+                            fillClass: 'from-amber-600/25 via-orange-700/15 to-transparent',
+                            barColor: 'bg-gradient-to-r from-amber-500 to-orange-700',
+                            accentText: 'text-amber-400',
+                            badgeDot: 'bg-amber-500',
+                            moteColor: 'bg-amber-500',
+                          },
+                        ] as const
+                      ).map((chamber, idx) => {
+                        const tierWeight = getNoteWeightGrams(chamber.pct);
+                        const tierVolume = getNoteVolumeMl(chamber.pct);
+                        const isSelected = selectedTier === chamber.tier;
+                        const pctRatio = Math.max(0.04, Math.min(1, chamber.pct / 100));
 
-                    {/* TIER 1: APEX TRIANGLE (Top) */}
-                    <polygon
-                      points="160,15 215,80 105,80"
-                      fill="url(#apexGrad)"
-                      stroke="#fde68a"
-                      strokeWidth={isTopActive ? '3.5' : '1'}
-                      filter={isTopActive ? 'url(#glowGold)' : undefined}
-                      className="cursor-pointer transition-all hover:opacity-90"
-                      onClick={() => setSelectedTier('top')}
-                    />
-                    <text x="160" y="52" textAnchor="middle" fill="#1c1917" fontSize="11" fontWeight="800">
-                      {L('top_notes_lbl')}
-                    </text>
-                    <text x="160" y="68" textAnchor="middle" fill="#451a03" fontSize="10" fontWeight="700">
-                      {formatNum(topPct, 1)}% · {L('top_notes_desc')}
-                    </text>
+                        return (
+                          <React.Fragment key={chamber.tier}>
+                            {idx > 0 && (
+                              <div className="flex items-center justify-center gap-2 text-[10px] text-amber-400/70 py-0.5 select-none">
+                                <motion.span
+                                  animate={{ y: [2, -2, 2], opacity: [0.45, 1, 0.45] }}
+                                  transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }}
+                                  className="inline-flex items-center gap-1 font-mono"
+                                >
+                                  <ArrowUpRight className="w-3 h-3" />
+                                  <span>{L('evap_flow_lbl')}</span>
+                                </motion.span>
+                              </div>
+                            )}
 
-                    {/* TIER 2: HEART TRAPEZOID */}
-                    <polygon
-                      points="102,86 218,86 260,150 60,150"
-                      fill="url(#heartGrad)"
-                      stroke="#fbcfe8"
-                      strokeWidth={isHeartActive ? '3.5' : '1'}
-                      filter={isHeartActive ? 'url(#glowGold)' : undefined}
-                      className="cursor-pointer transition-all hover:opacity-90"
-                      onClick={() => setSelectedTier('heart')}
-                    />
-                    <text x="160" y="115" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">
-                      {L('heart_notes_lbl')}
-                    </text>
-                    <text x="160" y="132" textAnchor="middle" fill="#fdf2f8" fontSize="11" fontWeight="700">
-                      {formatNum(heartPct, 1)}% · {L('heart_notes_desc')}
-                    </text>
+                            <motion.div
+                              layout
+                              initial={{ opacity: 0, y: 12 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              transition={{ duration: 0.35, delay: idx * 0.08 }}
+                              onClick={() =>
+                                setSelectedTier(selectedTier === chamber.tier ? 'all' : chamber.tier)
+                              }
+                              role="button"
+                              tabIndex={0}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                  e.preventDefault();
+                                  setSelectedTier(selectedTier === chamber.tier ? 'all' : chamber.tier);
+                                }
+                              }}
+                              className={`${chamber.widthClass} relative rounded-2xl border p-3.5 sm:p-4 cursor-pointer transition-colors overflow-hidden text-start ${chamber.shellClass} ${
+                                isSelected ? 'ring-2 ring-amber-400/70' : ''
+                              }`}
+                            >
+                              {/* Animated Liquid/Concentration Background Fill */}
+                              <motion.div
+                                initial={{ scaleX: 0 }}
+                                animate={{ scaleX: pctRatio }}
+                                transition={{ duration: 0.7, ease: 'easeOut' }}
+                                className={`absolute inset-y-0 start-0 w-full bg-gradient-to-r ${chamber.fillClass} pointer-events-none origin-left rtl:origin-right`}
+                              />
 
-                    {/* TIER 3: BASE TRAPEZOID */}
-                    <polygon
-                      points="58,156 262,156 308,220 12,220"
-                      fill="url(#baseGrad)"
-                      stroke="#fed7aa"
-                      strokeWidth={isBaseActive ? '3.5' : '1'}
-                      filter={isBaseActive ? 'url(#glowGold)' : undefined}
-                      className="cursor-pointer transition-all hover:opacity-90"
-                      onClick={() => setSelectedTier('base')}
-                    />
-                    <text x="160" y="185" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800">
-                      {L('base_notes_lbl')}
-                    </text>
-                    <text x="160" y="203" textAnchor="middle" fill="#fef3c7" fontSize="11" fontWeight="700">
-                      {formatNum(basePct, 1)}% · {L('base_notes_desc')}
-                    </text>
-                  </svg>
+                              {/* Subtle Rising Aromatic Particles Inside Active Chamber */}
+                              {chamber.active && (
+                                <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+                                  {[14, 48, 82].map((posPct, mIdx) => (
+                                    <motion.span
+                                      key={mIdx}
+                                      animate={{ y: [18, -16], opacity: [0, 0.75, 0] }}
+                                      transition={{
+                                        duration: 2.4 + mIdx * 0.5,
+                                        repeat: Infinity,
+                                        delay: mIdx * 0.6,
+                                        ease: 'easeOut',
+                                      }}
+                                      style={{ insetInlineStart: `${posPct}%`, bottom: '18%' }}
+                                      className={`absolute w-1.5 h-1.5 rounded-full ${chamber.moteColor}`}
+                                    />
+                                  ))}
+                                </div>
+                              )}
+
+                              {/* Chamber Header Row */}
+                              <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-white/10">
+                                <div className="flex items-center gap-2 min-w-0">
+                                  <span
+                                    className={`w-6 h-6 rounded-lg ${chamber.badgeDot} text-stone-950 text-[11px] font-black flex items-center justify-center shrink-0`}
+                                  >
+                                    {idx + 1}
+                                  </span>
+                                  <div className="min-w-0">
+                                    <div className="flex items-center gap-2 flex-wrap">
+                                      <span className="text-xs sm:text-sm font-extrabold text-white">
+                                        {chamber.title}
+                                      </span>
+                                      {chamber.active && (
+                                        <span className={`inline-flex items-center gap-1 text-[10px] font-bold ${chamber.accentText}`}>
+                                          <Flame className="w-3 h-3" />
+                                          <span>{L('active_beacon')}</span>
+                                        </span>
+                                      )}
+                                    </div>
+                                    <span className="text-[10px] text-stone-400 block">
+                                      {chamber.desc}
+                                    </span>
+                                  </div>
+                                </div>
+
+                                <div className="text-end font-mono-numbers tabular-nums shrink-0">
+                                  <div className={`text-sm sm:text-base font-black ${chamber.accentText}`}>
+                                    {formatNum(chamber.pct, 1)}%
+                                  </div>
+                                  <div className="text-[10px] text-stone-300">
+                                    {formatNum(tierWeight)} g · {formatNum(tierVolume)} ml
+                                  </div>
+                                </div>
+                              </div>
+
+                              {/* Ingredients & Blend Quantities Rendered INSIDE the Pyramid Chamber */}
+                              <div className="relative z-10 space-y-2">
+                                {chamber.notes.length === 0 ? (
+                                  <div className="text-[11px] text-stone-400 italic py-2 text-center">
+                                    {L('empty_tier_short')}
+                                  </div>
+                                ) : (
+                                  chamber.notes.map((note) => {
+                                    const nName = pickArEn(effectiveLang, note.nameAr, note.nameEn || note.nameAr);
+                                    const nWeight = getNoteWeightGrams(note.percentageOfOil);
+                                    const nVol = getNoteVolumeMl(note.percentageOfOil);
+                                    const activity = getNoteActivityAtMinute(
+                                      note.volatilityRank || chamber.fallbackRank,
+                                      currentMinutes
+                                    );
+                                    const tierDenominator = Math.max(chamber.pct, 1);
+                                    const shareWithinTier = Math.max(
+                                      0.06,
+                                      Math.min(1, note.percentageOfOil / tierDenominator)
+                                    );
+
+                                    return (
+                                      <motion.div
+                                        key={note.id}
+                                        layout
+                                        className="rounded-xl bg-stone-950/75 border border-white/10 px-3 py-2 space-y-1.5"
+                                      >
+                                        <div className="flex items-center justify-between gap-2 text-[11px]">
+                                          <div className="flex items-center gap-1.5 min-w-0">
+                                            <span className={`w-1.5 h-1.5 rounded-full ${chamber.badgeDot} shrink-0`} />
+                                            <span className="font-bold text-stone-100 truncate">
+                                              {nName}
+                                            </span>
+                                          </div>
+                                          <div className="flex items-center gap-2 font-mono-numbers tabular-nums shrink-0">
+                                            <span className={`font-extrabold ${chamber.accentText}`}>
+                                              {formatNum(note.percentageOfOil, 1)}%
+                                            </span>
+                                            <span className="text-stone-300 text-[10px]">
+                                              {formatNum(nWeight)} g
+                                            </span>
+                                            <span className="text-stone-400 text-[10px] hidden sm:inline">
+                                              · {formatNum(nVol)} ml
+                                            </span>
+                                          </div>
+                                        </div>
+
+                                        {/* Animated Blend Proportion & Live Volatility Bar */}
+                                        <div className="flex items-center gap-2">
+                                          <div className="flex-1 h-1.5 bg-stone-800 rounded-full overflow-hidden">
+                                            <motion.div
+                                              initial={{ scaleX: 0 }}
+                                              animate={{ scaleX: shareWithinTier * (activity.activePercent / 100) }}
+                                              transition={{ duration: 0.45, ease: 'easeOut' }}
+                                              className={`h-full w-full ${chamber.barColor} origin-left rtl:origin-right`}
+                                            />
+                                          </div>
+                                          <span className="text-[9px] font-mono-numbers tabular-nums text-stone-400 shrink-0">
+                                            {activity.activePercent}%
+                                          </span>
+                                        </div>
+                                      </motion.div>
+                                    );
+                                  })
+                                )}
+                              </div>
+                            </motion.div>
+                          </React.Fragment>
+                        );
+                      })}
+                    </div>
+
+                    {/* Structural Pyramid Ratio Balance Bar Footer */}
+                    <div className="relative z-10 mt-5 pt-4 border-t border-stone-800 space-y-2">
+                      <div className="h-2.5 w-full rounded-full overflow-hidden bg-stone-800 flex">
+                        <motion.div
+                          animate={{ flexGrow: Math.max(topPct, 2) }}
+                          transition={{ duration: 0.45 }}
+                          className="bg-amber-400 h-full"
+                          title={`${L('top_word')}: ${formatNum(topPct, 1)}%`}
+                        />
+                        <motion.div
+                          animate={{ flexGrow: Math.max(heartPct, 2) }}
+                          transition={{ duration: 0.45 }}
+                          className="bg-rose-500 h-full"
+                          title={`${L('heart_word')}: ${formatNum(heartPct, 1)}%`}
+                        />
+                        <motion.div
+                          animate={{ flexGrow: Math.max(basePct, 2) }}
+                          transition={{ duration: 0.45 }}
+                          className="bg-amber-700 h-full"
+                          title={`${L('base_word')}: ${formatNum(basePct, 1)}%`}
+                        />
+                      </div>
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] font-mono-numbers tabular-nums text-stone-300">
+                        <span className="flex items-center gap-1.5">
+                          <span className="w-2 h-2 rounded-full bg-amber-400" />
+                          <span>{L('top_word')}: {formatNum(topPct, 1)}% ({formatNum(getNoteWeightGrams(topPct))} g)</span>
+                        </span>
+                        <span className="flex items-center gap-1.5">
+                          <span className="w-2 h-2 rounded-full bg-rose-500" />
+                          <span>{L('heart_word')}: {formatNum(heartPct, 1)}% ({formatNum(getNoteWeightGrams(heartPct))} g)</span>
+                        </span>
+                        <span className="flex items-center gap-1.5">
+                          <span className="w-2 h-2 rounded-full bg-amber-700" />
+                          <span>{L('base_word')}: {formatNum(basePct, 1)}% ({formatNum(getNoteWeightGrams(basePct))} g)</span>
+                        </span>
+                      </div>
                     </div>
                   </div>
                 )}
@@ -821,8 +1092,8 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                             {t('pyramid_top_title', 'النوتات الافتتاحية (العليا - Top Notes)')}
                           </h4>
                           {isTopActive && (
-                            <span className="px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 text-[10px] font-bold animate-pulse">
-                              {L('top_active_badge')}
+                            <span className="text-amber-800 text-[10px] font-bold">
+                              · {L('top_active_badge')}
                             </span>
                           )}
                         </div>
@@ -939,9 +1210,10 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                                     </span>
                                   </div>
                                   <div className="w-full bg-stone-200 h-1.5 rounded-full overflow-hidden">
-                                    <div
-                                      className="bg-amber-500 h-full rounded-full transition-all duration-300"
-                                      style={{ width: `${activity.activePercent}%` }}
+                                    <motion.div
+                                      animate={{ scaleX: Math.max(0.02, activity.activePercent / 100) }}
+                                      transition={{ duration: 0.35 }}
+                                      className="bg-amber-500 h-full w-full rounded-full origin-left rtl:origin-right"
                                     />
                                   </div>
                                   <div className="flex justify-between text-stone-400 text-[9px] font-mono-numbers">
@@ -979,8 +1251,8 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                             {t('pyramid_heart_title', 'نوتات القلب (الوسطى - Heart Notes)')}
                           </h4>
                           {isHeartActive && (
-                            <span className="px-2 py-0.5 rounded-full bg-rose-200 text-rose-950 text-[10px] font-bold animate-pulse">
-                              {L('heart_active_badge')}
+                            <span className="text-rose-700 text-[10px] font-bold">
+                              · {L('heart_active_badge')}
                             </span>
                           )}
                         </div>
@@ -1097,9 +1369,10 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                                     </span>
                                   </div>
                                   <div className="w-full bg-stone-200 h-1.5 rounded-full overflow-hidden">
-                                    <div
-                                      className="bg-rose-500 h-full rounded-full transition-all duration-300"
-                                      style={{ width: `${activity.activePercent}%` }}
+                                    <motion.div
+                                      animate={{ scaleX: Math.max(0.02, activity.activePercent / 100) }}
+                                      transition={{ duration: 0.35 }}
+                                      className="bg-rose-500 h-full w-full rounded-full origin-left rtl:origin-right"
                                     />
                                   </div>
                                   <div className="flex justify-between text-stone-400 text-[9px] font-mono-numbers">
@@ -1137,8 +1410,8 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                             {t('pyramid_base_title', 'نوتات القاعدة (الأساسية - Base Notes)')}
                           </h4>
                           {isBaseActive && (
-                            <span className="px-2 py-0.5 rounded-full bg-amber-400 text-stone-950 text-[10px] font-bold animate-pulse">
-                              {L('base_active_badge')}
+                            <span className="text-amber-300 text-[10px] font-bold">
+                              · {L('base_active_badge')}
                             </span>
                           )}
                         </div>
@@ -1255,9 +1528,10 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
                                     </span>
                                   </div>
                                   <div className="w-full bg-stone-800 h-1.5 rounded-full overflow-hidden">
-                                    <div
-                                      className="bg-amber-400 h-full rounded-full transition-all duration-300"
-                                      style={{ width: `${activity.activePercent}%` }}
+                                    <motion.div
+                                      animate={{ scaleX: Math.max(0.02, activity.activePercent / 100) }}
+                                      transition={{ duration: 0.35 }}
+                                      className="bg-amber-400 h-full w-full rounded-full origin-left rtl:origin-right"
                                     />
                                   </div>
                                   <div className="flex justify-between text-stone-500 text-[9px] font-mono-numbers">
@@ -1470,9 +1744,10 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
 
                 {/* Progress bar */}
                 <div className="w-full bg-stone-200 h-2.5 rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-gradient-to-r from-amber-500 to-amber-700 transition-all duration-300"
-                    style={{ width: `${activeStage.sillagePercent}%` }}
+                  <motion.div
+                    animate={{ scaleX: Math.max(0.02, activeStage.sillagePercent / 100) }}
+                    transition={{ duration: 0.35 }}
+                    className="h-full w-full bg-gradient-to-r from-amber-500 to-amber-700 origin-left rtl:origin-right"
                   />
                 </div>
 
@@ -1599,5 +1874,6 @@ export const FragrancePyramidGraphic: React.FC<FragrancePyramidGraphicProps> = (
 
       </div>
     </div>
+    </MotionConfig>
   );
 };

@@ -13,7 +13,7 @@ import { normalize } from './text';
 import { INTENT_LABEL } from './orchestrator';
 
 const REQUEST_TYPE: Record<string, string> = { order: 'طلبات متجر', custom_formula: 'عطور مخصصة', b2b_quote: 'عروض جملة', consultation: 'استشارات', support: 'دعم', service: 'خدمات أخرى' };
-import type { EngineId } from './types';
+import { DEFAULT_REORDER_LEVEL, type EngineId } from './types';
 
 export type AdminTask = 'pending_requests' | 'handoffs' | 'low_stock' | 'knowledge_gaps' | 'satisfaction' | 'sales' | 'intents';
 export interface AgentSection { task: AdminTask; title: string; severity: 'ok' | 'warn' | 'alert'; lines: string[]; tab: string; metrics: Record<string, number> }
@@ -79,13 +79,13 @@ export async function runAdminAgent(repo: Repository, message: string, options: 
     low_stock: () => {
       const active = products.filter((p) => p.active);
       const out = active.filter((p) => p.stock === 0);
-      const low = active.filter((p) => p.stock > 0 && p.stock <= 3);
+      const low = active.filter((p) => p.stock > 0 && p.stock <= (p.reorderLevel ?? DEFAULT_REORDER_LEVEL));
       return {
         severity: out.length ? 'alert' : low.length ? 'warn' : 'ok', tab: 'products',
         metrics: { active: active.length, out: out.length, low: low.length },
         lines: active.length ? [
-          `${active.length} منتج ظاهر: ${out.length} نفد و${low.length} مخزونه 3 أو أقل.`,
-          ...[...out, ...low].slice(0, 6).map((p) => `• ${p.nameAr || p.nameEn} (${p.sku}) — المتبقي ${p.stock}`),
+          `${active.length} منتج ظاهر: ${out.length} نفد و${low.length} وصل إلى مستوى التنبيه المحدد.`,
+          ...[...out, ...low].slice(0, 6).map((p) => `• ${p.nameAr || p.nameEn} (${p.sku}) — المتبقي ${p.stock} (حد التنبيه ${p.reorderLevel ?? DEFAULT_REORDER_LEVEL})`),
         ] : ['الكتالوج فارغ؛ المساعد لن يعرض أسعاراً حتى تُضاف منتجات.'],
       };
     },
