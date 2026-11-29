@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T11:49:28.062Z",
- "nextUpdateAt": "2026-11-29T23:49:28.062Z",
+ "updatedAt": "2026-11-29T22:08:20.098Z",
+ "nextUpdateAt": "2026-11-30T10:08:20.098Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,55 +10,447 @@
  },
  "sources": [
   {
-   "name": "Now Smell This",
-   "count": 7
+   "name": "CaFleureBon",
+   "count": 4
   },
   {
    "name": "Cosmetics Business",
-   "count": 7
+   "count": 4
   },
   {
-   "name": "CaFleureBon",
-   "count": 6
+   "name": "Now Smell This",
+   "count": 3
   },
   {
-   "name": "Vietnam.vn",
+   "name": "Unidivers",
    "count": 2
   },
   {
-   "name": "Dosya Haber",
+   "name": "IndexBox",
+   "count": 2
+  },
+  {
+   "name": "الإمارات اليوم",
    "count": 1
   },
   {
-   "name": "الراي",
+   "name": "Daily Record",
    "count": 1
   },
   {
-   "name": "البيان",
+   "name": "Paris Select Book",
+   "count": 1
+  },
+  {
+   "name": "Vanguard News",
+   "count": 1
+  },
+  {
+   "name": "The Business Standard",
+   "count": 1
+  },
+  {
+   "name": "stupidDOPE",
+   "count": 1
+  },
+  {
+   "name": "YSscores",
+   "count": 1
+  },
+  {
+   "name": "المدن",
+   "count": 1
+  },
+  {
+   "name": "La Provence",
+   "count": 1
+  },
+  {
+   "name": "PravdaReport",
+   "count": 1
+  },
+  {
+   "name": "صحيفة السوسنة الأردنية",
+   "count": 1
+  },
+  {
+   "name": "جفرا نيوز",
+   "count": 1
+  },
+  {
+   "name": "صحيفة النهار السعودية",
+   "count": 1
+  },
+  {
+   "name": "Vietnam.vn",
    "count": 1
   },
   {
    "name": "صحيفة الخليج",
    "count": 1
-  },
-  {
-   "name": "المشهد العربي",
-   "count": 1
-  },
-  {
-   "name": "News of Bahrain",
-   "count": 1
-  },
-  {
-   "name": "Le Figaro",
-   "count": 1
-  },
-  {
-   "name": "laclepublique.fr",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n151r83x",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43cVVPN3Myd0tuOTUzaWR1eUFXR1BCRHdHandXWE1nTDhfM3hYeWtQdkVZUExQX1otWVItOTFoMnlzc0JFMmpTNUxHYVFEUHZhczh3LWZCNWRGODNZTHRBZ1pxSF9mUUtCdmlhcW02dzBRTkFiTFhTbDJpOF8?oc=5",
+   "source": "الإمارات اليوم",
+   "publishedAt": "2026-11-29T21:32:29.000Z",
+   "original": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى",
+    "en": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى"
+   },
+   "summary": {
+    "ar": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى",
+    "en": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى"
+   }
+  },
+  {
+   "id": "ndttvqm",
+   "url": "https://cafleurebon.com/cafleurebon-holiday-perfume-gift-guide-2026-plus-six-festive-scented-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-holiday-perfume-gift-guide-2026-plus-six-festive-scented-giveaways",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-29T21:06:14.000Z",
+   "original": "ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways",
+    "en": "ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways"
+   },
+   "summary": {
+    "ar": "Best Holiday Gifts for Perfume Lovers: Six unique scent-inspired finds to delight fragrance lovers throughout the festive season and beyond. The post ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Best Holiday Gifts for Perfume Lovers: Six unique scent-inspired finds to delight fragrance lovers throughout the festive season and beyond. The post ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n4xx6px",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGFwbGRiMlVPVU9QSmhrRGhZTDdCNmp4SngycEpKd09UejVTWl84aFozWGhTdzhOb2VBYkd6dHJGSTlRcWdjOGJZSjdXeUFkbmpzUzc1eHVnaUxXeUI2MThleHZDLVpOSXl2MHhmTE9Cc0x3UGtxZXlPVU1wRGhYdU9fRUU5b1J5SlZPSGRRczV5dw?oc=5",
+   "source": "Unidivers",
+   "publishedAt": "2026-11-29T20:03:10.000Z",
+   "original": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille",
+    "en": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille"
+   },
+   "summary": {
+    "ar": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille",
+    "en": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille"
+   }
+  },
+  {
+   "id": "naa5nup",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05ZlNic2p3TGFDODhZT1B1Ni1GRDJ6QjlCLTQtM3lHakdyU3NQQmg3MF9jaDFVRGIyb0VxbFVGZ2ZyMHhhSDZreDJzTk9Yb2RxMUJnQW1rM0Z5SGFVVnd6aUxBRXU?oc=5",
+   "source": "Unidivers",
+   "publishedAt": "2026-11-29T20:01:01.000Z",
+   "original": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau",
+    "en": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau"
+   },
+   "summary": {
+    "ar": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau",
+    "en": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau"
+   }
+  },
+  {
+   "id": "n19x0bcg",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXptUnhBeGRXMGVJRURPWnNIbW1Yek5uNFliQk51TDkyTXV5RFc1NlRyYk1hM3VDbDQ3X1FtUHdGOEcwT2pjZHdadF9CZHlJRnVtejNRVEVDVUZLcGl5a0s4ZE91RU0wdkRFaFJvNVJWSXdlT2pVTjdfZml4VWZCOUlCMzF4YTNXQnJ4VVlJcEU0ellWcnhaQlkzZUI5eldoQmhGLXNKLWJUcDMwS3NpUzNEcTRyUHZGUUNtTkNEdXlLV0xWVmh5Y3BJMTBlT0Q2?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-11-29T19:36:06.000Z",
+   "original": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
+    "en": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics"
+   },
+   "summary": {
+    "ar": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
+    "en": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics"
+   }
+  },
+  {
+   "id": "nvbuu1j",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU3pTaEpVenRwVXJEZThyUE1vZ0F3dzhlTl8tNXRPaldhRTJIVndOZnpTNzJQZEFEeGhFXzFtZ2c0TFlHc3praUtvY21UR21rb3VEbDJiaFZjSlZCektBVjZvVDVKdWx0ZEd6cnJiREo1S3h2c1prWGNfMnVrd3pWUC1sd0dxTVdWcHptVHV6MktiWEpwTEtVNjJac2p6bWdpaDl5UUFjZ1o1Vms3NWVsMUJHNjV3TU9iNjIzdXdWMVM5cTd4dVlpWVhBbWF2UHd5VGZmNw?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-11-29T19:36:06.000Z",
+   "original": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques",
+    "en": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques"
+   },
+   "summary": {
+    "ar": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques",
+    "en": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques"
+   }
+  },
+  {
+   "id": "nll8lvw",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmFfV0l2QW5HNHRnSmRDNHFScVdtN3c0VFZZMWtnTEU4aFpoMDA0VHZwSVd6TXdBX1AzcnB1Y1IwVGt4elR0cjhvTDNxY0xVVFJfV1hWWjQ5a2NJT2owc24zODBCYnp4WklMOVdicW1ESEZzXzh2Z3k4a2dCWF9nMm85ak82emdrRXRr0gGQAUFVX3lxTE5ibHNfOWtlZ21LRmNKaTY1WW9UcE9YUUxaX0FQYjlhRkh0MmZxNFZlcUF5V3YydHRTd2loVnFUSlNjT25zSVVSWkNCR0JSVzZSQkZFNU9ETExKbGJKa2h1ZTlOVW1hamU0azN3M3FuWFUwVXVhVEw3M1c4cW1sd0xMTFVFajFqaU9iNXhhUkNKZg?oc=5",
+   "source": "Daily Record",
+   "publishedAt": "2026-11-29T17:33:00.000Z",
+   "original": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50",
+    "en": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50"
+   },
+   "summary": {
+    "ar": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50",
+    "en": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50"
+   }
+  },
+  {
+   "id": "n1jf6scv",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdHo4dGJJYWxCQmJMcVhPMThqcGpUSXY0ai00eVlQVHB1dEM3RTg3YmNMdzlDX0VjcFBuWjBveU9aVjdwZGZOZWRjenBpVzdLNVpmTENiWF8zTnNpbzZCeE9BNGZDeVdJdTZmRVdEeUxlSG1KWEJVSHN1ZUd2VWRsZFR4VGUtMkZfa3lueUJoRUZFYTM0MDNWWkRKaGY4YXVrcVZXemtKWGFvLXczS1pIcjNRSWFpN1NINjRVT2VzZ0p1NHdTY0trMEdCOWJvUWlDTHlBQUFFTktNeUgtTXcybENWY2U4aThRdno1TTh1QjNJNFRya2p4ZlJ5V0lobi1GOUF2RE1BMTgwdw?oc=5",
+   "source": "Paris Select Book",
+   "publishedAt": "2026-11-29T16:50:26.000Z",
+   "original": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille",
+    "en": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille"
+   },
+   "summary": {
+    "ar": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille",
+    "en": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille"
+   }
+  },
+  {
+   "id": "nzx32q2",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVndEbkFGZWpyRXJfdU5JelV5MkVwbUNzLUotR21ndmxUaWFuVk83QmtDb3NuamhPUHlzNngwV21iaE9mRU5LTXRnSjNNQWx3b1ZJSHI3SEhkMEFTZzF0dlNZYjBBYnQwWFFLaEdZQ1RxV25VT0UwVDRNZ0xJN0pIVEp1NzZTZlhRa2ozcnIxb2h0T0ltTjk1U1JNdGVGR2fSAaQBQVVfeXFMUEpsUFBuWW1NRVNCT3VzaGozS3BMdDM3ZmNZY0hFY05lbVFpV1dEZDhsaU9Bamt5dkd6OVFwMzNWSlVSaGJiU1dDekJncFl4ZUNBQlBlanBsM3VSeHhlOGlnT2E5TFgyNU43aDR4OWdIXzVXWEtfQl9pM2R2UjZuR2h6MHQzcVJ5SVRDbXc2U3lJdEt1b20xT3NOUV9EemFCNGxmME8?oc=5",
+   "source": "Vanguard News",
+   "publishedAt": "2026-11-29T16:28:12.000Z",
+   "original": "Scentified to create jobs by exporting Nigerian-made perfumes",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "Scentified to create jobs by exporting Nigerian-made perfumes",
+    "en": "Scentified to create jobs by exporting Nigerian-made perfumes"
+   },
+   "summary": {
+    "ar": "Scentified to create jobs by exporting Nigerian-made perfumes",
+    "en": "Scentified to create jobs by exporting Nigerian-made perfumes"
+   }
+  },
+  {
+   "id": "njk1q3",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzZJamc2TTIyVURHR1JZdWItRktxZl9OM1dTNEZvVWNIU1RXVUdsSUdQYzQ2LUhpQVRvdkVuU2lvTzdFYlJmb3VqSkxMb1hmVVVjWFJBbDRlMEdzaTBtMFhhT2sxZzNtNlh3U01HeHF0MV9rMVVnTDN0T2t6RWIzODFWaURiZW1PNzRfTzZqREh2REk?oc=5",
+   "source": "The Business Standard",
+   "publishedAt": "2026-11-29T15:45:50.000Z",
+   "original": "6 hair perfumes that deserve a place on your vanity",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "6 hair perfumes that deserve a place on your vanity",
+    "en": "6 hair perfumes that deserve a place on your vanity"
+   },
+   "summary": {
+    "ar": "6 hair perfumes that deserve a place on your vanity",
+    "en": "6 hair perfumes that deserve a place on your vanity"
+   }
+  },
+  {
+   "id": "nosw7ab",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xT0lNZFd0d1Z0REV5WFNqcGVYbWQtY3RkOFUtVUV2RG9yeWJLY0Q2YlZlOUM0N21RT216OGVtSGNDT0w5dUhCN1lueGJfTDNzak1WcnUzVmd0cEhBQXAyYmQwUDM3cHljeDFqZ2kxNnM4UVk?oc=5",
+   "source": "stupidDOPE",
+   "publishedAt": "2026-11-29T14:53:17.000Z",
+   "original": "Le Labo GAIAC 10 Hand Cream Puts the Tokyo-Only Scent in a 55ml Tube on December 1",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Le Labo GAIAC 10 Hand Cream Puts the Tokyo-Only Scent in a 55ml Tube on December 1",
+    "en": "Le Labo GAIAC 10 Hand Cream Puts the Tokyo-Only Scent in a 55ml Tube on December 1"
+   },
+   "summary": {
+    "ar": "Le Labo GAIAC 10 Hand Cream Puts the Tokyo-Only Scent in a 55ml Tube on December 1",
+    "en": "Le Labo GAIAC 10 Hand Cream Puts the Tokyo-Only Scent in a 55ml Tube on December 1"
+   }
+  },
+  {
+   "id": "nn08xio",
+   "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOU3Y3dWkyeVk4Y29McV9fdk1FSWJRdXVaYzB0dDNmaUdtRTh3b1pLVHpIaDdIZVdjd0tmWl9OdDFFRF8ybC1Jc2JfajFsVDB2SXRRQ3ZpYkZ1R1dheWp6MHBUNFpfc2tCbTdHb0U0T2VuMkRsdDdCSE40UVhaajFjb0dncDhiT0x3RUxFcDNuYzZkcDhKQUk2cmZwZHk3MUQtNHlCa3lNRGdDYnVMWmJfYnUydFgyeDhKZWh2aHpNMTE4dEk0MWdaRE94aWtsa2MweG81NHZNZ21NcjU0QmZ1R1RVTm5WOWl3cU01X0h1QXZ3SllHX0xVLVhFZVgxSFY0TEpockFsT1luWEtXSDdpaWl6X1VSVzMzNE52OEYzZzhjclJUOTdVZ0k0MFdUdkl6SVJhV3Y3T2QtT0ZSQ0Z4ZG8ydGhjYjFHUG9VQnBQSXFyQ2J0UGJUNVkzM3RFbkxpSHB1SkFoYnNaV1VSVGVwMnM2UURHa093b05ITmVXSWVybko2TlZIZnNXYWpCbXVsQTc1OGlIaDJEQUl5d0owZWx1Vmw0MkQ3Njk4YVlXWndySWNBUUZRLUZONUstLWM3UFVKaWRDMVVnbXN2RFZmYUkxNW16Um5ibUhianp3S3VnLWFXd29mSF9fd0RUR21NNzVvQzBZTlJKTWwwSlVwUjFYVVF2a3hST3pPN3RVcVYwR3dJazlZRW5FcGI5c182TEhz?oc=5",
+   "source": "YSscores",
+   "publishedAt": "2026-11-29T14:26:39.000Z",
+   "original": "بعد معادلة رقم أبو تريكة.. بلايلي يعلن رغبته في العود… | يلا شووت",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بعد معادلة رقم أبو تريكة.. بلايلي يعلن رغبته في العود… | يلا شووت",
+    "en": "بعد معادلة رقم أبو تريكة.. بلايلي يعلن رغبته في العود… | يلا شووت"
+   },
+   "summary": {
+    "ar": "بعد معادلة رقم أبو تريكة.. بلايلي يعلن رغبته في العود… | يلا شووت",
+    "en": "بعد معادلة رقم أبو تريكة.. بلايلي يعلن رغبته في العود… | يلا شووت"
+   }
+  },
+  {
+   "id": "nkd5gkd",
+   "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPMFhfYnRfM3Y0QlBEaE4teWhCMjlPUlpUQTgtUzVMQ25UMmU2ZE5ZMjhYS0JoSE5LUUJFOFVXZTJhalZrSTlDWlVlSjUySHdNeFI2aW9velhSLWNnS0xwTHdocDVSU09VdllkdFBldmF0SUlvWFFuU3pIVllGSnM2R1NhaTM3b1ljQlk5RllydG9XLVpTZE1XN2NwZkxBWE03Tm11WFRvTnJGNWZsWnpaZmpubjRGX2JVSHBEdDNIY0RYX0d2R3RpM3VQQU1zVDd0M2xZcnRmV3FDZXZxSDRBaXZtMzJ1Nnl5R2JtdHFkN3Bjd05LZU4xYjd4MnpaTHVmQzh4TnhDZk5lMmp5RHZUekJvYVBkSFYtOFZQVE1OQUxQeUZZVXp3Ry1kN0p2Y2pWVkNvLWxpcFpyQzJaaVYtQ3AxWU1CZndlNGJ5OGJ2OFlPQk44c3pfS3ViS0IyZG0yU3ltUVFlenFVM2RBS1pMVzJCLWdOM3p0VEhtOFdOMXktbWg5U25hc3F0N3BVbmxtS185c3U1MTNUNlkyeDJYNDZpeHY4QXpFOWNuVnhB0gGzA0FVX3lxTE91VmlEWVZLZU5jLUdOYVh0Y2llRy1Nc2pRS0E3VkJzMDNYcFI5Wmx3aW9CQzg4c0ZBSjN4V0JmVHpKdkVOdFAxam1VTDhtaFBydk9KYUZtWEl2Q0RXRXgxSlg1Z24zbkpVY0UtTjhMWEdTYTZPWEZqTmp0TUlMRXpJVnMzTjFUUTdWSXJ6eU01QU5vX3c0RTMzZmVvTkdtanRJOWhGYmNGVWZxTFFkQ25KLWNDQlc0ZDYyaEhIMS12eTI4b0lXUF9YM3ZxRmVOUnZINXFoQzZxWWY5MnBEQXJQT3IwcW5jNTVYMlJGdTlRci0yMmM4MUdhOTlEdS1tT3FvNGVrd3lZaFZfTFAzQy1yaVVrLVpFR0xrTTZldWRCR0FxcF9Ma3Q0ZTh4ZGRpMVFpUk5NWnJVakpmd0tHZXhHSmJRaTlkcGRjcXZ1bVJ3VXU5M1haS2Z4YWJEbElvdGF5R2w2ak1fYlNrY3hlX2tiLWh4ZXozUUwtVTBOM2lJc3prSXB4WEVVSzduVWh0NmlCejQtaHdZNUp2VzhXVjhqbWlFOVRLQnA2b1FxV2pJVTVubw?oc=5",
+   "source": "المدن",
+   "publishedAt": "2026-11-29T13:08:48.000Z",
+   "original": "سهرات عزف على العود: الضاحية ترفع الحظر عن الموسيقى؟",
+   "lang": "ar",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "سهرات عزف على العود: الضاحية ترفع الحظر عن الموسيقى؟",
+    "en": "سهرات عزف على العود: الضاحية ترفع الحظر عن الموسيقى؟"
+   },
+   "summary": {
+    "ar": "سهرات عزف على العود: الضاحية ترفع الحظر عن الموسيقى؟",
+    "en": "سهرات عزف على العود: الضاحية ترفع الحظر عن الموسيقى؟"
+   }
+  },
+  {
+   "id": "n2ifzyw",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGFJS3J2TEJHcjl4cEd0bVNGZ1dUN1JlMVBTTUY0Y1pMUWUwcWVHazZmV3hxQkdqLVJlMXRFeU5MOGNuek9sTTF6MXNPRGxjQkdnZjZLbF9UZE1uZThsUWdQazVkN2gyT1EtY3k1WlZrVldzNktXSHVQVEk4ak9wYkFRaW1JOW11c2RvYUM0VkdVdGcwSGNjLXpELUZDUWplOFpJZm1aZXVyZkZYcUp5aUVXUWxEdUE2S2JMdi13WUZISE03U1RzLTVB?oc=5",
+   "source": "La Provence",
+   "publishedAt": "2026-11-29T10:41:52.000Z",
+   "original": "Black Friday Sephora : les grands parfums à prix réduit pour Noël",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Black Friday Sephora : les grands parfums à prix réduit pour Noël",
+    "en": "Black Friday Sephora : les grands parfums à prix réduit pour Noël"
+   },
+   "summary": {
+    "ar": "Black Friday Sephora : les grands parfums à prix réduit pour Noël",
+    "en": "Black Friday Sephora : les grands parfums à prix réduit pour Noël"
+   }
+  },
+  {
+   "id": "neymr1a",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaQkNpQTJ3VGNOMUpSaGxsbmV2aVNfNjBLcWg4Y19kN2YzZS1semE2NUp4Rkpqb2VwSDhkbDdXUlJGOG5TRU9aaGFsbkR3R1l1WnEyQzhuT2RWb0VCcnpIbnlOYmF0dXo1cXlnbFpMNkQ1bV9HUXFGMHhzbw?oc=5",
+   "source": "PravdaReport",
+   "publishedAt": "2026-11-29T08:33:00.000Z",
+   "original": "Winter 2026 Perfumes: The Bold Scent Duality of Cumin, Frost, and Wet Wool",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Winter 2026 Perfumes: The Bold Scent Duality of Cumin, Frost, and Wet Wool",
+    "en": "Winter 2026 Perfumes: The Bold Scent Duality of Cumin, Frost, and Wet Wool"
+   },
+   "summary": {
+    "ar": "Winter 2026 Perfumes: The Bold Scent Duality of Cumin, Frost, and Wet Wool",
+    "en": "Winter 2026 Perfumes: The Bold Scent Duality of Cumin, Frost, and Wet Wool"
+   }
+  },
+  {
+   "id": "n1h5vcmv",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zc01JTTZNTEJidXpiWXhkSi1HVjZFQUxvd3BHeTlVaTMtVThlT3k2Nl81SkwyTVlTYnVRX2tqcXVpMUtrZ2lTZVhRVGdNX041Tnc?oc=5",
+   "source": "صحيفة السوسنة الأردنية",
+   "publishedAt": "2026-11-29T07:03:00.000Z",
+   "original": "16 دولة عربية ترشح العود لتراث اليونسكو",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "16 دولة عربية ترشح العود لتراث اليونسكو",
+    "en": "16 دولة عربية ترشح العود لتراث اليونسكو"
+   },
+   "summary": {
+    "ar": "16 دولة عربية ترشح العود لتراث اليونسكو",
+    "en": "16 دولة عربية ترشح العود لتراث اليونسكو"
+   }
+  },
+  {
+   "id": "n16hwm9a",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpSFp3TDNkdHNrOWt0SGx3c1NocTloYnJWTXcxajhaQi1PS1I2aU54OUFrQ2lXSW5yRXI1NVVFNm9aLW1oMTNFQ3FjbXdNNnM?oc=5",
+   "source": "جفرا نيوز",
+   "publishedAt": "2026-11-29T07:01:12.000Z",
+   "original": "دول عربية ترشح العود لقائمة التراث الثقافي غير المادي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "دول عربية ترشح العود لقائمة التراث الثقافي غير المادي",
+    "en": "دول عربية ترشح العود لقائمة التراث الثقافي غير المادي"
+   },
+   "summary": {
+    "ar": "دول عربية ترشح العود لقائمة التراث الثقافي غير المادي",
+    "en": "دول عربية ترشح العود لقائمة التراث الثقافي غير المادي"
+   }
+  },
+  {
+   "id": "n1v5xv7q",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45VzF6RDctRm1qTE1WSzF3eGNlZF80RDdNbHlzbXpkMDFxc3VOZ0tGWVZ6ZXJNTk9VLUhJcUpzTWtZd015RVJiSDdLMzNRU0FNa0IweQ?oc=5",
+   "source": "صحيفة النهار السعودية",
+   "publishedAt": "2026-11-29T04:30:53.000Z",
+   "original": "من المبخرة السعودية إلى الشاي الصيني.. حكاية العود في هاينان",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "من المبخرة السعودية إلى الشاي الصيني.. حكاية العود في هاينان",
+    "en": "من المبخرة السعودية إلى الشاي الصيني.. حكاية العود في هاينان"
+   },
+   "summary": {
+    "ar": "من المبخرة السعودية إلى الشاي الصيني.. حكاية العود في هاينان",
+    "en": "من المبخرة السعودية إلى الشاي الصيني.. حكاية العود في هاينان"
+   }
+  },
+  {
+   "id": "nd9gcor",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXBXNUpqeFM3d2RBRWdxbUlwRlVZYzkteW1RMjNzUnR6NUYybFZKMlhFNHZpZVNYVDBHZFFUblRHMkhmdXZwb0QxNGpJNTZkUVhWdHlrR2s3X2Vyd1V4QWpiUDMyQ0p3VnFUNUlGanZRZGttdm12Q2pHX09TNlZOZXVDcnhwRW5UT3lLMkxyTll5VGxDNTZnNk04TXVRc1dEMlpFSDhQOTdhdXE1MVE?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-11-29T03:50:24.000Z",
+   "original": "نائب الوزير تا كوانغ دونغ يقدم البخور عند نصب لي تاي تو التذكاري قبل مهرجان هانيف الثامن.",
+   "lang": "ar",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "نائب الوزير تا كوانغ دونغ يقدم البخور عند نصب لي تاي تو التذكاري قبل مهرجان هانيف الثامن.",
+    "en": "نائب الوزير تا كوانغ دونغ يقدم البخور عند نصب لي تاي تو التذكاري قبل مهرجان هانيف الثامن."
+   },
+   "summary": {
+    "ar": "نائب الوزير تا كوانغ دونغ يقدم البخور عند نصب لي تاي تو التذكاري قبل مهرجان هانيف الثامن.",
+    "en": "نائب الوزير تا كوانغ دونغ يقدم البخور عند نصب لي تاي تو التذكاري قبل مهرجان هانيف الثامن."
+   }
+  },
+  {
+   "id": "n1jlv3sj",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOdUF0ZDBMVGF6dms3WjVDeGNOcGFFRE5WaGtkUWJGNV9NOW5OdnhqcHMyUkN6c1o4a2pVaTNFVE9SNXBVbHFsUmRORHpqSmhBUkxYY0xCYXRSeXZUaTJ4Q0s0OFhJblF1RVlKREFuSkdHQXZ6Q0JJaXpzc3JzN3FORXJBMVltUkJONXk0bVhMNENQbHQyZnZoNElWbHIyTDMxejY0MkZyS2RkOHEyTXB6M3NVSkk1bE1mX1pPWVpDZUstZTdHRWFPSzBwUkNpOEk5Sl9IV1JpczlDRXNnaXUzRi1jblRJc0dXNDZ3d2pKbndyNGNCSmYxU3B6YWJzQ3lWV3dfWEJ6ZEhvYm8zZTRSWTNoLThRRGR6MUx1OGdJbDdRSlhTWWRISnRiWkNWalJNTy1qdTlxMWpOeEtLWGgyQ2hkWjJWRlBYR1REZk5hQnBselV6dEFpRjN3QkFMZDg5aGZuUXNvNXBvOVEwcnV6bGRnMFI1U1RsWnNpR29B?oc=5",
+   "source": "صحيفة الخليج",
+   "publishedAt": "2026-11-29T01:17:43.000Z",
+   "original": "أسرار العطور تفوح في واحة العين",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "أسرار العطور تفوح في واحة العين",
+    "en": "أسرار العطور تفوح في واحة العين"
+   },
+   "summary": {
+    "ar": "أسرار العطور تفوح في واحة العين",
+    "en": "أسرار العطور تفوح في واحة العين"
+   }
+  },
   {
    "id": "n1xgu0hg",
    "url": "https://cafleurebon.com/niche-show-london-third-edition-2026-event-report/?utm_source=rss&utm_medium=rss&utm_campaign=niche-show-london-third-edition-2026-event-report",
@@ -237,366 +629,6 @@
    "summary": {
     "ar": "The boutique, which has opened in the heart of London shopping destination Carnaby Street, builds on Essential Parfums' launch into the UK – with plans to open in 20 more global doors in the next three years",
     "en": "The boutique, which has opened in the heart of London shopping destination Carnaby Street, builds on Essential Parfums' launch into the UK – with plans to open in 20 more global doors in the next three years"
-   }
-  },
-  {
-   "id": "n18kbjqh",
-   "url": "https://nstperfume.com/2026/11/26/happy-thanksgiving-2026-open-thread/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-11-26T15:11:38.000Z",
-   "original": "Happy Thanksgiving 2026 ~ open thread",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Happy Thanksgiving 2026 ~ open thread",
-    "en": "Happy Thanksgiving 2026 ~ open thread"
-   },
-   "summary": {
-    "ar": "Happy Thanksgiving to everyone who is celebrating today! Whether you’re celebrating or not, feel free to talk about anything you like: what fragrance you’re wearing today, what perfume you're especially thankful for, what you’re going to cook or eat today...whatever you like, so long as it doesn’t conflict with our comment policy ...",
-    "en": "Happy Thanksgiving to everyone who is celebrating today! Whether you’re celebrating or not, feel free to talk about anything you like: what fragrance you’re wearing today, what perfume you're especially thankful for, what you’re going to cook or eat today...whatever you like, so long as it doesn’t conflict with our comment policy ..."
-   }
-  },
-  {
-   "id": "n1ewhicf",
-   "url": "https://cafleurebon.com/the-legend-of-tomiris-by-aura-of-kazakhstan-winner/?utm_source=rss&utm_medium=rss&utm_campaign=the-legend-of-tomiris-by-aura-of-kazakhstan-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-11-26T15:09:46.000Z",
-   "original": "The Legend of Tomiris by Aura of Kazakhstan Winner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Legend of Tomiris by Aura of Kazakhstan Winner",
-    "en": "The Legend of Tomiris by Aura of Kazakhstan Winner"
-   },
-   "summary": {
-    "ar": "Aura of Kazakhstan turned to perfumer Angela Ciampagna to compose The Legend of Tomiris, a floral chypre inspired by a warrior queen. The post The Legend of Tomiris by Aura of Kazakhstan Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Aura of Kazakhstan turned to perfumer Angela Ciampagna to compose The Legend of Tomiris, a floral chypre inspired by a warrior queen. The post The Legend of Tomiris by Aura of Kazakhstan Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nkbtp5r",
-   "url": "https://nstperfume.com/2026/11/26/219597/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-11-26T15:05:41.000Z",
-   "original": "At odds",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "At odds",
-    "en": "At odds"
-   },
-   "summary": {
-    "ar": "The European Commission has fined the world's three largest fragrance makers more than €471 million ($517 million) in total for colluding on prices, saying the practice may have driven up the cost of everyday goods for European shoppers. Firmenich, Givaudan and International Flavors & Fragrances (IFF) shared information on prices, costs and other commercially sensitive […]",
-    "en": "The European Commission has fined the world's three largest fragrance makers more than €471 million ($517 million) in total for colluding on prices, saying the practice may have driven up the cost of everyday goods for European shoppers. Firmenich, Givaudan and International Flavors & Fragrances (IFF) shared information on prices, costs and other commercially sensitive […]"
-   }
-  },
-  {
-   "id": "n1knfxpp",
-   "url": "https://cosmeticsbusiness.com/givaudan-firmenich-iff-fined-more-500million-fragrance-cartel",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-11-26T12:34:00.000Z",
-   "original": "Givaudan, Firmenich and IFF fined more than €500 million over fragrance cartel",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Givaudan, Firmenich and IFF fined more than €500 million over fragrance cartel",
-    "en": "Givaudan, Firmenich and IFF fined more than €500 million over fragrance cartel"
-   },
-   "summary": {
-    "ar": "Investigations by the European Commission (EC) and UK Competition and Markets Authority (CMA) found that the world’s three largest fragrance producers shared commercially sensitive information, breaking competition rules",
-    "en": "Investigations by the European Commission (EC) and UK Competition and Markets Authority (CMA) found that the world’s three largest fragrance producers shared commercially sensitive information, breaking competition rules"
-   }
-  },
-  {
-   "id": "n19bqe5s",
-   "url": "https://cosmeticsbusiness.com/joonbyrd-conquered-advanced-body-care-can-it-crack-hair-care",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-11-26T11:57:00.000Z",
-   "original": "Joonbyrd conquered advanced body care, but can it crack the hair care market?",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Joonbyrd conquered advanced body care, but can it crack the hair care market?",
-    "en": "Joonbyrd conquered advanced body care, but can it crack the hair care market?"
-   },
-   "summary": {
-    "ar": "After reporting a ‘stellar’ 100% year-on-year ecommerce growth, Joonbyrd – the body care brand founded by dermatologist Dr Alexis Granite, powered by clinically proven actives and mood-supportive scents – will enter the hair care category in 2027 with scalp health-focused products, as well as expand its US reach",
-    "en": "After reporting a ‘stellar’ 100% year-on-year ecommerce growth, Joonbyrd – the body care brand founded by dermatologist Dr Alexis Granite, powered by clinically proven actives and mood-supportive scents – will enter the hair care category in 2027 with scalp health-focused products, as well as expand its US reach"
-   }
-  },
-  {
-   "id": "n46iex6",
-   "url": "https://cafleurebon.com/sine-gloria-by-nobile-1942-winner/?utm_source=rss&utm_medium=rss&utm_campaign=sine-gloria-by-nobile-1942-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-11-25T20:33:22.000Z",
-   "original": "Sine Gloria by Nobile 1942 Winner",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Sine Gloria by Nobile 1942 Winner",
-    "en": "Sine Gloria by Nobile 1942 Winner"
-   },
-   "summary": {
-    "ar": "Sine Gloria by Nobile 1942 channels the grit, the sweat and determination it takes to endure and stand out in an overly saturated market. The post Sine Gloria by Nobile 1942 Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Sine Gloria by Nobile 1942 channels the grit, the sweat and determination it takes to endure and stand out in an overly saturated market. The post Sine Gloria by Nobile 1942 Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n9jr7ky",
-   "url": "https://nstperfume.com/2026/11/25/the-daily-lemming-1976/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-11-25T15:19:28.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "From Aedes de Venustas, Bois d'Kyoto Traditional Royal Incense: \"The distinctive character of hinoki wood unfolds with a clean, aromatic freshness, softened by the warmth of smooth, polished timber. Delicate woody nuances lend depth and texture, evoking the natural beauty of finely crafted Japanese architecture. The fragrance is luminous yet grounding, balancing the freshness of […]",
-    "en": "From Aedes de Venustas, Bois d'Kyoto Traditional Royal Incense: \"The distinctive character of hinoki wood unfolds with a clean, aromatic freshness, softened by the warmth of smooth, polished timber. Delicate woody nuances lend depth and texture, evoking the natural beauty of finely crafted Japanese architecture. The fragrance is luminous yet grounding, balancing the freshness of […]"
-   }
-  },
-  {
-   "id": "n15vygoi",
-   "url": "https://nstperfume.com/2026/11/25/so-thoroughly-saturated/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-11-25T14:06:57.000Z",
-   "original": "So thoroughly saturated",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "So thoroughly saturated",
-    "en": "So thoroughly saturated"
-   },
-   "summary": {
-    "ar": "In the summer of 1977, Tea Rose, a potent fragrance made from essential oils unrelated to the actual flower known as the tea rose, arrived with all the subtlety of a Grand Theft Auto launch. Donald Bauchner, a founder of the Perfumer’s Workshop, the company that created the stuff, mounted a full-scale offensive, instructing his […]",
-    "en": "In the summer of 1977, Tea Rose, a potent fragrance made from essential oils unrelated to the actual flower known as the tea rose, arrived with all the subtlety of a Grand Theft Auto launch. Donald Bauchner, a founder of the Perfumer’s Workshop, the company that created the stuff, mounted a full-scale offensive, instructing his […]"
-   }
-  },
-  {
-   "id": "nug842t",
-   "url": "https://cosmeticsbusiness.com/coffee-fragrances-have-grown-in-popularity",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-11-25T12:48:00.000Z",
-   "original": "Coffee fragrances have grown in popularity, becoming the new cool coffee order",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Coffee fragrances have grown in popularity, becoming the new cool coffee order",
-    "en": "Coffee fragrances have grown in popularity, becoming the new cool coffee order"
-   },
-   "summary": {
-    "ar": "As café culture becomes more mainstream, perfumers are once again turning to coffee scents in their new fragrance launches. Cosmetics Business investigates why toasted scents are back on consumers’ radar",
-    "en": "As café culture becomes more mainstream, perfumers are once again turning to coffee scents in their new fragrance launches. Cosmetics Business investigates why toasted scents are back on consumers’ radar"
-   }
-  },
-  {
-   "id": "nhe59a7",
-   "url": "https://cafleurebon.com/aftelier-perfumes-citrus-cordial-mandy-aftel-2026-plus-sparkling-libation-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=aftelier-perfumes-citrus-cordial-mandy-aftel-2026-plus-sparkling-libation-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-11-24T21:09:55.000Z",
-   "original": "Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway",
-    "en": "Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway"
-   },
-   "summary": {
-    "ar": "Aftelier Perfumes Citrus Cordial by award-winning natural perfumer Mandy Aftel is a sparkling nectarous floral perfect for the festive season The post Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Aftelier Perfumes Citrus Cordial by award-winning natural perfumer Mandy Aftel is a sparkling nectarous floral perfect for the festive season The post Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nizqy4c",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3otbXY1TzNyYkpDQ0xUbDdNdGlhWUYzbmFkdzdsdWV4LTNUTGwzZ0lBR3duUkNITGpqcDdLeUhOT0VzVmd1ZXhNcGJyT25zaXN6TnhrMS1ZazZKU0pBZTRZem5HZjBsVVpEanE1a1ZTUkJCdjhyZGJTSktHYzkyU2N4WW1QSG5fUXZ4Vl94eHB3Z1pkNldUaDNBYmJuRUNQNmhkd2FpTkphejZCR0E?oc=5",
-   "source": "Dosya Haber",
-   "publishedAt": "2026-11-28T19:49:37.000Z",
-   "original": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
-    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
-   },
-   "summary": {
-    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
-    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
-   }
-  },
-  {
-   "id": "n3joc7x",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5makNBN1VMSk5faWJKbGk3X0YwWF9lMmNwN1A4dExyc1RtQkFTQzRESnk1X2MzS19TRWVQa0cwVnRGYU50Y3B2NTZYZmkzRXBmT3lZcWoxdXJ0d9IBWkFVX3lxTE5makNBN1VMSk5faWJKbGk3X0YwWF9lMmNwN1A4dExyc1RtQkFTQzRESnk1X2MzS19TRWVQa0cwVnRGYU50Y3B2NTZYZmkzRXBmT3lZcWoxdXJ0dw?oc=5",
-   "source": "الراي",
-   "publishedAt": "2026-11-28T19:00:00.000Z",
-   "original": "العود العربي على قائمة التراث غير المادي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود العربي على قائمة التراث غير المادي",
-    "en": "العود العربي على قائمة التراث غير المادي"
-   },
-   "summary": {
-    "ar": "العود العربي على قائمة التراث غير المادي",
-    "en": "العود العربي على قائمة التراث غير المادي"
-   }
-  },
-  {
-   "id": "n15k3qsw",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fc3pHdDNSOVQ5YWFpUlhGdTM1UEZTbVNDX2ltOGRaV2hoeVBMcmh0UnBwM0pJWkZMZTFqeWZrRmxoTmxYQnZfZXMwNGFGcTNxN3BJenJTMEo1aHFpTmhUNzFPWUlLanM?oc=5",
-   "source": "البيان",
-   "publishedAt": "2026-11-28T17:02:00.000Z",
-   "original": "العود العربي يقترب من قائمة «اليونيسكو» للتراث",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود العربي يقترب من قائمة «اليونيسكو» للتراث",
-    "en": "العود العربي يقترب من قائمة «اليونيسكو» للتراث"
-   },
-   "summary": {
-    "ar": "العود العربي يقترب من قائمة «اليونيسكو» للتراث",
-    "en": "العود العربي يقترب من قائمة «اليونيسكو» للتراث"
-   }
-  },
-  {
-   "id": "n1jlv3sj",
-   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOdUF0ZDBMVGF6dms3WjVDeGNOcGFFRE5WaGtkUWJGNV9NOW5OdnhqcHMyUkN6c1o4a2pVaTNFVE9SNXBVbHFsUmRORHpqSmhBUkxYY0xCYXRSeXZUaTJ4Q0s0OFhJblF1RVlKREFuSkdHQXZ6Q0JJaXpzc3JzN3FORXJBMVltUkJONXk0bVhMNENQbHQyZnZoNElWbHIyTDMxejY0MkZyS2RkOHEyTXB6M3NVSkk1bE1mX1pPWVpDZUstZTdHRWFPSzBwUkNpOEk5Sl9IV1JpczlDRXNnaXUzRi1jblRJc0dXNDZ3d2pKbndyNGNCSmYxU3B6YWJzQ3lWV3dfWEJ6ZEhvYm8zZTRSWTNoLThRRGR6MUx1OGdJbDdRSlhTWWRISnRiWkNWalJNTy1qdTlxMWpOeEtLWGgyQ2hkWjJWRlBYR1REZk5hQnBselV6dEFpRjN3QkFMZDg5aGZuUXNvNXBvOVEwcnV6bGRnMFI1U1RsWnNpR29B?oc=5",
-   "source": "صحيفة الخليج",
-   "publishedAt": "2026-11-28T15:43:00.000Z",
-   "original": "أسرار العطور تفوح في واحة العين",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "أسرار العطور تفوح في واحة العين",
-    "en": "أسرار العطور تفوح في واحة العين"
-   },
-   "summary": {
-    "ar": "أسرار العطور تفوح في واحة العين",
-    "en": "أسرار العطور تفوح في واحة العين"
-   }
-  },
-  {
-   "id": "n10uqdhf",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6TVV2VDFpM0dTeHNwRnVNVHRPdXY0NktSUDBpQ0p4QmRRZFVTQmEyM2RQRVZQc3g4LXBoWDRIaVVrcjBtNlBqWHJmcnR5clAx0gFQQVVfeXFMUHpNVXZUMWkzR1N4c3BGdU1UdE91djQ2S1JQMGlDSnhCZFFkVVNCYTIzZFBFVlBzeDgtcGhYNEhpVWtyMG02UGpYcmZydHlyUDE?oc=5",
-   "source": "المشهد العربي",
-   "publishedAt": "2026-11-28T14:12:05.000Z",
-   "original": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
-    "en": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين"
-   },
-   "summary": {
-    "ar": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
-    "en": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين"
-   }
-  },
-  {
-   "id": "n1e68dzp",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWh3M3FOV0JDRkNnSnhHV1J0S1pfTkhVY3lmaVpDVHVvSEwxYWNma1VORm1YUUFtdWhBbG9DYUphZUd2R3p0Q25VeFRpYlhORl85amJNWFZJMFVHa2xVYU5XcC1mSWlxT1ptOHY5ZWdEZ3lleFJrdjdPZDhyWmpVQkNXZGlsenVZYWpOZFZkYXc2UmxLZTJ5YlVfbzE?oc=5",
-   "source": "News of Bahrain",
-   "publishedAt": "2026-11-28T13:59:18.000Z",
-   "original": "Scent Arabia 2026: Where the Stories of Fragrance Unfold",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scent Arabia 2026: Where the Stories of Fragrance Unfold",
-    "en": "Scent Arabia 2026: Where the Stories of Fragrance Unfold"
-   },
-   "summary": {
-    "ar": "Scent Arabia 2026: Where the Stories of Fragrance Unfold",
-    "en": "Scent Arabia 2026: Where the Stories of Fragrance Unfold"
-   }
-  },
-  {
-   "id": "n1btjnnd",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelJSYUZ3Q2tBT0ZTQ1RnZU5lOHdVQzFqbGpEcU92dUZyUU5jWVR3WnBieUdIby1aRTR5RTMyTHFncFhKVUx3QzFwUnkwcVlrdzdFR0ZTZlFkZndMMjdZSkpwVUNrRHdXZERnX1hhbVZwRS14MzZ1VXUxbU9VbVU3NlZUWl9vanluTldIbW1IVzRpNEcteW9qdk9QLVg4ZXpaaElFTTJuNmdjbWJRcEtMYW9DRUpjZXVh?oc=5",
-   "source": "Le Figaro",
-   "publishedAt": "2026-11-28T13:30:00.000Z",
-   "original": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville",
-    "en": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville"
-   },
-   "summary": {
-    "ar": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville",
-    "en": "Nantes : une maison de parfumerie fondée à la Révolution renaît en centre-ville"
-   }
-  },
-  {
-   "id": "nmirzul",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUXdlUWN0bDdGQTVnSEY0Ql9ldlpQNGhOeDBrd0lvMG1PTjB1eUktaUtpdDBfRDdSQUQzdU9kWm5kdmhxY1ZtLXJkMlFiZHdianZFQURPbXhrczhwNnh5YzkwYThIMk5OVnlkeG5XUDJOQWl2YXpmSGVOUDRYekdZdVJ6Yl9XSE55WG1LdlJ3?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-11-28T13:15:55.000Z",
-   "original": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine.",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine.",
-    "en": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine."
-   },
-   "summary": {
-    "ar": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine.",
-    "en": "Les parfums aux senteurs de thé au lait de Chagee et Heytea séduisent les jeunes en Chine."
-   }
-  },
-  {
-   "id": "n16wpjg7",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVG0ybWY3dThQZl9LRVRnOUJXSEktNEYyNTlBVDZlNHJBTVdSR3lLNHNOY3lRMXYxbDFrWUFQMnZYWjJpby1YMWc2bWtYbmRXaGJRLVlHYVJSOUhvQWhuUEhmZEhNdk54ZURHNEVneFZGNVhMaWc4S3B5Qms5R1RyYnRVNG14Y2ktcXd1Q1R3?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-11-28T13:07:59.000Z",
-   "original": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China.",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China.",
-    "en": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China."
-   },
-   "summary": {
-    "ar": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China.",
-    "en": "Perfumes with milk tea scents from Chagee and Heytea are attracting young people in China."
-   }
-  },
-  {
-   "id": "n15by8e6",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2FJOUJ6ZDFnblFCVDhDd2pyRjZpb2wtVUEtVkU3alFISnVuRjJ6TVJ5ekJld1BBRGVoSlZGWldWc180MkljTXJMT3U4SzVNc0RuNWpEQVZRNURmejgtSWxWNGdOM2pRWkJ2NENRT0RjbW83TlU4RlZrRG9UTFJXUW1MRzkxem9ZX0c0?oc=5",
-   "source": "laclepublique.fr",
-   "publishedAt": "2026-11-28T11:13:39.000Z",
-   "original": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
-    "en": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons"
-   },
-   "summary": {
-    "ar": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
-    "en": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons"
    }
   }
  ]
