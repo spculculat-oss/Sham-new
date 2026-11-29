@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T03:14:40.116Z",
+ "updatedAt": "2026-11-29T13:46:13.085Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 375,
-  "warn": 739,
+  "ok": 365,
+  "warn": 749,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-11-29T03:13:59.863Z",
+  "at": "2026-11-29T13:45:17.578Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 40278
+  "durationMs": 55531
  },
  "items": [
   {
@@ -959,6 +959,7 @@
    "name": "Hawas Addiction by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-addiction-by-rasasi-100ml-edp-77.html"
@@ -969,6 +970,7 @@
    "name": "Hawas Exotic by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-exotic-by-rasasi-100ml-edp-78.html"
@@ -979,6 +981,7 @@
    "name": "Hawas Blanche by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-blanche-by-rasasi-100ml-edp-79.html"
@@ -989,6 +992,7 @@
    "name": "Hawas Love For Her by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-love-for-her-by-rasasi-100ml-edp-80.html"
@@ -999,6 +1003,7 @@
    "name": "Hawas Diva by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-diva-by-rasasi-100ml-edp-81.html"
@@ -1287,11 +1292,24 @@
    "page": "p/musamam-eau-de-parfum-100ml-by-lattafa-111.html"
   },
   {
+   "sku": "LAT-112",
+   "id": 112,
+   "name": "Khamrah Qahwa by Lattafa 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/khamrah-qahwa-by-lattafa-100ml-edp-unisex-112.html"
+  },
+  {
    "sku": "LAT-113",
    "id": 113,
    "name": "Oud Mood Reminiscence Lattafa 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/oud-mood-reminiscence-lattafa-100ml-113.html"
@@ -1302,9 +1320,75 @@
    "name": "Spanish Vanilla Eau De Parfum 100ml by Al Rehab",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/spanish-vanilla-eau-de-parfum-100ml-by-al-rehab-114.html"
+  },
+  {
+   "sku": "LAT-115",
+   "id": 115,
+   "name": "Sutoor 100ml EDP for Women by Lattafa Perfumes",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/sutoor-100ml-edp-for-women-by-lattafa-perfumes-115.html"
+  },
+  {
+   "sku": "LAT-116",
+   "id": 116,
+   "name": "Confidential Private Gold 100ml EDP for Women by Lattafa",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/confidential-private-gold-100ml-edp-for-women-by-lattafa-116.html"
+  },
+  {
+   "sku": "LAT-117",
+   "id": 117,
+   "name": "Atlas Glacial Valley by Lattafa 55ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/atlas-glacial-valley-by-lattafa-55ml-unisex-117.html"
+  },
+  {
+   "sku": "LAT-118",
+   "id": 118,
+   "name": "Khamrah by Lattafa 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/khamrah-by-lattafa-100ml-edp-unisex-118.html"
+  },
+  {
+   "sku": "LAT-119",
+   "id": 119,
+   "name": "Angham by Lattafa EDP 100ml Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/angham-by-lattafa-edp-100ml-women-119.html"
+  },
+  {
+   "sku": "LAT-120",
+   "id": 120,
+   "name": "Maahir Legacy by Lattafa 100ml EDP Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/maahir-legacy-by-lattafa-100ml-edp-man-120.html"
   },
   {
    "sku": "LAT-121",
@@ -1312,6 +1396,8 @@
    "name": "Najdia Intense Lattafa Men 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/najdia-intense-lattafa-men-100ml-edp-121.html"
@@ -3050,6 +3136,7 @@
    "name": "Layaan by Lattafa Perfume 75ml EDP",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/layaan-by-lattafa-perfume-75ml-edp-312.html"
@@ -3060,6 +3147,8 @@
    "name": "Ishq Al Shuyukh Gold by Lattafa Pride 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/ishq-al-shuyukh-gold-by-lattafa-pride-100ml-edp-313.html"
@@ -3070,6 +3159,8 @@
    "name": "Ishq Al Shuyukh Silver by Lattafa Pride 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/ishq-al-shuyukh-silver-by-lattafa-pride-100ml-edp-314.html"
@@ -3081,6 +3172,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/pisa-by-lattafa-pride-100ml-edp-315.html"
@@ -3091,9 +3183,31 @@
    "name": "Opulent Red by Lattafa 100ml Unisex",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/opulent-red-by-lattafa-100ml-unisex-316.html"
+  },
+  {
+   "sku": "LAT-317",
+   "id": 317,
+   "name": "Khalis Pure Oudi by Lattafa EDP 100ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/khalis-pure-oudi-by-lattafa-edp-100ml-317.html"
+  },
+  {
+   "sku": "LAT-318",
+   "id": 318,
+   "name": "Salamah by Lattafa 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/salamah-by-lattafa-100ml-edp-unisex-318.html"
   },
   {
    "sku": "LAT-319",
@@ -3101,9 +3215,22 @@
    "name": "Yara Elixir by Lattafa 100ml EDP",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/yara-elixir-by-lattafa-100ml-edp-319.html"
+  },
+  {
+   "sku": "LAT-320",
+   "id": 320,
+   "name": "Jasoor by Lattafa Perfumes 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/jasoor-by-lattafa-perfumes-100-ml-unisex-320.html"
   },
   {
    "sku": "LAT-321",
@@ -3111,6 +3238,8 @@
    "name": "Yara Tous by Lattafa 100ml EDP Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/yara-tous-by-lattafa-100ml-edp-women-321.html"
