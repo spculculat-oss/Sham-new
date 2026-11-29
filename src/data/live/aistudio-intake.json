@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-23T00:02:26.671Z",
+ "updatedAt": "2026-11-29T17:51:15.131Z",
  "authors": [
   "s.p.culculat@gmail.com"
  ],
@@ -8,10 +8,63 @@
   "test": "success",
   "build": "success",
   "pages": "failure",
-  "at": "2026-11-23T00:02:26.671Z",
-  "sha": "4ae8ed050f25d84531d2bf6019e987df13de7dd7"
+  "at": "2026-11-29T17:51:15.131Z",
+  "sha": "beafdf734f03640c31012001bb34a5e815b673c9"
  },
  "commits": [
+  {
+   "sha": "beafdf734f03640c31012001bb34a5e815b673c9",
+   "date": "2026-11-29T19:49:06+02:00",
+   "title": "feat: integrate Firebase and add cosmetic AI tool",
+   "summary": "- Add Firebase SDK to dependencies",
+   "files": 36,
+   "additions": 10912,
+   "deletions": 866,
+   "added": [
+    "server/community/realtimeHub.ts",
+    "src/assets/images/cosmetic_cream_jar_1795967643525.jpg",
+    "src/assets/images/cosmetic_serum_studio_1795967644871.jpg",
+    "src/community/LiveStreamStudio.tsx",
+    "src/components/CosmeticsStudio.tsx",
+    "src/components/MacerationVisualCalendar.tsx",
+    "src/services/googleCalendarClient.ts",
+    "src/utils/cosmeticFormulation.ts",
+    "tests/cosmetics.test.ts"
+   ],
+   "deleted": [],
+   "modified": 27,
+   "flags": [
+    {
+     "level": "low",
+     "kind": "heavy",
+     "file": "src/assets/images/cosmetic_cream_jar_1795967643525.jpg",
+     "text": "صورة/ملف تقيل 0.7 ميجا — بيبطّأ الموقع على الموبايل"
+    },
+    {
+     "level": "low",
+     "kind": "heavy",
+     "file": "src/assets/images/cosmetic_serum_studio_1795967644871.jpg",
+     "text": "صورة/ملف تقيل 0.8 ميجا — بيبطّأ الموقع على الموبايل"
+    },
+    {
+     "level": "high",
+     "kind": "secret",
+     "file": "firebase-applet-config.json",
+     "text": "مفتاح Google (Gemini / AI Studio) مكتوب في الكود (AIza…X0) — لازم يتشال ويتغيّر فوراً"
+    },
+    {
+     "level": "info",
+     "kind": "dependency",
+     "text": "مكتبات جديدة: firebase"
+    },
+    {
+     "level": "info",
+     "kind": "tests",
+     "text": "ضاف/حدّث 4 ملف اختبارات"
+    }
+   ],
+   "verdict": "attention"
+  },
   {
    "sha": "4ae8ed050f25d84531d2bf6019e987df13de7dd7",
    "date": "2026-11-23T02:00:15+02:00",
@@ -1539,6 +1592,7 @@
   }
  ],
  "reviewed": [
+  "beafdf734f03640c31012001bb34a5e815b673c9",
   "4ae8ed050f25d84531d2bf6019e987df13de7dd7",
   "de3a443e794dc8b5d60ef51bbe54562747c6cc3a",
   "04b5f75530efeb0ce1ef0c6097c3e9fdf147cb64",
@@ -1555,5 +1609,5 @@
   "5e3b1f2d2b244e8b3078bedea92d8f09398bd0af",
   "6271a804f4d5242ab1a01cfed2cbd7cb5b300638"
  ],
- "head": "4ae8ed050f25d84531d2bf6019e987df13de7dd7"
+ "head": "beafdf734f03640c31012001bb34a5e815b673c9"
 }
