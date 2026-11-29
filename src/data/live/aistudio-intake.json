@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:51:15.131Z",
+ "updatedAt": "2026-11-29T18:15:48.491Z",
  "authors": [
   "s.p.culculat@gmail.com"
  ],
@@ -8,10 +8,32 @@
   "test": "success",
   "build": "success",
   "pages": "failure",
-  "at": "2026-11-29T17:51:15.131Z",
-  "sha": "beafdf734f03640c31012001bb34a5e815b673c9"
+  "at": "2026-11-29T18:15:48.491Z",
+  "sha": "fb8abb63ce4375a6debc21cc8a2c93a3288c1280"
  },
  "commits": [
+  {
+   "sha": "fb8abb63ce4375a6debc21cc8a2c93a3288c1280",
+   "date": "2026-11-29T20:13:39+02:00",
+   "title": "feat: add configurable per-product reorder levels",
+   "summary": "Introduce `reorderLevel` to product entities to allow custom low-stock thresholds, replacing the global constant. Update repository validation and admin dashboard logic to reflect these individual levels.",
+   "files": 14,
+   "additions": 1495,
+   "deletions": 457,
+   "added": [
+    "tests/pyramidAndSpraySim.test.ts"
+   ],
+   "deleted": [],
+   "modified": 13,
+   "flags": [
+    {
+     "level": "info",
+     "kind": "tests",
+     "text": "ضاف/حدّث 3 ملف اختبارات"
+    }
+   ],
+   "verdict": "received"
+  },
   {
    "sha": "beafdf734f03640c31012001bb34a5e815b673c9",
    "date": "2026-11-29T19:49:06+02:00",
@@ -1592,6 +1614,7 @@
   }
  ],
  "reviewed": [
+  "fb8abb63ce4375a6debc21cc8a2c93a3288c1280",
   "beafdf734f03640c31012001bb34a5e815b673c9",
   "4ae8ed050f25d84531d2bf6019e987df13de7dd7",
   "de3a443e794dc8b5d60ef51bbe54562747c6cc3a",
@@ -1609,5 +1632,5 @@
   "5e3b1f2d2b244e8b3078bedea92d8f09398bd0af",
   "6271a804f4d5242ab1a01cfed2cbd7cb5b300638"
  ],
- "head": "beafdf734f03640c31012001bb34a5e815b673c9"
+ "head": "fb8abb63ce4375a6debc21cc8a2c93a3288c1280"
 }
