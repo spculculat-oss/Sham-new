@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T13:46:13.085Z",
+ "updatedAt": "2026-11-29T21:56:40.911Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 365,
-  "warn": 749,
+  "ok": 345,
+  "warn": 769,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-11-29T13:45:17.578Z",
+  "at": "2026-11-29T21:55:48.814Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 55531
+  "durationMs": 52171
  },
  "items": [
   {
@@ -1408,6 +1408,8 @@
    "name": "Dalal Lattafa Women 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/dalal-lattafa-women-100ml-edp-122.html"
@@ -1418,6 +1420,8 @@
    "name": "Fakhar Silver by Lattafa 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/fakhar-silver-by-lattafa-100ml-edp-men-123.html"
@@ -1428,9 +1432,32 @@
    "name": "Ajwad Pink 2 Pink Creamy Elixir Lattafa 60ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/ajwad-pink-2-pink-creamy-elixir-lattafa-60ml-124.html"
+  },
+  {
+   "sku": "LAT-125",
+   "id": 125,
+   "name": "Asad Lattafa EDP 100ml Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/asad-lattafa-edp-100ml-men-125.html"
+  },
+  {
+   "sku": "LAT-126",
+   "id": 126,
+   "name": "Asad Bourbon Lattafa 100ml for Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/asad-bourbon-lattafa-100ml-for-men-126.html"
   },
   {
    "sku": "LAT-127",
@@ -3250,9 +3277,201 @@
    "name": "Azeezah by Lattafa 100ml for Women",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/azeezah-by-lattafa-100ml-for-women-322.html"
+  },
+  {
+   "sku": "MAI-323",
+   "id": 323,
+   "name": "Decadent Wonder Her EDP 100 ml Alhambra",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/decadent-wonder-her-edp-100-ml-alhambra-323.html"
+  },
+  {
+   "sku": "MAI-324",
+   "id": 324,
+   "name": "Heritage by Maison Asrar 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/heritage-by-maison-asrar-100ml-edp-unisex-324.html"
+  },
+  {
+   "sku": "ARD-325",
+   "id": 325,
+   "name": "Fakhar Al Oud “The White Oud” by Ard Al Zaafaran 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/fakhar-al-oud-the-white-oud-by-ard-al-zaafaran-100-ml-325.html"
+  },
+  {
+   "sku": "ARD-326",
+   "id": 326,
+   "name": "Ajmal Ehsas Bloom by Ard Al Zaafaran 100ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/ajmal-ehsas-bloom-by-ard-al-zaafaran-100ml-326.html"
+  },
+  {
+   "sku": "ALW-327",
+   "id": 327,
+   "name": "Kayaan Gold by Al Wataniah 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kayaan-gold-by-al-wataniah-100-ml-unisex-327.html"
+  },
+  {
+   "sku": "ARM-328",
+   "id": 328,
+   "name": "Armaf Club De Nuit Intense Man 105ml EDT",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/armaf-club-de-nuit-intense-man-105ml-edt-328.html"
+  },
+  {
+   "sku": "GRA-329",
+   "id": 329,
+   "name": "Alice by Grandeur 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/alice-by-grandeur-100ml-edp-women-329.html"
+  },
+  {
+   "sku": "GRA-330",
+   "id": 330,
+   "name": "Cotton Candy by Tubbees 50ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/cotton-candy-by-tubbees-50ml-edp-unisex-330.html"
+  },
+  {
+   "sku": "MAI-331",
+   "id": 331,
+   "name": "Mia Dolcezza Verde by Maison Alhambra 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mia-dolcezza-verde-by-maison-alhambra-100ml-edp-unisex-331.html"
+  },
+  {
+   "sku": "MAI-332",
+   "id": 332,
+   "name": "Mia Dolcezza by Maison Alhambra 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mia-dolcezza-by-maison-alhambra-100ml-edp-women-332.html"
+  },
+  {
+   "sku": "GRA-333",
+   "id": 333,
+   "name": "Avenue New York by Grandeur 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/avenue-new-york-by-grandeur-100ml-edp-men-333.html"
+  },
+  {
+   "sku": "MAI-334",
+   "id": 334,
+   "name": "Perseus by Maison Alhambra 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/perseus-by-maison-alhambra-100ml-edp-men-334.html"
+  },
+  {
+   "sku": "AFN-335",
+   "id": 335,
+   "name": "Stardust by Afnan 100ml Extrait Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/stardust-by-afnan-100ml-extrait-unisex-335.html"
+  },
+  {
+   "sku": "ARM-336",
+   "id": 336,
+   "name": "Ombre Fresh by Armaf 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ombre-fresh-by-armaf-100ml-edp-unisex-336.html"
+  },
+  {
+   "sku": "ARM-337",
+   "id": 337,
+   "name": "Old Money by Armaf 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/old-money-by-armaf-100ml-edp-unisex-337.html"
+  },
+  {
+   "sku": "ARM-338",
+   "id": 338,
+   "name": "Club de Nuit Precieux II by Armaf 55ml Extrait Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/club-de-nuit-precieux-ii-by-armaf-55ml-extrait-unisex-338.html"
+  },
+  {
+   "sku": "MAI-339",
+   "id": 339,
+   "name": "Luxe Bold by Maison Alhambra – 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/luxe-bold-by-maison-alhambra-100-ml-unisex-339.html"
+  },
+  {
+   "sku": "ZIM-340",
+   "id": 340,
+   "name": "Reverie Petals by Zimaya 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/reverie-petals-by-zimaya-100ml-edp-women-340.html"
   },
   {
    "sku": "MAI-341",
@@ -3260,6 +3479,8 @@
    "name": "Last Night in Miami by Maison Alhambra 100ml Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/last-night-in-miami-by-maison-alhambra-100ml-unisex-341.html"
