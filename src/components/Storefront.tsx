@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { motion, MotionConfig } from 'motion/react';
 import {
   ArrowUpRight,
   Clock,
@@ -189,6 +190,41 @@ interface Props {
   retailerId?: string;
   shaheenQuery?: { text: string; at: number } | null;
 }
+
+const PRODUCT_CARD_HOVER_PULSE = {
+  scale: [1, 1.022, 1.01, 1.02],
+  y: -4,
+  boxShadow: [
+    '0 10px 24px -6px rgba(180, 83, 9, 0.14)',
+    '0 18px 34px -6px rgba(217, 119, 6, 0.25)',
+  ],
+  transition: {
+    scale: {
+      duration: 1.8,
+      repeat: Infinity,
+      repeatType: 'mirror' as const,
+      ease: 'easeInOut' as const,
+    },
+    boxShadow: {
+      duration: 1.8,
+      repeat: Infinity,
+      repeatType: 'mirror' as const,
+      ease: 'easeInOut' as const,
+    },
+    y: { duration: 0.22, ease: 'easeOut' as const },
+  },
+};
+
+const OUT_OF_STOCK_BADGE_SHAKE = {
+  x: [0, -3.5, 3.5, -2.5, 2.5, -1, 1, 0],
+  rotate: [0, -2.5, 2.5, -1.5, 1.5, 0],
+  transition: {
+    duration: 0.65,
+    repeat: Infinity,
+    repeatDelay: 3.0,
+    ease: 'easeInOut' as const,
+  },
+};
 
 function ProductImage({ product, className }: { product: StoreProduct; className: string }) {
   const [broken, setBroken] = useState(false);
@@ -652,17 +688,20 @@ export const Storefront: React.FC<Props> = ({ currentLang, shaheenQuery }) => {
 
   const price = money.price;
 
-  // Luxury Card Rendering adhering strictly to the zero-pill discipline with subtle warm gradient
+  // Luxury Card Rendering adhering strictly to the zero-pill discipline with gentle Framer Motion hover pulse
   const card = (p: StoreProduct, why?: string, pick?: boolean) => {
     const isAdded = justAdded === p.sku;
     return (
-      <article
+      <motion.article
         key={p.sku}
+        whileHover={PRODUCT_CARD_HOVER_PULSE}
+        whileTap={{ scale: 0.985 }}
+        transition={{ type: 'spring', stiffness: 320, damping: 24 }}
         className={`group bg-gradient-to-b ${
           pick
             ? 'from-amber-50/70 via-white to-amber-50/40 border-amber-400 shadow-md ring-1 ring-amber-300/40'
-            : 'from-white via-stone-50/30 to-amber-50/25 hover:from-white hover:via-amber-50/15 hover:to-amber-50/40 border-stone-200/80 hover:border-amber-300/80 hover:shadow-xl'
-        } rounded-2xl border overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-0.5`}
+            : 'from-white via-stone-50/30 to-amber-50/25 hover:from-white hover:via-amber-50/15 hover:to-amber-50/40 border-stone-200/80 hover:border-amber-300/80'
+        } rounded-2xl border overflow-hidden flex flex-col transition-colors duration-300`}
         data-testid={pick ? 'store-pick' : 'store-product'}
       >
         <div className="relative overflow-hidden aspect-square bg-gradient-to-b from-stone-100/60 via-stone-50/40 to-transparent">
@@ -685,9 +724,12 @@ export const Storefront: React.FC<Props> = ({ currentLang, shaheenQuery }) => {
           </div>
           {!p.inStock && (
             <div className="absolute top-2 end-2 pointer-events-none">
-              <span className="px-2 py-0.5 bg-stone-900/85 text-stone-200 text-[10px] font-medium rounded-md backdrop-blur-xs">
+              <motion.span
+                animate={OUT_OF_STOCK_BADGE_SHAKE}
+                className="inline-block px-2 py-0.5 bg-rose-700/95 text-white border border-rose-300/40 text-[10px] font-bold rounded-md backdrop-blur-xs shadow-xs"
+              >
                 {L.outOfStock}
-              </span>
+              </motion.span>
             </div>
           )}
         </div>
@@ -756,14 +798,16 @@ export const Storefront: React.FC<Props> = ({ currentLang, shaheenQuery }) => {
                 {price(p.price)}
               </span>
             </div>
-            <button
+            <motion.button
               type="button"
               disabled={!p.inStock}
               onClick={() => add(p)}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 shadow-2xs ${
+              whileHover={p.inStock ? { scale: 1.04 } : undefined}
+              whileTap={p.inStock ? { scale: 0.94 } : undefined}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 shadow-2xs ${
                 isAdded
                   ? 'bg-emerald-700 text-white'
-                  : 'bg-stone-900 hover:bg-amber-700 disabled:bg-stone-200 disabled:text-stone-400 text-white active:scale-95'
+                  : 'bg-stone-900 hover:bg-amber-700 disabled:bg-stone-200 disabled:text-stone-400 text-white'
               }`}
             >
               {isAdded ? (
@@ -777,15 +821,16 @@ export const Storefront: React.FC<Props> = ({ currentLang, shaheenQuery }) => {
                   <span>{L.addToCart}</span>
                 </>
               )}
-            </button>
+            </motion.button>
           </div>
         </div>
-      </article>
+      </motion.article>
     );
   };
 
   return (
-    <div className="min-h-screen bg-stone-50" dir={dir}>
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-stone-50" dir={dir}>
       {/* Sticky High-End Search & Command Header */}
       <header
         className="sticky z-30 border-b border-white/10 bg-stone-950/95 text-white shadow-xl shadow-stone-950/20 backdrop-blur-xl transition-all"
@@ -1979,6 +2024,7 @@ export const Storefront: React.FC<Props> = ({ currentLang, shaheenQuery }) => {
           </div>
         </div>
       )}
-    </div>
+      </div>
+    </MotionConfig>
   );
 };

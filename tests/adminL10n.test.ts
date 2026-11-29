@@ -91,3 +91,32 @@ test('no admin screen still ships a hard-coded Arabic label', () => {
     assert.deepEqual(offenders, [], `${file} still has untranslated Arabic: ${JSON.stringify(offenders.slice(0, 3))}`);
   }
 });
+
+test('AdminApp low-stock and out-of-stock alerts use Framer Motion gentle shake animation with reduced-motion support', () => {
+  const adminSrc = readFileSync(new URL('../src/admin/AdminApp.tsx', import.meta.url), 'utf8');
+  assert.match(adminSrc, /from ['"]motion\/react['"]/);
+  assert.match(adminSrc, /<MotionConfig\s+reducedMotion="user">/);
+  assert.match(adminSrc, /STOCKOUT_CARD_SHAKE/);
+  assert.match(adminSrc, /STOCKOUT_CARD_HOVER_SHAKE/);
+  assert.match(adminSrc, /STOCKOUT_BADGE_PERIODIC_SHAKE\s*=\s*\{[\s\S]*rotate:\s*\[[\s\S]*x:\s*\[[\s\S]*repeat:\s*Infinity/);
+  assert.match(adminSrc, /function ProductsPanel\(\)[\s\S]*animate=\{STOCKOUT_BADGE_PERIODIC_SHAKE\}[\s\S]*\{T\('نفد المخزون'\)\}/);
+
+  const merchantAdminSrc = readFileSync(new URL('../src/components/AdminMerchantManagement.tsx', import.meta.url), 'utf8');
+  assert.match(merchantAdminSrc, /from ['"]motion\/react['"]/);
+  assert.match(merchantAdminSrc, /<MotionConfig\s+reducedMotion="user">/);
+  assert.match(merchantAdminSrc, /MERCHANT_STOCKOUT_BADGE_SHAKE\s*=\s*\{[\s\S]*rotate:\s*\[[\s\S]*x:\s*\[[\s\S]*repeat:\s*Infinity/);
+  assert.match(merchantAdminSrc, /out_of_stock:\s*\{\s*ar:'نفد المخزون'/);
+  assert.match(merchantAdminSrc, /animate=\{MERCHANT_STOCKOUT_BADGE_SHAKE\}[\s\S]*\{L\('out_of_stock'\)\}/);
+  assert.match(merchantAdminSrc, /critical-stock-row/);
+
+  assert.match(adminSrc, /function ProductsPanel\(\)[\s\S]*critical-stock-row/);
+
+  const cssSrc = readFileSync(new URL('../src/index.css', import.meta.url), 'utf8');
+  const pulseBlock = cssSrc.match(/@keyframes\s+critical-stock-pulse\s*\{[\s\S]*?\n\}/)?.[0] ?? '';
+  assert.ok(pulseBlock.length > 0, 'critical-stock-pulse keyframes missing from index.css');
+  assert.match(pulseBlock, /border-color:/);
+  assert.match(pulseBlock, /background-color:/);
+  assert.equal(/\btransform\s*:/.test(pulseBlock), false, 'critical-stock-pulse should pulse color/border only, distinct from shake');
+  assert.match(cssSrc, /\.critical-stock-row\s*\{[\s\S]*animation:\s*critical-stock-pulse/);
+});
+

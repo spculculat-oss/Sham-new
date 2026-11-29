@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import {
   X,
   Minimize2,
@@ -12,9 +13,11 @@ import {
   Wand2,
   Phone,
   Video,
+  Radio,
 } from 'lucide-react';
 import { cx, type AiReplyAssistResult, type Message, type PublicUser } from './api';
 import { Avatar, tx, type Lang } from './ui';
+import type { MessengerWsEvent } from './useMessengerCall';
 
 interface Props {
   lang: Lang;
@@ -23,6 +26,9 @@ interface Props {
   onClose: () => void;
   onExpand: (chatId: string) => void;
   onStartCall?: (conversationId: string, mode: 'audio' | 'video', peer?: PublicUser | null) => void;
+  onStartLive?: (opts?: { conversationId?: string | null; conversationTitle?: string }) => void;
+  subscribeChatEvent?: (listener: (ev: MessengerWsEvent) => void) => () => void;
+  sendTypingWs?: (conversationId: string, active?: boolean) => void;
   toast: (s: string) => void;
 }
 
@@ -35,6 +41,9 @@ export function FloatingMessengerDock({
   onClose,
   onExpand,
   onStartCall,
+  onStartLive,
+  subscribeChatEvent,
+  sendTypingWs,
   toast,
 }: Props) {
   const t = tx(lang);
@@ -43,10 +52,13 @@ export function FloatingMessengerDock({
   const [loading, setLoading] = useState(true);
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
+  const [peerTyping, setPeerTyping] = useState(false);
   const [showEmoji, setShowEmoji] = useState(false);
   const [aiBusy, setAiBusy] = useState(false);
   const [aiSuggestions, setAiSuggestions] = useState<string[]>([]);
   const endRef = useRef<HTMLDivElement>(null);
+  const lastTyping = useRef(0);
+  const typingTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
     let active = true;
@@ -62,12 +74,37 @@ export function FloatingMessengerDock({
       }
     };
     void load();
-    const interval = setInterval(load, 5000);
+    const interval = setInterval(load, 12_000);
     return () => {
       active = false;
       clearInterval(interval);
     };
   }, [chatId]);
+
+  useEffect(() => {
+    if (!subscribeChatEvent) return;
+    return subscribeChatEvent((ev) => {
+      if (ev.type === 'chat:message' && ev.conversationId === chatId) {
+        setMessages((prev) => {
+          const exists = prev.some((m) => m.id === ev.message.id);
+          if (exists) return prev;
+          return [...prev.filter((m) => !m.id.startsWith('temp_') || m.text !== ev.message.text), ev.message];
+        });
+      } else if (ev.type === 'chat:message-deleted' && ev.conversationId === chatId) {
+        setMessages((prev) => prev.map((m) => (m.id === ev.messageId ? { ...m, deleted: true, text: '' } : m)));
+      } else if (ev.type === 'chat:typing' && ev.conversationId === chatId) {
+        setPeerTyping(ev.active);
+        if (typingTimer.current) clearTimeout(typingTimer.current);
+        if (ev.active) {
+          typingTimer.current = setTimeout(() => setPeerTyping(false), 3600);
+        }
+      }
+    });
+  }, [chatId, subscribeChatEvent]);
+
+  useEffect(() => () => {
+    if (typingTimer.current) clearTimeout(typingTimer.current);
+  }, []);
 
   useEffect(() => {
     if (!minimized) {
@@ -79,14 +116,33 @@ export function FloatingMessengerDock({
     const content = (overrideText ?? text).trim();
     if (!content || busy) return;
     if (!overrideText) setText('');
+
+    const tempId = `temp_${Date.now()}`;
+    const optimistic: Message = {
+      id: tempId,
+      kind: 'text',
+      senderId: 'me',
+      mine: true,
+      createdAt: new Date().toISOString(),
+      editedAt: null,
+      deleted: false,
+      text: content,
+      attachment: null,
+      replyTo: null,
+      reactions: {},
+      myReaction: null,
+    };
+    setMessages((prev) => [...prev, optimistic]);
+    sendTypingWs?.(chatId, false);
     setBusy(true);
     try {
       const msg = await cx<Message>(`/community/chats/${chatId}/messages`, {
         body: { kind: 'text', text: content },
       });
-      setMessages((prev) => [...prev, msg]);
+      setMessages((prev) => [...prev.filter((m) => m.id !== tempId && m.id !== msg.id), msg]);
       setAiSuggestions([]);
     } catch {
+      setMessages((prev) => prev.filter((m) => m.id !== tempId));
       toast(t('تعذر إرسال الرسالة', 'Failed to send message'));
     } finally {
       setBusy(false);
@@ -117,97 +173,122 @@ export function FloatingMessengerDock({
 
   const recipientName = recipientUser?.name || t('المحادثة', 'Chat');
 
-  if (minimized) {
-    return (
-      <div
-        onClick={() => setMinimized(false)}
-        className="fixed bottom-4 end-6 z-50 flex cursor-pointer items-center gap-2.5 rounded-full border border-stone-200 bg-white p-2 shadow-xl transition hover:scale-[1.02] hover:border-amber-400"
-      >
-        <span className="relative">
-          {recipientUser ? (
-            <Avatar user={recipientUser} size={38} ring />
-          ) : (
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-800 font-bold text-white">
-              💬
-            </span>
-          )}
-        </span>
-        <span className="pe-2 text-xs font-bold text-stone-900">{recipientName}</span>
-        <button
-          type="button"
-          onClick={(e) => {
-            e.stopPropagation();
-            onClose();
-          }}
-          className="rounded-full p-1 text-stone-400 hover:bg-stone-100 hover:text-stone-700 cursor-pointer"
-        >
-          <X className="h-3.5 w-3.5" />
-        </button>
-      </div>
-    );
-  }
-
   return (
-    <div className="fixed bottom-4 end-6 z-50 flex h-[470px] w-80 flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-2xl sm:w-[350px]">
-      {/* Header */}
-      <div className="flex items-center justify-between border-b border-stone-800 bg-stone-900 px-3.5 py-2.5 text-white">
-        <div className="flex min-w-0 items-center gap-2.5">
-          {recipientUser && <Avatar user={recipientUser} size={32} />}
-          <div className="min-w-0">
-            <h4 className="truncate text-xs font-bold text-white">{recipientName}</h4>
-            <span className="text-[10px] text-stone-300">
-              {recipientUser?.online ? t('متصل الآن', 'Active now') : t('محادثة مشفّرة', 'Encrypted atelier chat')}
+    <MotionConfig reducedMotion="user">
+      <AnimatePresence mode="wait" initial={false}>
+        {minimized ? (
+          <motion.div
+            key="dock-minimized"
+            initial={{ opacity: 0, y: 12, scale: 0.92 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 10, scale: 0.92 }}
+            transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+            onClick={() => setMinimized(false)}
+            className="fixed bottom-4 end-6 z-50 flex cursor-pointer items-center gap-2.5 rounded-full border border-stone-200 bg-white p-2 shadow-xl transition hover:border-amber-400"
+          >
+            <span className="relative">
+              {recipientUser ? (
+                <Avatar user={recipientUser} size={38} ring />
+              ) : (
+                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-800 font-bold text-white">
+                  💬
+                </span>
+              )}
             </span>
-          </div>
-        </div>
+            <span className="pe-2 text-xs font-bold text-stone-900">{recipientName}</span>
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                onClose();
+              }}
+              className="rounded-full p-1 text-stone-400 hover:bg-stone-100 hover:text-stone-700 cursor-pointer"
+            >
+              <X className="h-3.5 w-3.5" />
+            </button>
+          </motion.div>
+        ) : (
+          <motion.div
+            key={`dock-open-${chatId}`}
+            initial={{ opacity: 0, y: 18, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 14, scale: 0.96 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            className="fixed bottom-4 end-6 z-50 flex h-[480px] w-80 flex-col overflow-hidden rounded-2xl border border-stone-200/90 bg-white shadow-2xl sm:w-[360px]"
+          >
+            {/* Header */}
+            <div className="flex items-center justify-between border-b border-stone-800 bg-stone-900 px-3.5 py-2.5 text-white">
+              <div className="flex min-w-0 items-center gap-2.5">
+                {recipientUser && <Avatar user={recipientUser} size={32} />}
+                <div className="min-w-0">
+                  <h4 className="truncate text-xs font-bold text-white">{recipientName}</h4>
+                  <span className={`text-[10px] ${peerTyping ? 'font-semibold text-emerald-400' : 'text-stone-300'}`}>
+                    {peerTyping
+                      ? t('يكتب الآن…', 'typing…')
+                      : recipientUser?.online
+                      ? t('متصل الآن', 'Active now')
+                      : t('محادثة مشفّرة', 'Encrypted chat')}
+                  </span>
+                </div>
+              </div>
 
-        <div className="flex items-center gap-1 text-stone-300">
-          {onStartCall && (
-            <>
-              <button
-                type="button"
-                title={t('مكالمة صوتية مباشرة', 'Live voice call')}
-                onClick={() => onStartCall(chatId, 'audio', recipientUser)}
-                className="rounded p-1.5 text-amber-300 hover:bg-white/10 hover:text-amber-200 cursor-pointer"
-              >
-                <Phone className="h-3.5 w-3.5" />
-              </button>
-              <button
-                type="button"
-                title={t('مكالمة فيديو مباشرة', 'Live video call')}
-                onClick={() => onStartCall(chatId, 'video', recipientUser)}
-                className="rounded p-1.5 text-amber-300 hover:bg-white/10 hover:text-amber-200 cursor-pointer"
-              >
-                <Video className="h-3.5 w-3.5" />
-              </button>
-            </>
-          )}
-          <button
-            type="button"
-            title={t('تكبير للماسنجر الكامل', 'Expand to full Messenger')}
-            onClick={() => onExpand(chatId)}
-            className="rounded p-1.5 hover:bg-white/10 hover:text-white cursor-pointer"
-          >
-            <Maximize2 className="h-3.5 w-3.5" />
-          </button>
-          <button
-            type="button"
-            title={t('تصغير', 'Minimize')}
-            onClick={() => setMinimized(true)}
-            className="rounded p-1.5 hover:bg-white/10 hover:text-white cursor-pointer"
-          >
-            <Minimize2 className="h-3.5 w-3.5" />
-          </button>
-          <button
-            type="button"
-            title={t('إغلاق', 'Close')}
-            onClick={onClose}
-            className="rounded p-1.5 hover:bg-white/10 hover:text-white cursor-pointer"
-          >
-            <X className="h-3.5 w-3.5" />
-          </button>
-        </div>
-      </div>
+              <div className="flex items-center gap-0.5 text-stone-300 shrink-0">
+                {onStartLive && (
+                  <button
+                    type="button"
+                    title={t('بدء بث حي', 'Go Live')}
+                    onClick={() => onStartLive({ conversationId: chatId, conversationTitle: recipientName })}
+                    className="rounded-lg p-1.5 text-rose-400 hover:bg-white/10 hover:text-rose-300 cursor-pointer"
+                  >
+                    <Radio className="h-3.5 w-3.5" />
+                  </button>
+                )}
+                {onStartCall && (
+                  <>
+                    <button
+                      type="button"
+                      title={t('مكالمة صوتية مباشرة', 'Live voice call')}
+                      onClick={() => onStartCall(chatId, 'audio', recipientUser)}
+                      className="rounded-lg p-1.5 text-amber-300 hover:bg-white/10 hover:text-amber-200 cursor-pointer"
+                    >
+                      <Phone className="h-3.5 w-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      title={t('مكالمة فيديو مباشرة', 'Live video call')}
+                      onClick={() => onStartCall(chatId, 'video', recipientUser)}
+                      className="rounded-lg p-1.5 text-amber-300 hover:bg-white/10 hover:text-amber-200 cursor-pointer"
+                    >
+                      <Video className="h-3.5 w-3.5" />
+                    </button>
+                  </>
+                )}
+                <button
+                  type="button"
+                  title={t('تكبير للماسنجر الكامل', 'Expand to full Messenger')}
+                  onClick={() => onExpand(chatId)}
+                  className="rounded-lg p-1.5 hover:bg-white/10 hover:text-white cursor-pointer"
+                >
+                  <Maximize2 className="h-3.5 w-3.5" />
+                </button>
+                <button
+                  type="button"
+                  title={t('تصغير', 'Minimize')}
+                  onClick={() => setMinimized(true)}
+                  className="rounded-lg p-1.5 hover:bg-white/10 hover:text-white cursor-pointer"
+                >
+                  <Minimize2 className="h-3.5 w-3.5" />
+                </button>
+                <button
+                  type="button"
+                  title={t('إغلاق', 'Close')}
+                  onClick={onClose}
+                  className="rounded-lg p-1.5 hover:bg-white/10 hover:text-white cursor-pointer"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            </div>
 
       {/* Messages Scroll Area */}
       <div className="flex-1 space-y-2.5 overflow-y-auto bg-[#FBF9F5] p-3 text-xs">
@@ -218,52 +299,59 @@ export function FloatingMessengerDock({
         ) : !messages.length ? (
           <div className="py-10 text-center">
             <Sparkles className="mx-auto h-7 w-7 text-amber-700 opacity-70" />
-            <p className="mt-2 text-xs font-bold text-stone-800">
-              {t('ابدأ المحادثة الآن', 'Start the conversation')}
-            </p>
+            <p className="mt-2 text-xs font-bold text-stone-800">{t('ابدأ المحادثة الآن', 'Start the conversation')}</p>
             <p className="mt-0.5 text-[11px] text-stone-500">
               {t('تبادل الخبرات والتركيبات العطرية مع مساعد الرد الذكي', 'Exchange formulas with AI reply assist')}
             </p>
           </div>
         ) : (
-          messages.map((m) => {
-            const isMe = m.mine;
-            return (
-              <div
-                key={m.id}
-                className={`flex flex-col ${isMe ? 'items-end' : 'items-start'}`}
-              >
-                <div
-                  className={`max-w-[82%] rounded-2xl px-3 py-2 text-xs leading-relaxed ${
-                    isMe
-                      ? 'bg-amber-800 text-white rounded-ee-none shadow-xs'
-                      : 'bg-white text-stone-900 border border-stone-200/80 rounded-es-none shadow-xs'
-                  }`}
+          <AnimatePresence initial={false}>
+            {messages.map((m) => {
+              const isMe = m.mine;
+              return (
+                <motion.div
+                  key={m.id}
+                  layout="position"
+                  initial={{ opacity: 0, y: 8, scale: 0.96 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.94 }}
+                  transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                  className={`flex flex-col ${isMe ? 'items-end' : 'items-start'}`}
                 >
-                  {m.kind === 'recipe' ? (
-                    <div className="space-y-1">
-                      <p className={`flex items-center gap-1 font-bold ${isMe ? 'text-amber-200' : 'text-amber-900'}`}>
-                        <FlaskConical className="h-3.5 w-3.5" />
-                        {m.text}
-                      </p>
-                      <p className="text-[10px] opacity-80">
-                        {t('تركيبة عطرية مشاركة', 'Shared fragrance formula')}
-                      </p>
-                    </div>
-                  ) : (
-                    <p className="whitespace-pre-wrap break-words">{m.text}</p>
-                  )}
-                </div>
-                <span className="mt-0.5 flex items-center gap-1 px-1 text-[9px] tabular-nums text-stone-400">
-                  {new Date(m.createdAt).toLocaleTimeString(lang === 'ar' ? 'ar-EG' : 'en-US', {
-                    hour: '2-digit',
-                    minute: '2-digit',
-                  })}
-                  {isMe && <CheckCheck className="h-3 w-3 text-amber-700" />}
-                </span>
-              </div>
-            );
-          })
+                  <div
+                    className={`max-w-[82%] rounded-2xl px-3 py-2 text-xs leading-relaxed ${
+                      m.deleted
+                        ? 'border border-dashed border-stone-300 bg-white/80 italic text-stone-400'
+                        : isMe
+                        ? 'bg-amber-800 text-white rounded-ee-xs shadow-2xs'
+                        : 'bg-white text-stone-900 border border-stone-200/80 rounded-es-xs shadow-2xs'
+                    }`}
+                  >
+                    {m.deleted ? (
+                      t('🚫 تم حذف الرسالة', '🚫 Message deleted')
+                    ) : m.kind === 'recipe' ? (
+                      <div className="space-y-1">
+                        <p className={`flex items-center gap-1 font-bold ${isMe ? 'text-amber-200' : 'text-amber-900'}`}>
+                          <FlaskConical className="h-3.5 w-3.5" />
+                          {m.text}
+                        </p>
+                        <p className="text-[10px] opacity-80">{t('تركيبة عطرية مشاركة', 'Shared fragrance formula')}</p>
+                      </div>
+                    ) : (
+                      <p className="whitespace-pre-wrap break-words">{m.text}</p>
+                    )}
+                  </div>
+                  <span className="mt-0.5 flex items-center gap-1 px-1 text-[9px] tabular-nums text-stone-400">
+                    {new Date(m.createdAt).toLocaleTimeString(lang === 'ar' ? 'ar-EG' : 'en-US', {
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    })}
+                    {isMe && <CheckCheck className="h-3 w-3 text-amber-700" />}
+                  </span>
+                </motion.div>
+              );
+            })}
+          </AnimatePresence>
         )}
         <div ref={endRef} />
       </div>
@@ -333,7 +421,13 @@ export function FloatingMessengerDock({
           className="rounded-full p-1.5 text-amber-800 hover:bg-amber-50 cursor-pointer shrink-0 disabled:opacity-50"
           title={text.trim() ? t('تحسين صياغة الرسالة بالذكاء', 'Polish draft with AI') : t('اقتراح ردود ذكية', 'Suggest smart replies')}
         >
-          {aiBusy ? <Loader2 className="h-4 w-4 animate-spin" /> : text.trim() ? <Wand2 className="h-4 w-4" /> : <Sparkles className="h-4 w-4" />}
+          {aiBusy ? (
+            <Loader2 className="h-4 w-4 animate-spin" />
+          ) : text.trim() ? (
+            <Wand2 className="h-4 w-4" />
+          ) : (
+            <Sparkles className="h-4 w-4" />
+          )}
         </button>
         <button
           type="button"
@@ -346,18 +440,27 @@ export function FloatingMessengerDock({
         <input
           type="text"
           value={text}
-          onChange={(e) => setText(e.target.value)}
+          onChange={(e) => {
+            setText(e.target.value);
+            if (Date.now() - lastTyping.current > 2200) {
+              lastTyping.current = Date.now();
+              sendTypingWs?.(chatId, true);
+            }
+          }}
           placeholder={t('اكتب رسالة…', 'Type a message…')}
-          className="flex-1 min-w-0 rounded-full border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs text-stone-900 outline-none focus:border-amber-600 focus:bg-white"
+          className="flex-1 min-w-0 rounded-xl border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs text-stone-900 outline-none focus:border-amber-600 focus:bg-white"
         />
         <button
           type="submit"
           disabled={!text.trim() || busy}
-          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-amber-800 text-white transition hover:bg-amber-900 disabled:opacity-40 cursor-pointer"
+          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-amber-800 text-white transition hover:bg-amber-900 disabled:opacity-40 cursor-pointer"
         >
-          <Send className="h-3.5 w-3.5" />
+          <Send className="h-3.5 w-3.5 rtl:-scale-x-100" />
         </button>
       </form>
-    </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </MotionConfig>
   );
 }

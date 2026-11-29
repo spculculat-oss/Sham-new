@@ -19,6 +19,7 @@ import {
   BarChart3,
   Box,
   Flame,
+  Droplets,
 } from 'lucide-react';
 import { SupportedLanguage } from '../types/i18n';
 import { t } from '../لغات/i18n';
@@ -145,6 +146,7 @@ export const Header: React.FC<HeaderProps> = ({
         { id: 'concentration', label: t('nav_calc_short', currentLang, t('nav_calc', currentLang)), fullLabel: t('nav_calc', currentLang), icon: FlaskConical },
         { id: 'alcohol', label: t('nav_alcohol_short', currentLang, t('nav_alcohol', currentLang)), fullLabel: t('nav_alcohol', currentLang), icon: FlaskConical },
         { id: 'costing', label: t('nav_costing_short', currentLang, t('nav_costing', currentLang)), fullLabel: t('nav_costing', currentLang), icon: Newspaper },
+        { id: 'cosmetics', label: pickArEn(currentLang, 'قسم التجميل', 'Cosmetics'), fullLabel: pickArEn(currentLang, 'قسم التجميل والعناية الفاخرة', 'Cosmetics & Skincare Studio'), icon: Droplets, isNew: true },
         { id: 'maceration_simulator', label: t('nav_maceration_short', currentLang, t('nav_maceration', currentLang)), fullLabel: t('nav_maceration', currentLang, 'محاكي التعتيق الزمني'), icon: FlaskConical },
       ],
     },
@@ -190,6 +192,14 @@ export const Header: React.FC<HeaderProps> = ({
       label: currentLang === 'ar' ? 'مجتمع شام' : 'Sham Community',
       fullLabel: currentLang === 'ar' ? 'مجتمع شام — المنصة الاجتماعية المدمجة والماسنجر ومجلس النقاش' : 'Sham Community — Integrated Social Platform & Messenger',
       icon: Users,
+      iconColor: 'text-rose-600',
+    },
+    {
+      id: 'cosmetics',
+      type: 'single',
+      label: pickArEn(currentLang, 'التجميل', 'Cosmetics'),
+      fullLabel: pickArEn(currentLang, 'قسم التجميل — معمل العناية والمستحلبات', 'Cosmetics & Skincare Formulation Atelier'),
+      icon: Droplets,
       iconColor: 'text-rose-600',
     },
     {

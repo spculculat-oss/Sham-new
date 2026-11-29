@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { motion, MotionConfig } from 'motion/react';
 import { ArrowLeft, ArrowRight, ExternalLink, MessageCircle, Package, ShoppingCart, Sparkles, Star } from 'lucide-react';
 import { type StoreProduct } from '../utils/storeCatalog';
 import {
@@ -33,6 +34,17 @@ interface Props { productId: number; currentLang: SupportedLanguage; onClose?: (
 const closeness = (a: StoreProduct, b: StoreProduct) =>
   b.families.filter((f) => a.families.includes(f)).length * 3 + (a.gender && a.gender === b.gender ? 2 : 0) +
   (a.brand && a.brand === b.brand ? 1 : 0) + (Math.abs(a.price - b.price) <= a.price * 0.3 ? 1 : 0);
+
+const OUT_OF_STOCK_SHAKE = {
+  x: [0, -4, 4, -3, 3, -1.5, 1.5, 0],
+  rotate: [0, -1.5, 1.5, -1, 1, 0],
+  transition: {
+    duration: 0.7,
+    repeat: Infinity,
+    repeatDelay: 2.8,
+    ease: 'easeInOut' as const,
+  },
+};
 
 export const ProductDetail: React.FC<Props> = ({ productId, currentLang, onClose, onAddToCart }) => {
   const L = useMemo(() => detailLabels(currentLang), [currentLang]);
@@ -81,7 +93,8 @@ export const ProductDetail: React.FC<Props> = ({ productId, currentLang, onClose
   const tag = (text: string) => <span key={text} className="px-2 py-0.5 rounded-full bg-amber-50 border border-amber-100 text-amber-900 text-xs">{text}</span>;
 
   return (
-    <div className="min-h-screen bg-stone-50" dir={dir}>
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-stone-50" dir={dir}>
       <header className="bg-white border-b">
         <div className="max-w-6xl mx-auto px-4 py-3">
           <button type="button" onClick={onClose} className="inline-flex items-center gap-2 text-stone-600 hover:text-stone-900 text-sm cursor-pointer"><Back className="w-4 h-4" />{L.back}</button>
@@ -127,7 +140,15 @@ export const ProductDetail: React.FC<Props> = ({ productId, currentLang, onClose
                   <ShoppingCart className="w-4 h-4" />{cart[product.sku] ? L.inCart.replace('{n}', String(cart[product.sku])) : L.addToCart}
                 </button>
               </div>
-            ) : <p className="py-2.5 rounded-xl bg-stone-100 text-stone-500 text-center">{L.outOfStock}</p>}
+            ) : (
+              <motion.p
+                role="status"
+                animate={OUT_OF_STOCK_SHAKE}
+                className="py-2.5 px-4 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 font-bold text-center shadow-2xs"
+              >
+                {L.outOfStock}
+              </motion.p>
+            )}
             <button type="button" onClick={askShaheen} data-testid="product-ask-shaheen"
               className="w-full py-2.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-900 text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer">
               <MessageCircle className="w-4 h-4" />{L.askShaheen}
@@ -189,6 +210,7 @@ export const ProductDetail: React.FC<Props> = ({ productId, currentLang, onClose
           </div>
         </div>
       )}
-    </div>
+      </div>
+    </MotionConfig>
   );
 };

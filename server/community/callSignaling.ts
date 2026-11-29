@@ -1,27 +1,36 @@
 /**
- * «ماسنجر شام» Live Call Signaling Server (/ws/messenger-calls).
+ * «ماسنجر شام» Real-Time Signaling & Live Broadcast Server (/ws/messenger-calls).
  *
- * Server-authoritative WebSocket signaling for 1:1 and small-group WebRTC audio/video calls:
- * - Authenticates every WebSocket with the community Bearer session token.
- * - Verifies conversation membership and block rules against PostgreSQL/PGlite.
- * - Relays SDP offers/answers, ICE candidates, and mute/camera/screen-share telemetry.
- * - Logs call start, missed, declined, and ended duration markers into chat history.
+ * Server-authoritative WebSocket server for:
+ * - 1:1 & group WebRTC audio/video calls (with live reactions & in-call chat)
+ * - Live Broadcast Rooms («اللايف الحي») with multi-viewer WebRTC streaming, live comments,
+ *   floating emoji reactions, raised hands / guest co-host promotion, and pinned fragrance formulas
+ * - Instant Messenger typing & event push
  */
 import type { Server as HttpServer } from 'node:http';
 import { WebSocketServer, type WebSocket } from 'ws';
 import { newId } from './crypto';
 import type { Community } from './router';
-import { isBlocked, publicUser, USER_COLUMNS, type Ctx } from './service';
+import {
+  broadcastToAllOnline,
+  broadcastToUser,
+  broadcastToUsers,
+  countUserSockets,
+  getLiveStreamsMap,
+  listLiveStreamSummaries,
+  registerUserSocket,
+  sendWs,
+  summarizeLiveStream,
+  unregisterUserSocket,
+  type LiveComment,
+  type LivePinnedFormula,
+  type LiveStreamRoom,
+  type ParticipantInfo,
+} from './realtimeHub';
+import { clean, isBlocked, publicUser, USER_COLUMNS, type Ctx } from './service';
 import * as svc from './service';
 
 export type CallMode = 'audio' | 'video';
-
-interface ParticipantInfo {
-  id: string;
-  name: string;
-  handle: string;
-  avatar: string | null;
-}
 
 interface ActiveCall {
   callId: string;
@@ -38,12 +47,6 @@ interface ActiveCall {
   systemLoggedEnd: boolean;
 }
 
-function sendWs(ws: WebSocket, payload: Record<string, unknown>) {
-  if (ws.readyState === ws.OPEN) {
-    ws.send(JSON.stringify(payload));
-  }
-}
-
 async function appendCallSystemMessage(ctx: Ctx, conversationId: string, senderId: string, text: string) {
   try {
     await ctx.sql.query(
@@ -51,6 +54,14 @@ async function appendCallSystemMessage(ctx: Ctx, conversationId: string, senderI
       [newId('msg'), conversationId, senderId, ctx.vault.seal(text)],
     );
     await ctx.sql.query(`UPDATE conversations SET last_at = clock_timestamp() WHERE id = $1`, [conversationId]);
+    const memberRows = await ctx.sql.query(
+      `SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`,
+      [conversationId],
+    );
+    broadcastToUsers(
+      memberRows.map((r) => String(r.user_id)),
+      { type: 'chat:pulse', conversationId },
+    );
   } catch (err) {
     console.warn('[messenger-calls] failed to log system call event:', err instanceof Error ? err.message : err);
   }
@@ -58,24 +69,28 @@ async function appendCallSystemMessage(ctx: Ctx, conversationId: string, senderI
 
 export function attachMessengerCallServer(server: HttpServer, community: Community) {
   const wss = new WebSocketServer({ noServer: true });
-  const userSockets = new Map<string, Set<WebSocket>>();
   const socketToUser = new Map<WebSocket, ParticipantInfo>();
   const activeCalls = new Map<string, ActiveCall>();
-
-  const broadcastToUser = (userId: string, payload: Record<string, unknown>, exceptSocket?: WebSocket) => {
-    const sockets = userSockets.get(userId);
-    if (!sockets) return;
-    for (const sock of sockets) {
-      if (sock !== exceptSocket) {
-        sendWs(sock, payload);
-      }
-    }
-  };
+  const liveStreams = getLiveStreamsMap();
 
   const broadcastToCall = (call: ActiveCall, payload: Record<string, unknown>, exceptUserId?: string) => {
     for (const uid of call.participants.keys()) {
       if (uid === exceptUserId) continue;
       broadcastToUser(uid, payload);
+    }
+  };
+
+  const broadcastToLiveRoom = (
+    room: LiveStreamRoom,
+    payload: Record<string, unknown>,
+    exceptUserId?: string,
+  ) => {
+    if (room.host.id !== exceptUserId) {
+      broadcastToUser(room.host.id, payload);
+    }
+    for (const vid of room.viewers.keys()) {
+      if (vid === exceptUserId || vid === room.host.id) continue;
+      broadcastToUser(vid, payload);
     }
   };
 
@@ -111,6 +126,26 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
             ? `call_ended:${durationSec}`
             : 'call_missed';
         await appendCallSystemMessage(ctx, call.conversationId, call.callerId, marker);
+      }
+    }
+  };
+
+  const finalizeLiveStream = async (room: LiveStreamRoom) => {
+    if (!liveStreams.has(room.streamId)) return;
+    liveStreams.delete(room.streamId);
+    broadcastToLiveRoom(room, {
+      type: 'live:ended',
+      streamId: room.streamId,
+      title: room.title,
+    });
+    broadcastToAllOnline({
+      type: 'live:rooms',
+      streams: listLiveStreamSummaries(),
+    });
+    if (room.conversationId) {
+      const ctx = await community.ready();
+      if (ctx) {
+        await appendCallSystemMessage(ctx, room.conversationId, room.host.id, `live_ended:${room.title}`);
       }
     }
   };
@@ -169,14 +204,13 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
         };
 
     socketToUser.set(ws, selfInfo);
-    let set = userSockets.get(selfInfo.id);
-    if (!set) {
-      set = new Set();
-      userSockets.set(selfInfo.id, set);
-    }
-    set.add(ws);
+    registerUserSocket(selfInfo.id, ws);
 
-    sendWs(ws, { type: 'ready', userId: selfInfo.id });
+    sendWs(ws, {
+      type: 'ready',
+      userId: selfInfo.id,
+      liveStreams: listLiveStreamSummaries(),
+    });
 
     // If any active ringing call is waiting for this user, surface it right away
     for (const call of activeCalls.values()) {
@@ -222,6 +256,33 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
         return;
       }
 
+      /* ------------------------------- instant typing over WS ------------------------------- */
+      if (type === 'chat:typing') {
+        const conversationId = String(msg.conversationId || '').trim();
+        if (!conversationId) return;
+        const memberRows = await liveCtx.sql
+          .query(
+            `SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`,
+            [conversationId],
+          )
+          .catch(() => []);
+        const isMember = memberRows.some((r) => String(r.user_id) === selfInfo.id);
+        if (!isMember) return;
+        broadcastToUsers(
+          memberRows.map((r) => String(r.user_id)),
+          {
+            type: 'chat:typing',
+            conversationId,
+            userId: selfInfo.id,
+            name: selfInfo.name,
+            active: msg.active !== false,
+          },
+          selfInfo.id,
+        );
+        return;
+      }
+
+      /* ---------------------------------- 1:1 / group calls ---------------------------------- */
       if (type === 'call:start') {
         const conversationId = String(msg.conversationId || '').trim();
         const mode: CallMode = msg.mode === 'video' ? 'video' : 'audio';
@@ -252,14 +313,12 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
             sendWs(ws, { type: 'call:error', code: 'BLOCKED' });
             return;
           }
-          // Unhide direct chat if the peer had hidden it
           await liveCtx.sql.query(
             `UPDATE members SET left_at = NULL WHERE conversation_id = $1 AND user_id = $2`,
             [conversationId, others[0].id],
           );
         }
 
-        // Prevent duplicate simultaneous call by same caller in same chat
         for (const existing of activeCalls.values()) {
           if (existing.conversationId === conversationId && existing.callerId === selfInfo.id) {
             await finalizeCall(existing, 'hangup', selfInfo.id);
@@ -299,7 +358,7 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
 
         const onlinePeerIds = others
           .map((o) => String(o.id))
-          .filter((uid) => (userSockets.get(uid)?.size || 0) > 0);
+          .filter((uid) => countUserSockets(uid) > 0);
 
         await appendCallSystemMessage(liveCtx, conversationId, selfInfo.id, `call_started:${mode}`);
 
@@ -342,14 +401,9 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
         }
         call.acceptedIds.add(selfInfo.id);
         if (!call.connectedAt) call.connectedAt = Date.now();
-        if (msg.mode === 'video' || msg.mode === 'audio') {
-          // keep requested media preference for peer UI awareness
-        }
 
-        // Dismiss ringing popup on this user's other open tabs
         broadcastToUser(selfInfo.id, { type: 'call:dismiss', callId }, ws);
 
-        // Notify all other accepted participants so WebRTC offer/answer handshake begins
         for (const uid of call.acceptedIds) {
           if (uid === selfInfo.id) continue;
           broadcastToUser(uid, {
@@ -416,11 +470,323 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
         return;
       }
 
+      if (type === 'call:reaction') {
+        const callId = String(msg.callId || '');
+        const emoji = clean(msg.emoji, 12);
+        const call = activeCalls.get(callId);
+        if (!call || !call.participants.has(selfInfo.id) || !emoji) return;
+        broadcastToCall(call, {
+          type: 'call:reaction',
+          callId,
+          id: newId('creact'),
+          userId: selfInfo.id,
+          userName: selfInfo.name,
+          emoji,
+        });
+        return;
+      }
+
+      if (type === 'call:chat') {
+        const callId = String(msg.callId || '');
+        const text = clean(msg.text, 500);
+        const call = activeCalls.get(callId);
+        if (!call || !call.participants.has(selfInfo.id) || !text) return;
+        broadcastToCall(call, {
+          type: 'call:chat',
+          callId,
+          id: newId('cmsg'),
+          user: selfInfo,
+          text,
+          at: new Date().toISOString(),
+        });
+        return;
+      }
+
       if (type === 'call:end') {
         const callId = String(msg.callId || '');
         const call = activeCalls.get(callId);
         if (!call || !call.participants.has(selfInfo.id)) return;
         await finalizeCall(call, call.connectedAt ? 'hangup' : 'missed', selfInfo.id);
+        return;
+      }
+
+      /* ------------------------- Live Broadcast Rooms («اللايف الحي») ------------------------- */
+      if (type === 'live:list') {
+        sendWs(ws, { type: 'live:rooms', streams: listLiveStreamSummaries() });
+        return;
+      }
+
+      if (type === 'live:start') {
+        const title = clean(msg.title, 120) || `${selfInfo.name} · Live`;
+        const category = clean(msg.category, 40) || 'atelier';
+        const conversationId = typeof msg.conversationId === 'string' && msg.conversationId.trim()
+          ? msg.conversationId.trim()
+          : null;
+
+        if (conversationId) {
+          const [mb] = await liveCtx.sql.query(
+            `SELECT 1 FROM members WHERE conversation_id = $1 AND user_id = $2 AND left_at IS NULL`,
+            [conversationId, selfInfo.id],
+          );
+          if (!mb) {
+            sendWs(ws, { type: 'live:error', code: 'NOT_FOUND' });
+            return;
+          }
+        }
+
+        // End any previous live broadcast held by this host
+        for (const existing of liveStreams.values()) {
+          if (existing.host.id === selfInfo.id) {
+            await finalizeLiveStream(existing);
+          }
+        }
+
+        let pinnedFormula: LivePinnedFormula | null = null;
+        if (msg.pinnedFormula && typeof msg.pinnedFormula === 'object') {
+          const fTitle = clean((msg.pinnedFormula as Record<string, unknown>).title, 100);
+          if (fTitle) {
+            pinnedFormula = {
+              id: typeof (msg.pinnedFormula as Record<string, unknown>).id === 'string'
+                ? String((msg.pinnedFormula as Record<string, unknown>).id)
+                : undefined,
+              title: fTitle,
+              subtitle: clean((msg.pinnedFormula as Record<string, unknown>).subtitle, 120) || undefined,
+            };
+          }
+        }
+
+        const streamId = newId('live');
+        const room: LiveStreamRoom = {
+          streamId,
+          title,
+          category,
+          conversationId,
+          host: selfInfo,
+          startedAt: new Date().toISOString(),
+          viewers: new Map(),
+          coHostIds: new Set(),
+          raisedHands: new Map(),
+          comments: [],
+          pinnedFormula,
+        };
+        liveStreams.set(streamId, room);
+
+        const summary = summarizeLiveStream(room);
+        sendWs(ws, { type: 'live:created', stream: summary });
+
+        if (conversationId) {
+          await appendCallSystemMessage(liveCtx, conversationId, selfInfo.id, `live_started:${title}`);
+        }
+
+        broadcastToAllOnline({
+          type: 'live:rooms',
+          streams: listLiveStreamSummaries(),
+        });
+        broadcastToAllOnline(
+          {
+            type: 'live:started',
+            stream: summary,
+          },
+          selfInfo.id,
+        );
+        return;
+      }
+
+      if (type === 'live:join') {
+        const streamId = String(msg.streamId || '').trim();
+        const room = liveStreams.get(streamId);
+        if (!room) {
+          sendWs(ws, { type: 'live:ended', streamId });
+          return;
+        }
+        if (room.host.id === selfInfo.id) {
+          sendWs(ws, {
+            type: 'live:joined',
+            stream: summarizeLiveStream(room),
+            comments: room.comments,
+            viewers: [...room.viewers.values()],
+            raisedHands: [...room.raisedHands.values()],
+          });
+          return;
+        }
+
+        room.viewers.set(selfInfo.id, selfInfo);
+        const summary = summarizeLiveStream(room);
+        sendWs(ws, {
+          type: 'live:joined',
+          stream: summary,
+          comments: room.comments,
+          viewers: [...room.viewers.values()],
+          raisedHands: [...room.raisedHands.values()],
+        });
+
+        // Ask Host (and any active co-hosts) to open WebRTC stream toward this viewer
+        broadcastToUser(room.host.id, {
+          type: 'live:viewer-joined',
+          streamId,
+          viewer: selfInfo,
+          viewerCount: room.viewers.size,
+        });
+        broadcastToLiveRoom(
+          room,
+          {
+            type: 'live:viewer-count',
+            streamId,
+            viewerCount: room.viewers.size,
+            viewers: [...room.viewers.values()],
+          },
+          room.host.id,
+        );
+        broadcastToAllOnline({ type: 'live:rooms', streams: listLiveStreamSummaries() });
+        return;
+      }
+
+      if (type === 'live:leave') {
+        const streamId = String(msg.streamId || '').trim();
+        const room = liveStreams.get(streamId);
+        if (!room) return;
+        room.viewers.delete(selfInfo.id);
+        room.coHostIds.delete(selfInfo.id);
+        room.raisedHands.delete(selfInfo.id);
+        broadcastToLiveRoom(room, {
+          type: 'live:viewer-left',
+          streamId,
+          viewerId: selfInfo.id,
+          viewerCount: room.viewers.size,
+          viewers: [...room.viewers.values()],
+          coHostIds: [...room.coHostIds],
+        });
+        broadcastToAllOnline({ type: 'live:rooms', streams: listLiveStreamSummaries() });
+        return;
+      }
+
+      if (type === 'live:signal') {
+        const streamId = String(msg.streamId || '').trim();
+        const toUserId = String(msg.toUserId || '').trim();
+        const signalType = String(msg.signalType || '');
+        const room = liveStreams.get(streamId);
+        if (!room || !['offer', 'answer', 'ice'].includes(signalType)) return;
+        const senderInRoom = room.host.id === selfInfo.id || room.viewers.has(selfInfo.id);
+        const targetInRoom = room.host.id === toUserId || room.viewers.has(toUserId);
+        if (!senderInRoom || !targetInRoom) return;
+
+        broadcastToUser(toUserId, {
+          type: 'live:signal',
+          streamId,
+          fromUserId: selfInfo.id,
+          signalType,
+          payload: msg.payload,
+        });
+        return;
+      }
+
+      if (type === 'live:comment') {
+        const streamId = String(msg.streamId || '').trim();
+        const text = clean(msg.text, 400);
+        const room = liveStreams.get(streamId);
+        if (!room || !text) return;
+        if (room.host.id !== selfInfo.id && !room.viewers.has(selfInfo.id)) return;
+        const comment: LiveComment = {
+          id: newId('lc'),
+          user: selfInfo,
+          text,
+          at: new Date().toISOString(),
+        };
+        room.comments.push(comment);
+        if (room.comments.length > 60) room.comments.shift();
+        broadcastToLiveRoom(room, {
+          type: 'live:comment',
+          streamId,
+          comment,
+        });
+        return;
+      }
+
+      if (type === 'live:reaction') {
+        const streamId = String(msg.streamId || '').trim();
+        const emoji = clean(msg.emoji, 12);
+        const room = liveStreams.get(streamId);
+        if (!room || !emoji) return;
+        broadcastToLiveRoom(room, {
+          type: 'live:reaction',
+          streamId,
+          id: newId('lr'),
+          userId: selfInfo.id,
+          emoji,
+        });
+        return;
+      }
+
+      if (type === 'live:hand-raise') {
+        const streamId = String(msg.streamId || '').trim();
+        const room = liveStreams.get(streamId);
+        if (!room || !room.viewers.has(selfInfo.id)) return;
+        const raised = msg.raised !== false;
+        if (raised) room.raisedHands.set(selfInfo.id, selfInfo);
+        else room.raisedHands.delete(selfInfo.id);
+
+        broadcastToUser(room.host.id, {
+          type: 'live:raised-hands',
+          streamId,
+          raisedHands: [...room.raisedHands.values()],
+        });
+        return;
+      }
+
+      if (type === 'live:admit-guest') {
+        const streamId = String(msg.streamId || '').trim();
+        const guestId = String(msg.guestId || '').trim();
+        const allow = msg.allow !== false;
+        const room = liveStreams.get(streamId);
+        if (!room || room.host.id !== selfInfo.id || !room.viewers.has(guestId)) return;
+
+        room.raisedHands.delete(guestId);
+        if (allow) room.coHostIds.add(guestId);
+        else room.coHostIds.delete(guestId);
+
+        broadcastToUser(room.host.id, {
+          type: 'live:raised-hands',
+          streamId,
+          raisedHands: [...room.raisedHands.values()],
+        });
+        broadcastToLiveRoom(room, {
+          type: 'live:cohosts',
+          streamId,
+          coHostIds: [...room.coHostIds],
+          targetUserId: guestId,
+          admitted: allow,
+        });
+        return;
+      }
+
+      if (type === 'live:pin-formula') {
+        const streamId = String(msg.streamId || '').trim();
+        const room = liveStreams.get(streamId);
+        if (!room || room.host.id !== selfInfo.id) return;
+        const f = msg.formula as Record<string, unknown> | null;
+        if (f && typeof f === 'object' && clean(f.title, 100)) {
+          room.pinnedFormula = {
+            id: typeof f.id === 'string' ? f.id : undefined,
+            title: clean(f.title, 100),
+            subtitle: clean(f.subtitle, 120) || undefined,
+          };
+        } else {
+          room.pinnedFormula = null;
+        }
+        broadcastToLiveRoom(room, {
+          type: 'live:pinned-formula',
+          streamId,
+          pinnedFormula: room.pinnedFormula,
+        });
+        broadcastToAllOnline({ type: 'live:rooms', streams: listLiveStreamSummaries() });
+        return;
+      }
+
+      if (type === 'live:end') {
+        const streamId = String(msg.streamId || '').trim();
+        const room = liveStreams.get(streamId);
+        if (!room || room.host.id !== selfInfo.id) return;
+        await finalizeLiveStream(room);
       }
     });
 
@@ -428,17 +794,32 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
       const info = socketToUser.get(ws);
       socketToUser.delete(ws);
       if (!info) return;
-      const setForUser = userSockets.get(info.id);
-      if (setForUser) {
-        setForUser.delete(ws);
-        if (setForUser.size === 0) {
-          userSockets.delete(info.id);
-          // Clean up any active call where this user was caller or sole connected peer
-          for (const call of activeCalls.values()) {
-            if (!call.participants.has(info.id)) continue;
-            if (call.callerId === info.id || (!call.isGroup && call.acceptedIds.has(info.id))) {
-              await finalizeCall(call, 'disconnect', info.id);
-            }
+      const remaining = unregisterUserSocket(info.id, ws);
+      if (remaining === 0) {
+        // Clean up any active call where this user was caller or sole connected peer
+        for (const call of activeCalls.values()) {
+          if (!call.participants.has(info.id)) continue;
+          if (call.callerId === info.id || (!call.isGroup && call.acceptedIds.has(info.id))) {
+            await finalizeCall(call, 'disconnect', info.id);
+          }
+        }
+        // Clean up any live stream hosted or viewed by this user
+        for (const room of liveStreams.values()) {
+          if (room.host.id === info.id) {
+            await finalizeLiveStream(room);
+          } else if (room.viewers.has(info.id)) {
+            room.viewers.delete(info.id);
+            room.coHostIds.delete(info.id);
+            room.raisedHands.delete(info.id);
+            broadcastToLiveRoom(room, {
+              type: 'live:viewer-left',
+              streamId: room.streamId,
+              viewerId: info.id,
+              viewerCount: room.viewers.size,
+              viewers: [...room.viewers.values()],
+              coHostIds: [...room.coHostIds],
+            });
+            broadcastToAllOnline({ type: 'live:rooms', streams: listLiveStreamSummaries() });
           }
         }
       }

@@ -622,6 +622,35 @@ const LabSectionSculpture: React.FC<{
           </group>
         );
 
+      case 'cosmetics':
+        // Double-wall Cream Jar + Amber Serum Dropper Bottle
+        return (
+          <group>
+            <mesh ref={partBRef as React.Ref<THREE.Mesh>} position={[-0.14, -0.06, 0]} castShadow={!isSoftwareGl}>
+              <cylinderGeometry args={[0.24, 0.24, 0.24, 24]} />
+              <meshPhysicalMaterial {...glassProps} />
+            </mesh>
+            <mesh ref={partARef as React.Ref<THREE.Mesh>} position={[-0.14, 0.14, 0]}>
+              <cylinderGeometry args={[0.245, 0.245, 0.08, 24]} />
+              <meshStandardMaterial color={0xd4af37} metalness={0.88} roughness={0.22} />
+            </mesh>
+            <mesh position={[0.24, 0.04, 0.06]} castShadow={!isSoftwareGl}>
+              <cylinderGeometry args={[0.11, 0.12, 0.34, 18]} />
+              <meshStandardMaterial
+                color={accentHex}
+                metalness={0.35}
+                roughness={0.18}
+                emissive={accentHex}
+                emissiveIntensity={emissiveBoost}
+              />
+            </mesh>
+            <mesh position={[0.24, 0.26, 0.06]}>
+              <cylinderGeometry args={[0.045, 0.06, 0.12, 16]} />
+              <meshStandardMaterial color={0x292524} metalness={0.6} roughness={0.25} />
+            </mesh>
+          </group>
+        );
+
       default:
         // Country / Privacy / Default Faceted Crest Gem + Halo
         return (

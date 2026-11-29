@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { motion, MotionConfig } from 'motion/react';
 import {
   Users,
   DollarSign,
@@ -13,6 +14,7 @@ import {
   MessageSquare,
   Phone,
   Ban,
+  AlertTriangle,
 } from 'lucide-react';
 import { SupportedLanguage } from '../types/i18n';
 import { LText, makeT } from '../لغات/localize';
@@ -30,6 +32,18 @@ import {
 } from '../utils/merchantDataStore';
 import { PLATFORM_MARGIN_PERCENT } from '../config/margin';
 import { StoreSalesCategoryChart } from './StoreSalesCategoryChart';
+
+const MERCHANT_STOCKOUT_BADGE_SHAKE = {
+  rotate: [0, -6, 6, -4.5, 4.5, -2.5, 2.5, 0],
+  x: [0, -3, 3, -2, 2, -1, 1, 0],
+  scale: [1, 1.05, 1.05, 1.02, 1],
+  transition: {
+    duration: 0.7,
+    repeat: Infinity,
+    repeatDelay: 2.5,
+    ease: 'easeInOut' as const,
+  },
+};
 
 const S: Record<string, LText> = {
   page_title: { ar:'لوحة تحكم الإدارة — التجار والطلبات', en:'Admin Dashboard — Merchants & Orders', fr:'Tableau de bord Admin — Marchands', es:'Panel de Admin — Mercaderes', it:'Dashboard Amministratore — Mercanti', de:'Admin-Dashboard — Händler', ru:'Панель администратора — Торговцы', zh:'管理员面板 — 商家', tr:'Yönetici Paneli — Ticaretçiler', fa:'پنل مدیریت — تجار' },
@@ -91,6 +105,8 @@ const S: Record<string, LText> = {
   order_status_delivered: { ar:'تسليم', en:'Delivered', fr:'Livré', es:'Entregado', it:'Consegnato', de:'Zugegangen', ru:'Доставлен', zh:'已送达', tr:'Teslim Edildi', fa:'تحویل شده' },
   order_status_completed: { ar:'مكتمل', en:'Completed', fr:'Terminé', es:'Completado', it:'Completato', de:'Abgeschlossen', ru:'Завершен', zh:'已完成', tr:'Tamamlandı', fa:'تکمیل شده' },
   order_status_cancelled: { ar:'ملغى', en:'Cancelled', fr:'Annulé', es:'Cancelado', it:'Annullato', de:'Storniert', ru:'Отменен', zh:'已取消', tr:'İptal Edildi', fa:'لغو شده' },
+  out_of_stock: { ar:'نفد المخزون', en:'Out of stock', fr:'Rupture de stock', es:'Agotado', it:'Esaurito', de:'Ausverkauft', ru:'Нет в наличии', zh:'缺货', tr:'Stok tükendi', fa:'ناموجود' },
+  stock_label: { ar:'المخزون', en:'Stock', fr:'Stock', es:'Stock', it:'Scorte', de:'Bestand', ru:'Склад', zh:'库存', tr:'Stok', fa:'موجودی' },
 };
 
 export const AdminMerchantManagement: React.FC<{
@@ -244,6 +260,7 @@ export const AdminMerchantManagement: React.FC<{
   );
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm p-4">
       <div className="w-full max-w-6xl max-h-[95vh] overflow-hidden rounded-2xl bg-white shadow-2xl animate-in fade-in zoom-in-95 flex flex-col">
         {/* Header */}
@@ -501,14 +518,30 @@ export const AdminMerchantManagement: React.FC<{
                       <p className="text-xs text-stone-400 text-center py-3">{L('no_data')}</p>
                     ) : (
                       <div className="max-h-48 overflow-auto rounded-lg border border-stone-200">
-                        {products.map(p=>(
-                          <div key={p.id} className="flex items-center justify-between px-4 py-2 border-b border-stone-100 text-xs">
-                            <div className="flex items-center gap-2">
+                        {products.map(p=>{
+                          const isOutOfStock = (p.stock ?? 0) <= 0;
+                          return (
+                          <div key={p.id} className={`flex items-center justify-between px-4 py-2 border-b text-xs ${isOutOfStock ? 'critical-stock-row border-rose-400' : 'border-stone-100'}`}>
+                            <div className="flex flex-wrap items-center gap-2">
                               <span className={`px-1.5 py-0.5 rounded text-[10px] font-bold ${
                                 p.approvalStatus==='approved'?'bg-emerald-100 text-emerald-800':
                                 p.approvalStatus==='rejected'?'bg-red-100 text-red-800':'bg-amber-100 text-amber-800'
                               }`}>{p.approvalStatus}</span>
                               <span className="font-medium text-stone-800">{p.nameAr||p.sku}</span>
+                              {isOutOfStock ? (
+                                <motion.span
+                                  role="alert"
+                                  animate={MERCHANT_STOCKOUT_BADGE_SHAKE}
+                                  className="inline-flex items-center gap-1 rounded-md border border-rose-300 bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800 shadow-2xs origin-center"
+                                >
+                                  <AlertTriangle className="w-3 h-3 shrink-0" />
+                                  {L('out_of_stock')}
+                                </motion.span>
+                              ) : (
+                                <span className="text-[10px] text-stone-500">
+                                  {L('stock_label')}: <b className={(p.stock ?? 0) <= 3 ? 'text-red-700' : 'text-stone-700'}>{p.stock}</b>
+                                </span>
+                              )}
                             </div>
                             <div className="text-right font-mono">
                               <div className="text-stone-500">{L('margin_to_merchant')}: {p.costPrice}</div>
@@ -522,7 +555,8 @@ export const AdminMerchantManagement: React.FC<{
                               <button onClick={()=>deleteMerchantProduct(p.id)} className="p-1 rounded hover:bg-red-100"><Trash2 className="w-3 h-3 text-red-600"/></button>
                             </div>
                           </div>
-                        ))}
+                          );
+                        })}
                       </div>
                     )}
                   </div>
@@ -650,5 +684,6 @@ export const AdminMerchantManagement: React.FC<{
         )}
       </div>
     </div>
+    </MotionConfig>
   );
 };

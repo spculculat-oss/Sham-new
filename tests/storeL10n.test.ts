@@ -2,6 +2,8 @@
 // The rule the visitor sees: language → English → Arabic → key, so a non-Arabic visitor must never
 // meet Arabic text, and every language must carry the scent-profile labels and the store's controls.
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import test from 'node:test';
 import { SUPPORTED_LANGUAGES, type SupportedLanguage } from '../src/types/i18n';
 import { STORE_BASE_LANGS, STORE_CORE_KEYS, type StoreTextKey } from '../src/لغات/storeKeys';
@@ -196,4 +198,18 @@ test('the storefront and the product page themselves render without Arabic for a
     if (code === 'ar') continue;
     assert.ok(!ARABIC.test(html), `<${code} product page> leaked Arabic into the page`);
   }
+});
+
+test('Storefront and ProductDetail out-of-stock badges use Framer Motion shake and hover animations with reduced-motion support', () => {
+  const storefrontSrc = readFileSync(join(process.cwd(), 'src/components/Storefront.tsx'), 'utf8');
+  assert.match(storefrontSrc, /from ['"]motion\/react['"]/);
+  assert.match(storefrontSrc, /<MotionConfig\s+reducedMotion="user">/);
+  assert.match(storefrontSrc, /<motion\.article\b/);
+  assert.match(storefrontSrc, /whileHover=\{PRODUCT_CARD_HOVER_PULSE\}/);
+  assert.match(storefrontSrc, /OUT_OF_STOCK_BADGE_SHAKE/);
+
+  const detailSrc = readFileSync(join(process.cwd(), 'src/components/ProductDetail.tsx'), 'utf8');
+  assert.match(detailSrc, /from ['"]motion\/react['"]/);
+  assert.match(detailSrc, /<MotionConfig\s+reducedMotion="user">/);
+  assert.match(detailSrc, /OUT_OF_STOCK_SHAKE/);
 });

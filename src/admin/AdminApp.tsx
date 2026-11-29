@@ -1,5 +1,6 @@
 import { T, adminDir, useAdminLanguage, reactiveMap, TP, listSep, adminLocale } from './adminL10n';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { motion, AnimatePresence, MotionConfig } from 'motion/react';
 import {
   Activity, ArrowRight, ArrowDownToLine, BookOpen, Bot, Boxes, ClipboardList, Cpu, Database, Download, FlaskConical, Headset, KeyRound,
   BellRing, CheckCircle2, CircleAlert, EyeOff, LayoutDashboard, Lightbulb, Loader2, LogOut, MessagesSquare, Plus, RefreshCw, Save, Send,
@@ -19,6 +20,29 @@ import { apiUrl, isStaticHosting } from '../utils/api';
 import { parseDoctorIssue, type DoctorReport } from './doctorReport';
 
 type Tab = 'overview' | 'community' | 'agent' | 'quality' | 'requests' | 'conversations' | 'products' | 'knowledge' | 'services' | 'engines' | 'shaheen' | 'emails' | 'doctor' | 'supervisor' | 'sandbox' | 'updates';
+
+const STOCKOUT_CARD_SHAKE = {
+  x: [0, -5, 5, -4, 4, -2, 2, 0],
+  transition: { duration: 0.55, ease: 'easeInOut' as const },
+};
+
+const STOCKOUT_CARD_HOVER_SHAKE = {
+  x: [0, -3.5, 3.5, -2.5, 2.5, -1, 1, 0],
+  y: -2,
+  transition: { duration: 0.48, ease: 'easeInOut' as const },
+};
+
+const STOCKOUT_BADGE_PERIODIC_SHAKE = {
+  rotate: [0, -6, 6, -4.5, 4.5, -2.5, 2.5, 0],
+  x: [0, -3, 3, -2, 2, -1, 1, 0],
+  scale: [1, 1.05, 1.05, 1.02, 1],
+  transition: {
+    duration: 0.7,
+    repeat: Infinity,
+    repeatDelay: 2.5,
+    ease: 'easeInOut' as const,
+  },
+};
 interface EngineStatus { id: EngineId; name: string; model: string; configured: boolean; kind: string }
 interface LowStockItem {
   id: string;
@@ -189,7 +213,11 @@ export default function AdminApp() {
 }
 
 function Shell({ children }: { children: React.ReactNode }) {
-  return <div dir={adminDir()} className="min-h-screen bg-stone-100 text-stone-900 font-sans">{children}</div>;
+  return (
+    <MotionConfig reducedMotion="user">
+      <div dir={adminDir()} className="min-h-screen bg-stone-100 text-stone-900 font-sans">{children}</div>
+    </MotionConfig>
+  );
 }
 
 function Header({ title, subtitle, actions }: { title: string; subtitle?: string; actions?: React.ReactNode }) {
@@ -308,27 +336,55 @@ function OverviewPanel({ go }: { go: (t: Tab) => void }) {
               [T('أسئلة بلا إجابة (فجوات)'), data.counts.gapsOpen ?? 0, 'quality', 'text-orange-700'],
               [T('تقييمات إيجابية 👍'), data.counts.feedbackUp ?? 0, 'quality', 'text-emerald-700'],
               [T('تقييمات سلبية 👎'), data.counts.feedbackDown ?? 0, 'quality', 'text-red-700'],
-            ].map(([label, value, target, color]) => (
-              <button key={label as string} onClick={() => go(target as Tab)} className={`${card} text-start hover:border-amber-400`}>
-                <p className="text-xs text-stone-500">{label}</p><p className={`text-3xl font-bold mt-1 ${color}`}>{value as number}</p>
-              </button>
-            ))}
+            ].map(([label, value, target, color]) => {
+              const isLowStockKpi = target === 'products' && Number(value) > 0;
+              return (
+                <motion.button
+                  key={label as string}
+                  onClick={() => go(target as Tab)}
+                  initial={isLowStockKpi ? { opacity: 0, x: -4 } : false}
+                  animate={isLowStockKpi ? { opacity: 1, x: [0, -4, 4, -2, 2, 0] } : { opacity: 1 }}
+                  whileHover={isLowStockKpi ? STOCKOUT_CARD_HOVER_SHAKE : { y: -2 }}
+                  transition={{ duration: 0.45 }}
+                  className={`${card} text-start hover:border-amber-400 cursor-pointer ${isLowStockKpi ? 'border-rose-200 bg-rose-50/30' : ''}`}
+                >
+                  <p className="text-xs text-stone-500">{label}</p>
+                  <p className={`text-3xl font-bold mt-1 ${color}`}>{value as number}</p>
+                </motion.button>
+              );
+            })}
           </div>
 
           {/* Interactive Low-Stock Reorder Alert Panel */}
-          <section className={`rounded-2xl border p-4 shadow-sm ${lowItems.length ? 'border-amber-300 bg-gradient-to-br from-amber-50/70 via-white to-rose-50/40' : 'border-emerald-200 bg-emerald-50/40'}`}>
+          <motion.section
+            role={lowItems.length ? 'alert' : undefined}
+            initial={lowItems.length ? { opacity: 0, y: 8 } : false}
+            animate={
+              zeroItems.length > 0
+                ? { opacity: 1, y: 0, x: [0, -4, 4, -2.5, 2.5, 0] }
+                : { opacity: 1, y: 0 }
+            }
+            transition={{ duration: 0.5, ease: 'easeInOut' }}
+            className={`rounded-2xl border p-4 shadow-sm ${lowItems.length ? 'border-amber-300 bg-gradient-to-br from-amber-50/70 via-white to-rose-50/40' : 'border-emerald-200 bg-emerald-50/40'}`}
+          >
             <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-stone-200/70">
               <div className="flex items-start gap-2.5">
-                <div className={`mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${lowItems.length ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-700'}`}>
+                <motion.div
+                  animate={lowItems.length ? STOCKOUT_BADGE_PERIODIC_SHAKE : undefined}
+                  className={`mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${lowItems.length ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-700'}`}
+                >
                   {lowItems.length ? <TriangleAlert className="w-5 h-5" /> : <CheckCircle2 className="w-5 h-5" />}
-                </div>
+                </motion.div>
                 <div>
                   <h2 className="font-bold text-sm text-stone-900 flex items-center gap-2">
                     {T('تنبيهات مخزون حد الطلب')}
                     {lowItems.length > 0 && (
-                      <span className="rounded-md bg-rose-600 px-2 py-0.5 text-[11px] font-bold text-white">
+                      <motion.span
+                        animate={zeroItems.length > 0 ? STOCKOUT_BADGE_PERIODIC_SHAKE : undefined}
+                        className="rounded-md bg-rose-600 px-2 py-0.5 text-[11px] font-bold text-white inline-block"
+                      >
                         {lowItems.length}
-                      </span>
+                      </motion.span>
                     )}
                   </h2>
                   <p className="text-xs text-stone-600 mt-0.5">
@@ -388,69 +444,95 @@ function OverviewPanel({ go }: { go: (t: Tab) => void }) {
 
             {lowItems.length > 0 && (
               <div className="mt-3 grid gap-2.5 md:grid-cols-2">
-                {filteredLowItems.map((item) => {
-                  const isZero = item.stock === 0;
-                  const isCritical = item.stock > 0 && item.stock <= 2;
-                  const badgeCls = isZero
-                    ? 'bg-rose-100 text-rose-800 border-rose-200'
-                    : isCritical
-                      ? 'bg-orange-100 text-orange-800 border-orange-200'
-                      : 'bg-amber-100 text-amber-900 border-amber-200';
-                  const severityLabel = isZero ? T('نفد المخزون') : isCritical ? T('مخزون حرج') : T('وصل لحد الطلب');
-                  const ratio = Math.min(100, Math.round((item.stock / Math.max(1, item.reorderLevel)) * 100));
+                <AnimatePresence mode="popLayout">
+                  {filteredLowItems.map((item) => {
+                    const isZero = item.stock === 0;
+                    const isCritical = item.stock > 0 && item.stock <= 2;
+                    const badgeCls = isZero
+                      ? 'bg-rose-100 text-rose-800 border-rose-200'
+                      : isCritical
+                        ? 'bg-orange-100 text-orange-800 border-orange-200'
+                        : 'bg-amber-100 text-amber-900 border-amber-200';
+                    const severityLabel = isZero ? T('نفد المخزون') : isCritical ? T('مخزون حرج') : T('وصل لحد الطلب');
+                    const ratio = Math.min(100, Math.round((item.stock / Math.max(1, item.reorderLevel)) * 100));
 
-                  return (
-                    <div key={item.id} className="flex flex-col justify-between gap-2.5 rounded-xl border border-stone-200 bg-white p-3 shadow-xs">
-                      <div className="flex items-start justify-between gap-2">
-                        <div className="min-w-0">
-                          <div className="flex flex-wrap items-center gap-1.5">
-                            <span className={`rounded-md border px-2 py-0.5 text-[10px] font-bold ${badgeCls}`}>
-                              {severityLabel}
-                            </span>
-                            <span className="font-mono text-[11px] text-stone-400" dir="ltr">{item.sku}</span>
-                            {item.openPoCount > 0 && (
-                              <span className="rounded-md bg-sky-100 px-2 py-0.5 text-[10px] font-bold text-sky-800">
-                                {TP('طلب شراء مفتوح ({n})', { n: item.openPoCount })}
-                              </span>
-                            )}
+                    return (
+                      <motion.div
+                        key={item.id}
+                        layout
+                        role={isZero || isCritical ? 'alert' : undefined}
+                        initial={{ opacity: 0, y: 8 }}
+                        animate={
+                          isZero
+                            ? { opacity: 1, y: 0, ...STOCKOUT_CARD_SHAKE }
+                            : isCritical
+                              ? { opacity: 1, y: 0, x: [0, -3, 3, -1.5, 1.5, 0], transition: { duration: 0.42 } }
+                              : { opacity: 1, y: 0 }
+                        }
+                        exit={{ opacity: 0, scale: 0.95 }}
+                        whileHover={isZero || isCritical ? STOCKOUT_CARD_HOVER_SHAKE : { y: -2 }}
+                        className={`flex flex-col justify-between gap-2.5 rounded-xl border bg-white p-3 shadow-xs transition-colors ${
+                          isZero ? 'border-rose-300 ring-1 ring-rose-200/70' : isCritical ? 'border-orange-200' : 'border-stone-200'
+                        }`}
+                      >
+                        <div className="flex items-start justify-between gap-2">
+                          <div className="min-w-0">
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <motion.span
+                                animate={isZero ? STOCKOUT_BADGE_PERIODIC_SHAKE : undefined}
+                                className={`inline-block rounded-md border px-2 py-0.5 text-[10px] font-bold ${badgeCls}`}
+                              >
+                                {severityLabel}
+                              </motion.span>
+                              <span className="font-mono text-[11px] text-stone-400" dir="ltr">{item.sku}</span>
+                              {item.openPoCount > 0 && (
+                                <span className="rounded-md bg-sky-100 px-2 py-0.5 text-[10px] font-bold text-sky-800">
+                                  {TP('طلب شراء مفتوح ({n})', { n: item.openPoCount })}
+                                </span>
+                              )}
+                            </div>
+                            <p className="mt-1 truncate text-sm font-bold text-stone-900">
+                              {item.nameAr || item.nameEn}
+                            </p>
                           </div>
-                          <p className="mt-1 truncate text-sm font-bold text-stone-900">
-                            {item.nameAr || item.nameEn}
-                          </p>
+
+                          <div className="text-end shrink-0">
+                            <p className={`text-xs font-bold ${isZero ? 'text-rose-700' : isCritical ? 'text-orange-700' : 'text-amber-800'}`}>
+                              {TP('المتاح: {stock} {unit}', { stock: item.stock, unit: item.unit })}
+                            </p>
+                            <p className="text-[11px] text-stone-400">
+                              {item.price.toLocaleString(adminLocale())} {item.currency}
+                            </p>
+                          </div>
                         </div>
 
-                        <div className="text-end shrink-0">
-                          <p className={`text-xs font-bold ${isZero ? 'text-rose-700' : isCritical ? 'text-orange-700' : 'text-amber-800'}`}>
-                            {TP('المتاح: {stock} {unit}', { stock: item.stock, unit: item.unit })}
-                          </p>
-                          <p className="text-[11px] text-stone-400">
-                            {item.price.toLocaleString(adminLocale())} {item.currency}
-                          </p>
+                        <div className="flex items-center gap-3">
+                          <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-stone-100">
+                            <motion.div
+                              initial={false}
+                              animate={{ width: `${Math.max(4, ratio)}%` }}
+                              transition={{ duration: 0.45, ease: 'easeOut' }}
+                              className={`h-full rounded-full ${isZero ? 'bg-rose-600' : isCritical ? 'bg-orange-500' : 'bg-amber-500'}`}
+                            />
+                          </div>
+                          <motion.button
+                            type="button"
+                            onClick={() => openPoModal(item)}
+                            whileHover={{ scale: 1.03 }}
+                            whileTap={{ scale: 0.96 }}
+                            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-stone-900 px-3 py-1.5 text-xs font-bold text-amber-100 hover:bg-stone-800 cursor-pointer transition-colors"
+                          >
+                            <Plus className="w-3.5 h-3.5 text-amber-400" />
+                            {T('إضافة طلب شراء')}
+                          </motion.button>
                         </div>
-                      </div>
-
-                      <div className="flex items-center gap-3">
-                        <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-stone-100">
-                          <div
-                            className={`h-full rounded-full ${isZero ? 'bg-rose-600' : isCritical ? 'bg-orange-500' : 'bg-amber-500'}`}
-                            style={{ width: `${Math.max(4, ratio)}%` }}
-                          />
-                        </div>
-                        <button
-                          type="button"
-                          onClick={() => openPoModal(item)}
-                          className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-stone-900 px-3 py-1.5 text-xs font-bold text-amber-100 hover:bg-stone-800 cursor-pointer transition"
-                        >
-                          <Plus className="w-3.5 h-3.5 text-amber-400" />
-                          {T('إضافة طلب شراء')}
-                        </button>
-                      </div>
-                    </div>
-                  );
-                })}
+                      </motion.div>
+                    );
+                  })}
+                </AnimatePresence>
               </div>
             )}
-          </section>
+          </motion.section>
 
           <div className="grid md:grid-cols-3 gap-3">
             <div className={card}><h2 className="font-bold text-sm mb-3 flex items-center gap-1.5"><Activity className="w-4 h-4" />{T('نوايا الزوار')}</h2><Bars data={data.intents} labels={INTENT} /></div>
@@ -1463,9 +1545,10 @@ function ConversationsPanel() {
 }
 
 /** Generic list + editor used by products, knowledge and services. */
-function CollectionPanel<T extends { id: string }>({ path, title, subtitle, empty, blank, summary, Editor }: {
+function CollectionPanel<T extends { id: string }>({ path, title, subtitle, empty, blank, summary, Editor, itemClassName }: {
   path: 'products' | 'knowledge' | 'services'; title: string; subtitle: string; empty: string; blank: Partial<T>;
   summary: (item: T) => React.ReactNode; Editor: React.FC<{ value: Partial<T>; onChange: (v: Partial<T>) => void }>;
+  itemClassName?: (item: T) => string;
 }) {
   const { data, error, loading, reload } = useLoad<{ items: T[] }>(`/${path}`);
   const [editing, setEditing] = useState<Partial<T> | null>(null);
@@ -1492,7 +1575,7 @@ function CollectionPanel<T extends { id: string }>({ path, title, subtitle, empt
         <div className="lg:col-span-3 space-y-2">
           {data?.items.length === 0 && <p className="text-sm text-stone-500">{empty}</p>}
           {data?.items.map((item) => (
-            <div key={item.id} className={`${card} flex items-start gap-3 p-3 ${editing?.id === item.id ? 'border-amber-500' : ''}`}>
+            <div key={item.id} className={`${card} flex items-start gap-3 p-3 ${itemClassName ? itemClassName(item) : ''} ${editing?.id === item.id ? 'border-amber-500' : ''}`}>
               <button className="flex-1 text-start min-w-0" onClick={() => setEditing(structuredClone(item))}>{summary(item)}</button>
               <button onClick={() => void remove(item.id)} aria-label={T('حذف')} className="p-1.5 rounded-lg text-red-600 hover:bg-red-50"><Trash2 className="w-4 h-4" /></button>
             </div>
@@ -1524,9 +1607,22 @@ function ProductsPanel() {
   return (
     <CollectionPanel<Product> path="products" title={T('المنتجات')} subtitle={T('الكتالوج الوحيد الذي يقتبس منه المساعد الأسعار والمخزون')} empty={T('الكتالوج فارغ — المساعد لن يذكر أي أسعار حتى تضيف منتجات.')}
       blank={{ nameAr: '', nameEn: '', price: 0, stock: 0, unit: 'piece', category: 'perfume', active: true, tags: [] }}
+      itemClassName={(p) => (p.stock <= 0 ? 'critical-stock-row border-rose-500 ring-1 ring-rose-300/80' : '')}
       summary={(p) => (<>
         <p className="text-sm font-semibold truncate">{p.nameAr || p.nameEn} {p.demo && <span className="text-[10px] bg-stone-200 rounded px-1">{T('تجريبي')}</span>} {!p.active && <span className="text-[10px] bg-red-100 text-red-800 rounded px-1">{T('مخفي')}</span>}</p>
-        <p className="text-xs text-stone-500"><span dir="ltr">{p.sku}</span> · {p.price} {p.currency} / {p.unit} · {T('مخزون')} <b className={p.stock <= 3 ? 'text-red-700' : ''}>{p.stock}</b></p>
+        <p className="text-xs text-stone-500 flex flex-wrap items-center gap-x-1 gap-y-1">
+          <span dir="ltr">{p.sku}</span> · {p.price} {p.currency} / {p.unit} · {T('مخزون')} <b className={p.stock <= 3 ? 'text-red-700' : ''}>{p.stock}</b>
+          {p.stock <= 0 && (
+            <motion.span
+              role="alert"
+              animate={STOCKOUT_BADGE_PERIODIC_SHAKE}
+              className="inline-flex items-center gap-1 ms-1 rounded-md border border-rose-300 bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800 shadow-2xs origin-center"
+            >
+              <TriangleAlert className="w-3 h-3 shrink-0" />
+              {T('نفد المخزون')}
+            </motion.span>
+          )}
+        </p>
       </>)}
       Editor={({ value: p, onChange }) => (
         <div className="space-y-2">
@@ -2171,15 +2267,25 @@ function AgentPanel({ go }: { go: (t: Tab) => void }) {
               )}
             </div>
             <div className="grid md:grid-cols-2 gap-3">
-              {result.sections.map((section) => (
-                <div key={section.task} className={`rounded-2xl border p-4 ${SEVERITY[section.severity].cls}`}>
-                  <div className="flex items-center justify-between gap-2 mb-2">
-                    <h3 className="font-bold text-sm flex items-center gap-1.5">{SEVERITY[section.severity].icon}{section.title}</h3>
-                    {TAB_IDS.has(section.tab) && <button type="button" onClick={() => go(section.tab as Tab)} className="text-[11px] text-stone-600 hover:underline">{T('فتح ←')}</button>}
-                  </div>
-                  <ul className="text-xs space-y-1 text-stone-700 list-disc ps-4">{section.lines.map((line, i) => <li key={i}>{line}</li>)}</ul>
-                </div>
-              ))}
+              {result.sections.map((section) => {
+                const isAlert = section.severity === 'alert';
+                return (
+                  <motion.div
+                    key={section.task}
+                    role={isAlert ? 'alert' : undefined}
+                    initial={isAlert ? { opacity: 0, x: -5 } : false}
+                    animate={isAlert ? { opacity: 1, ...STOCKOUT_CARD_SHAKE } : { opacity: 1 }}
+                    whileHover={isAlert ? STOCKOUT_CARD_HOVER_SHAKE : undefined}
+                    className={`rounded-2xl border p-4 ${SEVERITY[section.severity].cls}`}
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-2">
+                      <h3 className="font-bold text-sm flex items-center gap-1.5">{SEVERITY[section.severity].icon}{section.title}</h3>
+                      {TAB_IDS.has(section.tab) && <button type="button" onClick={() => go(section.tab as Tab)} className="text-[11px] text-stone-600 hover:underline">{T('فتح ←')}</button>}
+                    </div>
+                    <ul className="text-xs space-y-1 text-stone-700 list-disc ps-4">{section.lines.map((line, i) => <li key={i}>{line}</li>)}</ul>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>

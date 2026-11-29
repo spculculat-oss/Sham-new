@@ -23,6 +23,7 @@ import {
   MapPin,
   Box,
   Flame,
+  Droplets,
 } from 'lucide-react';
 import { SupportedLanguage } from '../types/i18n';
 import { t } from '../لغات/i18n';
@@ -52,6 +53,7 @@ const S = {
   print_tooltip: { ar: 'طباعة بطاقة مواصفات تصنيع العطر', en: 'Print Manufacturing Spec Sheet', fr: 'Imprimer la fiche de fabrication', es: 'Imprimir hoja de especificaciones', it: 'Stampa la scheda di produzione', de: 'Produktionsblatt drucken', ru: 'Печать производственной карты', zh: '打印生产规格表', tr: 'Üretim föyünü yazdır', fa: 'چاپ برگه مشخصات تولید' },
   print_btn: { ar: 'طباعة بطاقة التصنيع', en: 'Print Spec Sheet', fr: 'Imprimer la fiche', es: 'Imprimir especificaciones', it: 'Stampa scheda', de: 'Föy drucken', ru: 'Печать карты', zh: '打印规格表', tr: 'Föyü yazdır', fa: 'چاپ کارت تولید' },
   jump_to: { ar: 'انتقال سريع:', en: 'Jump to:', fr: 'Accès rapide :', es: 'Ir a:', it: 'Vai a:', de: 'Schnellzugriff:', ru: 'Быстрый переход:', zh: '快速跳转：', tr: 'Hızlı geçiş:', fa: 'دسترسی سریع:' },
+  ql_cosmetics: { ar: 'قسم التجميل', en: 'Cosmetics', fr: 'Cosmétique', es: 'Cosmética', it: 'Cosmetica', de: 'Kosmetik', ru: 'Косметика', zh: '美妆护肤', tr: 'Kozmetik', fa: 'آرایشی و مراقبتی' },
 } satisfies Record<string, LText>;
 
 interface NavigationBreadcrumbsProps {
@@ -100,6 +102,7 @@ export const NavigationBreadcrumbs: React.FC<NavigationBreadcrumbsProps> = ({
   tabConfigs.perfume_atlas = { label: currentLang === 'ar' ? 'أطلس العطور والخرائط' : 'Fragrance Atlas', icon: MapPin };
   tabConfigs.studio_3d = { label: currentLang === 'ar' ? 'استوديو الزجاجة 3D' : '3D Flacon Studio', icon: Box };
   tabConfigs.perfumer_game = { label: currentLang === 'ar' ? 'تحدي المزج السريع' : 'Blending Challenge', icon: Flame };
+  tabConfigs.cosmetics = { label: L('ql_cosmetics'), icon: Droplets };
   const configFor = (tab: string) => tabConfigs[tab] || tabConfigs[tab.split('/')[0]];
   const prettify = (tab: string) => tab.split('/')[0].replace(/_/g, ' ');
   const currentConfig = configFor(activeTab) || { label: prettify(activeTab), icon: Sparkles };
@@ -107,6 +110,7 @@ export const NavigationBreadcrumbs: React.FC<NavigationBreadcrumbsProps> = ({
 
   const quickLinks = [
     { id: 'designer', label: L('ql_designer'), icon: Compass },
+    { id: 'cosmetics', label: L('ql_cosmetics'), icon: Droplets },
     { id: 'concentration', label: L('ql_concentration'), icon: FlaskConical },
     { id: 'maceration_simulator', label: L('ql_maceration'), icon: Hourglass },
     { id: 'perfume_atlas', label: currentLang === 'ar' ? 'أطلس الخرائط' : 'Atlas Map', icon: MapPin },

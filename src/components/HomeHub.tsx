@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence, MotionConfig } from 'motion/react';
 import {
   FlaskConical,
   Beaker,
@@ -59,6 +60,9 @@ import {
   Star,
   ThumbsUp,
   MessageSquarePlus,
+  Maximize2,
+  X,
+  ArrowUpRight,
 } from 'lucide-react';
 import { HomeARPortals, type ARPortalItem } from './HomeARPortals';
 import { LuxuryPortalIcon } from './LuxuryPortalIcon';
@@ -76,6 +80,8 @@ import heroImg from '../assets/images/hero_luxury_perfume_1791692409081.jpg';
 import labImg from '../assets/images/perfume_lab_compounding_1791692420116.jpg';
 import newsImg from '../assets/images/niche_perfume_reveal_1791968798991.jpg';
 import pyramidImg from '../assets/images/perfume_ingredients_pyramid_1791692429360.jpg';
+import cosmeticSerumImg from '../assets/images/cosmetic_serum_studio_1795967644871.jpg';
+import cosmeticCreamImg from '../assets/images/cosmetic_cream_jar_1795967643525.jpg';
 
 import { SupportedLanguage } from '../types/i18n';
 import { FormulationState, PyramidNote, SavedFormula } from '../types/perfume';
@@ -180,6 +186,22 @@ const S = {
   reviews_headline_ph: { ar: 'عنوان مختصر للتجربة (مثال: ثبات مذهل بعد التعتيق)', en: 'Short headline (e.g., Remarkable longevity after aging)', fr: 'Titre court', es: 'Título breve', it: 'Titolo breve', de: 'Kurztitel', ru: 'Короткий заголовок', zh: '简短标题', tr: 'Kısa başlık', fa: 'عنوان کوتاه' },
   reviews_comment_ph: { ar: 'اكتب انطباعك عن الفوحان والتدرج العطري…', en: 'Share your notes on projection, trail, and drydown…', fr: 'Partagez votre avis sur le sillage et la tenue…', es: 'Comparte tu opinión sobre proyección y evolución…', it: 'Condividi le tue note su scia e persistenza…', de: 'Teilen Sie Ihre Eindrücke zu Sillage und Haltbarkeit…', ru: 'Поделитесь впечатлением о шлейфе и стойкости…', zh: '分享留香与扩散体验…', tr: 'Yayılım ve kalıcılık hakkındaki düşünceleriniz…', fa: 'تجربه خود از پخش بو و ماندگاری را بنویسید…' },
   reviews_avg_lbl: { ar: 'متوسط التقييم', en: 'Average Rating', fr: 'Note moyenne', es: 'Valoración media', it: 'Valutazione media', de: 'Durchschnitt', ru: 'Средний рейтинг', zh: '平均评分', tr: 'Ortalama Puan', fa: 'میانگین امتیاز' },
+  open_cosmetics_btn: { ar: 'قسم التجميل والعناية', en: 'Cosmetics Studio', fr: 'Studio Cosmétique', es: 'Estudio Cosmético', it: 'Studio Cosmetico', de: 'Kosmetik-Labor', ru: 'Студия косметики', zh: '美妆护肤工坊', tr: 'Kozmetik Stüdyosu', fa: 'استودیوی آرایشی' },
+  cosmetics_banner_eyebrow: { ar: 'المعمل المطور · قسم التجميل والعناية بالبشرة والشعر', en: 'Upgraded Atelier · Cosmetics, Serums & Skincare Lab', fr: 'Atelier Cosmétique · Sérums, Crèmes & Soins', es: 'Laboratorio Cosmético · Sérums y Cremas', it: 'Atelier Cosmetico · Sieri e Creme', de: 'Kosmetik-Labor · Seren & Emulsionen', ru: 'Косметическая лаборатория · Сыворотки и кремы', zh: '升级工坊 · 护肤精华与乳霜配方室', tr: 'Gelişmiş Kozmetik ve Cilt Bakım Atölyesi', fa: 'بخش پیشرفته آرایشی · سرم و مراقبت پوست' },
+  cosmetics_banner_title: { ar: 'صمّم السيروم، الكريمات المستحلبة، والمخمريات الملكية بدقة مخبرية', en: 'Formulate Serums, Lamellar O/W Creams & Royal Makhmariya', fr: 'Formulez sérums, crèmes O/W et baumes royaux', es: 'Formula sérums, cremas O/W y bálsamos reales', it: 'Formula sieri, creme O/W e balsami reali', de: 'Formulieren Sie Seren, O/W-Cremes & Balsame', ru: 'Создавайте сыворотки, кремы O/W и королевскую махмарию', zh: '精准配制护肤精华、O/W 乳霜与皇家香膏', tr: 'Serum, O/W Krem ve Mahmariya Formüle Edin', fa: 'سرم، کرم امولسیون و مخمریا را با دقت آزمایشگاهی بسازید' },
+  cosmetics_banner_desc: { ar: 'حاسبة أطوار A/B/C وزنية، فحص ثبات المستحلب والمادة الحافظة، قائمة INCI، وموسوعة 18+ خامة تجميلية فعالة مع جسر نقل مباشر لمعمل العطور.', en: 'Live A/B/C phase gram calculator, emulsion & preservative stability diagnostics, INCI label builder, and 18+ cosmetic actives linked directly to the Perfume Lab.', fr: 'Calculateur de phases A/B/C, contrôle émulsion & conservateur, liste INCI et plus de 18 actifs cosmétiques reliés au laboratoire.', es: 'Calculadora de fases A/B/C, control de emulsión y conservantes, lista INCI y más de 18 activos cosméticos.', it: 'Calcolatore fasi A/B/C, diagnostica emulsione e conservanti, etichetta INCI e oltre 18 attivi cosmetici.', de: 'A/B/C-Phasenrechner, Emulsions- & Konservierungsprüfung, INCI-Liste und 18+ Wirkstoffe.', ru: 'Калькулятор фаз A/B/C, контроль эмульсии и консервантов, список INCI и 18+ активов.', zh: '支持 A/B/C 相克重计算、乳化防腐诊断、INCI 成分表生成及 18+ 活性原料库。', tr: 'A/B/C faz hesaplayıcı, emülsiyon/koruyucu kontrolü, INCI listesi ve 18+ kozmetik aktif.', fa: 'محاسبه فازهای A/B/C، سنجش پایداری و نگهدارنده، برچسب INCI و ۱۸+ ماده موثره.' },
+  cosmetics_banner_cta: { ar: 'دخول قسم التجميل', en: 'Enter Cosmetics Studio', fr: 'Ouvrir le studio cosmétique', es: 'Entrar al estudio cosmético', it: 'Entra nello studio cosmetico', de: 'Kosmetik-Studio öffnen', ru: 'Открыть студию косметики', zh: '进入美妆护肤工坊', tr: 'Kozmetik Stüdyosuna Gir', fa: 'ورود به بخش آرایشی' },
+  window_prefix: { ar: 'نافذة', en: 'Window', fr: 'Fenêtre', es: 'Ventana', it: 'Finestra', de: 'Fenster', ru: 'Окно', zh: '窗口', tr: 'Pencere', fa: 'پنجره' },
+  preview_window: { ar: 'معاينة النافذة', en: 'Quick View', fr: 'Aperçu rapide', es: 'Vista rápida', it: 'Anteprima', de: 'Vorschau', ru: 'Предпросмотр', zh: '快速预览', tr: 'Hızlı Görünüm', fa: 'پیش‌نمایش' },
+  open_full_portal: { ar: 'فتح النافذة بالكامل', en: 'Open Full Portal', fr: 'Ouvrir le portail', es: 'Abrir portal completo', it: 'Apri portale completo', de: 'Vollständiges Portal öffnen', ru: 'Открыть полностью', zh: '打开完整门户', tr: 'Tam Portalı Aç', fa: 'باز کردن کامل درگاه' },
+  close_window: { ar: 'إغلاق', en: 'Close', fr: 'Fermer', es: 'Cerrar', it: 'Chiudi', de: 'Schließen', ru: 'Закрыть', zh: '关闭', tr: 'Kapat', fa: 'بستن' },
+  prev_window: { ar: 'النافذة السابقة', en: 'Previous Window', fr: 'Fenêtre précédente', es: 'Ventana anterior', it: 'Finestra precedente', de: 'Vorheriges Fenster', ru: 'Предыдущее окно', zh: '上一个窗口', tr: 'Önceki Pencere', fa: 'پنجره قبلی' },
+  next_window: { ar: 'النافذة التالية', en: 'Next Window', fr: 'Fenêtre suivante', es: 'Siguiente ventana', it: 'Finestra successiva', de: 'Nächstes Fenster', ru: 'Следующее окно', zh: '下一个窗口', tr: 'Sonraki Pencere', fa: 'پنجره بعدی' },
+  all_dispatches: { ar: 'كافة اللوحات والتحديثات داخل هذه النافذة', en: 'All live dispatches & metrics in this window', fr: 'Toutes les dépêches de cette fenêtre', es: 'Todas las actualizaciones de esta ventana', it: 'Tutti gli aggiornamenti in questa finestra', de: 'Alle Live-Einträge in diesem Fenster', ru: 'Все обновления в этом окне', zh: '此窗口内的全部实时动态与指标', tr: 'Bu penceredeki tüm canlı veriler', fa: 'تمام به‌روزرسانی‌های این پنجره' },
+  showcase_atelier: { ar: 'الدار', en: 'Atelier', fr: 'Atelier', es: 'Atelier', it: 'Atelier', de: 'Atelier', ru: 'Ателье', zh: '工坊', tr: 'Atölye', fa: 'آتلیه' },
+  showcase_lab: { ar: 'المعمل', en: 'Lab', fr: 'Labo', es: 'Lab', it: 'Lab', de: 'Labor', ru: 'Лаб', zh: '实验室', tr: 'Lab', fa: 'آزمایشگاه' },
+  showcase_notes: { ar: 'الهرم', en: 'Notes', fr: 'Notes', es: 'Notas', it: 'Note', de: 'Noten', ru: 'Ноты', zh: '香调', tr: 'Notalar', fa: 'نت‌ها' },
+  showcase_cosmetics: { ar: 'التجميل', en: 'Cosmetics', fr: 'Soins', es: 'Cosmética', it: 'Cosmetica', de: 'Kosmetik', ru: 'Косметика', zh: '美妆', tr: 'Kozmetik', fa: 'آرایشی' },
 } satisfies Record<string, LText>;
 
 interface HomeHubProps {
@@ -388,6 +410,19 @@ export const HomeHub: React.FC<HomeHubProps> = ({
   const [portalIndexes, setPortalIndexes] = useState<Record<string, number>>({});
   // Animate pulse on index change
   const [animatingPortals, setAnimatingPortals] = useState<Record<string, boolean>>({});
+  // Interactive Quick-Preview Window modal state & hero showcase frame
+  const [activeWindowId, setActiveWindowId] = useState<string | null>(null);
+  const [heroShowcaseIdx, setHeroShowcaseIdx] = useState(0);
+
+  // Close Quick-Preview Window on Escape
+  useEffect(() => {
+    if (!activeWindowId) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setActiveWindowId(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [activeWindowId]);
 
   // Real perfume news collected by Shaheen every 12 hours (works on GitHub Pages too: no server needed).
   const [liveNews, setLiveNews] = useState<NewsFile | null>(null);
@@ -1109,7 +1144,7 @@ export const HomeHub: React.FC<HomeHubProps> = ({
       borderGlow: 'hover:border-amber-500/80 hover:shadow-amber-900/20 hover:scale-[1.02] transition-transform',
       icons: [Store, Sparkles, Gift, Award],
       statsBadge: '🛒 المتجر مفتوح الآن',
-      imageThumbnail: 'https://images.unsplash.com/photo-1541643600913-80f5f10a3b08?w=400&h=300&fit=crop',
+      imageThumbnail: heroImg,
       news: [
         {
           id: 's1',
@@ -1248,8 +1283,44 @@ export const HomeHub: React.FC<HomeHubProps> = ({
     };
   });
 
+  const PORTAL_RIBBON_CLASS: Record<string, string> = {
+    portal_concentration: 'from-amber-500 via-amber-400 to-amber-600',
+    portal_news: 'from-orange-500 via-amber-500 to-orange-600',
+    portal_world_perfumes: 'from-yellow-500 via-amber-400 to-yellow-600',
+    portal_raw_materials: 'from-emerald-600 via-teal-500 to-emerald-700',
+    portal_pyramid: 'from-rose-500 via-amber-500 to-rose-600',
+    portal_alcohol: 'from-cyan-600 via-sky-500 to-cyan-700',
+    portal_costing: 'from-emerald-600 via-green-500 to-emerald-700',
+    portal_master_ai: 'from-teal-500 via-emerald-500 to-teal-600',
+    portal_library: 'from-amber-700 via-amber-500 to-amber-800',
+    portal_guide: 'from-rose-600 via-amber-600 to-rose-700',
+    portal_maceration_simulator: 'from-amber-700 via-orange-600 to-amber-800',
+    portal_country: 'from-teal-600 via-emerald-500 to-teal-700',
+    portal_privacy: 'from-emerald-700 via-teal-600 to-emerald-800',
+    portal_store: 'from-orange-500 via-amber-500 to-orange-600',
+  };
+
+  const HERO_SHOWCASE_FRAMES = [
+    { id: 'atelier', label: L('showcase_atelier'), img: heroImg, caption: L('hero_quote'), target: 'world_perfumes' },
+    { id: 'lab', label: L('showcase_lab'), img: labImg, caption: L('open_lab_calc'), target: 'concentration' },
+    { id: 'notes', label: L('showcase_notes'), img: pyramidImg, caption: localizedPortalTitle('portal_pyramid', 'الهرم العطري', 'Fragrance Pyramid'), target: 'pyramid' },
+    { id: 'cosmetics', label: L('showcase_cosmetics'), img: cosmeticSerumImg, caption: L('open_cosmetics_btn'), target: 'cosmetics' },
+  ];
+  const activeHeroFrame = HERO_SHOWCASE_FRAMES[heroShowcaseIdx] || HERO_SHOWCASE_FRAMES[0];
+
+  const activeWindowIndex = activeWindowId ? filteredPortals.findIndex((p) => p.id === activeWindowId) : -1;
+  const activeWindowPortal = activeWindowIndex >= 0 ? filteredPortals[activeWindowIndex] : null;
+
+  const stepActiveWindow = (direction: 'prev' | 'next') => {
+    if (!filteredPortals.length || activeWindowIndex < 0) return;
+    const delta = direction === 'next' ? 1 : -1;
+    const nextIdx = (activeWindowIndex + delta + filteredPortals.length) % filteredPortals.length;
+    setActiveWindowId(filteredPortals[nextIdx].id);
+  };
+
   return (
-    <div className="space-y-8 animate-in fade-in duration-500">
+    <MotionConfig reducedMotion="user">
+    <div className="space-y-8">
       
       {/* ===================== ZONE 1: TOP LUXURY HERO SHOWCASE & BRAND HUB ===================== */}
       <section className="relative rounded-3xl overflow-hidden bg-gradient-to-b from-stone-900 via-stone-900 to-stone-950 text-white border border-amber-900/30 shadow-2xl p-6 sm:p-10">
@@ -1258,17 +1329,17 @@ export const HomeHub: React.FC<HomeHubProps> = ({
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-amber-600/10 rounded-full blur-[100px] pointer-events-none" />
         <div className="absolute bottom-0 left-10 w-80 h-80 bg-emerald-800/10 rounded-full blur-[90px] pointer-events-none" />
 
-        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           
           {/* Main Copy */}
-          <div className="lg:col-span-7 space-y-4">
+          <div className="lg:col-span-7 flex flex-col justify-center space-y-4">
             
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-semibold border border-amber-500/30">
-              <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+            <div className="inline-flex items-center gap-2 text-amber-300 text-xs font-semibold tracking-wide">
+              <Sparkles className="w-3.5 h-3.5 text-amber-400 shrink-0" />
               <span>{L('hero_badge')}</span>
             </div>
 
-            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight font-serif-luxury text-white leading-tight">
+            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight font-serif-luxury text-white leading-tight [text-wrap:balance]">
               {L('hero_title')}
               <span className="block text-lg sm:text-2xl text-amber-400 font-sans font-medium mt-1">
                 {L('hero_sub')}
@@ -1280,9 +1351,9 @@ export const HomeHub: React.FC<HomeHubProps> = ({
             </p>
 
             {/* Quick Live Stats Strip */}
-            <div className="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-stone-300">
+            <div className="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-stone-300 tabular-nums">
               <div className="flex items-center gap-1.5">
-                <Radio className="w-3.5 h-3.5 text-emerald-400 animate-pulse" />
+                <Radio className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                 <span className="text-stone-400">{L('live_status_lbl')}</span>
                 <span className="font-bold text-white">{L('live_status_val')}</span>
               </div>
@@ -1312,7 +1383,7 @@ export const HomeHub: React.FC<HomeHubProps> = ({
             <div className="flex flex-wrap items-center gap-3 pt-3">
               <button
                 onClick={() => onNavigate('concentration')}
-                className="group flex items-center gap-2.5 px-4 py-2 text-xs sm:text-sm font-bold text-stone-950 bg-gradient-to-r from-amber-400 via-amber-300 to-amber-400 hover:from-amber-300 hover:to-amber-200 rounded-xl shadow-lg shadow-amber-900/30 transition-all hover:scale-[1.02] cursor-pointer"
+                className="group flex items-center gap-2.5 px-4 py-2 text-xs sm:text-sm font-bold text-stone-950 bg-gradient-to-r from-amber-400 via-amber-300 to-amber-400 hover:from-amber-300 hover:to-amber-200 rounded-xl shadow-lg shadow-amber-900/30 transition-transform duration-200 hover:-translate-y-0.5 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <LuxuryPortalIcon portalId="portal_concentration" size="xs" active />
                 <span>{L('open_lab_calc')}</span>
@@ -1321,7 +1392,7 @@ export const HomeHub: React.FC<HomeHubProps> = ({
 
               <button
                 onClick={() => onNavigate('designer')}
-                className="group flex items-center gap-2.5 px-4 py-2 text-xs sm:text-sm font-bold text-amber-100 bg-stone-900/95 hover:bg-stone-800 border border-amber-500/60 rounded-xl shadow-md transition-all hover:scale-[1.02] cursor-pointer"
+                className="group flex items-center gap-2.5 px-4 py-2 text-xs sm:text-sm font-bold text-amber-100 bg-stone-900/95 hover:bg-stone-800 border border-amber-500/60 rounded-xl shadow-md transition-transform duration-200 hover:-translate-y-0.5 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Compass className="w-4 h-4 text-amber-400" />
                 <span>{L('open_designer_lab')}</span>
@@ -1329,7 +1400,7 @@ export const HomeHub: React.FC<HomeHubProps> = ({
 
               <button
                 onClick={() => onNavigate('perfume_news')}
-                className="group flex items-center gap-2.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-stone-200 bg-stone-800/90 hover:bg-stone-700/90 border border-stone-700 rounded-xl transition-all cursor-pointer"
+                className="group flex items-center gap-2.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-stone-200 bg-stone-800/90 hover:bg-stone-700/90 border border-stone-700 rounded-xl transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <LuxuryPortalIcon portalId="portal_news" size="xs" />
                 <span>{L('global_trends')}</span>
@@ -1337,34 +1408,79 @@ export const HomeHub: React.FC<HomeHubProps> = ({
 
               <button
                 onClick={() => onNavigate('master_ai')}
-                className="group flex items-center gap-2.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-stone-200 bg-stone-800/90 hover:bg-stone-700/90 border border-stone-700 rounded-xl transition-all cursor-pointer"
+                className="group flex items-center gap-2.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-stone-200 bg-stone-800/90 hover:bg-stone-700/90 border border-stone-700 rounded-xl transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <LuxuryPortalIcon portalId="portal_master_ai" size="xs" />
                 <span>{L('consult_ai')}</span>
               </button>
+
+              <button
+                onClick={() => onNavigate('cosmetics')}
+                className="group flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-bold text-rose-100 bg-rose-950/90 hover:bg-rose-900 border border-rose-500/60 rounded-xl shadow-md transition-transform duration-200 hover:-translate-y-0.5 whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <Droplets className="w-4 h-4 text-rose-300" />
+                <span>{L('open_cosmetics_btn')}</span>
+              </button>
             </div>
           </div>
 
-          {/* Right Showcase Card */}
-          <div className="lg:col-span-5 relative">
-            <div className="relative rounded-2xl overflow-hidden border border-amber-600/30 shadow-xl aspect-16/10 group bg-stone-950">
-              <img
-                src={heroImg}
-                alt={L('alt_hero')}
-                referrerPolicy="no-referrer"
-                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
-                <div className="flex items-center gap-2 mb-1">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
-                  <span className="text-[11px] font-bold text-amber-300 tracking-wider">
-                    {L('network_badge')}
-                  </span>
-                </div>
-                <p className="text-xs sm:text-sm font-medium text-stone-200 font-serif-luxury">
-                  {L('hero_quote')}
-                </p>
+          {/* Right Interactive Atelier Window Showcase */}
+          <div className="lg:col-span-5 flex flex-col rounded-2xl overflow-hidden border border-amber-500/30 shadow-2xl bg-stone-950/95">
+            {/* Showcase Window Title Bar */}
+            <div className="px-4 py-2.5 bg-stone-900/95 border-b border-stone-800 flex items-center justify-between gap-2">
+              <span className="text-[11px] font-bold text-amber-300 truncate">
+                {L('network_badge')}
+              </span>
+              <div className="flex items-center gap-1 shrink-0">
+                {HERO_SHOWCASE_FRAMES.map((frame, idx) => (
+                  <button
+                    key={frame.id}
+                    type="button"
+                    onClick={() => setHeroShowcaseIdx(idx)}
+                    className={`px-2 py-1 rounded-md text-[10px] font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+                      heroShowcaseIdx === idx
+                        ? 'bg-amber-400 text-stone-950'
+                        : 'text-stone-400 hover:text-white hover:bg-stone-800'
+                    }`}
+                  >
+                    {frame.label}
+                  </button>
+                ))}
               </div>
+            </div>
+
+            {/* Showcase Viewport */}
+            <div
+              onClick={() => onNavigate(activeHeroFrame.target)}
+              className="relative flex-1 min-h-[210px] sm:min-h-[240px] overflow-hidden cursor-pointer group"
+            >
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={activeHeroFrame.id}
+                  initial={{ opacity: 0, scale: 1.03 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.25, ease: 'easeOut' }}
+                  className="absolute inset-0"
+                >
+                  <img
+                    src={activeHeroFrame.img}
+                    alt={`${L('alt_hero')} — ${activeHeroFrame.label}`}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex flex-col justify-end p-5">
+                    <div className="flex items-center justify-between gap-3">
+                      <p className="text-xs sm:text-sm font-medium text-stone-100 font-serif-luxury line-clamp-2">
+                        {activeHeroFrame.caption}
+                      </p>
+                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-amber-400/90 text-stone-950 shrink-0 group-hover:bg-amber-300 transition-colors">
+                        <ArrowUpRight className="w-4 h-4" />
+                      </span>
+                    </div>
+                  </div>
+                </motion.div>
+              </AnimatePresence>
             </div>
           </div>
         </div>
@@ -1386,27 +1502,36 @@ export const HomeHub: React.FC<HomeHubProps> = ({
 
         {/* Dynamic Rolling Headline */}
         <div className="flex-1 overflow-hidden min-w-0 py-0.5">
-          <div className="text-xs text-stone-200 font-medium truncate flex items-center gap-2">
-            <span className="text-amber-400 font-bold shrink-0">
-              [{localizedPortalTitle('portal_concentration', portals[0]?.titleAr || '', portals[0]?.titleEn)}]:
-            </span>
-            <span className="truncate">
-              {(() => {
-                const n0 = portals[0]?.news[portalIndexes['portal_concentration'] || 0];
-                const n1 = portals[1]?.news[portalIndexes['portal_news'] || 0];
-                const t0 = localizePortalNews('portal_concentration', n0)?.title;
-                const t1 = localizePortalNews('portal_news', n1)?.title;
-                return `${t0} · ${t1}`;
-              })()}
-            </span>
-          </div>
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={`${portalIndexes['portal_concentration'] || 0}-${portalIndexes['portal_news'] || 0}`}
+              initial={{ opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.2 }}
+              className="text-xs text-stone-200 font-medium truncate flex items-center gap-2"
+            >
+              <span className="text-amber-400 font-bold shrink-0">
+                [{localizedPortalTitle('portal_concentration', portals[0]?.titleAr || '', portals[0]?.titleEn)}]:
+              </span>
+              <span className="truncate">
+                {(() => {
+                  const n0 = portals[0]?.news[portalIndexes['portal_concentration'] || 0];
+                  const n1 = portals[1]?.news[portalIndexes['portal_news'] || 0];
+                  const t0 = localizePortalNews('portal_concentration', n0)?.title;
+                  const t1 = localizePortalNews('portal_news', n1)?.title;
+                  return `${t0} · ${t1}`;
+                })()}
+              </span>
+            </motion.div>
+          </AnimatePresence>
         </div>
 
         {/* Auto-Rotation Control Button */}
         <div className="flex items-center gap-2 shrink-0 justify-end">
           <button
             onClick={() => setIsAutoCycling(!isAutoCycling)}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer border ${
+            className={`px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer border whitespace-nowrap ${
               isAutoCycling
                 ? 'bg-amber-500/20 text-amber-300 border-amber-500/40 hover:bg-amber-500/30'
                 : 'bg-stone-800 text-stone-400 border-stone-700 hover:text-white'
@@ -1432,10 +1557,10 @@ export const HomeHub: React.FC<HomeHubProps> = ({
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-stone-200 pb-4">
         
         <div>
-          <h2 className="text-xl sm:text-2xl font-bold font-serif-luxury text-stone-900 flex items-center gap-2">
+          <h2 className="text-xl sm:text-2xl font-bold font-serif-luxury text-stone-900 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
             <span>{L('zone3_title')}</span>
-            <span className="text-xs font-sans font-semibold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full border border-amber-300">
-              {L('portals_badge')}
+            <span className="text-xs font-sans font-semibold text-amber-800 tabular-nums">
+              · {L('portals_badge')}
             </span>
           </h2>
           <p className="text-xs text-stone-500 mt-0.5">
@@ -1792,180 +1917,218 @@ export const HomeHub: React.FC<HomeHubProps> = ({
         </section>
       )}
 
-      {/* ===================== ZONE 4: THE 12 DYNAMIC PORTAL WINDOWS ===================== */}
+      {/* ===================== ZONE 4: PROFESSIONAL INTERACTIVE PORTAL WINDOWS ===================== */}
       {selectedCategory !== 'perfume_reviews' && portalViewMode !== 'ar' && (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {filteredPortals.map((portal) => {
+        {filteredPortals.map((portal, idx) => {
           const currentNewsIdx = portalIndexes[portal.id] || 0;
           const rawNews = portal.news[currentNewsIdx] || portal.news[0];
           const currentNews = localizePortalNews(portal.id, rawNews) || rawNews;
           const statsBadge = localizedStatsBadge(portal.id, portal.statsBadge);
-          const accordPalette = PORTAL_AR_PALETTE[portal.id] || { hex: 0xf59e0b, css: '#d97706' };
-          
-          // Current changing icon index
+          const ribbonClass = PORTAL_RIBBON_CLASS[portal.id] || 'from-amber-600 via-amber-400 to-amber-700';
+          const windowNumber = String(idx + 1).padStart(2, '0');
+
           const iconIdx = currentNewsIdx % portal.icons.length;
           const ActiveIcon = portal.icons[iconIdx];
           const isAnimating = animatingPortals[portal.id];
 
           return (
-            <div
+            <motion.article
               key={portal.id}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: Math.min(idx * 0.03, 0.24) }}
+              whileHover={{ y: -3 }}
               onClick={() => handleCardClick(portal)}
-              className={`soft-pulse-hover group relative flex flex-col justify-between bg-gradient-to-b from-[#fffdf8] via-white to-[#f8f3ea] rounded-2xl border border-amber-900/15 shadow-[0_8px_26px_-14px_rgba(68,42,16,0.16)] transition-all duration-300 hover:shadow-[0_18px_38px_-14px_rgba(180,83,9,0.24)] hover:border-amber-600/50 overflow-hidden cursor-pointer ${portal.borderGlow}`}
+              className="soft-pulse-hover group relative flex flex-col justify-between bg-gradient-to-b from-[#fffdf9] via-white to-[#faf5ec] rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-xl hover:border-amber-500/60 overflow-hidden cursor-pointer transition-colors duration-200"
             >
               {/* Top Signature Scent Accord Crest Bar */}
               <div
                 aria-hidden="true"
-                className="h-[3px] w-full shrink-0 opacity-85 group-hover:opacity-100 transition-opacity"
-                style={{
-                  background: `linear-gradient(90deg, ${accordPalette.css}, #d97706 50%, ${accordPalette.css})`,
-                }}
+                className={`h-[3px] w-full shrink-0 bg-gradient-to-r ${ribbonClass} opacity-85 group-hover:opacity-100 transition-opacity`}
               />
 
-              {/* Inner Coffer Double-Hairline Border */}
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-[6px] rounded-[12px] border border-amber-600/15 group-hover:border-amber-500/35 transition-colors"
-              />
-
-              {/* Subtle Engraved Flacon & Damask Arch Watermark */}
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 120 140"
-                className="pointer-events-none absolute -top-2 ltr:right-2 rtl:left-2 w-24 h-28 text-amber-800 opacity-[0.045] group-hover:opacity-[0.085] transition-opacity duration-500"
-                fill="none"
-              >
-                <rect x="46" y="10" width="28" height="16" rx="3" stroke="currentColor" strokeWidth="1.6" />
-                <path d="M52 26h16v10c0 6 18 10 18 24v56a12 12 0 0 1-12 12H46a12 12 0 0 1-12-12V60c0-14 18-18 18-24V26z" stroke="currentColor" strokeWidth="1.6" />
-                <circle cx="60" cy="84" r="16" stroke="currentColor" strokeWidth="1.1" strokeDasharray="3 3" />
-              </svg>
-
-              {/* Top Card Header */}
-              <div className="relative z-10 p-5 pb-3">
-                <div className="flex items-start justify-between gap-3 mb-3.5">
-                  
-                  {/* Bespoke Luxury Medallion Emblem + Dynamic Orbital Sub-Badge */}
-                  <div className="relative">
-                    <LuxuryPortalIcon
-                      portalId={portal.id}
-                      size="lg"
-                      active={Boolean(isAnimating)}
-                      className={isAnimating ? 'scale-105 rotate-3' : ''}
-                    />
-
-                    {/* Rotating Micro-Emblem Orbital Crest */}
-                    <span
-                      className={`absolute -bottom-1 -right-1 w-6 h-6 rounded-lg bg-stone-950 border border-amber-400/70 shadow-md flex items-center justify-center transition-transform duration-500 ${
-                        isAnimating ? 'rotate-45 scale-110' : 'rotate-0 scale-100'
-                      }`}
-                    >
-                      <ActiveIcon className="w-3.5 h-3.5 text-amber-300" />
-                    </span>
-                  </div>
-
-                  {/* Clean Unboxed Atelier Metadata */}
-                  <div className="flex flex-col items-end gap-1 text-end">
-                    <span className="text-[11px] font-mono tabular-nums font-bold text-stone-700 tracking-tight">
-                      {statsBadge}
-                    </span>
-                    <span className="text-[10px] text-amber-800/90 font-semibold flex items-center gap-1">
-                      <Radio className="w-2.5 h-2.5 text-emerald-600" />
-                      <span>{L('live_sync')}</span>
-                    </span>
-                  </div>
+              {/* Architectural Window Title Bar */}
+              <div className="px-5 py-2.5 border-b border-stone-200/75 bg-[#faf6ee]/75 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2 min-w-0 text-[11px] font-mono tabular-nums text-stone-500">
+                  <span className="font-bold text-amber-800">{windowNumber}</span>
+                  <span aria-hidden="true">·</span>
+                  <span className="truncate font-sans font-medium text-stone-600">{statsBadge}</span>
                 </div>
 
-                {/* Portal Title & Subtitle */}
-                <div>
-                  <h3 className="text-base sm:text-lg font-bold font-serif-luxury text-stone-950 group-hover:text-amber-900 transition-colors">
+                <div className="flex items-center gap-1 shrink-0" onClick={(e) => e.stopPropagation()}>
+                  <button
+                    type="button"
+                    onClick={() => setActiveWindowId(portal.id)}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-stone-200/90 bg-white hover:border-amber-500 hover:bg-amber-50 text-[11px] font-semibold text-stone-700 hover:text-amber-900 transition-colors whitespace-nowrap cursor-pointer"
+                    title={L('preview_window')}
+                  >
+                    <Maximize2 className="w-3 h-3 text-amber-700" />
+                    <span>{L('preview_window')}</span>
+                  </button>
+                </div>
+              </div>
+
+              {/* Window Portal Identity */}
+              <div className="px-5 pt-4 pb-3 flex items-start gap-3.5">
+                <div className="relative shrink-0">
+                  <LuxuryPortalIcon
+                    portalId={portal.id}
+                    size="lg"
+                    active={Boolean(isAnimating)}
+                    className={isAnimating ? 'scale-105 rotate-3' : ''}
+                  />
+                  <span
+                    className={`absolute -bottom-1 -right-1 w-6 h-6 rounded-lg bg-stone-950 border border-amber-400/70 shadow-sm flex items-center justify-center transition-transform duration-300 ${
+                      isAnimating ? 'rotate-45 scale-110' : 'rotate-0 scale-100'
+                    }`}
+                  >
+                    <ActiveIcon className="w-3.5 h-3.5 text-amber-300" />
+                  </span>
+                </div>
+
+                <div className="min-w-0 flex-1">
+                  <div className="text-[10px] font-semibold text-emerald-800 flex items-center gap-1 mb-0.5">
+                    <Radio className="w-2.5 h-2.5 text-emerald-600 shrink-0" />
+                    <span>{L('live_sync')}</span>
+                  </div>
+                  <h3 className="text-base sm:text-lg font-bold font-serif-luxury text-stone-950 group-hover:text-amber-900 transition-colors leading-snug">
                     {localizedPortalTitle(portal.id, portal.titleAr, portal.titleEn)}
                   </h3>
-                  <p className="text-[11px] text-stone-600 line-clamp-1 mt-0.5 font-normal">
+                  <p className="text-xs text-stone-600 line-clamp-1 mt-0.5 font-normal">
                     {localizedPortalSubtitle(portal.id, portal.subtitleAr)}
                   </p>
                 </div>
               </div>
 
-              {/* Dynamic Artisan Scent-Blotter Dispatch Pane */}
-              <div className="relative z-10 px-5 py-2.5">
-                <div
-                  className={`rounded-xl p-3.5 border border-stone-200/90 border-s-2 transition-all duration-300 relative overflow-hidden bg-gradient-to-br from-[#faf6ee] via-white/95 to-amber-50/35 group-hover:border-amber-400/70 ${
-                    isAnimating ? 'ring-2 ring-amber-400/35 bg-amber-50/70' : ''
-                  }`}
-                  style={{ borderInlineStartColor: accordPalette.css }}
-                >
-                  
-                  {/* Unboxed Journal Metadata Row */}
-                  <div className="flex items-center justify-between gap-2 mb-2 text-[10px]">
-                    <span className="font-bold text-amber-900 flex items-center gap-1 min-w-0 truncate">
-                      <Flame className="w-3 h-3 text-amber-600 shrink-0" />
-                      <span className="truncate">{currentNews.badge}</span>
-                    </span>
-                    <span className="text-stone-500 font-mono tabular-nums shrink-0">{currentNews.timestamp}</span>
-                  </div>
+              {/* Dynamic Dispatch Content Section (Whitespace + Hairline Divider, No Nested Cards) */}
+              <div className="px-5 py-3.5 border-t border-stone-200/70 flex-1 flex flex-col justify-between gap-3">
+                <AnimatePresence mode="wait">
+                  <motion.div
+                    key={`${portal.id}-${currentNewsIdx}`}
+                    initial={{ opacity: 0, y: 4 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -4 }}
+                    transition={{ duration: 0.18 }}
+                    className="space-y-1.5"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-[11px] text-stone-500">
+                      <span className="font-bold text-amber-900 flex items-center gap-1 min-w-0 truncate">
+                        <Flame className="w-3 h-3 text-amber-600 shrink-0" />
+                        <span className="truncate">{currentNews.badge}</span>
+                      </span>
+                      <span className="font-mono tabular-nums shrink-0">{currentNews.timestamp}</span>
+                    </div>
 
-                  {/* News Title & Detailed Content */}
-                  <div className="space-y-1.5 min-h-[70px]">
-                    <h4 className="text-xs font-bold text-stone-950 leading-snug line-clamp-2">
+                    <h4 className="text-xs sm:text-[13px] font-bold text-stone-950 leading-snug line-clamp-2 min-h-[34px]">
                       {currentNews.title}
                     </h4>
-                    <p className="text-[11px] text-stone-600 leading-relaxed line-clamp-2 font-normal">
+                    <p className="text-xs text-stone-600 leading-relaxed line-clamp-2 min-h-[38px]">
                       {currentNews.description}
                     </p>
-                  </div>
+                  </motion.div>
+                </AnimatePresence>
 
-                  {/* Metric Readout & Tactile Brass Steppers */}
-                  <div className="pt-2.5 mt-2 border-t border-amber-900/10 flex items-center justify-between gap-2 text-[10px]">
-                    <span className="font-mono tabular-nums font-semibold text-emerald-900 truncate">
-                      {currentNews.metric}
+                {/* Live Metric & Slide Pagination */}
+                <div className="pt-2.5 border-t border-stone-200/60 flex items-center justify-between gap-2 text-[11px]">
+                  <span className="font-mono tabular-nums font-semibold text-emerald-900 truncate">
+                    {currentNews.metric}
+                  </span>
+
+                  <div className="flex items-center gap-1 shrink-0" onClick={(e) => e.stopPropagation()}>
+                    <button
+                      type="button"
+                      onClick={(e) => handlePortalStep(portal.id, 'prev', e)}
+                      className="w-7 h-7 rounded-lg bg-white border border-stone-200 hover:border-amber-400 hover:bg-amber-50 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
+                      title={L('prev_update')}
+                      aria-label={L('prev_update')}
+                    >
+                      {isRtl ? <ChevronRight className="w-3.5 h-3.5" /> : <ChevronLeft className="w-3.5 h-3.5" />}
+                    </button>
+
+                    <span className="text-[11px] text-stone-500 font-mono tabular-nums px-1.5">
+                      {currentNewsIdx + 1}/{portal.news.length}
                     </span>
 
-                    {/* Manual Prev / Next arrows */}
-                    <div className="flex items-center gap-1 shrink-0" onClick={(e) => e.stopPropagation()}>
-                      <button
-                        type="button"
-                        onClick={(e) => handlePortalStep(portal.id, 'prev', e)}
-                        className="w-6 h-6 rounded-md bg-white border border-stone-200 hover:border-amber-400 hover:bg-amber-50 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
-                        title={L('prev_update')}
-                        aria-label={L('prev_update')}
-                      >
-                        {isRtl ? <ChevronRight className="w-3 h-3" /> : <ChevronLeft className="w-3 h-3" />}
-                      </button>
-
-                      <span className="text-[10px] text-stone-500 font-mono tabular-nums px-1">
-                        {currentNewsIdx + 1}/{portal.news.length}
-                      </span>
-
-                      <button
-                        type="button"
-                        onClick={(e) => handlePortalStep(portal.id, 'next', e)}
-                        className="w-6 h-6 rounded-md bg-white border border-stone-200 hover:border-amber-400 hover:bg-amber-50 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
-                        title={L('next_update')}
-                        aria-label={L('next_update')}
-                      >
-                        {isRtl ? <ChevronLeft className="w-3 h-3" /> : <ChevronRight className="w-3 h-3" />}
-                      </button>
-                    </div>
+                    <button
+                      type="button"
+                      onClick={(e) => handlePortalStep(portal.id, 'next', e)}
+                      className="w-7 h-7 rounded-lg bg-white border border-stone-200 hover:border-amber-400 hover:bg-amber-50 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
+                      title={L('next_update')}
+                      aria-label={L('next_update')}
+                    >
+                      {isRtl ? <ChevronLeft className="w-3.5 h-3.5" /> : <ChevronRight className="w-3.5 h-3.5" />}
+                    </button>
                   </div>
                 </div>
               </div>
 
-              {/* Bottom Atelier Footer Strip */}
-              <div className="relative z-10 px-5 py-3.5 flex items-center justify-between border-t border-amber-900/10 bg-[#faf5ec]/75 mt-1">
-                <span className="text-[11px] font-semibold text-stone-600 group-hover:text-amber-900 transition-colors truncate max-w-[60%]">
+              {/* Window Action Footer */}
+              <div className="px-5 py-3 flex items-center justify-between gap-3 border-t border-stone-200/80 bg-[#faf5ec]/80">
+                <span className="text-[11px] font-semibold text-stone-600 group-hover:text-amber-900 transition-colors truncate">
                   {currentNews.actionHint}
                 </span>
 
-                <div className="flex items-center gap-1.5 text-xs font-bold text-amber-800 group-hover:text-amber-950 transition-transform rtl:group-hover:-translate-x-1 ltr:group-hover:translate-x-1 shrink-0">
+                <div className="flex items-center gap-1.5 text-xs font-bold text-amber-800 group-hover:text-amber-950 transition-transform rtl:group-hover:-translate-x-1 ltr:group-hover:translate-x-1 whitespace-nowrap shrink-0">
                   <span>{L('enter_portal')}</span>
                   {isRtl ? <ArrowLeft className="w-3.5 h-3.5" /> : <ArrowRight className="w-3.5 h-3.5" />}
                 </div>
               </div>
-            </div>
+            </motion.article>
           );
         })}
       </div>
       )}
+
+      {/* ===================== COSMETICS ATELIER FEATURE SHOWCASE ===================== */}
+      <section className="rounded-3xl border border-amber-900/15 bg-gradient-to-br from-[#fdfbf7] via-white to-[#f7efe3] p-6 sm:p-8 shadow-md">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div className="lg:col-span-7 space-y-3">
+            <div className="inline-flex items-center gap-2 text-xs font-bold text-rose-800">
+              <Droplets className="w-4 h-4 text-rose-600" />
+              <span>{L('cosmetics_banner_eyebrow')}</span>
+            </div>
+            <h3 className="text-xl sm:text-2xl font-bold font-serif-luxury text-stone-950">
+              {L('cosmetics_banner_title')}
+            </h3>
+            <p className="text-xs sm:text-sm text-stone-600 leading-relaxed max-w-2xl">
+              {L('cosmetics_banner_desc')}
+            </p>
+            <div className="pt-2">
+              <button
+                type="button"
+                onClick={() => onNavigate('cosmetics')}
+                className="px-5 py-2.5 rounded-xl bg-stone-950 hover:bg-amber-900 text-amber-200 font-bold text-xs flex items-center gap-2 shadow-sm transition-colors cursor-pointer"
+              >
+                <span>{L('cosmetics_banner_cta')}</span>
+                {isRtl ? <ArrowLeft className="w-4 h-4" /> : <ArrowRight className="w-4 h-4" />}
+              </button>
+            </div>
+          </div>
+          <div className="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div
+              onClick={() => onNavigate('cosmetics')}
+              className="rounded-2xl overflow-hidden border border-stone-200 aspect-[4/3] cursor-pointer group"
+            >
+              <img
+                src={cosmeticCreamImg}
+                alt={L('open_cosmetics_btn')}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div
+              onClick={() => onNavigate('cosmetics')}
+              className="rounded-2xl overflow-hidden border border-stone-200 aspect-[4/3] cursor-pointer group"
+            >
+              <img
+                src={cosmeticSerumImg}
+                alt={L('open_cosmetics_btn')}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* ===================== ZONE 5: BOTTOM LUXURY PERFUMERY TIPS STRIP ===================== */}
       <section className="bg-gradient-to-r from-stone-900 via-stone-900 to-amber-950 text-white rounded-3xl p-6 sm:p-8 border border-amber-800/30 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
@@ -1998,6 +2161,171 @@ export const HomeHub: React.FC<HomeHubProps> = ({
         </div>
       </section>
 
+      {/* ===================== INTERACTIVE QUICK-PREVIEW WINDOW DIALOG ===================== */}
+      <AnimatePresence>
+        {activeWindowPortal && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.18 }}
+            onClick={() => setActiveWindowId(null)}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/65 backdrop-blur-sm p-4 sm:p-6"
+          >
+            <motion.div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="portal-window-dialog-title"
+              initial={{ opacity: 0, scale: 0.96, y: 12 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.96, y: 10 }}
+              transition={{ duration: 0.22, ease: 'easeOut' }}
+              onClick={(e) => e.stopPropagation()}
+              className="w-full max-w-4xl max-h-[90vh] flex flex-col rounded-2xl bg-[#fffdf9] border border-stone-200 shadow-2xl overflow-hidden"
+            >
+              {/* Accent Ribbon */}
+              <div
+                aria-hidden="true"
+                className={`h-[3px] w-full shrink-0 bg-gradient-to-r ${PORTAL_RIBBON_CLASS[activeWindowPortal.id] || 'from-amber-600 via-amber-400 to-amber-700'}`}
+              />
+
+              {/* Window Chrome Header */}
+              <div className="px-5 py-3.5 border-b border-stone-200 bg-[#faf6ee] flex items-center justify-between gap-3 shrink-0">
+                <div className="flex items-center gap-3 min-w-0">
+                  <LuxuryPortalIcon portalId={activeWindowPortal.id} size="md" active />
+                  <div className="min-w-0">
+                    <div className="text-[11px] font-mono tabular-nums text-amber-800 font-bold">
+                      {L('window_prefix')} {String(activeWindowIndex + 1).padStart(2, '0')} / {String(filteredPortals.length).padStart(2, '0')} · {localizedStatsBadge(activeWindowPortal.id, activeWindowPortal.statsBadge)}
+                    </div>
+                    <h3 id="portal-window-dialog-title" className="text-base sm:text-lg font-bold font-serif-luxury text-stone-950 truncate">
+                      {localizedPortalTitle(activeWindowPortal.id, activeWindowPortal.titleAr, activeWindowPortal.titleEn)}
+                    </h3>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-1.5 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => stepActiveWindow('prev')}
+                    aria-label={L('prev_window')}
+                    title={L('prev_window')}
+                    className="w-9 h-9 rounded-lg border border-stone-200 bg-white hover:bg-amber-50 hover:border-amber-400 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
+                  >
+                    {isRtl ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => stepActiveWindow('next')}
+                    aria-label={L('next_window')}
+                    title={L('next_window')}
+                    className="w-9 h-9 rounded-lg border border-stone-200 bg-white hover:bg-amber-50 hover:border-amber-400 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
+                  >
+                    {isRtl ? <ChevronLeft className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setActiveWindowId(null)}
+                    aria-label={L('close_window')}
+                    title={L('close_window')}
+                    className="w-9 h-9 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
+              </div>
+
+              {/* Scrollable Window Body */}
+              <div className="flex-1 overflow-y-auto p-5 sm:p-6 space-y-5">
+                {/* Media Showcase Panel */}
+                <div className="relative rounded-xl overflow-hidden border border-stone-200 bg-stone-900 aspect-[16/7]">
+                  <img
+                    src={activeWindowPortal.imageThumbnail || labImg}
+                    alt={localizedPortalTitle(activeWindowPortal.id, activeWindowPortal.titleAr, activeWindowPortal.titleEn)}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover object-center"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent flex flex-col justify-end p-5">
+                    <p className="text-xs sm:text-sm text-stone-100 font-medium max-w-2xl">
+                      {localizedPortalSubtitle(activeWindowPortal.id, activeWindowPortal.subtitleAr)}
+                    </p>
+                  </div>
+                </div>
+
+                {/* Full Dispatches List */}
+                <div className="space-y-2">
+                  <div className="text-xs font-bold text-stone-700 pb-2 border-b border-stone-200">
+                    {L('all_dispatches')}
+                  </div>
+                  <div className="divide-y divide-stone-200/80">
+                    {activeWindowPortal.news.map((rawItem, nIdx) => {
+                      const item = localizePortalNews(activeWindowPortal.id, rawItem) || rawItem;
+                      const isCurrent = (portalIndexes[activeWindowPortal.id] || 0) === nIdx;
+                      return (
+                        <div
+                          key={item.id}
+                          className={`py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
+                            isCurrent ? 'bg-amber-50/40 -mx-2 px-2 rounded-lg' : ''
+                          }`}
+                        >
+                          <div className="space-y-1 min-w-0 flex-1">
+                            <div className="flex flex-wrap items-center gap-2 text-[11px] text-stone-500">
+                              <span className="font-bold text-amber-900">{item.badge}</span>
+                              <span aria-hidden="true">·</span>
+                              <span className="font-mono tabular-nums">{item.timestamp}</span>
+                              <span aria-hidden="true">·</span>
+                              <span className="font-mono tabular-nums font-semibold text-emerald-900">{item.metric}</span>
+                            </div>
+                            <h4 className="text-sm font-bold text-stone-950">{item.title}</h4>
+                            <p className="text-xs text-stone-600 leading-relaxed">{item.description}</p>
+                          </div>
+
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setActiveWindowId(null);
+                              if (rawItem.onSpecialAction) rawItem.onSpecialAction();
+                              else handleCardClick(activeWindowPortal);
+                            }}
+                            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-stone-200 bg-white hover:border-amber-500 hover:bg-amber-50 text-xs font-bold text-stone-800 whitespace-nowrap shrink-0 cursor-pointer self-start sm:self-center"
+                          >
+                            <span>{item.actionHint}</span>
+                            {isRtl ? <ArrowLeft className="w-3.5 h-3.5" /> : <ArrowRight className="w-3.5 h-3.5" />}
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+
+              {/* Window Footer */}
+              <div className="px-5 py-3.5 border-t border-stone-200 bg-[#faf6ee] flex items-center justify-between gap-3 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setActiveWindowId(null)}
+                  className="px-4 py-2 rounded-xl border border-stone-200 bg-white hover:bg-stone-100 text-xs font-semibold text-stone-700 whitespace-nowrap cursor-pointer"
+                >
+                  {L('close_window')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const target = activeWindowPortal;
+                    setActiveWindowId(null);
+                    handleCardClick(target);
+                  }}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-amber-900 text-amber-100 text-xs font-bold shadow-sm transition-colors whitespace-nowrap cursor-pointer"
+                >
+                  <span>{L('open_full_portal')}</span>
+                  {isRtl ? <ArrowLeft className="w-4 h-4" /> : <ArrowRight className="w-4 h-4" />}
+                </button>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
     </div>
+    </MotionConfig>
   );
 };

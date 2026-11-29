@@ -8,6 +8,7 @@
  */
 import type { Row } from './db';
 import { newId } from './crypto';
+import { broadcastToUser, broadcastToUsers } from './realtimeHub';
 import { USER_COLUMNS, areFriends, audio, clean, fail, image, isBlocked, publicUser, type Ctx } from './service';
 
 const iso = (v: unknown) => (v ? new Date(v as string).toISOString() : null);
@@ -212,7 +213,20 @@ export async function send(ctx: Ctx, userId: string, conversationId: string, inp
   await ctx.sql.query(`UPDATE conversations SET last_at = clock_timestamp() WHERE id = $1`, [conversationId]);
   await ctx.sql.query(`UPDATE members SET last_read_at = clock_timestamp(), typing_until = NULL WHERE conversation_id = $1 AND user_id = $2`, [conversationId, userId]);
   const [row] = await ctx.sql.query(`SELECT * FROM messages WHERE id = $1`, [id]);
-  return messageView(ctx, row, userId, [], new Map());
+  const msgView = messageView(ctx, row, userId, [], new Map());
+  const peers = await ctx.sql.query(
+    `SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`,
+    [conversationId],
+  );
+  for (const p of peers) {
+    const uid = String(p.user_id);
+    broadcastToUser(uid, {
+      type: 'chat:message',
+      conversationId,
+      message: { ...msgView, mine: uid === userId },
+    });
+  }
+  return msgView;
 }
 
 async function ownMessage(ctx: Ctx, userId: string, messageId: string) {
@@ -229,13 +243,27 @@ export async function editMessage(ctx: Ctx, userId: string, messageId: string, t
   const body = clean(text, 4000);
   if (!body) fail(400, 'EMPTY_MESSAGE');
   await ctx.sql.query(`UPDATE messages SET body_enc = $1, edited_at = clock_timestamp(), touched_at = clock_timestamp() WHERE id = $2`, [ctx.vault.seal(body), messageId]);
+  const peers = await ctx.sql.query(`SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`, [row.conversation_id]);
+  broadcastToUsers(peers.map((p) => String(p.user_id)), {
+    type: 'chat:message-edited',
+    conversationId: row.conversation_id,
+    messageId,
+    text: body,
+    editedAt: new Date().toISOString(),
+  });
 }
 
 /** «حذف للجميع»: the content is erased from the database, a «message deleted» marker stays. */
 export async function deleteMessage(ctx: Ctx, userId: string, messageId: string) {
-  await ownMessage(ctx, userId, messageId);
+  const row = await ownMessage(ctx, userId, messageId);
   await ctx.sql.query(`UPDATE messages SET body_enc = NULL, attachment_enc = NULL, deleted_at = clock_timestamp(), touched_at = clock_timestamp() WHERE id = $1`, [messageId]);
   await ctx.sql.query(`DELETE FROM message_reactions WHERE message_id = $1`, [messageId]);
+  const peers = await ctx.sql.query(`SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`, [row.conversation_id]);
+  broadcastToUsers(peers.map((p) => String(p.user_id)), {
+    type: 'chat:message-deleted',
+    conversationId: row.conversation_id,
+    messageId,
+  });
 }
 
 
@@ -250,16 +278,53 @@ export async function reactMessage(ctx: Ctx, userId: string, messageId: string, 
   }
   // Pollers fetch what changed since their last look: a reaction is a change.
   await ctx.sql.query(`UPDATE messages SET touched_at = clock_timestamp() WHERE id = $1`, [messageId]);
+  const reactionRows = await ctx.sql.query(`SELECT emoji, user_id FROM message_reactions WHERE message_id = $1`, [messageId]);
+  const counts: Record<string, number> = {};
+  for (const r of reactionRows) counts[r.emoji] = (counts[r.emoji] || 0) + 1;
+  const peers = await ctx.sql.query(`SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`, [row.conversation_id]);
+  for (const p of peers) {
+    const uid = String(p.user_id);
+    const myReaction = reactionRows.find((r) => String(r.user_id) === uid)?.emoji || null;
+    broadcastToUser(uid, {
+      type: 'chat:reaction',
+      conversationId: row.conversation_id,
+      messageId,
+      reactions: counts,
+      myReaction,
+    });
+  }
 }
 
 export async function markRead(ctx: Ctx, userId: string, conversationId: string) {
   await membership(ctx, userId, conversationId);
   await ctx.sql.query(`UPDATE members SET last_read_at = clock_timestamp() WHERE conversation_id = $1 AND user_id = $2`, [conversationId, userId]);
+  const peers = await ctx.sql.query(`SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`, [conversationId]);
+  broadcastToUsers(
+    peers.map((p) => String(p.user_id)),
+    {
+      type: 'chat:read',
+      conversationId,
+      userId,
+      lastReadAt: new Date().toISOString(),
+    },
+    userId,
+  );
 }
 
 export async function typing(ctx: Ctx, userId: string, conversationId: string) {
   await membership(ctx, userId, conversationId);
   await ctx.sql.query(`UPDATE members SET typing_until = $1 WHERE conversation_id = $2 AND user_id = $3`, [new Date(Date.now() + TYPING_MS).toISOString(), conversationId, userId]);
+  const peers = await ctx.sql.query(`SELECT user_id FROM members WHERE conversation_id = $1 AND left_at IS NULL`, [conversationId]);
+  broadcastToUsers(
+    peers.map((p) => String(p.user_id)),
+    {
+      type: 'chat:typing',
+      conversationId,
+      userId,
+      active: true,
+    },
+    userId,
+  );
 }
 
 /** One cheap call the browser repeats every few seconds: unread messages, unread notifications, requests. */

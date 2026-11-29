@@ -36,6 +36,7 @@ import { EventsPage } from './EventsPage';
 import { WatchPage } from './WatchPage';
 import { FloatingMessengerDock } from './FloatingMessengerDock';
 import { IncomingCallBanner, LiveCallStage } from './LiveCallModal';
+import { GoLiveLauncherModal, LiveStreamStudio } from './LiveStreamStudio';
 import { useMessengerCall } from './useMessengerCall';
 import { StoreDirectory, StorePage } from './Stores';
 import { GeneralNewsPeriodic } from './GeneralNewsPeriodic';
@@ -76,8 +77,9 @@ export default function CommunityApp({
   const [dockChatId, setDockChatId] = useState<string | null>(null);
   const [dockRecipient, setDockRecipient] = useState<PublicUser | null>(null);
 
-  // Community AI Concierge Sheet
+  // Community AI Concierge Sheet & Go Live Launcher
   const [showAiConcierge, setShowAiConcierge] = useState(false);
+  const [goLiveOpts, setGoLiveOpts] = useState<{ conversationId?: string | null; conversationTitle?: string } | null>(null);
 
   const go = useCallback(
     (r: string) => {
@@ -237,7 +239,22 @@ export default function CommunityApp({
       />
     );
   } else if (page === 'messenger') {
-    body = <Messenger lang={lang} session={session} chatId={a} go={go} toast={setToast} onStartCall={call.startCall} />;
+    body = (
+      <Messenger
+        lang={lang}
+        session={session}
+        chatId={a}
+        go={go}
+        toast={setToast}
+        onStartCall={call.startCall}
+        wsReady={call.wsReady}
+        subscribeChatEvent={call.subscribeChatEvent}
+        sendTypingWs={call.sendTypingWs}
+        liveRooms={call.liveRooms}
+        onOpenGoLive={(opts) => setGoLiveOpts(opts || {})}
+        onJoinLive={call.joinLiveStream}
+      />
+    );
   } else if (page === 'me') {
     body = <UserPortal lang={lang} session={session} section={a} go={go} toast={setToast} />;
   } else if (page === 'merchant') {
@@ -519,6 +536,9 @@ export default function CommunityApp({
             go(`messenger/${cid}`);
           }}
           onStartCall={(cid, mode, peer) => void call.startCall(cid, mode, peer)}
+          onStartLive={(opts) => setGoLiveOpts(opts || {})}
+          subscribeChatEvent={call.subscribeChatEvent}
+          sendTypingWs={call.sendTypingWs}
           toast={setToast}
         />
       )}
@@ -538,10 +558,55 @@ export default function CommunityApp({
         <LiveCallStage
           lang={lang}
           call={call.activeCall}
+          connStats={call.connStats}
+          localAudioLevel={call.localAudioLevel}
+          videoQuality={call.videoQuality}
+          onChangeQuality={call.setVideoQuality}
+          devices={call.devices}
+          selectedCameraId={call.selectedCameraId}
+          selectedMicId={call.selectedMicId}
+          onSwitchDevice={call.switchMediaDevice}
+          onSendReaction={call.sendCallReaction}
+          onSendChat={call.sendCallChat}
           onEnd={call.endCall}
           onToggleMute={call.toggleMute}
           onToggleCamera={call.toggleCamera}
           onToggleScreenShare={call.toggleScreenShare}
+        />
+      )}
+
+      {/* Go Live Launcher & Active Interactive Broadcast Studio («اللايف الحي») */}
+      {goLiveOpts && (
+        <GoLiveLauncherModal
+          lang={lang}
+          conversationId={goLiveOpts.conversationId}
+          conversationTitle={goLiveOpts.conversationTitle}
+          onClose={() => setGoLiveOpts(null)}
+          onStart={(opts) => call.startLiveBroadcast(opts)}
+        />
+      )}
+
+      {call.activeLive && (
+        <LiveStreamStudio
+          lang={lang}
+          live={call.activeLive}
+          connStats={call.connStats}
+          localAudioLevel={call.localAudioLevel}
+          videoQuality={call.videoQuality}
+          onChangeQuality={call.setVideoQuality}
+          devices={call.devices}
+          selectedCameraId={call.selectedCameraId}
+          selectedMicId={call.selectedMicId}
+          onSwitchDevice={call.switchMediaDevice}
+          onLeave={call.leaveLiveStream}
+          onSendComment={call.sendLiveComment}
+          onSendReaction={call.sendLiveReaction}
+          onToggleHandRaise={call.toggleLiveHandRaise}
+          onAdmitGuest={call.admitLiveGuest}
+          onPinFormula={call.pinLiveFormula}
+          onToggleMute={call.toggleLiveMute}
+          onToggleCamera={call.toggleLiveCamera}
+          onToggleScreenShare={call.toggleLiveScreenShare}
         />
       )}
 

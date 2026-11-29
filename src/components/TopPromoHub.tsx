@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { motion, MotionConfig } from 'motion/react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -541,11 +542,26 @@ export const TopPromoHub: React.FC<TopPromoHubProps> = ({
 
                   {/* Active Product Showcase Card */}
                   {activeProduct ? (
-                    <div
-                      key={activeProduct.id}
-                      onClick={() => handleProductClick(activeProduct.id)}
-                      className="group relative mt-2.5 cursor-pointer rounded-2xl border border-white/15 bg-gradient-to-b from-stone-900/80 to-stone-950/90 p-3 transition-all hover:border-amber-400/50 hover:shadow-xl hover:shadow-amber-950/40"
-                    >
+                    <MotionConfig reducedMotion="user">
+                      <motion.div
+                        key={activeProduct.id}
+                        onClick={() => handleProductClick(activeProduct.id)}
+                        whileHover={{
+                          scale: [1, 1.018, 1.008, 1.016],
+                          y: -3,
+                          transition: {
+                            scale: {
+                              duration: 1.8,
+                              repeat: Infinity,
+                              repeatType: 'mirror',
+                              ease: 'easeInOut',
+                            },
+                            y: { duration: 0.22, ease: 'easeOut' },
+                          },
+                        }}
+                        whileTap={{ scale: 0.985 }}
+                        className="group relative mt-2.5 cursor-pointer rounded-2xl border border-white/15 bg-gradient-to-b from-stone-900/80 to-stone-950/90 p-3 transition-colors hover:border-amber-400/50 hover:shadow-xl hover:shadow-amber-950/40"
+                      >
                       {/* Product Image Stage */}
                       <div className="relative mx-auto flex aspect-square w-full max-w-[170px] sm:max-w-[190px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[radial-gradient(ellipse_at_center,#2d2116_0%,#150e09_100%)] p-2">
                         {activeProduct.imageUrl && !failedImages[activeProduct.id] ? (
@@ -563,9 +579,16 @@ export const TopPromoHub: React.FC<TopPromoHubProps> = ({
                           {activeProduct.brand}
                         </span>
                         {activeProduct.stockStatus === 'out_of_stock' ? (
-                          <span className="absolute bottom-2 end-2 rounded-md bg-stone-900/90 border border-stone-600/50 px-1.5 py-0.5 text-[8px] font-bold text-stone-400">
+                          <motion.span
+                            animate={{
+                              x: [0, -3, 3, -2, 2, 0],
+                              rotate: [0, -2, 2, 0],
+                              transition: { duration: 0.65, repeat: Infinity, repeatDelay: 3.0, ease: 'easeInOut' },
+                            }}
+                            className="absolute bottom-2 end-2 rounded-md bg-rose-700/95 border border-rose-400/50 px-1.5 py-0.5 text-[8px] font-bold text-white shadow-xs"
+                          >
                             {currentLang === 'ar' ? 'غير متوفر' : 'Out of stock'}
-                          </span>
+                          </motion.span>
                         ) : (
                           <span className="absolute bottom-2 end-2 rounded-md bg-emerald-950/80 border border-emerald-500/40 px-1.5 py-0.5 text-[8px] font-bold text-emerald-300">
                             {L('in_stock')}
@@ -629,7 +652,8 @@ export const TopPromoHub: React.FC<TopPromoHubProps> = ({
                           </button>
                         )}
                       </div>
-                    </div>
+                      </motion.div>
+                    </MotionConfig>
                   ) : (
                     <div className="text-center py-8 text-stone-400 text-xs">
                       {currentLang === 'ar' ? 'لا توجد منتجات مطابقة للبحث' : 'No products match search'}

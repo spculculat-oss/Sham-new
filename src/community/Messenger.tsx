@@ -1,17 +1,80 @@
 /**
- * «ماسنجر شام»: direct and group chats with replies, edits, delete-for-everyone, reactions, photos,
- * voice notes, shared recipes, read receipts, typing and online status. Messages are encrypted on the server;
- * new ones arrive by light polling (only what changed since the last look).
+ * «ماسنجر شام»: Real-time WebSocket encrypted messenger with 3-pane workspace,
+ * live audio/video calling, interactive Live Broadcast rooms («اللايف الحي»), optimistic messaging,
+ * drag/paste image sharing, in-chat search, media/formula drawer, and smart reply AI assist.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, BellOff, Bell, Check, CheckCheck, Copy, FlaskConical, ImagePlus, Languages, Loader2, LogOut, Mic, MoreVertical, Pencil, Phone, Plus, Reply, Search, Send, Smile, Sparkles, Square, Trash2, UserPlus, Users, Video, Wand2, X } from 'lucide-react';
-import { blobToDataUrl, cx, resizeImage, type AiReplyAssistResult, type ChatSummary, type ChatView, type Message, type PublicUser } from './api';
+import { AnimatePresence, MotionConfig, motion } from 'motion/react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Bell,
+  BellOff,
+  Check,
+  CheckCheck,
+  Copy,
+  FlaskConical,
+  ImagePlus,
+  Languages,
+  Loader2,
+  LogOut,
+  Mic,
+  MoreVertical,
+  PanelRightClose,
+  PanelRightOpen,
+  Pencil,
+  Phone,
+  Plus,
+  Radio,
+  Reply,
+  Search,
+  Send,
+  ShieldBan,
+  Smile,
+  Sparkles,
+  Square,
+  Trash2,
+  UserPlus,
+  Users,
+  Video,
+  Wand2,
+  X,
+} from 'lucide-react';
+import {
+  blobToDataUrl,
+  cx,
+  resizeImage,
+  type AiReplyAssistResult,
+  type ChatSummary,
+  type ChatView,
+  type Message,
+  type PublicUser,
+} from './api';
 import { pulseNow, setFastPulse, type SessionState } from './session';
 import { RecipeCard, RecipePicker } from './SocialPortal';
-import { Avatar, Badge, Btn, Card, Empty, Sheet, Spinner, clock, errorText, inputClass, timeAgo, tx, type Lang } from './ui';
+import {
+  Avatar,
+  Badge,
+  Btn,
+  Card,
+  Empty,
+  Sheet,
+  Spinner,
+  clock,
+  errorText,
+  inputClass,
+  timeAgo,
+  tx,
+  type Lang,
+} from './ui';
+import type { LiveStreamSummary, MessengerWsEvent } from './useMessengerCall';
 
 const QUICK = ['👍', '❤️', '😂', '😮', '😢', '🙏'];
-const EMOJI = ['😀', '😂', '😍', '🥰', '😎', '🤔', '😅', '😢', '😡', '👍', '👏', '🙏', '💪', '🔥', '🌹', '🌸', '✨', '💯', '🎉', '❤️', '💛', '🤍', '🧴', '🫙', '🌿', '🍋', '🌙', '☕', '👌', '✅'];
+const EMOJI = [
+  '😀', '😂', '😍', '🥰', '😎', '🤔', '😅', '😢', '😡', '👍',
+  '👏', '🙏', '💪', '🔥', '🌹', '🌸', '✨', '💯', '🎉', '❤️',
+  '💛', '🤍', '🧴', '🫙', '🌿', '🍋', '🌙', '☕', '👌', '✅',
+];
 
 export type StartMessengerCallFn = (
   conversationId: string,
@@ -20,72 +83,429 @@ export type StartMessengerCallFn = (
   meta?: { isGroup?: boolean; title?: string },
 ) => void;
 
-interface Props { lang: Lang; session: SessionState; chatId?: string; go: (route: string) => void; toast: (s: string) => void; onStartCall?: StartMessengerCallFn }
+interface Props {
+  lang: Lang;
+  session: SessionState;
+  chatId?: string;
+  go: (route: string) => void;
+  toast: (s: string) => void;
+  onStartCall?: StartMessengerCallFn;
+  wsReady?: boolean;
+  subscribeChatEvent?: (listener: (ev: MessengerWsEvent) => void) => () => void;
+  sendTypingWs?: (conversationId: string, active?: boolean) => void;
+  liveRooms?: LiveStreamSummary[];
+  onOpenGoLive?: (opts?: { conversationId?: string | null; conversationTitle?: string }) => void;
+  onJoinLive?: (stream: LiveStreamSummary) => void;
+}
 
-export default function Messenger({ lang, session, chatId, go, toast, onStartCall }: Props) {
+export default function Messenger({
+  lang,
+  session,
+  chatId,
+  go,
+  toast,
+  onStartCall,
+  wsReady = false,
+  subscribeChatEvent,
+  sendTypingWs,
+  liveRooms = [],
+  onOpenGoLive,
+  onJoinLive,
+}: Props) {
   const t = tx(lang);
   const [chats, setChats] = useState<ChatSummary[] | null>(null);
   const [filter, setFilter] = useState('');
+  const [tab, setTab] = useState<'all' | 'unread' | 'groups'>('all');
   const [newGroup, setNewGroup] = useState(false);
   const [newChat, setNewChat] = useState(false);
-  const loadChats = useCallback(async () => { try { setChats(await cx<ChatSummary[]>('/community/chats')); } catch { setChats((c) => c || []); } }, []);
 
-  useEffect(() => { setFastPulse(true); return () => setFastPulse(false); }, []);
-  useEffect(() => { void loadChats(); }, [loadChats]);
-  // The pulse tells us when anything new arrived; refresh the list then (and every 15 s for typing / online dots).
+  const loadChats = useCallback(async () => {
+    try {
+      setChats(await cx<ChatSummary[]>('/community/chats'));
+    } catch {
+      setChats((c) => c || []);
+    }
+  }, []);
+
+  useEffect(() => {
+    setFastPulse(true);
+    return () => setFastPulse(false);
+  }, []);
+
+  useEffect(() => {
+    void loadChats();
+  }, [loadChats]);
+
   const lastAt = session.pulse?.lastAt;
-  useEffect(() => { void loadChats(); }, [lastAt, chatId, loadChats]);
-  useEffect(() => { const id = setInterval(() => { if (document.visibilityState === 'visible') void loadChats(); }, 15_000); return () => clearInterval(id); }, [loadChats]);
+  useEffect(() => {
+    void loadChats();
+  }, [lastAt, chatId, loadChats]);
 
-  const shown = useMemo(() => (chats || []).filter((c) => !filter.trim() || c.title.toLowerCase().includes(filter.trim().toLowerCase())), [chats, filter]);
+  // Real-time WebSocket refresh for chat sidebar previews, typing & unread counts
+  useEffect(() => {
+    if (!subscribeChatEvent) return;
+    return subscribeChatEvent((ev) => {
+      if (ev.type === 'chat:typing') {
+        setChats((prev) =>
+          prev
+            ? prev.map((c) => {
+                if (c.id !== ev.conversationId) return c;
+                const next = ev.active
+                  ? Array.from(new Set([...c.typing, ev.userId]))
+                  : c.typing.filter((uid) => uid !== ev.userId);
+                return { ...c, typing: next };
+              })
+            : prev,
+        );
+        return;
+      }
+      if (
+        ev.type === 'chat:message' ||
+        ev.type === 'chat:message-deleted' ||
+        ev.type === 'chat:read' ||
+        ev.type === 'chat:pulse'
+      ) {
+        void loadChats();
+      }
+    });
+  }, [subscribeChatEvent, loadChats]);
+
+  // Fallback interval (lightweight when WebSocket is connected)
+  useEffect(() => {
+    const id = setInterval(
+      () => {
+        if (document.visibilityState === 'visible') void loadChats();
+      },
+      wsReady ? 30_000 : 12_000,
+    );
+    return () => clearInterval(id);
+  }, [loadChats, wsReady]);
+
+  const unreadChatsCount = useMemo(
+    () => (chats || []).filter((c) => c.unread > 0 && !c.muted).length,
+    [chats],
+  );
+
+  const shown = useMemo(() => {
+    const q = filter.trim().toLowerCase();
+    return (chats || []).filter((c) => {
+      if (tab === 'unread' && !(c.unread > 0 && !c.muted)) return false;
+      if (tab === 'groups' && c.kind !== 'group') return false;
+      if (q && !c.title.toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }, [chats, filter, tab]);
 
   return (
-    <Card className="grid grid-cols-[minmax(0,1fr)] h-[calc(100vh-190px)] min-h-[520px] overflow-hidden md:grid-cols-[320px_minmax(0,1fr)]">
-      <aside className={`flex min-h-0 flex-col border-e border-stone-100 ${chatId ? 'hidden md:flex' : 'flex'}`}>
-        <div className="space-y-3 border-b border-stone-100 p-3">
-          <div className="flex items-center justify-between">
-            <h2 className="text-lg font-black text-stone-900">{t('الماسنجر', 'Messenger')}</h2>
-            <div className="flex gap-1">
-              <button type="button" title={t('محادثة جديدة', 'New chat')} onClick={() => setNewChat(true)} className="rounded-full bg-stone-100 p-2 text-stone-700 hover:bg-amber-100 cursor-pointer"><Plus className="h-4 w-4" /></button>
-              <button type="button" title={t('مجموعة جديدة', 'New group')} onClick={() => setNewGroup(true)} className="rounded-full bg-stone-100 p-2 text-stone-700 hover:bg-amber-100 cursor-pointer"><Users className="h-4 w-4" /></button>
+    <MotionConfig reducedMotion="user">
+      <Card className="grid grid-cols-[minmax(0,1fr)] h-[calc(100vh-175px)] min-h-[560px] overflow-hidden border border-stone-200/90 md:grid-cols-[330px_minmax(0,1fr)]">
+      {/* Left Chats & Live Broadcasts Rail */}
+      <aside className={`flex min-h-0 flex-col border-e border-stone-200/80 bg-white ${chatId ? 'hidden md:flex' : 'flex'}`}>
+        <div className="space-y-3 border-b border-stone-100 p-3.5">
+          <div className="flex items-center justify-between gap-2">
+            <div className="min-w-0">
+              <h2 className="text-lg font-black tracking-tight text-stone-900">
+                {t('ماسنجر شام', 'Sham Messenger')}
+              </h2>
+              <p className="text-[11px] text-stone-500">
+                {wsReady ? t('مراسلة فورية مشفّرة', 'Real-time encrypted chat') : t('جاري مزامنة الرسائل…', 'Syncing workspace…')}
+              </p>
+            </div>
+            <div className="flex items-center gap-1 shrink-0">
+              {onOpenGoLive && (
+                <button
+                  type="button"
+                  title={t('بدء بث حي «اللايف الحي»', 'Start Live Broadcast')}
+                  onClick={() => onOpenGoLive()}
+                  className="inline-flex h-9 items-center gap-1 rounded-xl bg-rose-600 px-2.5 text-xs font-bold text-white hover:bg-rose-700 transition cursor-pointer whitespace-nowrap"
+                >
+                  <Radio className="h-3.5 w-3.5" />
+                  <span className="hidden sm:inline">{t('لايف', 'Go Live')}</span>
+                </button>
+              )}
+              <button
+                type="button"
+                title={t('محادثة جديدة', 'New chat')}
+                onClick={() => setNewChat(true)}
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-stone-200 bg-stone-50 text-stone-700 hover:bg-amber-50 hover:border-amber-300 cursor-pointer"
+              >
+                <Plus className="h-4 w-4" />
+              </button>
+              <button
+                type="button"
+                title={t('مجموعة جديدة', 'New group')}
+                onClick={() => setNewGroup(true)}
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-stone-200 bg-stone-50 text-stone-700 hover:bg-amber-50 hover:border-amber-300 cursor-pointer"
+              >
+                <Users className="h-4 w-4" />
+              </button>
             </div>
           </div>
-          <div className="relative"><Search className="absolute inset-y-0 start-3 my-auto h-4 w-4 text-stone-400" />
-            <input className={`${inputClass} rounded-full py-2 ps-9`} value={filter} onChange={(e) => setFilter(e.target.value)} placeholder={t('بحث في المحادثات', 'Search chats')} /></div>
-        </div>
-        <div className="min-h-0 flex-1 overflow-y-auto">
-          {!chats ? <Spinner /> : !shown.length ? (
-            <Empty icon={<Send className="h-9 w-9" />} title={t('ابدأ أول محادثة', 'Start your first chat')} body={t('راسل أي حد من المجتمع، أو اعمل مجموعة مع أصدقائك.', 'Message anyone in the community, or create a group with friends.')}
-              action={<Btn small onClick={() => setNewChat(true)}>{t('محادثة جديدة', 'New chat')}</Btn>} />
-          ) : shown.map((c) => {
-            const other = c.kind === 'direct' ? c.members[0] : undefined;
-            return (
-              <button key={c.id} type="button" onClick={() => go(`messenger/${c.id}`)}
-                className={`flex w-full items-center gap-3 px-3 py-2.5 text-start transition cursor-pointer ${chatId === c.id ? 'bg-amber-50' : 'hover:bg-stone-50'}`}>
-                {other ? <Avatar user={other} size={48} /> : <GroupAvatar members={c.members} />}
-                <span className="min-w-0 flex-1">
-                  <span className="flex items-center gap-2"><span className={`truncate text-sm ${c.unread ? 'font-black text-stone-900' : 'font-semibold text-stone-800'}`}>{c.title || t('محادثة', 'Chat')}</span>
-                    <span className="ms-auto shrink-0 text-[10px] text-stone-400">{c.last ? timeAgo(c.last.at, lang) : ''}</span></span>
-                  <span className="flex items-center gap-2">
-                    <span className={`truncate text-xs ${c.typing.length ? 'text-emerald-600' : c.unread ? 'font-semibold text-stone-800' : 'text-stone-500'}`}>
-                      {c.typing.length ? t('بيكتب…', 'typing…') : lastPreview(c, lang)}</span>
-                    <span className="ms-auto flex shrink-0 items-center gap-1">{c.muted && <BellOff className="h-3 w-3 text-stone-400" />}<Badge n={c.muted ? 0 : c.unread} /></span>
+
+          {/* Search Bar */}
+          <div className="relative">
+            <Search className="pointer-events-none absolute inset-y-0 start-3 my-auto h-4 w-4 text-stone-400" />
+            <input
+              className="w-full rounded-xl border border-stone-200 bg-stone-50/90 py-2 ps-9 pe-3 text-xs text-stone-900 outline-none transition focus:border-amber-600 focus:bg-white focus:ring-2 focus:ring-amber-200"
+              value={filter}
+              onChange={(e) => setFilter(e.target.value)}
+              placeholder={t('بحث في المحادثات…', 'Search conversations…')}
+            />
+          </div>
+
+          {/* Clean Segmented Tabs */}
+          <div className="grid grid-cols-3 gap-1 rounded-xl bg-stone-100 p-1 text-xs font-bold">
+            {(
+              [
+                { id: 'all', label: t('الكل', 'All') },
+                { id: 'unread', label: t('غير مقروء', 'Unread'), count: unreadChatsCount },
+                { id: 'groups', label: t('مجموعات', 'Groups') },
+              ] as const
+            ).map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setTab(item.id)}
+                className={`flex items-center justify-center gap-1 rounded-lg py-1.5 transition cursor-pointer whitespace-nowrap ${
+                  tab === item.id ? 'bg-white text-stone-900 shadow-xs' : 'text-stone-500 hover:text-stone-800'
+                }`}
+              >
+                <span>{item.label}</span>
+                {'count' in item && item.count ? (
+                  <span className="rounded-full bg-rose-600 px-1.5 text-[10px] tabular-nums text-white">
+                    {item.count}
                   </span>
-                </span>
+                ) : null}
               </button>
-            );
-          })}
+            ))}
+          </div>
+        </div>
+
+        {/* Active Live Broadcasts Strip */}
+        <AnimatePresence initial={false}>
+          {liveRooms.length > 0 && onJoinLive && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+              className="overflow-hidden border-b border-rose-200/80 bg-rose-50/60 px-3 py-2.5 space-y-2"
+            >
+            <p className="flex items-center gap-1.5 text-[11px] font-black text-rose-800">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-rose-600" />
+              <span>{t('بثوث حيّة جارية الآن', 'Live Now')}</span>
+              <span className="ms-auto font-mono text-[10px] tabular-nums text-rose-700">{liveRooms.length}</span>
+            </p>
+            <div className="space-y-1.5">
+              {liveRooms.map((stream) => (
+                <button
+                  key={stream.streamId}
+                  type="button"
+                  onClick={() => onJoinLive(stream)}
+                  className="flex w-full items-center gap-2.5 rounded-xl border border-rose-200 bg-white p-2 text-start shadow-2xs hover:border-rose-400 transition cursor-pointer"
+                >
+                  <Avatar user={stream.host} size={34} ring />
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-xs font-black text-stone-900">{stream.title}</p>
+                    <p className="truncate text-[10px] text-stone-500">
+                      {stream.host.name} ·{' '}
+                      <span className="font-mono tabular-nums text-rose-700">
+                        {stream.viewerCount} {t('مشاهد', 'watching')}
+                      </span>
+                    </p>
+                  </div>
+                  <span className="rounded-lg bg-rose-600 px-2 py-1 text-[10px] font-black text-white shrink-0">
+                    {t('شاهد', 'Watch')}
+                  </span>
+                </button>
+              ))}
+            </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        {/* Chat Thread List */}
+        <div className="min-h-0 flex-1 overflow-y-auto divide-y divide-stone-100/70">
+          {!chats ? (
+            <Spinner />
+          ) : !shown.length ? (
+            <Empty
+              icon={<Send className="h-9 w-9 text-amber-700" />}
+              title={
+                tab === 'unread'
+                  ? t('لا توجد رسائل غير مقروءة', 'All caught up')
+                  : t('ابدأ أول محادثة', 'Start your first chat')
+              }
+              body={
+                tab === 'all'
+                  ? t('راسل صانعي العطور مباشرة أو أنشئ مجموعة عمل خاصة.', 'Message fragrance artisans or create a private studio group.')
+                  : undefined
+              }
+              action={
+                tab === 'all' ? (
+                  <Btn small onClick={() => setNewChat(true)}>
+                    {t('محادثة جديدة', 'New chat')}
+                  </Btn>
+                ) : undefined
+              }
+            />
+          ) : (
+            shown.map((c) => {
+              const other = c.kind === 'direct' ? c.members[0] : undefined;
+              const isSelected = chatId === c.id;
+              return (
+                <button
+                  key={c.id}
+                  type="button"
+                  onClick={() => go(`messenger/${c.id}`)}
+                  className={`relative flex w-full items-center gap-3 px-3.5 py-3 text-start transition-colors cursor-pointer ${
+                    isSelected ? 'bg-amber-50/90' : 'hover:bg-stone-50/90'
+                  }`}
+                >
+                  {isSelected && (
+                    <motion.span
+                      layoutId="messenger-active-rail"
+                      transition={{ type: 'spring', stiffness: 460, damping: 36 }}
+                      className="absolute inset-y-1.5 start-0 w-1 rounded-e-full bg-amber-700"
+                    />
+                  )}
+                  {other ? <Avatar user={other} size={46} /> : <GroupAvatar members={c.members} />}
+                  <span className="min-w-0 flex-1">
+                    <span className="flex items-center gap-2">
+                      <span
+                        className={`truncate text-sm ${
+                          c.unread ? 'font-black text-stone-900' : 'font-semibold text-stone-800'
+                        }`}
+                      >
+                        {c.title || t('محادثة', 'Chat')}
+                      </span>
+                      <span className="ms-auto shrink-0 text-[10px] tabular-nums text-stone-400">
+                        {c.last ? timeAgo(c.last.at, lang) : ''}
+                      </span>
+                    </span>
+                    <span className="mt-0.5 flex items-center gap-2">
+                      <span
+                        className={`truncate text-xs ${
+                          c.typing.length
+                            ? 'font-semibold text-emerald-700'
+                            : c.unread
+                            ? 'font-semibold text-stone-900'
+                            : 'text-stone-500'
+                        }`}
+                      >
+                        {c.typing.length ? t('يكتب الآن…', 'typing…') : lastPreview(c, lang)}
+                      </span>
+                      <span className="ms-auto flex shrink-0 items-center gap-1">
+                        {c.muted && <BellOff className="h-3 w-3 text-stone-400" />}
+                        <Badge n={c.muted ? 0 : c.unread} />
+                      </span>
+                    </span>
+                  </span>
+                </button>
+              );
+            })
+          )}
         </div>
       </aside>
-      <section className={`min-h-0 ${chatId ? 'flex' : 'hidden md:flex'} flex-col`}>
-        {chatId ? <ChatPane key={chatId} id={chatId} lang={lang} session={session} go={go} toast={toast} onChanged={loadChats} onStartCall={onStartCall} />
-          : <div className="flex flex-1 items-center justify-center"><Empty icon={<Send className="h-12 w-12" />} title={t('اختار محادثة', 'Pick a chat')} body={t('رسائلك مشفّرة على السيرفر ومحدش يشوفها غير المشاركين فيها.', 'Your messages are encrypted on the server — only the people in the chat can read them.')} /></div>}
+
+      {/* Center Active Chat Area (+ Collapsible Right Details Drawer) */}
+      <section className={`min-h-0 ${chatId ? 'flex' : 'hidden md:flex'} flex-col overflow-hidden bg-[#FBF9F5]`}>
+        <AnimatePresence mode="wait" initial={false}>
+          {chatId ? (
+            <motion.div
+              key={chatId}
+              initial={{ opacity: 0, x: lang === 'ar' ? -18 : 18, scale: 0.994 }}
+              animate={{ opacity: 1, x: 0, scale: 1 }}
+              exit={{ opacity: 0, x: lang === 'ar' ? 18 : -18, scale: 0.994 }}
+              transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+              className="flex min-h-0 flex-1 flex-col"
+            >
+              <ChatPane
+                id={chatId}
+                lang={lang}
+                session={session}
+                go={go}
+                toast={toast}
+                onChanged={loadChats}
+                onStartCall={onStartCall}
+                wsReady={wsReady}
+                subscribeChatEvent={subscribeChatEvent}
+                sendTypingWs={sendTypingWs}
+                liveRooms={liveRooms}
+                onOpenGoLive={onOpenGoLive}
+                onJoinLive={onJoinLive}
+              />
+            </motion.div>
+          ) : (
+            <motion.div
+              key="messenger-empty-stage"
+              initial={{ opacity: 0, scale: 0.98 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.98 }}
+              transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+              className="flex flex-1 flex-col items-center justify-center p-6 text-center"
+            >
+              <Empty
+                icon={<Sparkles className="h-12 w-12 text-amber-700" />}
+                title={t('اختر محادثة أو ابدأ بثاً حياً', 'Select a conversation or go live')}
+                body={t(
+                  'استمتع بمراسلة فورية مشفّرة، ومكالمات فيديو عالية الدقة، وغرف بث مباشر تفاعلية لتركيب العطور.',
+                  'Instant encrypted chat, HD calls, and interactive Live Broadcast rooms for fragrance makers.',
+                )}
+                action={
+                  onOpenGoLive ? (
+                    <Btn small onClick={() => onOpenGoLive()} className="bg-rose-600 hover:bg-rose-700 text-white">
+                      <Radio className="h-4 w-4" />
+                      <span>{t('ابدأ البث الحي الآن', 'Start Live Broadcast')}</span>
+                    </Btn>
+                  ) : undefined
+                }
+              />
+            </motion.div>
+          )}
+        </AnimatePresence>
       </section>
-      {newChat && <PeoplePicker lang={lang} title={t('محادثة جديدة', 'New chat')} single onClose={() => setNewChat(false)}
-        onDone={async ([u]) => { try { const { id } = await cx<{ id: string }>('/community/chats/direct', { body: { userId: u.id } }); setNewChat(false); go(`messenger/${id}`); } catch (e) { toast(errorText(e, lang)); } }} />}
-      {newGroup && <PeoplePicker lang={lang} title={t('مجموعة جديدة', 'New group')} friendsOnly withTitle onClose={() => setNewGroup(false)}
-        onDone={async (people, title) => { try { const { id } = await cx<{ id: string }>('/community/chats/group', { body: { title, members: people.map((p) => p.id) } }); setNewGroup(false); go(`messenger/${id}`); } catch (e) { toast(errorText(e, lang)); } }} />}
+
+      {newChat && (
+        <PeoplePicker
+          lang={lang}
+          title={t('محادثة جديدة', 'New chat')}
+          single
+          onClose={() => setNewChat(false)}
+          onDone={async ([u]) => {
+            try {
+              const { id } = await cx<{ id: string }>('/community/chats/direct', { body: { userId: u.id } });
+              setNewChat(false);
+              go(`messenger/${id}`);
+            } catch (e) {
+              toast(errorText(e, lang));
+            }
+          }}
+        />
+      )}
+
+      {newGroup && (
+        <PeoplePicker
+          lang={lang}
+          title={t('مجموعة جديدة', 'New group')}
+          friendsOnly
+          withTitle
+          onClose={() => setNewGroup(false)}
+          onDone={async (people, title) => {
+            try {
+              const { id } = await cx<{ id: string }>('/community/chats/group', {
+                body: { title, members: people.map((p) => p.id) },
+              });
+              setNewGroup(false);
+              go(`messenger/${id}`);
+            } catch (e) {
+              toast(errorText(e, lang));
+            }
+          }}
+        />
+      )}
     </Card>
+    </MotionConfig>
   );
 }
 
@@ -94,8 +514,16 @@ function lastPreview(c: ChatSummary, lang: Lang) {
   if (!c.last) return t('محادثة جديدة', 'New chat');
   if (c.last.deleted) return t('🚫 تم حذف الرسالة', '🚫 Message deleted');
   const prefix = c.last.mine && c.last.kind !== 'system' ? t('أنت: ', 'You: ') : '';
-  const body = c.last.kind === 'image' ? t('📷 صورة', '📷 Photo') : c.last.kind === 'voice' ? t('🎤 رسالة صوتية', '🎤 Voice note') : c.last.kind === 'recipe' ? t('🧪 تركيبة', '🧪 Recipe')
-    : c.last.kind === 'system' ? systemText(c.last.text, [], lang) : c.last.text;
+  const body =
+    c.last.kind === 'image'
+      ? t('📷 صورة', '📷 Photo')
+      : c.last.kind === 'voice'
+      ? t('🎤 رسالة صوتية', '🎤 Voice note')
+      : c.last.kind === 'recipe'
+      ? t('🧪 تركيبة', '🧪 Recipe')
+      : c.last.kind === 'system'
+      ? systemText(c.last.text, [], lang)
+      : c.last.text;
   return prefix + body;
 }
 
@@ -103,9 +531,20 @@ function GroupAvatar({ members }: { members: PublicUser[] }) {
   const [a, b] = members;
   return (
     <span className="relative h-12 w-12 shrink-0">
-      {a && <span className="absolute top-0 start-0"><Avatar user={a} size={32} /></span>}
-      {b ? <span className="absolute bottom-0 end-0 rounded-full border-2 border-white"><Avatar user={b} size={32} /></span>
-        : <span className="absolute bottom-0 end-0 flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-amber-100"><Users className="h-4 w-4 text-amber-700" /></span>}
+      {a && (
+        <span className="absolute top-0 start-0">
+          <Avatar user={a} size={32} />
+        </span>
+      )}
+      {b ? (
+        <span className="absolute bottom-0 end-0 rounded-full border-2 border-white">
+          <Avatar user={b} size={32} />
+        </span>
+      ) : (
+        <span className="absolute bottom-0 end-0 flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-amber-100">
+          <Users className="h-4 w-4 text-amber-800" />
+        </span>
+      )}
     </span>
   );
 }
@@ -113,7 +552,7 @@ function GroupAvatar({ members }: { members: PublicUser[] }) {
 function systemText(text: string, members: PublicUser[], lang: Lang) {
   const t = tx(lang);
   const name = (id: string) => members.find((m) => m.id === id)?.name || t('عضو', 'a member');
-  if (text === 'group_created') return t('تم إنشاء المجموعة', 'Group created');
+  if (text === 'group_created') return t('أنشأ المجموعة', 'created the group');
   if (text === 'left') return t('غادر المجموعة', 'left the group');
   if (text.startsWith('renamed:')) return t(`غيّر اسم المجموعة إلى «${text.slice(8)}»`, `renamed the group to “${text.slice(8)}”`);
   if (text.startsWith('added:')) return t(`أضاف ${name(text.slice(6))}`, `added ${name(text.slice(6))}`);
@@ -121,6 +560,8 @@ function systemText(text: string, members: PublicUser[], lang: Lang) {
   if (text === 'call_started:video') return t('📹 بدأ مكالمة فيديو مباشرة', '📹 Started a live video call');
   if (text === 'call_missed') return t('📵 مكالمة فائتة', '📵 Missed call');
   if (text === 'call_declined') return t('📵 تم رفض المكالمة', '📵 Call declined');
+  if (text.startsWith('live_started:')) return t(`🔴 بدأ بثاً حياً: «${text.slice(13)}»`, `🔴 Started live broadcast: “${text.slice(13)}”`);
+  if (text.startsWith('live_ended:')) return t(`⏹️ أنهى البث الحي: «${text.slice(11)}»`, `⏹️ Ended live broadcast: “${text.slice(11)}”`);
   if (text.startsWith('call_ended:')) {
     const secs = Number(text.slice(11)) || 0;
     const mins = Math.floor(secs / 60);
@@ -131,9 +572,37 @@ function systemText(text: string, members: PublicUser[], lang: Lang) {
   return text;
 }
 
-/* ------------------------------------------------ chat pane ------------------------------------------------ */
+/* ------------------------------------------------ Chat Pane ------------------------------------------------ */
 
-function ChatPane({ id, lang, session, go, toast, onChanged, onStartCall }: { id: string; lang: Lang; session: SessionState; go: (r: string) => void; toast: (s: string) => void; onChanged: () => void; onStartCall?: StartMessengerCallFn }) {
+function ChatPane({
+  id,
+  lang,
+  session,
+  go,
+  toast,
+  onChanged,
+  onStartCall,
+  wsReady,
+  subscribeChatEvent,
+  sendTypingWs,
+  liveRooms = [],
+  onOpenGoLive,
+  onJoinLive,
+}: {
+  id: string;
+  lang: Lang;
+  session: SessionState;
+  go: (r: string) => void;
+  toast: (s: string) => void;
+  onChanged: () => void;
+  onStartCall?: StartMessengerCallFn;
+  wsReady: boolean;
+  subscribeChatEvent?: (listener: (ev: MessengerWsEvent) => void) => () => void;
+  sendTypingWs?: (conversationId: string, active?: boolean) => void;
+  liveRooms?: LiveStreamSummary[];
+  onOpenGoLive?: (opts?: { conversationId?: string | null; conversationTitle?: string }) => void;
+  onJoinLive?: (stream: LiveStreamSummary) => void;
+}) {
   const t = tx(lang);
   const Back = lang === 'ar' ? ArrowRight : ArrowLeft;
   const [view, setView] = useState<ChatView | null>(null);
@@ -142,243 +611,1269 @@ function ChatPane({ id, lang, session, go, toast, onChanged, onStartCall }: { id
   const since = useRef('');
   const list = useRef<HTMLDivElement>(null);
   const stick = useRef(true);
+  const typingTimersRef = useRef<Map<string, ReturnType<typeof setTimeout>>>(new Map());
+
   const [reply, setReply] = useState<Message | null>(null);
   const [editing, setEditing] = useState<Message | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
   const [headerMenu, setHeaderMenu] = useState(false);
   const [addPeople, setAddPeople] = useState(false);
+
+  // Upgraded Workspace States
+  const [showSearch, setShowSearch] = useState(false);
+  const [msgSearch, setMsgSearch] = useState('');
+  const [showDetails, setShowDetails] = useState(false);
+  const [dragOver, setDragOver] = useState(false);
+
+  // Accessible In-App Confirmation / Rename Modals (Zero window.confirm/window.prompt)
+  const [renameOpen, setRenameOpen] = useState(false);
+  const [renameDraft, setRenameDraft] = useState('');
+  const [confirmDeleteMsg, setConfirmDeleteMsg] = useState<Message | null>(null);
+  const [confirmAction, setConfirmAction] = useState<'block' | 'leave' | null>(null);
+
   const meId = session.me!.id;
+  const knownMessageIdsRef = useRef<Set<string>>(new Set());
+  const initialMountDoneRef = useRef(false);
 
-  const merge = (incoming: Message[]) => setView((v) => {
-    if (!v) return v;
-    const byId = new Map(v.messages.map((m) => [m.id, m]));
-    for (const m of incoming) byId.set(m.id, m);
-    return { ...v, messages: [...byId.values()].sort((a, b) => a.createdAt.localeCompare(b.createdAt)) };
-  });
+  const merge = useCallback((incoming: Message[]) => {
+    setView((v) => {
+      if (!v) return v;
+      const byId = new Map(v.messages.map((m) => [m.id, m]));
+      for (const m of incoming) {
+        byId.set(m.id, m);
+      }
+      return {
+        ...v,
+        messages: [...byId.values()].sort((a, b) => a.createdAt.localeCompare(b.createdAt)),
+      };
+    });
+  }, []);
 
-  const markRead = useCallback(() => { if (document.visibilityState === 'visible') void cx(`/community/chats/${id}/read`, { body: {} }).then(() => { void pulseNow(); }).catch(() => {}); }, [id]);
+  const markRead = useCallback(() => {
+    if (document.visibilityState === 'visible') {
+      void cx(`/community/chats/${id}/read`, { body: {} })
+        .then(() => {
+          void pulseNow();
+        })
+        .catch(() => {});
+    }
+  }, [id]);
 
+  // Initial load + fallback incremental polling
   useEffect(() => {
     let live = true;
     (async () => {
       try {
         const first = await cx<ChatView>(`/community/chats/${id}/messages`);
         if (!live) return;
-        setView(first); since.current = first.serverTime; setOlderDone(first.messages.length < 40); markRead();
-      } catch (e) { if (live) setError(errorText(e, lang)); }
+        knownMessageIdsRef.current = new Set(first.messages.map((m) => m.id));
+        setView(first);
+        since.current = first.serverTime;
+        setOlderDone(first.messages.length < 40);
+        markRead();
+        requestAnimationFrame(() => {
+          initialMountDoneRef.current = true;
+        });
+      } catch (e) {
+        if (live) setError(errorText(e, lang));
+      }
     })();
-    const poll = setInterval(async () => {
-      if (!since.current || document.visibilityState === 'hidden') return;
-      try {
-        const next = await cx<ChatView>(`/community/chats/${id}/messages?since=${encodeURIComponent(since.current)}`, { timeoutMs: 10_000 });
-        if (!live) return;
-        since.current = next.serverTime;
-        setView((v) => (v ? { ...v, members: next.members, conversation: next.conversation } : v));
-        if (next.messages.length) { merge(next.messages); if (next.messages.some((m) => !m.mine)) markRead(); }
-      } catch { /* next poll */ }
-    }, 2500);
-    return () => { live = false; clearInterval(poll); };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id]);
 
-  useEffect(() => { if (stick.current && list.current) list.current.scrollTop = list.current.scrollHeight; }, [view?.messages.length]);
+    const poll = setInterval(
+      async () => {
+        if (!since.current || document.visibilityState === 'hidden') return;
+        try {
+          const next = await cx<ChatView>(`/community/chats/${id}/messages?since=${encodeURIComponent(since.current)}`, {
+            timeoutMs: 10_000,
+          });
+          if (!live) return;
+          since.current = next.serverTime;
+          setView((v) => (v ? { ...v, members: next.members, conversation: next.conversation } : v));
+          if (next.messages.length) {
+            merge(next.messages);
+            if (next.messages.some((m) => !m.mine)) markRead();
+          }
+        } catch {
+          // Wait for next tick
+        }
+      },
+      wsReady ? 14_000 : 3_000,
+    );
+
+    return () => {
+      live = false;
+      clearInterval(poll);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id, wsReady]);
+
+  // Real-time WebSocket message, edit, delete, reaction, read receipt & typing push
+  useEffect(() => {
+    if (!subscribeChatEvent) return;
+    return subscribeChatEvent((ev) => {
+      if (ev.type === 'chat:message' && ev.conversationId === id) {
+        const incoming: Message = {
+          ...ev.message,
+          mine: ev.message.senderId === meId,
+        };
+        setView((v) => {
+          if (!v) return v;
+          const nextMsgs = v.messages.filter((m) => !m.id.startsWith('temp_') || m.text !== incoming.text);
+          const byId = new Map(nextMsgs.map((m) => [m.id, m]));
+          byId.set(incoming.id, incoming);
+          return {
+            ...v,
+            messages: [...byId.values()].sort((a, b) => a.createdAt.localeCompare(b.createdAt)),
+          };
+        });
+        if (!incoming.mine) markRead();
+        return;
+      }
+
+      if (ev.type === 'chat:message-edited' && ev.conversationId === id) {
+        setView((v) =>
+          v
+            ? {
+                ...v,
+                messages: v.messages.map((m) =>
+                  m.id === ev.messageId ? { ...m, text: ev.text, editedAt: ev.editedAt } : m,
+                ),
+              }
+            : v,
+        );
+        return;
+      }
+
+      if (ev.type === 'chat:message-deleted' && ev.conversationId === id) {
+        setView((v) =>
+          v
+            ? {
+                ...v,
+                messages: v.messages.map((m) =>
+                  m.id === ev.messageId ? { ...m, deleted: true, text: '', attachment: null } : m,
+                ),
+              }
+            : v,
+        );
+        return;
+      }
+
+      if (ev.type === 'chat:reaction' && ev.conversationId === id) {
+        setView((v) =>
+          v
+            ? {
+                ...v,
+                messages: v.messages.map((m) =>
+                  m.id === ev.messageId ? { ...m, reactions: ev.reactions } : m,
+                ),
+              }
+            : v,
+        );
+        return;
+      }
+
+      if (ev.type === 'chat:read' && ev.conversationId === id) {
+        setView((v) =>
+          v
+            ? {
+                ...v,
+                members: v.members.map((m) =>
+                  m.id === ev.userId ? { ...m, lastReadAt: ev.lastReadAt } : m,
+                ),
+              }
+            : v,
+        );
+        return;
+      }
+
+      if (ev.type === 'chat:typing' && ev.conversationId === id) {
+        const existingTimer = typingTimersRef.current.get(ev.userId);
+        if (existingTimer) clearTimeout(existingTimer);
+
+        setView((v) =>
+          v
+            ? {
+                ...v,
+                members: v.members.map((m) => (m.id === ev.userId ? { ...m, typing: ev.active } : m)),
+              }
+            : v,
+        );
+
+        if (ev.active) {
+          const timer = setTimeout(() => {
+            setView((v) =>
+              v
+                ? {
+                    ...v,
+                    members: v.members.map((m) => (m.id === ev.userId ? { ...m, typing: false } : m)),
+                  }
+                : v,
+            );
+          }, 3800);
+          typingTimersRef.current.set(ev.userId, timer);
+        }
+      }
+    });
+  }, [id, markRead, meId, subscribeChatEvent]);
+
+  useEffect(() => {
+    const timers = typingTimersRef.current;
+    return () => {
+      for (const timer of timers.values()) clearTimeout(timer);
+      timers.clear();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (stick.current && list.current) list.current.scrollTop = list.current.scrollHeight;
+  }, [view?.messages.length]);
 
   const loadOlder = async () => {
     if (!view?.messages.length) return;
-    const el = list.current; const before = el?.scrollHeight || 0;
+    const el = list.current;
+    const before = el?.scrollHeight || 0;
     try {
-      const older = await cx<ChatView>(`/community/chats/${id}/messages?before=${encodeURIComponent(view.messages[0].createdAt)}`);
+      const older = await cx<ChatView>(
+        `/community/chats/${id}/messages?before=${encodeURIComponent(view.messages[0].createdAt)}`,
+      );
       setOlderDone(older.messages.length < 40);
-      stick.current = false; merge(older.messages);
-      requestAnimationFrame(() => { if (el) el.scrollTop = el.scrollHeight - before; });
-    } catch (e) { toast(errorText(e, lang)); }
+      stick.current = false;
+      merge(older.messages);
+      requestAnimationFrame(() => {
+        if (el) el.scrollTop = el.scrollHeight - before;
+      });
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
   };
 
+  // Optimistic Send + Server Persistence
   const send = async (body: Record<string, unknown>) => {
+    const tempId = `temp_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+    const kind = (body.kind as Message['kind']) || 'text';
+    const optimistic: Message = {
+      id: tempId,
+      kind,
+      senderId: meId,
+      mine: true,
+      createdAt: new Date().toISOString(),
+      editedAt: null,
+      deleted: false,
+      text: typeof body.text === 'string' ? body.text : '',
+      attachment: typeof body.attachment === 'string' ? body.attachment : null,
+      replyTo: reply ? { id: reply.id, senderId: reply.senderId, kind: reply.kind, text: reply.text } : null,
+      reactions: {},
+      myReaction: null,
+    };
+
+    stick.current = true;
+    merge([optimistic]);
+    const replyRef = reply?.id;
+    setReply(null);
+    sendTypingWs?.(id, false);
+
     try {
-      const msg = await cx<Message>(`/community/chats/${id}/messages`, { body: { ...body, replyTo: reply?.id }, timeoutMs: 45_000 });
-      stick.current = true; merge([msg]); setReply(null); onChanged();
-    } catch (e) { toast(errorText(e, lang)); }
+      const msg = await cx<Message>(`/community/chats/${id}/messages`, {
+        body: { ...body, replyTo: replyRef },
+        timeoutMs: 45_000,
+      });
+      setView((v) => {
+        if (!v) return v;
+        const withoutTemp = v.messages.filter((m) => m.id !== tempId);
+        const byId = new Map(withoutTemp.map((m) => [m.id, m]));
+        byId.set(msg.id, msg);
+        return {
+          ...v,
+          messages: [...byId.values()].sort((a, b) => a.createdAt.localeCompare(b.createdAt)),
+        };
+      });
+      onChanged();
+    } catch (e) {
+      setView((v) => (v ? { ...v, messages: v.messages.filter((m) => m.id !== tempId) } : v));
+      toast(errorText(e, lang));
+    }
   };
+
   const edit = async (m: Message, text: string) => {
-    try { await cx(`/community/messages/${m.id}`, { method: 'PATCH', body: { text } }); merge([{ ...m, text, editedAt: new Date().toISOString() }]); setEditing(null); } catch (e) { toast(errorText(e, lang)); }
+    try {
+      await cx(`/community/messages/${m.id}`, { method: 'PATCH', body: { text } });
+      merge([{ ...m, text, editedAt: new Date().toISOString() }]);
+      setEditing(null);
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
   };
-  const remove = async (m: Message) => {
-    if (!confirm(t('حذف الرسالة عند الجميع؟', 'Delete for everyone?'))) return;
-    try { await cx(`/community/messages/${m.id}`, { method: 'DELETE' }); merge([{ ...m, deleted: true, text: '', attachment: null }]); onChanged(); } catch (e) { toast(errorText(e, lang)); }
+
+  const confirmAndDelete = async (m: Message) => {
+    try {
+      await cx(`/community/messages/${m.id}`, { method: 'DELETE' });
+      merge([{ ...m, deleted: true, text: '', attachment: null }]);
+      setConfirmDeleteMsg(null);
+      onChanged();
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
   };
+
   const react = async (m: Message, emoji: string) => {
     setMenuFor(null);
     const next = m.myReaction === emoji ? null : emoji;
-    try { await cx(`/community/messages/${m.id}/react`, { body: { emoji: next } }); } catch (e) { toast(errorText(e, lang)); }
-  };
-  const updateGroup = async (body: Record<string, unknown>, done?: string) => {
-    try { await cx(`/community/chats/${id}`, { method: 'PATCH', body }); if (done) toast(done); onChanged(); setView((v) => (v && body.muted !== undefined ? { ...v, conversation: { ...v.conversation, muted: Boolean(body.muted) } } : v)); } catch (e) { toast(errorText(e, lang)); }
+    try {
+      const res = await cx<{ reactions: Record<string, number>; myReaction: string | null }>(
+        `/community/messages/${m.id}/react`,
+        { body: { emoji: next } },
+      );
+      merge([{ ...m, reactions: res.reactions, myReaction: res.myReaction }]);
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
   };
 
-  if (error) return <div className="flex flex-1 items-center justify-center"><Empty title={error} action={<Btn small variant="soft" onClick={() => go('messenger')}>{t('رجوع', 'Back')}</Btn>} /></div>;
-  if (!view) return <div className="flex flex-1 items-center justify-center"><Spinner /></div>;
+  const updateGroup = async (body: Record<string, unknown>, done?: string) => {
+    try {
+      await cx(`/community/chats/${id}`, { method: 'PATCH', body });
+      if (done) toast(done);
+      onChanged();
+      setView((v) =>
+        v
+          ? {
+              ...v,
+              conversation: {
+                ...v.conversation,
+                ...(body.muted !== undefined ? { muted: Boolean(body.muted) } : {}),
+                ...(typeof body.title === 'string' ? { title: body.title } : {}),
+              },
+            }
+          : v,
+      );
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
+  };
+
+  const handleDropImage = async (file: File) => {
+    if (!file.type.startsWith('image/')) return;
+    try {
+      const attachment = await resizeImage(file, 1400, 0.8);
+      await send({ kind: 'image', attachment, text: '' });
+    } catch {
+      toast(t('تعذر إرفاق هذه الصورة', 'Unable to attach this image'));
+    }
+  };
+
+  const sharedMedia = useMemo(
+    () => (view?.messages || []).filter((m) => !m.deleted && m.kind === 'image' && m.attachment),
+    [view?.messages],
+  );
+
+  const sharedRecipes = useMemo(
+    () => (view?.messages || []).filter((m) => !m.deleted && m.kind === 'recipe' && m.attachment),
+    [view?.messages],
+  );
+
+  const displayedMessages = useMemo(() => {
+    const msgs = view?.messages || [];
+    const q = msgSearch.trim().toLowerCase();
+    if (!q) return msgs;
+    return msgs.filter((m) => !m.deleted && m.text.toLowerCase().includes(q));
+  }, [msgSearch, view?.messages]);
+
+  if (error) {
+    return (
+      <div className="flex flex-1 items-center justify-center">
+        <Empty
+          title={error}
+          action={
+            <Btn small variant="soft" onClick={() => go('messenger')}>
+              {t('رجوع', 'Back')}
+            </Btn>
+          }
+        />
+      </div>
+    );
+  }
+
+  if (!view) {
+    return (
+      <div className="flex flex-1 items-center justify-center">
+        <Spinner />
+      </div>
+    );
+  }
 
   const others = view.members.filter((m) => m.id !== meId);
   const direct = view.conversation.kind === 'direct';
   const other = direct ? others[0] : undefined;
   const typing = others.filter((m) => m.typing);
-  const status = typing.length ? (direct ? t('بيكتب…', 'typing…') : `${typing.map((m) => m.name.split(' ')[0]).join('، ')} ${t('بيكتب…', 'typing…')}`)
-    : direct ? (other?.online ? t('متصل الآن', 'online') : other ? `${t('آخر ظهور', 'last seen')} ${timeAgo(other.lastSeen, lang)}` : '')
-      : others.map((m) => m.name.split(' ')[0]).slice(0, 5).join('، ');
+  const status = typing.length
+    ? direct
+      ? t('يكتب الآن…', 'typing…')
+      : `${typing.map((m) => m.name.split(' ')[0]).join('، ')} ${t('يكتب…', 'typing…')}`
+    : direct
+    ? other?.online
+      ? t('متصل الآن', 'Active now')
+      : other
+      ? `${t('آخر ظهور', 'last seen')} ${timeAgo(other.lastSeen, lang)}`
+      : ''
+    : `${view.members.length} ${t('أعضاء', 'members')}`;
+
   const readBy = (m: Message) => others.length > 0 && others.every((o) => o.lastReadAt && o.lastReadAt >= m.createdAt);
   const nameOf = (sid: string) => view.members.find((m) => m.id === sid)?.name || '';
+  const activeConversationLive = liveRooms.find((r) => r.conversationId === id);
 
   let lastDay = '';
+
   return (
-    <>
-      <header className="flex items-center gap-3 border-b border-stone-100 px-3 py-2.5">
-        <button type="button" onClick={() => go('messenger')} className="rounded-full p-1.5 text-stone-600 hover:bg-stone-100 md:hidden cursor-pointer"><Back className="h-5 w-5" /></button>
-        <button type="button" onClick={() => other && go(`u/${other.handle}`)} className="flex min-w-0 flex-1 items-center gap-3 text-start cursor-pointer">
-          {other ? <Avatar user={other} size={42} /> : <GroupAvatar members={others} />}
-          <span className="min-w-0"><span className="block truncate font-bold text-stone-900">{direct ? other?.name : view.conversation.title}</span>
-            <span className={`block truncate text-xs ${typing.length ? 'text-emerald-600' : 'text-stone-500'}`}>{status}</span></span>
-        </button>
-        {onStartCall && (
+    <div className="flex min-h-0 flex-1 overflow-hidden">
+      {/* Main Conversation Column */}
+      <div
+        className={`relative flex min-w-0 flex-1 flex-col ${dragOver ? 'ring-2 ring-inset ring-amber-500' : ''}`}
+        onDragOver={(e) => {
+          e.preventDefault();
+          setDragOver(true);
+        }}
+        onDragLeave={() => setDragOver(false)}
+        onDrop={(e) => {
+          e.preventDefault();
+          setDragOver(false);
+          const f = e.dataTransfer.files?.[0];
+          if (f) void handleDropImage(f);
+        }}
+      >
+        {/* Chat Top Header */}
+        <header className="flex items-center justify-between gap-2 border-b border-stone-200/80 bg-white px-3.5 py-2.5">
+          <div className="flex min-w-0 flex-1 items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => go('messenger')}
+              className="rounded-xl p-1.5 text-stone-600 hover:bg-stone-100 md:hidden cursor-pointer shrink-0"
+            >
+              <Back className="h-5 w-5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => (other ? go(`u/${other.handle}`) : setShowDetails((v) => !v))}
+              className="flex min-w-0 flex-1 items-center gap-3 text-start cursor-pointer"
+            >
+              {other ? <Avatar user={other} size={42} /> : <GroupAvatar members={others} />}
+              <span className="min-w-0">
+                <span className="block truncate font-bold text-stone-900">
+                  {direct ? other?.name : view.conversation.title}
+                </span>
+                <span className={`block truncate text-xs ${typing.length ? 'font-semibold text-emerald-700' : 'text-stone-500'}`}>
+                  {status}
+                </span>
+              </span>
+            </button>
+          </div>
+
+          {/* Action Toolbar */}
           <div className="flex items-center gap-1 shrink-0">
             <button
               type="button"
-              onClick={() => onStartCall(id, 'audio', other, { isGroup: !direct, title: view.conversation.title })}
-              title={t('مكالمة صوتية مباشرة', 'Start live voice call')}
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-50 text-amber-800 hover:bg-amber-100 transition cursor-pointer"
+              onClick={() => {
+                setShowSearch((v) => !v);
+                if (showSearch) setMsgSearch('');
+              }}
+              title={t('بحث داخل المحادثة', 'Search in conversation')}
+              className={`flex h-9 w-9 items-center justify-center rounded-xl transition cursor-pointer ${
+                showSearch ? 'bg-stone-900 text-white' : 'text-stone-600 hover:bg-stone-100'
+              }`}
             >
-              <Phone className="h-4.5 w-4.5" />
+              <Search className="h-4 w-4" />
             </button>
+
+            {onOpenGoLive && (
+              <button
+                type="button"
+                onClick={() =>
+                  activeConversationLive && onJoinLive
+                    ? onJoinLive(activeConversationLive)
+                    : onOpenGoLive({ conversationId: id, conversationTitle: direct ? other?.name : view.conversation.title })
+                }
+                title={activeConversationLive ? t('شاهد البث الحي الجاري', 'Watch active live stream') : t('بدء بث حي في هذه المحادثة', 'Go Live here')}
+                className="flex h-9 items-center gap-1 rounded-xl bg-rose-50 px-2.5 text-xs font-bold text-rose-700 hover:bg-rose-100 transition cursor-pointer whitespace-nowrap"
+              >
+                <Radio className={`h-4 w-4 ${activeConversationLive ? 'animate-pulse text-rose-600' : ''}`} />
+                <span className="hidden lg:inline">{activeConversationLive ? t('بث جارٍ', 'Live') : t('لايف', 'Live')}</span>
+              </button>
+            )}
+
+            {onStartCall && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => onStartCall(id, 'audio', other, { isGroup: !direct, title: view.conversation.title })}
+                  title={t('مكالمة صوتية مباشرة', 'Start live voice call')}
+                  className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-50 text-amber-800 hover:bg-amber-100 transition cursor-pointer"
+                >
+                  <Phone className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onStartCall(id, 'video', other, { isGroup: !direct, title: view.conversation.title })}
+                  title={t('مكالمة فيديو مباشرة', 'Start live video call')}
+                  className="flex h-9 w-9 items-center justify-center rounded-xl bg-stone-900 text-amber-300 hover:bg-amber-900 hover:text-white transition cursor-pointer"
+                >
+                  <Video className="h-4 w-4" />
+                </button>
+              </>
+            )}
+
             <button
               type="button"
-              onClick={() => onStartCall(id, 'video', other, { isGroup: !direct, title: view.conversation.title })}
-              title={t('مكالمة فيديو مباشرة', 'Start live video call')}
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-stone-900 text-amber-300 hover:bg-amber-900 hover:text-white transition cursor-pointer"
+              onClick={() => setShowDetails((v) => !v)}
+              title={t('معلومات والوسائط', 'Details & shared media')}
+              className={`hidden sm:flex h-9 w-9 items-center justify-center rounded-xl transition cursor-pointer ${
+                showDetails ? 'bg-amber-100 text-amber-900' : 'text-stone-600 hover:bg-stone-100'
+              }`}
             >
-              <Video className="h-4.5 w-4.5" />
+              {showDetails ? <PanelRightClose className="h-4.5 w-4.5" /> : <PanelRightOpen className="h-4.5 w-4.5" />}
+            </button>
+
+            <div className="relative">
+              <button
+                type="button"
+                onClick={() => setHeaderMenu((m) => !m)}
+                className="flex h-9 w-9 items-center justify-center rounded-xl text-stone-600 hover:bg-stone-100 cursor-pointer"
+              >
+                <MoreVertical className="h-4.5 w-4.5" />
+              </button>
+              {headerMenu && (
+                <div
+                  className="absolute end-0 z-20 mt-1 w-56 overflow-hidden rounded-xl border border-stone-200 bg-white text-sm shadow-xl"
+                  onMouseLeave={() => setHeaderMenu(false)}
+                >
+                  <MenuItem
+                    icon={view.conversation.muted ? <Bell className="h-4 w-4" /> : <BellOff className="h-4 w-4" />}
+                    label={view.conversation.muted ? t('إلغاء كتم الإشعارات', 'Unmute') : t('كتم الإشعارات', 'Mute')}
+                    onClick={() => {
+                      setHeaderMenu(false);
+                      void updateGroup({ muted: !view.conversation.muted });
+                    }}
+                  />
+                  {!direct && (
+                    <MenuItem
+                      icon={<UserPlus className="h-4 w-4" />}
+                      label={t('إضافة أعضاء', 'Add members')}
+                      onClick={() => {
+                        setHeaderMenu(false);
+                        setAddPeople(true);
+                      }}
+                    />
+                  )}
+                  {!direct && (
+                    <MenuItem
+                      icon={<Pencil className="h-4 w-4" />}
+                      label={t('تغيير اسم المجموعة', 'Rename group')}
+                      onClick={() => {
+                        setHeaderMenu(false);
+                        setRenameDraft(view.conversation.title);
+                        setRenameOpen(true);
+                      }}
+                    />
+                  )}
+                  {direct && other && (
+                    <MenuItem
+                      icon={<ShieldBan className="h-4 w-4" />}
+                      label={t('حظر الحساب', 'Block account')}
+                      danger
+                      onClick={() => {
+                        setHeaderMenu(false);
+                        setConfirmAction('block');
+                      }}
+                    />
+                  )}
+                  <MenuItem
+                    icon={<LogOut className="h-4 w-4" />}
+                    danger
+                    label={direct ? t('إخفاء المحادثة', 'Hide chat') : t('مغادرة المجموعة', 'Leave group')}
+                    onClick={() => {
+                      setHeaderMenu(false);
+                      setConfirmAction('leave');
+                    }}
+                  />
+                </div>
+              )}
+            </div>
+          </div>
+        </header>
+
+        {/* Collapsible In-Chat Search */}
+        <AnimatePresence initial={false}>
+          {showSearch && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+              className="overflow-hidden border-b border-stone-200 bg-white"
+            >
+              <div className="flex items-center gap-2 px-3.5 py-2">
+                <Search className="h-4 w-4 text-stone-400 shrink-0" />
+                <input
+                  type="text"
+                  autoFocus
+                  value={msgSearch}
+                  onChange={(e) => setMsgSearch(e.target.value)}
+                  placeholder={t('ابحث داخل هذه المحادثة…', 'Search messages in this chat…')}
+                  className="flex-1 bg-transparent text-xs text-stone-900 outline-none"
+                />
+                {msgSearch && (
+                  <span className="text-[11px] font-mono tabular-nums text-stone-500">
+                    {displayedMessages.length} {t('نتيجة', 'found')}
+                  </span>
+                )}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMsgSearch('');
+                    setShowSearch(false);
+                  }}
+                  className="rounded-lg p-1 text-stone-400 hover:bg-stone-100 hover:text-stone-700 cursor-pointer"
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        {/* Active Room Live Banner inside Chat */}
+        {activeConversationLive && onJoinLive && (
+          <div className="flex items-center justify-between gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs">
+            <div className="flex min-w-0 items-center gap-2">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-rose-600 shrink-0" />
+              <span className="truncate font-bold text-rose-950">
+                {t(`بث حي جارٍ: ${activeConversationLive.title}`, `Live now: ${activeConversationLive.title}`)}
+              </span>
+              <span className="font-mono text-[11px] tabular-nums text-rose-700">
+                ({activeConversationLive.viewerCount})
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick={() => onJoinLive(activeConversationLive)}
+              className="rounded-lg bg-rose-600 px-3 py-1 text-[11px] font-bold text-white hover:bg-rose-700 cursor-pointer shrink-0"
+            >
+              {t('انضمام للبث', 'Join Live')}
             </button>
           </div>
         )}
-        <div className="relative">
-          <button type="button" onClick={() => setHeaderMenu((m) => !m)} className="rounded-full p-2 text-stone-600 hover:bg-stone-100 cursor-pointer"><MoreVertical className="h-5 w-5" /></button>
-          {headerMenu && (
-            <div className="absolute end-0 z-20 mt-1 w-56 overflow-hidden rounded-xl border border-stone-200 bg-white text-sm shadow-xl" onMouseLeave={() => setHeaderMenu(false)}>
-              <MenuItem icon={view.conversation.muted ? <Bell className="h-4 w-4" /> : <BellOff className="h-4 w-4" />} label={view.conversation.muted ? t('إلغاء كتم الإشعارات', 'Unmute') : t('كتم الإشعارات', 'Mute')} onClick={() => { setHeaderMenu(false); void updateGroup({ muted: !view.conversation.muted }); }} />
-              {!direct && <MenuItem icon={<UserPlus className="h-4 w-4" />} label={t('إضافة أعضاء', 'Add members')} onClick={() => { setHeaderMenu(false); setAddPeople(true); }} />}
-              {!direct && <MenuItem icon={<Pencil className="h-4 w-4" />} label={t('تغيير اسم المجموعة', 'Rename group')} onClick={() => { setHeaderMenu(false); const title = prompt(t('الاسم الجديد:', 'New name:'), view.conversation.title); if (title?.trim()) void updateGroup({ title: title.trim() }); }} />}
-              {direct && other && <MenuItem icon={<X className="h-4 w-4" />} label={t('حظر', 'Block')} danger onClick={() => { setHeaderMenu(false); if (confirm(t('حظر هذا الحساب؟', 'Block this account?'))) void cx(`/community/blocks/${other.id}`, { body: {} }).then(() => { toast(t('تم الحظر', 'Blocked')); go('messenger'); }); }} />}
-              <MenuItem icon={<LogOut className="h-4 w-4" />} danger label={direct ? t('إخفاء المحادثة', 'Hide chat') : t('مغادرة المجموعة', 'Leave group')} onClick={() => { setHeaderMenu(false); if (confirm(direct ? t('إخفاء المحادثة؟ هترجع لو وصلت رسالة جديدة.', 'Hide this chat?') : t('مغادرة المجموعة؟', 'Leave the group?'))) void updateGroup({ leave: true }).then(() => go('messenger')); }} />
+
+        {/* Messages Timeline */}
+        <div
+          ref={list}
+          onScroll={(e) => {
+            const el = e.currentTarget;
+            stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
+          }}
+          className="min-h-0 flex-1 space-y-1 overflow-y-auto px-4 py-4"
+        >
+          {!olderDone && !msgSearch && (
+            <div className="mb-2 text-center">
+              <Btn small variant="soft" onClick={() => void loadOlder()}>
+                {t('تحميل رسائل أقدم', 'Load older messages')}
+              </Btn>
             </div>
           )}
-        </div>
-      </header>
 
-      <div ref={list} onScroll={(e) => { const el = e.currentTarget; stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80; }}
-        className="min-h-0 flex-1 space-y-1 overflow-y-auto bg-[radial-gradient(circle_at_1px_1px,#e7e5e4_1px,transparent_0)] bg-[length:22px_22px] bg-stone-50 px-3 py-4">
-        {!olderDone && <div className="text-center"><Btn small variant="soft" onClick={() => void loadOlder()}>{t('رسائل أقدم', 'Older messages')}</Btn></div>}
-        {view.messages.map((m, i) => {
-          const day = new Date(m.createdAt).toDateString();
-          const sep = day !== lastDay; lastDay = day;
-          const prev = view.messages[i - 1];
-          const grouped = prev && prev.senderId === m.senderId && prev.kind !== 'system' && !sep && Date.parse(m.createdAt) - Date.parse(prev.createdAt) < 5 * 60_000;
-          return (
-            <div key={m.id}>
-              {sep && <div className="my-3 text-center"><span className="rounded-full bg-white px-3 py-1 text-[11px] text-stone-500 shadow-sm">{new Date(m.createdAt).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}</span></div>}
-              {m.kind === 'system' ? (
-                <p className="my-2 text-center text-[11px] text-stone-500">{!m.mine && `${nameOf(m.senderId)} `}{m.mine && `${t('أنت', 'You')} `}{systemText(m.text, view.members, lang)}</p>
-              ) : (
-                <Bubble m={m} lang={lang} grouped={Boolean(grouped)} showName={!direct && !m.mine && !grouped} name={nameOf(m.senderId)} sender={view.members.find((x) => x.id === m.senderId)}
-                  read={m.mine && readBy(m)} replyName={m.replyTo ? (m.replyTo.senderId === meId ? t('أنت', 'You') : nameOf(m.replyTo.senderId)) : ''}
-                  menuOpen={menuFor === m.id} onMenu={(open) => setMenuFor(open ? m.id : null)}
-                  onReply={() => { setReply(m); setMenuFor(null); }} onReact={(e) => void react(m, e)}
-                  onEdit={() => { setEditing(m); setMenuFor(null); }} onDelete={() => { setMenuFor(null); void remove(m); }}
-                  onCopy={() => { void navigator.clipboard?.writeText(m.text); setMenuFor(null); toast(t('تم النسخ', 'Copied')); }} />
-              )}
+          <AnimatePresence initial={true}>
+            {displayedMessages.map((m, i) => {
+              const day = new Date(m.createdAt).toDateString();
+              const sep = day !== lastDay;
+              lastDay = day;
+              const prev = displayedMessages[i - 1];
+              const grouped =
+                prev &&
+                prev.senderId === m.senderId &&
+                prev.kind !== 'system' &&
+                !sep &&
+                Date.parse(m.createdAt) - Date.parse(prev.createdAt) < 5 * 60_000;
+
+              const isFreshLiveMsg = initialMountDoneRef.current && !knownMessageIdsRef.current.has(m.id);
+              const tailOffset = Math.max(0, i - Math.max(0, displayedMessages.length - 12));
+              const entranceDelay = isFreshLiveMsg ? 0 : Math.min(0.18, tailOffset * 0.014);
+
+              return (
+                <motion.div
+                  key={m.id}
+                  layout="position"
+                  initial={{
+                    opacity: 0,
+                    y: isFreshLiveMsg ? 12 : 10,
+                    x: isFreshLiveMsg && m.kind !== 'system' ? (m.mine ? (lang === 'ar' ? -14 : 14) : (lang === 'ar' ? 14 : -14)) : 0,
+                    scale: isFreshLiveMsg ? 0.96 : 0.985,
+                  }}
+                  animate={{ opacity: 1, y: 0, x: 0, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={
+                    isFreshLiveMsg
+                      ? { type: 'spring', stiffness: 420, damping: 30, mass: 0.85 }
+                      : { duration: 0.24, delay: entranceDelay, ease: [0.22, 1, 0.36, 1] }
+                  }
+                >
+                  {sep && (
+                    <div className="my-4 flex items-center gap-3">
+                      <span className="h-px flex-1 bg-stone-200/80" />
+                      <span className="text-[11px] font-semibold text-stone-400">
+                        {new Date(m.createdAt).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', {
+                          weekday: 'short',
+                          day: 'numeric',
+                          month: 'short',
+                        })}
+                      </span>
+                      <span className="h-px flex-1 bg-stone-200/80" />
+                    </div>
+                  )}
+
+                  {m.kind === 'system' ? (
+                    <p className="my-2 text-center text-[11px] text-stone-500">
+                      {!m.mine && `${nameOf(m.senderId)} `}
+                      {m.mine && `${t('أنت', 'You')} `}
+                      {systemText(m.text, view.members, lang)}
+                    </p>
+                  ) : (
+                    <Bubble
+                      m={m}
+                      lang={lang}
+                      grouped={Boolean(grouped)}
+                      showName={!direct && !m.mine && !grouped}
+                      name={nameOf(m.senderId)}
+                      sender={view.members.find((x) => x.id === m.senderId)}
+                      read={m.mine && readBy(m)}
+                      replyName={
+                        m.replyTo ? (m.replyTo.senderId === meId ? t('أنت', 'You') : nameOf(m.replyTo.senderId)) : ''
+                      }
+                      menuOpen={menuFor === m.id}
+                      onMenu={(open) => setMenuFor(open ? m.id : null)}
+                      onReply={() => {
+                        setReply(m);
+                        setMenuFor(null);
+                      }}
+                      onReact={(e) => void react(m, e)}
+                      onEdit={() => {
+                        setEditing(m);
+                        setMenuFor(null);
+                      }}
+                      onDelete={() => {
+                        setMenuFor(null);
+                        setConfirmDeleteMsg(m);
+                      }}
+                      onCopy={() => {
+                        void navigator.clipboard?.writeText(m.text);
+                        setMenuFor(null);
+                        toast(t('تم النسخ', 'Copied'));
+                      }}
+                    />
+                  )}
+                </motion.div>
+              );
+            })}
+          </AnimatePresence>
+        </div>
+
+        {/* Drag-and-Drop Overlay Prompt */}
+        {dragOver && (
+          <div className="pointer-events-none absolute inset-0 z-30 flex items-center justify-center bg-amber-950/20 backdrop-blur-[1px]">
+            <div className="rounded-2xl border border-amber-400 bg-white px-5 py-3 text-sm font-bold text-amber-900 shadow-xl">
+              {t('أفلت الصورة هنا لإرسالها فوراً', 'Drop image here to send immediately')}
             </div>
-          );
-        })}
+          </div>
+        )}
+
+        <Composer
+          key={editing?.id || 'new'}
+          lang={lang}
+          chatId={id}
+          recentMessages={view.messages.slice(-5)}
+          reply={reply}
+          replyName={reply ? (reply.mine ? t('أنت', 'You') : nameOf(reply.senderId)) : ''}
+          editing={editing}
+          onCancel={() => {
+            setReply(null);
+            setEditing(null);
+          }}
+          onSend={send}
+          onEdit={edit}
+          onTyping={() => sendTypingWs?.(id, true)}
+          toast={toast}
+        />
       </div>
 
-      <Composer key={editing?.id || 'new'} lang={lang} chatId={id} recentMessages={view.messages.slice(-5)} reply={reply} replyName={reply ? (reply.mine ? t('أنت', 'You') : nameOf(reply.senderId)) : ''} editing={editing}
-        onCancel={() => { setReply(null); setEditing(null); }} onSend={send} onEdit={edit} toast={toast} />
-      {addPeople && <PeoplePicker lang={lang} title={t('إضافة أعضاء', 'Add members')} friendsOnly exclude={view.members.map((m) => m.id)} onClose={() => setAddPeople(false)}
-        onDone={async (people) => { setAddPeople(false); await updateGroup({ add: people.map((p) => p.id) }, t('تمت الإضافة', 'Added')); }} />}
-    </>
+      {/* Collapsible Right Details, Media & Formulas Drawer */}
+      <AnimatePresence initial={false}>
+        {showDetails && (
+          <motion.aside
+            initial={{ opacity: 0, width: 0 }}
+            animate={{ opacity: 1, width: 280 }}
+            exit={{ opacity: 0, width: 0 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            className="hidden lg:flex shrink-0 flex-col overflow-hidden border-s border-stone-200/80 bg-white"
+          >
+          <div className="border-b border-stone-100 p-4 text-center space-y-2">
+            <div className="flex justify-center">
+              {other ? <Avatar user={other} size={56} ring /> : <GroupAvatar members={others} />}
+            </div>
+            <div>
+              <h3 className="text-sm font-black text-stone-900">{direct ? other?.name : view.conversation.title}</h3>
+              <p className="text-[11px] text-stone-500">{status}</p>
+            </div>
+          </div>
+
+          <div className="flex-1 space-y-5 overflow-y-auto p-3.5 text-xs">
+            {/* Members */}
+            <div className="space-y-2">
+              <p className="text-[11px] font-bold text-stone-400">
+                {t('المشاركون', 'Participants')} ({view.members.length})
+              </p>
+              <div className="space-y-1.5">
+                {view.members.map((mem) => (
+                  <button
+                    key={mem.id}
+                    type="button"
+                    onClick={() => go(`u/${mem.handle}`)}
+                    className="flex w-full items-center gap-2 rounded-xl p-1.5 text-start hover:bg-stone-50 cursor-pointer"
+                  >
+                    <Avatar user={mem} size={28} />
+                    <span className="min-w-0 flex-1 truncate font-semibold text-stone-800">{mem.name}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Shared Media Grid */}
+            <div className="space-y-2">
+              <p className="text-[11px] font-bold text-stone-400">
+                {t('الصور المتبادلة', 'Shared Media')} ({sharedMedia.length})
+              </p>
+              {!sharedMedia.length ? (
+                <p className="text-[11px] text-stone-400">{t('لا توجد صور بعد.', 'No shared photos yet.')}</p>
+              ) : (
+                <div className="grid grid-cols-3 gap-1.5">
+                  {sharedMedia.slice(-9).map((m) => (
+                    <a
+                      key={m.id}
+                      href={m.attachment!}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="aspect-square overflow-hidden rounded-lg border border-stone-200 bg-stone-100"
+                    >
+                      <img src={m.attachment!} alt="" className="h-full w-full object-cover" />
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {/* Shared Fragrance Formulas */}
+            <div className="space-y-2">
+              <p className="text-[11px] font-bold text-stone-400">
+                {t('التركيبات المشتركة', 'Shared Formulas')} ({sharedRecipes.length})
+              </p>
+              {!sharedRecipes.length ? (
+                <p className="text-[11px] text-stone-400">{t('لم تُشارك تركيبات بعد.', 'No formulas shared yet.')}</p>
+              ) : (
+                <div className="space-y-1.5">
+                  {sharedRecipes.slice(-6).map((m) => {
+                    let title = t('تركيبة عطرية', 'Fragrance formula');
+                    try {
+                      title = (JSON.parse(m.attachment || '{}') as { title?: string }).title || title;
+                    } catch {}
+                    return (
+                      <div key={m.id} className="flex items-center gap-2 rounded-xl border border-stone-200/80 bg-stone-50 px-2.5 py-2">
+                        <FlaskConical className="h-3.5 w-3.5 text-amber-800 shrink-0" />
+                        <span className="truncate font-semibold text-stone-800">{title}</span>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </div>
+          </motion.aside>
+        )}
+      </AnimatePresence>
+
+      {/* Add Group Members */}
+      {addPeople && (
+        <PeoplePicker
+          lang={lang}
+          title={t('إضافة أعضاء', 'Add members')}
+          friendsOnly
+          exclude={view.members.map((m) => m.id)}
+          onClose={() => setAddPeople(false)}
+          onDone={async (people) => {
+            setAddPeople(false);
+            await updateGroup({ add: people.map((p) => p.id) }, t('تمت الإضافة', 'Added'));
+          }}
+        />
+      )}
+
+      {/* Rename Group Modal */}
+      {renameOpen && (
+        <Sheet title={t('تغيير اسم المجموعة', 'Rename Group')} onClose={() => setRenameOpen(false)}>
+          <div className="space-y-4">
+            <input
+              type="text"
+              value={renameDraft}
+              maxLength={80}
+              onChange={(e) => setRenameDraft(e.target.value)}
+              className={inputClass}
+              placeholder={t('اسم المجموعة الجديد', 'New group name')}
+            />
+            <div className="flex justify-end gap-2">
+              <Btn variant="ghost" onClick={() => setRenameOpen(false)}>
+                {t('إلغاء', 'Cancel')}
+              </Btn>
+              <Btn
+                disabled={renameDraft.trim().length < 2}
+                onClick={async () => {
+                  await updateGroup({ title: renameDraft.trim() }, t('تم تحديث الاسم', 'Group renamed'));
+                  setRenameOpen(false);
+                }}
+              >
+                {t('حفظ', 'Save')}
+              </Btn>
+            </div>
+          </div>
+        </Sheet>
+      )}
+
+      {/* Delete Message Confirm Modal */}
+      {confirmDeleteMsg && (
+        <Sheet title={t('حذف الرسالة؟', 'Delete Message?')} onClose={() => setConfirmDeleteMsg(null)}>
+          <div className="space-y-4">
+            <p className="text-sm text-stone-600">
+              {t('سيتم حذف هذه الرسالة نهائياً لدى جميع أطراف المحادثة.', 'This message will be removed for everyone in this chat.')}
+            </p>
+            <div className="flex justify-end gap-2">
+              <Btn variant="ghost" onClick={() => setConfirmDeleteMsg(null)}>
+                {t('إلغاء', 'Cancel')}
+              </Btn>
+              <Btn variant="danger" onClick={() => void confirmAndDelete(confirmDeleteMsg)}>
+                {t('حذف عند الجميع', 'Delete for Everyone')}
+              </Btn>
+            </div>
+          </div>
+        </Sheet>
+      )}
+
+      {/* Block / Leave Chat Confirm Modal */}
+      {confirmAction && (
+        <Sheet
+          title={
+            confirmAction === 'block'
+              ? t('حظر هذا الحساب؟', 'Block this account?')
+              : direct
+              ? t('إخفاء المحادثة؟', 'Hide conversation?')
+              : t('مغادرة المجموعة؟', 'Leave group?')
+          }
+          onClose={() => setConfirmAction(null)}
+        >
+          <div className="space-y-4">
+            <p className="text-sm text-stone-600">
+              {confirmAction === 'block'
+                ? t('لن يتمكن هذا المستخدم من مراسلتك أو الاتصال بك.', 'This user will no longer be able to message or call you.')
+                : direct
+                ? t('ستختفي المحادثة من القائمة وتعود إذا استقبلت رسالة جديدة.', 'This thread will hide from your list until a new message arrives.')
+                : t('لن تستقبل رسائل جديدة من هذه المجموعة.', 'You will stop receiving new messages from this group.')}
+            </p>
+            <div className="flex justify-end gap-2">
+              <Btn variant="ghost" onClick={() => setConfirmAction(null)}>
+                {t('إلغاء', 'Cancel')}
+              </Btn>
+              <Btn
+                variant="danger"
+                onClick={async () => {
+                  const action = confirmAction;
+                  setConfirmAction(null);
+                  if (action === 'block' && other) {
+                    await cx(`/community/blocks/${other.id}`, { body: {} });
+                    toast(t('تم حظر الحساب', 'Account blocked'));
+                    go('messenger');
+                  } else {
+                    await updateGroup({ leave: true });
+                    go('messenger');
+                  }
+                }}
+              >
+                {t('تأكيد', 'Confirm')}
+              </Btn>
+            </div>
+          </div>
+        </Sheet>
+      )}
+    </div>
   );
 }
 
-const MenuItem = ({ icon, label, onClick, danger }: { icon: React.ReactNode; label: string; onClick: () => void; danger?: boolean }) => (
-  <button type="button" onClick={onClick} className={`flex w-full items-center gap-2.5 px-3 py-2.5 text-start hover:bg-stone-50 cursor-pointer ${danger ? 'text-rose-600' : 'text-stone-700'}`}>{icon}{label}</button>
+const MenuItem = ({
+  icon,
+  label,
+  onClick,
+  danger,
+}: {
+  icon: React.ReactNode;
+  label: string;
+  onClick: () => void;
+  danger?: boolean;
+}) => (
+  <button
+    type="button"
+    onClick={onClick}
+    className={`flex w-full items-center gap-2.5 px-3 py-2.5 text-start hover:bg-stone-50 cursor-pointer ${
+      danger ? 'text-rose-600' : 'text-stone-700'
+    }`}
+  >
+    {icon}
+    <span>{label}</span>
+  </button>
 );
 
-function Bubble({ m, lang, grouped, showName, name, sender, read, replyName, menuOpen, onMenu, onReply, onReact, onEdit, onDelete, onCopy }: {
-  m: Message; lang: Lang; grouped: boolean; showName: boolean; name: string; sender?: PublicUser; read: boolean; replyName: string; menuOpen: boolean;
-  onMenu: (open: boolean) => void; onReply: () => void; onReact: (emoji: string) => void; onEdit: () => void; onDelete: () => void; onCopy: () => void;
+function Bubble({
+  m,
+  lang,
+  grouped,
+  showName,
+  name,
+  sender,
+  read,
+  replyName,
+  menuOpen,
+  onMenu,
+  onReply,
+  onReact,
+  onEdit,
+  onDelete,
+  onCopy,
+}: {
+  m: Message;
+  lang: Lang;
+  grouped: boolean;
+  showName: boolean;
+  name: string;
+  sender?: PublicUser;
+  read: boolean;
+  replyName: string;
+  menuOpen: boolean;
+  onMenu: (open: boolean) => void;
+  onReply: () => void;
+  onReact: (emoji: string) => void;
+  onEdit: () => void;
+  onDelete: () => void;
+  onCopy: () => void;
 }) {
   const t = tx(lang);
   const reactions = Object.entries(m.reactions).filter(([, n]) => n > 0);
   let recipe: { title: string; data: Record<string, unknown> } | null = null;
-  if (m.kind === 'recipe' && m.attachment) { try { recipe = JSON.parse(m.attachment); } catch { recipe = null; } }
+  if (m.kind === 'recipe' && m.attachment) {
+    try {
+      recipe = JSON.parse(m.attachment);
+    } catch {
+      recipe = null;
+    }
+  }
   const press = useRef<ReturnType<typeof setTimeout>>(undefined);
-  const canEdit = m.mine && m.kind === 'text' && !m.deleted && Date.now() - Date.parse(m.createdAt) < 24 * 3600_000;
+  const canEdit =
+    m.mine &&
+    m.kind === 'text' &&
+    !m.deleted &&
+    !m.id.startsWith('temp_') &&
+    Date.now() - Date.parse(m.createdAt) < 24 * 3600_000;
 
   return (
     <div className={`group flex items-end gap-2 ${m.mine ? 'flex-row-reverse' : ''} ${grouped ? 'mt-0.5' : 'mt-2.5'}`}>
       {!m.mine && <span className="w-7 shrink-0">{!grouped && sender && <Avatar user={sender} size={28} />}</span>}
       <div className={`relative max-w-[78%] ${m.mine ? 'items-end' : 'items-start'} flex flex-col`}>
         {showName && <span className="mb-0.5 px-2 text-[11px] font-bold text-amber-800">{name}</span>}
-        <div onContextMenu={(e) => { e.preventDefault(); onMenu(true); }}
-          onTouchStart={() => { press.current = setTimeout(() => onMenu(true), 450); }} onTouchEnd={() => clearTimeout(press.current)} onTouchMove={() => clearTimeout(press.current)}
-          className={`relative rounded-2xl px-3 py-2 text-[15px] leading-relaxed shadow-sm ${m.deleted ? 'border border-dashed border-stone-300 bg-white/70 italic text-stone-400'
-            : m.mine ? 'bg-amber-700 text-white' : 'bg-white text-stone-900'} ${m.mine ? 'rounded-ee-md' : 'rounded-es-md'}`}>
+        <div
+          onContextMenu={(e) => {
+            e.preventDefault();
+            onMenu(true);
+          }}
+          onTouchStart={() => {
+            press.current = setTimeout(() => onMenu(true), 450);
+          }}
+          onTouchEnd={() => clearTimeout(press.current)}
+          onTouchMove={() => clearTimeout(press.current)}
+          className={`relative rounded-2xl px-3.5 py-2 text-[14px] leading-relaxed ${
+            m.deleted
+              ? 'border border-dashed border-stone-300 bg-white/80 italic text-stone-400'
+              : m.mine
+              ? 'bg-amber-800 text-white shadow-xs'
+              : 'border border-stone-200/80 bg-white text-stone-900 shadow-2xs'
+          } ${m.mine ? 'rounded-ee-xs' : 'rounded-es-xs'}`}
+        >
           {m.replyTo && !m.deleted && (
-            <div className={`mb-1.5 rounded-lg border-s-4 px-2 py-1 text-xs ${m.mine ? 'border-amber-200 bg-amber-800/60 text-amber-50' : 'border-amber-500 bg-stone-100 text-stone-600'}`}>
+            <div
+              className={`mb-1.5 rounded-xl px-2.5 py-1.5 text-xs ${
+                m.mine ? 'bg-amber-950/30 text-amber-50' : 'bg-stone-100 text-stone-600'
+              }`}
+            >
               <span className="block font-bold">{replyName}</span>
-              <span className="line-clamp-2">{m.replyTo.text || (m.replyTo.kind === 'image' ? t('📷 صورة', '📷 Photo') : m.replyTo.kind === 'voice' ? t('🎤 رسالة صوتية', '🎤 Voice note') : m.replyTo.kind === 'recipe' ? t('🧪 تركيبة', '🧪 Recipe') : t('رسالة محذوفة', 'deleted'))}</span>
+              <span className="line-clamp-2">
+                {m.replyTo.text ||
+                  (m.replyTo.kind === 'image'
+                    ? t('📷 صورة', '📷 Photo')
+                    : m.replyTo.kind === 'voice'
+                    ? t('🎤 رسالة صوتية', '🎤 Voice note')
+                    : m.replyTo.kind === 'recipe'
+                    ? t('🧪 تركيبة', '🧪 Recipe')
+                    : t('رسالة محذوفة', 'deleted'))}
+              </span>
             </div>
           )}
-          {m.deleted ? t('🚫 تم حذف هذه الرسالة', '🚫 This message was deleted') : (<>
-            {m.kind === 'image' && m.attachment && <a href={m.attachment} target="_blank" rel="noreferrer"><img src={m.attachment} alt="" className="mb-1 max-h-72 rounded-xl object-cover" /></a>}
-            {m.kind === 'voice' && m.attachment && <audio controls src={m.attachment} className="h-10 max-w-[240px]" preload="none" />}
-            {recipe && <div className="-mx-4 text-stone-900"><RecipeCard lang={lang} title={recipe.title} data={recipe.data} /></div>}
-            {m.text && <p className="whitespace-pre-wrap break-words">{m.text}</p>}
-          </>)}
-          <span className={`mt-0.5 flex items-center justify-end gap-1 text-[10px] ${m.mine && !m.deleted ? 'text-amber-100' : 'text-stone-400'}`}>
-            {m.editedAt && !m.deleted && t('معدّلة', 'edited')} {clock(m.createdAt, lang)}
-            {m.mine && !m.deleted && (read ? <CheckCheck className="h-3.5 w-3.5 text-sky-200" /> : <Check className="h-3.5 w-3.5" />)}
+
+          {m.deleted ? (
+            t('🚫 تم حذف هذه الرسالة', '🚫 This message was deleted')
+          ) : (
+            <>
+              {m.kind === 'image' && m.attachment && (
+                <a href={m.attachment} target="_blank" rel="noreferrer">
+                  <img src={m.attachment} alt="" className="mb-1.5 max-h-72 rounded-xl object-cover" />
+                </a>
+              )}
+              {m.kind === 'voice' && m.attachment && (
+                <audio controls src={m.attachment} className="h-10 max-w-[240px]" preload="none" />
+              )}
+              {recipe && (
+                <div className="-mx-2 text-stone-900">
+                  <RecipeCard lang={lang} title={recipe.title} data={recipe.data} />
+                </div>
+              )}
+              {m.text && <p className="whitespace-pre-wrap break-words">{m.text}</p>}
+            </>
+          )}
+
+          <span
+            className={`mt-1 flex items-center justify-end gap-1 text-[10px] tabular-nums ${
+              m.mine && !m.deleted ? 'text-amber-200/90' : 'text-stone-400'
+            }`}
+          >
+            {m.editedAt && !m.deleted && <span>{t('معدّلة', 'edited')}</span>}
+            <span>{clock(m.createdAt, lang)}</span>
+            {m.mine && !m.deleted && (
+              m.id.startsWith('temp_') ? (
+                <Loader2 className="h-3 w-3 animate-spin" />
+              ) : read ? (
+                <CheckCheck className="h-3.5 w-3.5 text-sky-200" />
+              ) : (
+                <Check className="h-3.5 w-3.5" />
+              )
+            )}
           </span>
+
           {reactions.length > 0 && (
-            <span className={`absolute -bottom-3 ${m.mine ? 'start-2' : 'end-2'} flex items-center gap-0.5 rounded-full border border-stone-200 bg-white px-1.5 py-0.5 text-xs text-stone-700 shadow-sm`}>
-              {reactions.map(([e]) => e).join('')}{reactions.reduce((s, [, n]) => s + n, 0) > 1 && <span className="ms-0.5 text-[10px]">{reactions.reduce((s, [, n]) => s + n, 0)}</span>}
+            <span
+              className={`absolute -bottom-3 ${
+                m.mine ? 'start-2' : 'end-2'
+              } flex items-center gap-0.5 rounded-full border border-stone-200 bg-white px-1.5 py-0.5 text-xs text-stone-700 shadow-xs`}
+            >
+              {reactions.map(([e]) => e).join('')}
+              {reactions.reduce((s, [, n]) => s + n, 0) > 1 && (
+                <span className="ms-0.5 font-mono text-[10px] tabular-nums">
+                  {reactions.reduce((s, [, n]) => s + n, 0)}
+                </span>
+              )}
             </span>
           )}
         </div>
+
         {reactions.length > 0 && <span className="h-3" />}
-        {menuOpen && !m.deleted && (
-          <div className={`absolute z-20 ${m.mine ? 'end-0' : 'start-0'} bottom-full mb-1 w-52 overflow-hidden rounded-xl border border-stone-200 bg-white text-sm text-stone-700 shadow-xl`} onMouseLeave={() => onMenu(false)}>
-            <div className="flex justify-between border-b border-stone-100 px-2 py-1.5">{QUICK.map((e) => <button key={e} type="button" onClick={() => onReact(e)} className={`rounded-full p-1 text-xl transition hover:scale-125 cursor-pointer ${m.myReaction === e ? 'bg-amber-100' : ''}`}>{e}</button>)}</div>
-            <MenuItem icon={<Reply className="h-4 w-4" />} label={t('رد', 'Reply')} onClick={onReply} />
-            {m.text && <MenuItem icon={<Copy className="h-4 w-4" />} label={t('نسخ', 'Copy')} onClick={onCopy} />}
-            {canEdit && <MenuItem icon={<Pencil className="h-4 w-4" />} label={t('تعديل', 'Edit')} onClick={onEdit} />}
-            {m.mine && <MenuItem icon={<Trash2 className="h-4 w-4" />} danger label={t('حذف عند الجميع', 'Delete for everyone')} onClick={onDelete} />}
-          </div>
-        )}
+
+        <AnimatePresence>
+          {menuOpen && !m.deleted && !m.id.startsWith('temp_') && (
+            <motion.div
+              initial={{ opacity: 0, scale: 0.92, y: 6 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.92, y: 6 }}
+              transition={{ duration: 0.15, ease: [0.22, 1, 0.36, 1] }}
+              className={`absolute z-20 ${
+                m.mine ? 'end-0' : 'start-0'
+              } bottom-full mb-1 w-52 overflow-hidden rounded-xl border border-stone-200 bg-white text-sm text-stone-700 shadow-xl`}
+              onMouseLeave={() => onMenu(false)}
+            >
+              <div className="flex justify-between border-b border-stone-100 px-2 py-1.5">
+                {QUICK.map((e) => (
+                  <button
+                    key={e}
+                    type="button"
+                    onClick={() => onReact(e)}
+                    className={`rounded-full p-1 text-xl transition hover:scale-125 cursor-pointer ${
+                      m.myReaction === e ? 'bg-amber-100' : ''
+                    }`}
+                  >
+                    {e}
+                  </button>
+                ))}
+              </div>
+              <MenuItem icon={<Reply className="h-4 w-4" />} label={t('رد', 'Reply')} onClick={onReply} />
+              {m.text && <MenuItem icon={<Copy className="h-4 w-4" />} label={t('نسخ', 'Copy')} onClick={onCopy} />}
+              {canEdit && <MenuItem icon={<Pencil className="h-4 w-4" />} label={t('تعديل', 'Edit')} onClick={onEdit} />}
+              {m.mine && (
+                <MenuItem
+                  icon={<Trash2 className="h-4 w-4" />}
+                  danger
+                  label={t('حذف عند الجميع', 'Delete for everyone')}
+                  onClick={onDelete}
+                />
+              )}
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
-      {!m.deleted && (
+
+      {!m.deleted && !m.id.startsWith('temp_') && (
         <div className="mb-2 hidden shrink-0 gap-0.5 group-hover:flex">
-          <button type="button" title={t('رد', 'Reply')} onClick={onReply} className="rounded-full p-1 text-stone-400 hover:bg-white hover:text-stone-700 cursor-pointer"><Reply className="h-4 w-4" /></button>
-          <button type="button" title={t('تفاعل', 'React')} onClick={() => onMenu(!menuOpen)} className="rounded-full p-1 text-stone-400 hover:bg-white hover:text-stone-700 cursor-pointer"><Smile className="h-4 w-4" /></button>
+          <button
+            type="button"
+            title={t('رد', 'Reply')}
+            onClick={onReply}
+            className="rounded-full p-1 text-stone-400 hover:bg-white hover:text-stone-700 cursor-pointer"
+          >
+            <Reply className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
+            title={t('تفاعل', 'React')}
+            onClick={() => onMenu(!menuOpen)}
+            className="rounded-full p-1 text-stone-400 hover:bg-white hover:text-stone-700 cursor-pointer"
+          >
+            <Smile className="h-4 w-4" />
+          </button>
         </div>
       )}
     </div>
   );
 }
 
-/* ------------------------------------------------ composer ------------------------------------------------ */
+/* ------------------------------------------------ Composer ------------------------------------------------ */
 
-function Composer({ lang, chatId, recentMessages, reply, replyName, editing, onCancel, onSend, onEdit, toast }: {
-  lang: Lang; chatId: string; recentMessages: Message[]; reply: Message | null; replyName: string; editing: Message | null; onCancel: () => void;
-  onSend: (body: Record<string, unknown>) => Promise<void>; onEdit: (m: Message, text: string) => Promise<void>; toast: (s: string) => void;
+function Composer({
+  lang,
+  chatId,
+  recentMessages,
+  reply,
+  replyName,
+  editing,
+  onCancel,
+  onSend,
+  onEdit,
+  onTyping,
+  toast,
+}: {
+  lang: Lang;
+  chatId: string;
+  recentMessages: Message[];
+  reply: Message | null;
+  replyName: string;
+  editing: Message | null;
+  onCancel: () => void;
+  onSend: (body: Record<string, unknown>) => Promise<void>;
+  onEdit: (m: Message, text: string) => Promise<void>;
+  onTyping?: () => void;
+  toast: (s: string) => void;
 }) {
   const t = tx(lang);
   const [text, setText] = useState(editing?.text || '');
@@ -417,68 +1912,122 @@ function Composer({ lang, chatId, recentMessages, reply, replyName, editing, onC
     }
   };
 
-  useEffect(() => { box.current?.focus(); }, [reply, editing]);
+  useEffect(() => {
+    box.current?.focus();
+  }, [reply, editing]);
+
   useEffect(() => {
     if (!recording) return;
     const id = setInterval(() => {
       const s = Math.floor((Date.now() - recording.started) / 1000);
       setElapsed(s);
-      if (s >= 120) recording.rec.stop(); // two minutes per voice note
+      if (s >= 120) recording.rec.stop();
     }, 250);
     return () => clearInterval(id);
   }, [recording]);
 
   const typing = () => {
-    if (Date.now() - lastTyping.current < 3000) return;
+    if (Date.now() - lastTyping.current < 2200) return;
     lastTyping.current = Date.now();
+    onTyping?.();
     void cx(`/community/chats/${chatId}/typing`, { body: {} }).catch(() => {});
   };
+
   const submit = async () => {
     const value = text.trim();
     if (!value) return;
     setBusy(true);
-    if (editing) await onEdit(editing, value); else await onSend({ kind: 'text', text: value });
-    setText(''); setBusy(false);
+    setText('');
+    try {
+      if (editing) await onEdit(editing, value);
+      else await onSend({ kind: 'text', text: value });
+    } finally {
+      setBusy(false);
+    }
   };
+
   const photo = async (f: File) => {
     setBusy(true);
-    try { await onSend({ kind: 'image', attachment: await resizeImage(f, 1400, 0.8), text: text.trim() }); setText(''); } catch { toast(t('الصورة دي مش مدعومة', 'This image is not supported')); } finally { setBusy(false); }
+    try {
+      await onSend({ kind: 'image', attachment: await resizeImage(f, 1400, 0.8), text: text.trim() });
+      setText('');
+    } catch {
+      toast(t('هذه الصورة غير مدعومة', 'This image is not supported'));
+    } finally {
+      setBusy(false);
+    }
   };
+
   const record = async () => {
-    if (recording) { recording.rec.stop(); return; }
+    if (recording) {
+      recording.rec.stop();
+      return;
+    }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const type = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/mp4'].find((m) => MediaRecorder.isTypeSupported?.(m)) || '';
+      const type =
+        ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/mp4'].find((m) =>
+          MediaRecorder.isTypeSupported?.(m),
+        ) || '';
       const rec = new MediaRecorder(stream, type ? { mimeType: type, audioBitsPerSecond: 32_000 } : undefined);
       const chunks: Blob[] = [];
       let cancelled = false;
-      rec.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+      rec.ondataavailable = (e) => {
+        if (e.data.size) chunks.push(e.data);
+      };
       rec.onstop = async () => {
         stream.getTracks().forEach((tr) => tr.stop());
-        setRecording(null); setElapsed(0);
+        setRecording(null);
+        setElapsed(0);
         if (cancelled || !chunks.length) return;
         setBusy(true);
-        try { await onSend({ kind: 'voice', attachment: await blobToDataUrl(new Blob(chunks, { type: rec.mimeType || 'audio/webm' })) }); } finally { setBusy(false); }
+        try {
+          await onSend({
+            kind: 'voice',
+            attachment: await blobToDataUrl(new Blob(chunks, { type: rec.mimeType || 'audio/webm' })),
+          });
+        } finally {
+          setBusy(false);
+        }
       };
-      (rec as MediaRecorder & { cancel?: () => void }).cancel = () => { cancelled = true; rec.stop(); };
+      (rec as MediaRecorder & { cancel?: () => void }).cancel = () => {
+        cancelled = true;
+        rec.stop();
+      };
       rec.start();
       setRecording({ rec, started: Date.now() });
-    } catch { toast(t('اسمح للموقع باستخدام الميكروفون', 'Allow the microphone to record')); }
+    } catch {
+      toast(t('اسمح للموقع باستخدام الميكروفون', 'Allow microphone access to record'));
+    }
   };
 
   return (
-    <div className="border-t border-stone-100 bg-white p-2.5">
+    <div className="border-t border-stone-200/80 bg-white p-2.5">
       {(reply || editing) && (
-        <div className="mb-2 flex items-center gap-2 rounded-xl border-s-4 border-amber-500 bg-amber-50 px-3 py-2 text-xs">
+        <div className="mb-2 flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50/80 px-3 py-2 text-xs">
           {editing ? <Pencil className="h-4 w-4 text-amber-700" /> : <Reply className="h-4 w-4 text-amber-700" />}
-          <span className="min-w-0 flex-1"><span className="block font-bold text-amber-900">{editing ? t('تعديل الرسالة', 'Editing message') : `${t('رد على', 'Replying to')} ${replyName}`}</span>
-            <span className="block truncate text-stone-600">{(editing || reply)!.text || '📎'}</span></span>
-          <button type="button" onClick={() => { onCancel(); if (editing) setText(''); }} className="text-stone-500 cursor-pointer"><X className="h-4 w-4" /></button>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold text-amber-900">
+              {editing ? t('تعديل الرسالة', 'Editing message') : `${t('رد على', 'Replying to')} ${replyName}`}
+            </span>
+            <span className="block truncate text-stone-600">{(editing || reply)!.text || '📎'}</span>
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              onCancel();
+              if (editing) setText('');
+            }}
+            className="text-stone-500 hover:text-stone-800 cursor-pointer"
+          >
+            <X className="h-4 w-4" />
+          </button>
         </div>
       )}
+
       {aiSuggestions.length > 0 && (
         <div className="mb-2 flex flex-wrap items-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50/70 p-2">
-          <span className="text-[11px] font-bold text-amber-900 flex items-center gap-1">
+          <span className="flex items-center gap-1 text-[11px] font-bold text-amber-900">
             <Sparkles className="h-3.5 w-3.5 text-amber-700" />
             {t('ردود شاهين:', 'Smart replies:')}
           </span>
@@ -486,65 +2035,217 @@ function Composer({ lang, chatId, recentMessages, reply, replyName, editing, onC
             <button
               key={idx}
               type="button"
-              onClick={() => { setText(s); setAiSuggestions([]); }}
+              onClick={() => {
+                setText(s);
+                setAiSuggestions([]);
+              }}
               className="rounded-lg border border-amber-200 bg-white px-2.5 py-1 text-xs text-stone-800 hover:bg-amber-100/60 transition cursor-pointer"
             >
               {s}
             </button>
           ))}
-          <button type="button" onClick={() => setAiSuggestions([])} className="ms-auto text-stone-400 hover:text-stone-700 cursor-pointer"><X className="h-3.5 w-3.5" /></button>
+          <button
+            type="button"
+            onClick={() => setAiSuggestions([])}
+            className="ms-auto text-stone-400 hover:text-stone-700 cursor-pointer"
+          >
+            <X className="h-3.5 w-3.5" />
+          </button>
         </div>
       )}
-      {emoji && <div className="mb-2 grid grid-cols-10 gap-1 rounded-xl border border-stone-200 p-2">{EMOJI.map((e) => <button key={e} type="button" onClick={() => setText((v) => v + e)} className="rounded p-1 text-xl hover:bg-stone-100 cursor-pointer">{e}</button>)}</div>}
+
+      {emoji && (
+        <div className="mb-2 grid grid-cols-10 gap-1 rounded-xl border border-stone-200 p-2">
+          {EMOJI.map((e) => (
+            <button
+              key={e}
+              type="button"
+              onClick={() => setText((v) => v + e)}
+              className="rounded p-1 text-xl hover:bg-stone-100 cursor-pointer"
+            >
+              {e}
+            </button>
+          ))}
+        </div>
+      )}
+
       {recording ? (
         <div className="flex items-center gap-3 rounded-2xl bg-rose-50 px-3 py-2">
           <span className="h-3 w-3 animate-pulse rounded-full bg-rose-600" />
-          <span className="font-mono text-sm text-rose-700">{Math.floor(elapsed / 60)}:{String(elapsed % 60).padStart(2, '0')}</span>
-          <span className="flex-1 text-xs text-rose-700">{t('جاري التسجيل…', 'Recording…')}</span>
-          <Btn small variant="ghost" onClick={() => (recording.rec as MediaRecorder & { cancel?: () => void }).cancel?.()}>{t('إلغاء', 'Cancel')}</Btn>
-          <Btn small onClick={() => recording.rec.stop()}><Square className="h-3.5 w-3.5" />{t('إرسال', 'Send')}</Btn>
+          <span className="font-mono text-sm tabular-nums text-rose-700">
+            {Math.floor(elapsed / 60)}:{String(elapsed % 60).padStart(2, '0')}
+          </span>
+          <span className="flex-1 text-xs text-rose-700">{t('جاري تسجيل الصوت…', 'Recording audio…')}</span>
+          <Btn small variant="ghost" onClick={() => (recording.rec as MediaRecorder & { cancel?: () => void }).cancel?.()}>
+            {t('إلغاء', 'Cancel')}
+          </Btn>
+          <Btn small onClick={() => recording.rec.stop()}>
+            <Square className="h-3.5 w-3.5" />
+            {t('إرسال', 'Send')}
+          </Btn>
         </div>
       ) : (
         <div className="flex items-end gap-1">
-          {!editing && (<>
-            <input ref={file} type="file" accept="image/*" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void photo(f); }} />
-            <IconBtn title={t('صورة', 'Photo')} onClick={() => file.current?.click()}><ImagePlus className="h-5 w-5" /></IconBtn>
-            <IconBtn title={t('تركيبة', 'Recipe')} onClick={() => setRecipe(true)}><FlaskConical className="h-5 w-5" /></IconBtn>
-          </>)}
-          <IconBtn title={t('إيموجي', 'Emoji')} onClick={() => setEmoji((v) => !v)}><Smile className="h-5 w-5" /></IconBtn>
+          {!editing && (
+            <>
+              <input
+                ref={file}
+                type="file"
+                accept="image/*"
+                hidden
+                onChange={(e) => {
+                  const f = e.target.files?.[0];
+                  e.target.value = '';
+                  if (f) void photo(f);
+                }}
+              />
+              <IconBtn title={t('إرفاق صورة', 'Photo')} onClick={() => file.current?.click()}>
+                <ImagePlus className="h-4.5 w-4.5" />
+              </IconBtn>
+              <IconBtn title={t('مشاركة تركيبة', 'Share Formula')} onClick={() => setRecipe(true)}>
+                <FlaskConical className="h-4.5 w-4.5" />
+              </IconBtn>
+            </>
+          )}
+          <IconBtn title={t('إيموجي', 'Emoji')} onClick={() => setEmoji((v) => !v)}>
+            <Smile className="h-4.5 w-4.5" />
+          </IconBtn>
           <IconBtn
             title={text.trim() ? t('تحسين الصياغة بالذكاء', 'Polish with AI') : t('اقتراح ردود ذكية', 'Smart reply ideas')}
-            onClick={() => { if (!aiBusy) void askReplyAi(text.trim() ? 'polish' : 'suggest'); }}
+            onClick={() => {
+              if (!aiBusy) void askReplyAi(text.trim() ? 'polish' : 'suggest');
+            }}
           >
-            {aiBusy ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : text.trim() ? <Wand2 className="h-4.5 w-4.5" /> : <Sparkles className="h-4.5 w-4.5" />}
+            {aiBusy ? (
+              <Loader2 className="h-4 w-4 animate-spin" />
+            ) : text.trim() ? (
+              <Wand2 className="h-4 w-4" />
+            ) : (
+              <Sparkles className="h-4 w-4" />
+            )}
           </IconBtn>
           {text.trim() && (
-            <IconBtn title={t('ترجمة عربي/إنجليزي', 'Translate AR/EN')} onClick={() => { if (!aiBusy) void askReplyAi('translate'); }}>
-              <Languages className="h-4.5 w-4.5" />
+            <IconBtn
+              title={t('ترجمة عربي/إنجليزي', 'Translate AR/EN')}
+              onClick={() => {
+                if (!aiBusy) void askReplyAi('translate');
+              }}
+            >
+              <Languages className="h-4 w-4" />
             </IconBtn>
           )}
-          <textarea ref={box} rows={1} value={text} maxLength={4000} placeholder={t('اكتب رسالة…', 'Type a message…')}
-            onChange={(e) => { setText(e.target.value); typing(); e.target.style.height = 'auto'; e.target.style.height = `${Math.min(140, e.target.scrollHeight)}px`; }}
-            onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void submit(); } if (e.key === 'Escape') onCancel(); }}
-            className="max-h-36 min-h-[42px] flex-1 resize-none rounded-2xl bg-stone-100 px-4 py-2.5 text-[15px] outline-none focus:bg-white focus:ring-2 focus:ring-amber-200" />
-          {text.trim() || editing
-            ? <button type="button" disabled={busy || !text.trim()} onClick={() => void submit()} className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-full bg-amber-800 text-white disabled:opacity-50 cursor-pointer">{editing ? <Check className="h-5 w-5" /> : <Send className="h-5 w-5 rtl:-scale-x-100" />}</button>
-            : <button type="button" disabled={busy} title={t('رسالة صوتية', 'Voice note')} onClick={() => void record()} className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-full bg-amber-800 text-white disabled:opacity-50 cursor-pointer"><Mic className="h-5 w-5" /></button>}
+          <textarea
+            ref={box}
+            rows={1}
+            value={text}
+            maxLength={4000}
+            placeholder={t('اكتب رسالة أو الصق صورة…', 'Type a message or paste an image…')}
+            onPaste={(e) => {
+              const items = e.clipboardData?.items;
+              if (!items) return;
+              for (const item of items) {
+                if (item.type.startsWith('image/')) {
+                  const f = item.getAsFile();
+                  if (f) {
+                    e.preventDefault();
+                    void photo(f);
+                    return;
+                  }
+                }
+              }
+            }}
+            onChange={(e) => {
+              setText(e.target.value);
+              typing();
+              e.target.style.height = 'auto';
+              e.target.style.height = `${Math.min(140, e.target.scrollHeight)}px`;
+            }}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+                e.preventDefault();
+                void submit();
+              }
+              if (e.key === 'Escape') onCancel();
+            }}
+            className="max-h-36 min-h-[40px] flex-1 resize-none rounded-xl border border-stone-200 bg-stone-50 px-3.5 py-2 text-sm text-stone-900 outline-none focus:border-amber-600 focus:bg-white"
+          />
+          {text.trim() || editing ? (
+            <button
+              type="button"
+              disabled={busy || !text.trim()}
+              onClick={() => void submit()}
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-800 text-white hover:bg-amber-900 disabled:opacity-50 cursor-pointer"
+            >
+              {editing ? <Check className="h-4.5 w-4.5" /> : <Send className="h-4.5 w-4.5 rtl:-scale-x-100" />}
+            </button>
+          ) : (
+            <button
+              type="button"
+              disabled={busy}
+              title={t('رسالة صوتية', 'Voice note')}
+              onClick={() => void record()}
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-800 text-white hover:bg-amber-900 disabled:opacity-50 cursor-pointer"
+            >
+              <Mic className="h-4.5 w-4.5" />
+            </button>
+          )}
         </div>
       )}
-      {recipe && <RecipePicker lang={lang} onClose={() => setRecipe(false)} onPick={(r) => { setRecipe(false); void onSend({ kind: 'recipe', recipeId: r.id, text: text.trim() }); setText(''); }} />}
+
+      {recipe && (
+        <RecipePicker
+          lang={lang}
+          onClose={() => setRecipe(false)}
+          onPick={(r) => {
+            setRecipe(false);
+            void onSend({ kind: 'recipe', recipeId: r.id, text: text.trim() });
+            setText('');
+          }}
+        />
+      )}
     </div>
   );
 }
 
-const IconBtn = ({ children, title, onClick }: { children: React.ReactNode; title: string; onClick: () => void }) => (
-  <button type="button" title={title} onClick={onClick} className="flex h-[42px] w-9 shrink-0 items-center justify-center rounded-full text-amber-700 hover:bg-amber-50 cursor-pointer">{children}</button>
+const IconBtn = ({
+  children,
+  title,
+  onClick,
+}: {
+  children: React.ReactNode;
+  title: string;
+  onClick: () => void;
+}) => (
+  <button
+    type="button"
+    title={title}
+    onClick={onClick}
+    className="flex h-10 w-8.5 shrink-0 items-center justify-center rounded-xl text-stone-600 hover:bg-amber-50 hover:text-amber-800 cursor-pointer"
+  >
+    {children}
+  </button>
 );
 
-/* ------------------------------------------------ people ------------------------------------------------ */
+/* ------------------------------------------------ People Picker ------------------------------------------------ */
 
-function PeoplePicker({ lang, title, single, friendsOnly, withTitle, exclude = [], onClose, onDone }: {
-  lang: Lang; title: string; single?: boolean; friendsOnly?: boolean; withTitle?: boolean; exclude?: string[]; onClose: () => void; onDone: (people: PublicUser[], title: string) => void | Promise<void>;
+function PeoplePicker({
+  lang,
+  title,
+  single,
+  friendsOnly,
+  withTitle,
+  exclude = [],
+  onClose,
+  onDone,
+}: {
+  lang: Lang;
+  title: string;
+  single?: boolean;
+  friendsOnly?: boolean;
+  withTitle?: boolean;
+  exclude?: string[];
+  onClose: () => void;
+  onDone: (people: PublicUser[], title: string) => void | Promise<void>;
 }) {
   const t = tx(lang);
   const [friends, setFriends] = useState<PublicUser[] | null>(null);
@@ -553,38 +2254,135 @@ function PeoplePicker({ lang, title, single, friendsOnly, withTitle, exclude = [
   const [picked, setPicked] = useState<PublicUser[]>([]);
   const [name, setName] = useState('');
   const [busy, setBusy] = useState(false);
-  useEffect(() => { void cx<{ friends: PublicUser[] }>('/community/friends').then((d) => setFriends(d.friends)).catch(() => setFriends([])); }, []);
+
   useEffect(() => {
-    if (friendsOnly || q.trim().length < 2) { setFound([]); return; }
-    const id = setTimeout(() => { void cx<PublicUser[]>(`/community/people?q=${encodeURIComponent(q.trim())}`).then(setFound).catch(() => setFound([])); }, 300);
+    void cx<{ friends: PublicUser[] }>('/community/friends')
+      .then((d) => setFriends(d.friends))
+      .catch(() => setFriends([]));
+  }, []);
+
+  useEffect(() => {
+    if (friendsOnly || q.trim().length < 2) {
+      setFound([]);
+      return;
+    }
+    const id = setTimeout(() => {
+      void cx<PublicUser[]>(`/community/people?q=${encodeURIComponent(q.trim())}`)
+        .then(setFound)
+        .catch(() => setFound([]));
+    }, 300);
     return () => clearTimeout(id);
   }, [q, friendsOnly]);
+
   const pool = useMemo(() => {
-    const local = (friends || []).filter((f) => !q.trim() || f.name.toLowerCase().includes(q.trim().toLowerCase()) || f.handle.includes(q.trim().toLowerCase()));
+    const local = (friends || []).filter(
+      (f) => !q.trim() || f.name.toLowerCase().includes(q.trim().toLowerCase()) || f.handle.includes(q.trim().toLowerCase()),
+    );
     const seen = new Set(local.map((f) => f.id));
     return [...local, ...found.filter((f) => !seen.has(f.id))].filter((p) => !exclude.includes(p.id));
   }, [friends, found, q, exclude]);
+
   const toggle = (u: PublicUser) => {
-    if (single) { void onDone([u], ''); return; }
+    if (single) {
+      void onDone([u], '');
+      return;
+    }
     setPicked((list) => (list.some((p) => p.id === u.id) ? list.filter((p) => p.id !== u.id) : [...list, u]));
   };
+
   return (
     <Sheet title={title} onClose={onClose}>
       <div className="space-y-3">
-        {withTitle && <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} placeholder={t('اسم المجموعة', 'Group name')} />}
-        <input className={inputClass} value={q} onChange={(e) => setQ(e.target.value)} placeholder={friendsOnly ? t('ابحث في أصدقائك', 'Search your friends') : t('ابحث بالاسم أو اسم المستخدم', 'Search by name or username')} />
-        {friendsOnly && <p className="text-[11px] text-stone-500">{t('المجموعات بتتعمل مع الأصدقاء فقط.', 'Groups are made with friends only.')}</p>}
-        {picked.length > 0 && <div className="flex flex-wrap gap-1.5">{picked.map((p) => <button key={p.id} type="button" onClick={() => toggle(p)} className="flex items-center gap-1 rounded-full bg-amber-100 py-1 pe-2 ps-1 text-xs font-semibold text-amber-900 cursor-pointer"><Avatar user={p} size={20} />{p.name}<X className="h-3 w-3" /></button>)}</div>}
-        <div className="max-h-72 space-y-1 overflow-y-auto">
-          {!friends ? <Spinner /> : !pool.length ? <p className="py-6 text-center text-sm text-stone-500">{friendsOnly ? t('أضف أصدقاء الأول من «سوشيال شام»', 'Add friends first from Sham Social') : t('اكتب حرفين على الأقل للبحث', 'Type at least 2 letters')}</p>
-            : pool.map((u) => (
-              <button key={u.id} type="button" onClick={() => toggle(u)} className={`flex w-full items-center gap-3 rounded-xl p-2 text-start cursor-pointer ${picked.some((p) => p.id === u.id) ? 'bg-amber-50' : 'hover:bg-stone-50'}`}>
-                <Avatar user={u} size={40} /><span className="min-w-0 flex-1"><span className="block truncate font-semibold">{u.name}</span><span className="text-[11px] text-stone-500">@{u.handle}</span></span>
-                {!single && <span className={`flex h-5 w-5 items-center justify-center rounded-full border-2 ${picked.some((p) => p.id === u.id) ? 'border-amber-600 bg-amber-600 text-white' : 'border-stone-300'}`}>{picked.some((p) => p.id === u.id) && <Check className="h-3 w-3" />}</span>}
+        {withTitle && (
+          <input
+            className={inputClass}
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            maxLength={80}
+            placeholder={t('اسم المجموعة', 'Group name')}
+          />
+        )}
+        <input
+          className={inputClass}
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={friendsOnly ? t('ابحث في أصدقائك', 'Search your friends') : t('ابحث بالاسم أو اسم المستخدم', 'Search by name or username')}
+        />
+        {friendsOnly && (
+          <p className="text-[11px] text-stone-500">
+            {t('المجموعات تُنشأ مع الأصدقاء فقط.', 'Groups are made with friends only.')}
+          </p>
+        )}
+        {picked.length > 0 && (
+          <div className="flex flex-wrap gap-1.5">
+            {picked.map((p) => (
+              <button
+                key={p.id}
+                type="button"
+                onClick={() => toggle(p)}
+                className="flex items-center gap-1 rounded-full bg-amber-100 py-1 pe-2 ps-1 text-xs font-semibold text-amber-900 cursor-pointer"
+              >
+                <Avatar user={p} size={20} />
+                {p.name}
+                <X className="h-3 w-3" />
               </button>
             ))}
+          </div>
+        )}
+        <div className="max-h-72 space-y-1 overflow-y-auto">
+          {!friends ? (
+            <Spinner />
+          ) : !pool.length ? (
+            <p className="py-6 text-center text-sm text-stone-500">
+              {friendsOnly
+                ? t('أضف أصدقاء الأول من «سوشيال شام»', 'Add friends first from Sham Social')
+                : t('اكتب حرفين على الأقل للبحث', 'Type at least 2 letters')}
+            </p>
+          ) : (
+            pool.map((u) => (
+              <button
+                key={u.id}
+                type="button"
+                onClick={() => toggle(u)}
+                className={`flex w-full items-center gap-3 rounded-xl p-2 text-start cursor-pointer ${
+                  picked.some((p) => p.id === u.id) ? 'bg-amber-50' : 'hover:bg-stone-50'
+                }`}
+              >
+                <Avatar user={u} size={40} />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-semibold">{u.name}</span>
+                  <span className="text-[11px] text-stone-500">@{u.handle}</span>
+                </span>
+                {!single && (
+                  <span
+                    className={`flex h-5 w-5 items-center justify-center rounded-full border-2 ${
+                      picked.some((p) => p.id === u.id) ? 'border-amber-600 bg-amber-600 text-white' : 'border-stone-300'
+                    }`}
+                  >
+                    {picked.some((p) => p.id === u.id) && <Check className="h-3 w-3" />}
+                  </span>
+                )}
+              </button>
+            ))
+          )}
         </div>
-        {!single && <Btn className="w-full" busy={busy} disabled={!picked.length || (withTitle && name.trim().length < 2)} onClick={async () => { setBusy(true); try { await onDone(picked, name.trim()); } finally { setBusy(false); } }}>{withTitle ? t('إنشاء المجموعة', 'Create group') : t('إضافة', 'Add')}</Btn>}
+        {!single && (
+          <Btn
+            className="w-full"
+            busy={busy}
+            disabled={!picked.length || (withTitle && name.trim().length < 2)}
+            onClick={async () => {
+              setBusy(true);
+              try {
+                await onDone(picked, name.trim());
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            {withTitle ? t('إنشاء المجموعة', 'Create group') : t('إضافة', 'Add')}
+          </Btn>
+        )}
       </div>
     </Sheet>
   );

@@ -70,6 +70,7 @@ import { profileFromMember, saveCurrentUserProfile } from './utils/authStorage';
 import { useSessionPick } from './community/session';
 import { ErrorBoundary, lazyWithReload } from './utils/lazyRetry';
 import { PerfumerDesignerLab } from './components/PerfumerDesignerLab';
+import { CosmeticsStudio } from './components/CosmeticsStudio';
 import { isStaticHosting } from './utils/api';
 
 // «مجتمع شام» (social, messenger, member and merchant portals): its own bundle, loaded on the first #community visit.
@@ -1286,6 +1287,27 @@ export default function App() {
               onNavigateToTab={(tab) => navigateToTab(tab)}
             />
           </div>
+        )}
+
+        {activeTab === 'cosmetics' && (
+          <CosmeticsStudio
+            currentLang={currentLang}
+            currencyCode={currentEnvironment.currencyCode}
+            onShowToast={(msg) => showToast(msg)}
+            onTransferFragranceToCalculator={(payload) => {
+              setFormulaTitle(payload.title);
+              setFormulaNotes(payload.notes);
+              setFormulation((prev) => ({
+                ...prev,
+                bottleVolumeMl: payload.bottleVolumeMl,
+                concentrationPercent: payload.concentrationPercent,
+                concentrationType: payload.concentrationType,
+              }));
+              navigateToTab('concentration');
+              showToast(fmt(L('toast_apply_lab_tpl'), { title: payload.title }));
+            }}
+            onNavigate={(tab) => navigateToTab(tab)}
+          />
         )}
 
         {(activeTab === 'community' || activeTab.startsWith('community/')) && (

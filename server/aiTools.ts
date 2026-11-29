@@ -704,5 +704,177 @@ ${notesSummary}`,
     }
   });
 
+  /**
+   * Cosmetic Formulation & Emulsion Stability Audit using model: gemini-4-hydrogen
+   * Evaluates phase ratios (A/B/C), preservative coverage, skin target fit, and manufacturing temperature sequence.
+   */
+  router.post('/ai/cosmetic-advise', async (req, res) => {
+    try {
+      if (!harmonyLimiter.allow(clientKey(req))) {
+        res.status(429).json({
+          error: 'Too many cosmetic formulation audit requests. Please wait a few minutes.',
+          code: 'RATE_LIMITED',
+        });
+        return;
+      }
+
+      const body = req.body || {};
+      const rawIngredients = Array.isArray(body.ingredients) ? body.ingredients : [];
+      const sanitizedIngredients = rawIngredients
+        .slice(0, 35)
+        .filter((item: any) => item && typeof item === 'object')
+        .map((item: any) => ({
+          name: typeof item.name === 'string' ? item.name.trim().slice(0, 100) : '',
+          inci: typeof item.inci === 'string' ? item.inci.trim().slice(0, 100) : '',
+          phase: item.phase === 'A' || item.phase === 'B' || item.phase === 'C' ? item.phase : 'A',
+          percent: Number.isFinite(Number(item.percent))
+            ? Math.min(100, Math.max(0, Number(Number(item.percent).toFixed(2))))
+            : 0,
+        }))
+        .filter((i: any) => i.name.length > 0 && i.percent > 0);
+
+      if (sanitizedIngredients.length === 0) {
+        res.status(400).json({
+          error: 'At least one cosmetic ingredient with a positive percentage is required.',
+          code: 'EMPTY_COSMETIC_FORMULA',
+        });
+        return;
+      }
+
+      const category = typeof body.category === 'string' ? body.category.trim().slice(0, 50) : 'hydrating_cream';
+      const targetSkin = typeof body.targetSkin === 'string' ? body.targetSkin.trim().slice(0, 40) : 'all';
+      const language = typeof body.language === 'string' && body.language.trim() ? body.language.trim().slice(0, 10) : 'ar';
+      const formulaTitle = typeof body.formulaTitle === 'string' && body.formulaTitle.trim()
+        ? body.formulaTitle.trim().slice(0, 120)
+        : 'Sham Cosmetic Formula';
+      const estimatedPh = typeof body.estimatedPh === 'string' ? body.estimatedPh.trim().slice(0, 30) : '5.0–5.8';
+
+      const langNames: Record<string, string> = {
+        ar: 'Arabic',
+        en: 'English',
+        fr: 'French',
+        es: 'Spanish',
+        it: 'Italian',
+        de: 'German',
+        ru: 'Russian',
+        zh: 'Chinese (Simplified)',
+        tr: 'Turkish',
+        fa: 'Persian',
+      };
+      const targetLanguageName = langNames[language] || 'English';
+
+      const ingSummary = sanitizedIngredients
+        .map((i: any) => `- [Phase ${i.phase}] ${i.name} (${i.inci || 'N/A'}): ${i.percent}%`)
+        .join('\n');
+
+      const ai = getAi();
+      const response = await ai.models.generateContent({
+        model: 'gemini-4-hydrogen',
+        contents: [
+          `Audit this cosmetic & skincare formulation for phase emulsion stability, preservative safety, pH compatibility, and sensory skin feel.
+Write ALL descriptive text fields strictly in ${targetLanguageName}.
+
+Formula Title: ${formulaTitle}
+Product Archetype: ${category}
+Target Skin / Hair Profile: ${targetSkin}
+Estimated pH Range: ${estimatedPh}
+
+Active Phase Composition:
+${ingSummary}`,
+        ],
+        config: {
+          systemInstruction:
+            'You are a Senior Cosmetic Chemist and Skincare Formulation R&D Director. Evaluate real emulsion ratios, preservative coverage in water-containing batches, pH window compatibility, cool-down temperature thresholds, and dermal fragrance comfort. Be crisp and practical; never invent fake clinical claims or mention AI vendors.',
+          responseMimeType: 'application/json',
+          responseSchema: {
+            type: Type.OBJECT,
+            properties: {
+              stabilityScore: {
+                type: Type.INTEGER,
+                description: 'Stability and formulation balance score from 0 to 100.',
+              },
+              stabilityVerdict: {
+                type: Type.STRING,
+                enum: ['optimal', 'emulsion_risk', 'preservative_alert', 'dermal_caution'],
+              },
+              textureForecast: {
+                type: Type.STRING,
+                description: 'Expected viscosity, skin absorption curve, and sensory finish.',
+              },
+              mixingProtocol: {
+                type: Type.STRING,
+                description: 'Concise Phase A + Phase B heating/shear temperatures and Phase C cool-down steps.',
+              },
+              skinBenefitsSummary: {
+                type: Type.STRING,
+                description: 'Key dermatological/cosmetic benefits of the active combination for the target profile.',
+              },
+              adjustments: {
+                type: Type.ARRAY,
+                items: {
+                  type: Type.OBJECT,
+                  properties: {
+                    title: { type: Type.STRING },
+                    rationale: { type: Type.STRING },
+                    phase: { type: Type.STRING, enum: ['A', 'B', 'C'] },
+                  },
+                  required: ['title', 'rationale', 'phase'],
+                },
+              },
+            },
+            required: [
+              'stabilityScore',
+              'stabilityVerdict',
+              'textureForecast',
+              'mixingProtocol',
+              'skinBenefitsSummary',
+              'adjustments',
+            ],
+          },
+        },
+      });
+
+      const rawText = (response.text || '').trim();
+      if (!rawText) {
+        throw new Error('Empty response returned by cosmetic advisor model');
+      }
+
+      const parsed = JSON.parse(rawText);
+      const validVerdicts = new Set(['optimal', 'emulsion_risk', 'preservative_alert', 'dermal_caution']);
+
+      res.json({
+        success: true,
+        analyzedAt: new Date().toISOString(),
+        advice: {
+          stabilityScore: Math.min(100, Math.max(0, Math.round(Number(parsed.stabilityScore) || 0))),
+          stabilityVerdict: validVerdicts.has(parsed.stabilityVerdict) ? parsed.stabilityVerdict : 'optimal',
+          textureForecast: String(parsed.textureForecast || '').trim().slice(0, 700),
+          mixingProtocol: String(parsed.mixingProtocol || '').trim().slice(0, 900),
+          skinBenefitsSummary: String(parsed.skinBenefitsSummary || '').trim().slice(0, 700),
+          adjustments: Array.isArray(parsed.adjustments)
+            ? parsed.adjustments.slice(0, 4).map((a: any) => ({
+                title: String(a?.title || '').trim().slice(0, 120),
+                rationale: String(a?.rationale || '').trim().slice(0, 380),
+                phase: a?.phase === 'A' || a?.phase === 'B' || a?.phase === 'C' ? a.phase : 'C',
+              })).filter((a: any) => a.title && a.rationale)
+            : [],
+        },
+      });
+    } catch (error: any) {
+      console.error('[AI Tools] Cosmetic advise error:', error);
+      const isMissingKey = error?.code === 'MISSING_API_KEY' || error?.status === 503;
+      const isQuota = error?.status === 429 || /RESOURCE_EXHAUSTED/i.test(error?.message || '');
+      const status = isMissingKey ? 503 : isQuota ? 429 : 500;
+      res.status(status).json({
+        error: isMissingKey
+          ? 'Server AI key is not configured for cosmetic formulation audits.'
+          : isQuota
+          ? 'Audit quota temporarily exceeded. Please retry shortly.'
+          : 'Failed to run cosmetic formulation audit.',
+        code: isMissingKey ? 'MISSING_API_KEY' : isQuota ? 'RATE_LIMITED' : 'COSMETIC_ADVISE_ERROR',
+      });
+    }
+  });
+
   return router;
 }

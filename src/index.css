@@ -94,11 +94,38 @@ body[data-sham-focus] select[data-sham-focused='true'] {
   }
 }
 
+/* تنبيه بصري لصفوف المنتجات عند نفاد المخزون (حد حرج ونبض لوني فقط منفصل عن حركة الاهتزاز) */
+@keyframes critical-stock-pulse {
+  0%, 100% {
+    border-color: rgba(225, 29, 72, 0.58);
+    background-color: rgba(255, 241, 242, 0.62);
+    box-shadow: 0 0 0 1px rgba(244, 63, 94, 0.2), 0 4px 12px -6px rgba(225, 29, 72, 0.2);
+  }
+  50% {
+    border-color: rgba(190, 18, 60, 0.9);
+    background-color: rgba(254, 226, 226, 0.78);
+    box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.24), 0 8px 18px -6px rgba(190, 18, 60, 0.32);
+  }
+}
+
+.critical-stock-row {
+  border-color: rgba(225, 29, 72, 0.72);
+  background-color: rgba(255, 241, 242, 0.68);
+  animation: critical-stock-pulse 2.6s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .soft-pulse-hover:hover,
   .animate-pulse:hover {
     animation: none;
     transform: none;
   }
+
+  .critical-stock-row {
+    animation: none;
+    border-color: rgba(190, 18, 60, 0.85);
+    background-color: rgba(255, 241, 242, 0.75);
+  }
 }
+
 

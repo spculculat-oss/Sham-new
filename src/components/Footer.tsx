@@ -21,6 +21,7 @@ const S = {
   link_costing: { ar: 'حاسبة التكاليف الصناعية وهوامش الأرباح', en: 'Industrial Costing & Profit Margin Calculator', fr: 'Calculateur de coûts industriels et marges', es: 'Calculadora de costes industriales y márgenes', it: 'Calcolatore di costi industriali e margini', de: 'Industriekosten- & Margenrechner', ru: 'Калькулятор себестоимости и маржи', zh: '工业成本与利润率计算器', tr: 'Endüstriyel maliyet ve kâr marjı hesaplayıcısı', fa: 'ماشین‌حساب هزینه‌های صنعتی و حاشیه سود' },
   link_guide: { ar: 'دليل التعتيق وجداول المثبتات الكيميائية', en: 'Maceration Guide & Chemical Fixative Tables', fr: 'Guide de maturation et tables de fixateurs', es: 'Guía de maceración y tablas de fijadores', it: 'Guida alla maturazione e tabelle dei fissativi', de: 'Mazerationsleitfaden & Fixativtabellen', ru: 'Руководство по настаиванию и таблицы фиксаторов', zh: '熟成指南与化学固定剂表', tr: 'Maserasyon rehberi ve sabitleyici tabloları', fa: 'راهنمای تعریف و جداول ثابت‌کننده‌های شیمیایی' },
   link_maceration: { ar: 'محاكي التعتيق الزمني وتاريخ نضوج العطر', en: 'Timed Maceration Simulator & Maturity Date Forecast', fr: 'Simulateur de maturation et date de maturité', es: 'Simulador de maceración y fecha de madurez', it: 'Simulatore di maturazione e data di maturità', de: 'Mazerationssimulator & Reifedatum', ru: 'Симулятор настаивания и дата готовности', zh: '熟成计时模拟器与成熟日期预测', tr: 'Zamanlı maserasyon simülatörü ve olgunluk tarihi', fa: 'شبیه‌ساز زمانی تعریف و تاریخ رسیدگی عطر' },
+  link_cosmetics: { ar: 'قسم التجميل والعناية الفاخرة (السيروم، الكريمات، المخمريات)', en: 'Cosmetics & Skincare Formulation Atelier (Serums, Creams, Makhmariya)', fr: 'Atelier Cosmétique & Soins (Sérums, Crèmes)', es: 'Taller Cosmético y Cuidado (Sérums, Cremas)', it: 'Atelier Cosmetico & Skincare (Sieri, Creme)', de: 'Kosmetik- & Hautpflege-Labor (Seren, Cremes)', ru: 'Лаборатория косметики и ухода (сыворотки, кремы)', zh: '化妆品与护肤品配方工坊（精华、乳霜）', tr: 'Kozmetik ve Cilt Bakımı Stüdyosu', fa: 'بخش آرایشی و مراقبت پوستی (سرم، کرم، مخمریا)' },
   new_badge: { ar: 'جديد', en: 'New', fr: 'Nouveau', es: 'Nuevo', it: 'Nuovo', de: 'Neu', ru: 'Новое', zh: '新', tr: 'Yeni', fa: 'جدید' },
   lang_title: { ar: 'خانة تغيير لغة المنصة', en: 'Platform Language Selector', fr: 'Sélecteur de langue de la plateforme', es: 'Selector de idioma de la plataforma', it: 'Selettore lingua della piattaforma', de: 'Sprachauswahl der Plattform', ru: 'Выбор языка платформы', zh: '平台语言选择器', tr: 'Platform dil seçici', fa: 'انتخابگر زبان پلتفرم' },
   lang_sub: { ar: 'اختر لغة العرض المناسبة لك مع التبديل التلقائي لاتجاه النصوص والواجهة (RTL ⇄ LTR)', en: 'Choose your display language with automatic text and layout direction switching (RTL ⇄ LTR)', fr: 'Choisissez votre langue d’affichage avec bascule automatique du sens du texte (RTL ⇄ LTR)', es: 'Elige tu idioma de visualización con cambio automático de dirección (RTL ⇄ LTR)', it: 'Scegli la lingua di visualizzazione con inversione automatica della direzione (RTL ⇄ LTR)', de: 'Wählen Sie Ihre Anzeigesprache mit automatischer Richtungsänderung (RTL ⇄ LTR)', ru: 'Выберите язык интерфейса с автоматическим переключением направления текста (RTL ⇄ LTR)', zh: '选择您的显示语言，自动切换文字与界面方向（RTL ⇄ LTR）', tr: 'Yön otomatik değişimiyle (RTL ⇄ LTR) görüntüleme dilinizi seçin', fa: 'زبان نمایش خود را با تغییر خودکار جهت متن و رابط (RTL ⇄ LTR) انتخاب کنید' },
@@ -164,6 +165,16 @@ export const Footer: React.FC<FooterProps> = ({
                   className="hover:text-amber-400 transition-colors cursor-pointer"
                 >
                   {L('link_guide')}
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => setActiveTab('cosmetics')}
+                  className="hover:text-amber-400 transition-colors cursor-pointer flex items-center gap-1.5 text-rose-300 font-semibold"
+                >
+                  <span className="w-1.5 h-1.5 rounded-full bg-rose-400" />
+                  <span>{L('link_cosmetics')}</span>
+                  <span className="text-[10px] px-1.5 py-0.2 rounded bg-rose-500/20 text-rose-200 border border-rose-500/30">{L('new_badge')}</span>
                 </button>
               </li>
               <li>

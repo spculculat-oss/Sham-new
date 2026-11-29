@@ -23,6 +23,7 @@ import { SupportedLanguage } from '../types/i18n';
 import { isRTL } from '../لغات/localizedContent';
 import { LText, loc, makeT, fmt, localeDate } from '../لغات/localize';
 import { MacerationVesselAR3D } from './DesignSimulatorsAR3D';
+import { MacerationVisualCalendar } from './MacerationVisualCalendar';
 
 interface MacerationTimeSimulatorProps {
   currentLang?: SupportedLanguage;
@@ -1271,6 +1272,7 @@ export const MacerationTimeSimulator: React.FC<MacerationTimeSimulatorProps> = (
 
     return {
       startDateFormatted: localeDate(currentLang, safeStart, options),
+      startDateIso: safeStart.toISOString().split('T')[0],
       endDateFormatted: localeDate(currentLang, end, options),
       endDateIso: end.toISOString().split('T')[0],
       totalDays: days,
@@ -1732,6 +1734,21 @@ ${calculation.isFinished ? L('tag_status_done') : fmt(L('tag_status_progress_tpl
         </div>
 
       </div>
+
+      {/* 3.5 Interactive Visual Calendar & Google Calendar Reminders */}
+      <MacerationVisualCalendar
+        currentLang={currentLang}
+        startDateIso={calculation.startDateIso}
+        endDateIso={calculation.endDateIso}
+        todayIso={todayIso}
+        macerationDays={calculation.totalDays}
+        elapsedDays={calculation.elapsedDays}
+        remainingDays={calculation.remainingDays}
+        progressPercent={calculation.progressPercent}
+        isFinished={calculation.isFinished}
+        formulaTitle={resolvedFormulaTitle}
+        batchCode={batchCode}
+      />
 
       {/* 4. Visual 4-Stage Molecular Transformation Timeline */}
       <div className="pt-4 border-t border-stone-200/80 space-y-3">

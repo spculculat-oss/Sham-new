@@ -478,3 +478,183 @@ test('attachMessengerCallServer authenticates members, relays WebRTC call signal
   }
 });
 
+test('MacerationVisualCalendar and Google Calendar client follow OAuth scope & security rules', async () => {
+  const clientSrc = readFileSync(join(process.cwd(), 'src/services/googleCalendarClient.ts'), 'utf8');
+  const calendarSrc = readFileSync(join(process.cwd(), 'src/components/MacerationVisualCalendar.tsx'), 'utf8');
+  const simSrc = readFileSync(join(process.cwd(), 'src/components/MacerationTimeSimulator.tsx'), 'utf8');
+
+  // Scope minimization & in-memory token caching check
+  assert.match(clientSrc, /https:\/\/www\.googleapis\.com\/auth\/calendar\.events/);
+  assert.equal(/localStorage|sessionStorage/.test(clientSrc), false);
+  assert.match(clientSrc, /onAuthStateChanged/);
+  assert.match(clientSrc, /signInWithPopup/);
+
+  // Visual Calendar renders current/completion dates, confirmation dialog, and Google button
+  assert.match(calendarSrc, /current_maceration_date/);
+  assert.match(calendarSrc, /expected_completion_date/);
+  assert.match(calendarSrc, /confirm_modal_title/);
+  assert.match(calendarSrc, /sign_in_google/);
+  assert.equal(/\bstyle=/.test(calendarSrc), false);
+
+  // Simulator mounts the visual Calendar
+  assert.match(simSrc, /import \{ MacerationVisualCalendar \} from '\.\/MacerationVisualCalendar'/);
+  assert.match(simSrc, /<MacerationVisualCalendar[\s\S]*endDateIso=\{calculation\.endDateIso\}/);
+});
+
+test('Sham Messenger Live Broadcast («اللايف الحي») and instant WebSocket chat push work end-to-end', async () => {
+  const key = 'test-live-key-0123456789-abcdefghijklmnop';
+  const sql = await connectPglite();
+  await migrate(sql);
+  const community = createCommunity({ sql, env: { SHAM_DATA_KEY: key } });
+  const ctx = (await community.ready())!;
+  assert.ok(ctx, 'Community test context initialized');
+
+  const app = express();
+  const server = app.listen(0, '127.0.0.1');
+  await new Promise<void>((resolve) => server.once('listening', resolve));
+  attachMessengerCallServer(server, community);
+
+  const address = server.address();
+  const port = typeof address === 'object' && address ? address.port : 0;
+  const wsUrl = `ws://127.0.0.1:${port}/ws/messenger-calls`;
+
+  const sockets: WebSocket[] = [];
+  try {
+    const host = await communitySvc.register(ctx, {
+      name: 'أحمد العطار',
+      email: 'livehost@example.com',
+      password: 'Password123',
+      country: 'SY',
+    });
+    const viewer = await communitySvc.register(ctx, {
+      name: 'سارة الشامية',
+      email: 'liveviewer@example.com',
+      password: 'Password123',
+      country: 'SY',
+    });
+
+    const convId = await chatSvc.openDirect(ctx, host.me.id, viewer.me.id);
+
+    const hostWs = new WebSocket(`${wsUrl}?token=${encodeURIComponent(host.token)}`);
+    const viewerWs = new WebSocket(`${wsUrl}?token=${encodeURIComponent(viewer.token)}`);
+    sockets.push(hostWs, viewerWs);
+
+    await Promise.all([
+      nextWsMessage(hostWs, (m) => m.type === 'ready'),
+      nextWsMessage(viewerWs, (m) => m.type === 'ready'),
+    ]);
+
+    // 1. Instant WebSocket push on HTTP chat message send + WS typing relay
+    const pTyping = nextWsMessage(viewerWs, (m) => m.type === 'chat:typing' && m.conversationId === convId);
+    hostWs.send(JSON.stringify({ type: 'chat:typing', conversationId: convId, active: true }));
+    const typingEv = await pTyping;
+    assert.equal(typingEv.userId, host.me.id);
+    assert.equal(typingEv.active, true);
+
+    const pChatMsg = nextWsMessage(viewerWs, (m) => m.type === 'chat:message' && m.conversationId === convId);
+    const sent = await chatSvc.send(ctx, host.me.id, convId, { kind: 'text', text: 'مرحباً من المختبر العطري!' });
+    const pushedMsg = await pChatMsg;
+    assert.equal(pushedMsg.message.id, sent.id);
+    assert.equal(pushedMsg.message.text, 'مرحباً من المختبر العطري!');
+
+    // 2. Host starts an interactive Live Broadcast («اللايف الحي»)
+    const pLiveCreated = nextWsMessage(hostWs, (m) => m.type === 'live:created');
+    const pLiveRoomsViewer = nextWsMessage(
+      viewerWs,
+      (m) => m.type === 'live:rooms' && Array.isArray(m.streams) && m.streams.length === 1,
+    );
+    hostWs.send(
+      JSON.stringify({
+        type: 'live:start',
+        title: 'تعتيق دهن العود الملكي',
+        category: 'blending',
+        conversationId: convId,
+        pinnedFormula: { title: 'نسمة شام الذهبية', subtitle: 'عود معتق + ورد دمشقي' },
+      }),
+    );
+
+    const [createdEv, roomsEv] = await Promise.all([pLiveCreated, pLiveRoomsViewer]);
+    const streamId = createdEv.stream.streamId;
+    assert.equal(roomsEv.streams[0].streamId, streamId);
+    assert.equal(roomsEv.streams[0].pinnedFormula.title, 'نسمة شام الذهبية');
+
+    // 3. Viewer joins live stream -> Host receives viewer-joined
+    const pJoinedViewer = nextWsMessage(viewerWs, (m) => m.type === 'live:joined' && m.stream.streamId === streamId);
+    const pViewerJoinedHost = nextWsMessage(
+      hostWs,
+      (m) => m.type === 'live:viewer-joined' && m.streamId === streamId && m.viewer.id === viewer.me.id,
+    );
+    viewerWs.send(JSON.stringify({ type: 'live:join', streamId }));
+    const [joinedEv, hostNotif] = await Promise.all([pJoinedViewer, pViewerJoinedHost]);
+    assert.equal(joinedEv.stream.viewerCount, 1);
+    assert.equal(hostNotif.viewerCount, 1);
+
+    // 4. Live comments, reactions, hand-raise & co-host admission
+    const pCommentHost = nextWsMessage(hostWs, (m) => m.type === 'live:comment' && m.streamId === streamId);
+    viewerWs.send(JSON.stringify({ type: 'live:comment', streamId, text: 'ما نسبة العنبر المستخدمة؟' }));
+    const commentEv = await pCommentHost;
+    assert.equal(commentEv.comment.user.id, viewer.me.id);
+
+    const pHandRaised = nextWsMessage(hostWs, (m) => m.type === 'live:raised-hands' && m.raisedHands.length === 1);
+    viewerWs.send(JSON.stringify({ type: 'live:hand-raise', streamId, raised: true }));
+    const handEv = await pHandRaised;
+    assert.equal(handEv.raisedHands[0].id, viewer.me.id);
+
+    const pAdmitViewer = nextWsMessage(
+      viewerWs,
+      (m) => m.type === 'live:cohosts' && m.targetUserId === viewer.me.id && m.admitted === true,
+    );
+    hostWs.send(JSON.stringify({ type: 'live:admit-guest', streamId, guestId: viewer.me.id, allow: true }));
+    const admitEv = await pAdmitViewer;
+    assert.ok(admitEv.coHostIds.includes(viewer.me.id));
+
+    // 5. Host ends live stream -> viewer receives live:ended and rooms become empty
+    const pEndedViewer = nextWsMessage(viewerWs, (m) => m.type === 'live:ended' && m.streamId === streamId);
+    hostWs.send(JSON.stringify({ type: 'live:end', streamId }));
+    const endedEv = await pEndedViewer;
+    assert.equal(endedEv.streamId, streamId);
+  } finally {
+    for (const s of sockets) {
+      if (s.readyState === WebSocket.OPEN || s.readyState === WebSocket.CONNECTING) {
+        s.terminate();
+      }
+    }
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+    await sql.close();
+  }
+});
+
+test('Messenger and LiveStreamStudio enforce Tailwind hygiene and zero blocking browser dialogs', () => {
+  const messengerSrc = readFileSync(join(process.cwd(), 'src/community/Messenger.tsx'), 'utf8');
+  const liveSrc = readFileSync(join(process.cwd(), 'src/community/LiveStreamStudio.tsx'), 'utf8');
+  const dockSrc = readFileSync(join(process.cwd(), 'src/community/FloatingMessengerDock.tsx'), 'utf8');
+
+  for (const src of [messengerSrc, liveSrc, dockSrc]) {
+    assert.equal(/\b(window\.)?(confirm|prompt|alert)\s*\(/.test(src), false);
+    assert.equal(/\bstyle=/.test(src), false);
+  }
+  assert.match(messengerSrc, /subscribeChatEvent/);
+  assert.match(messengerSrc, /from 'motion\/react'/);
+  assert.match(messengerSrc, /AnimatePresence/);
+  assert.match(messengerSrc, /MotionConfig reducedMotion="user"/);
+  assert.match(messengerSrc, /layoutId="messenger-active-rail"/);
+  assert.match(dockSrc, /from 'motion\/react'/);
+  assert.match(dockSrc, /AnimatePresence/);
+  assert.match(dockSrc, /MotionConfig reducedMotion="user"/);
+  assert.match(liveSrc, /LiveStreamStudio/);
+  assert.match(liveSrc, /GoLiveLauncherModal/);
+});
+
+test('HomeHub renders professional interactive atelier windows with Quick-Preview dialog and motion hygiene', () => {
+  const homeSrc = readFileSync(join(process.cwd(), 'src/components/HomeHub.tsx'), 'utf8');
+  assert.equal(/\bstyle=/.test(homeSrc), false, 'HomeHub must not use inline style=');
+  assert.equal(/unsplash\.com/.test(homeSrc), false, 'HomeHub must not rely on external unsplash URLs');
+  assert.match(homeSrc, /from ['"]motion\/react['"]/);
+  assert.match(homeSrc, /<MotionConfig\s+reducedMotion="user">/);
+  assert.match(homeSrc, /<AnimatePresence\b/);
+  assert.match(homeSrc, /HERO_SHOWCASE_FRAMES/);
+  assert.match(homeSrc, /activeWindowPortal/);
+  assert.match(homeSrc, /role="dialog"/);
+  assert.match(homeSrc, /preview_window/);
+});
+
