@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T22:07:30.316Z",
- "nextUpdateAt": "2026-11-29T10:07:30.316Z",
+ "updatedAt": "2026-11-29T11:49:28.062Z",
+ "nextUpdateAt": "2026-11-29T23:49:28.062Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,11 +10,19 @@
  },
  "sources": [
   {
-   "name": "Vietnam.vn",
-   "count": 3
+   "name": "Now Smell This",
+   "count": 7
+  },
+  {
+   "name": "Cosmetics Business",
+   "count": 7
   },
   {
    "name": "CaFleureBon",
+   "count": 6
+  },
+  {
+   "name": "Vietnam.vn",
    "count": 2
   },
   {
@@ -38,10 +46,6 @@
    "count": 1
   },
   {
-   "name": "Now Smell This",
-   "count": 1
-  },
-  {
    "name": "News of Bahrain",
    "count": 1
   },
@@ -51,70 +55,6 @@
   },
   {
    "name": "laclepublique.fr",
-   "count": 1
-  },
-  {
-   "name": "Fresh Mag Paris",
-   "count": 1
-  },
-  {
-   "name": "LionhearTV",
-   "count": 1
-  },
-  {
-   "name": "Les Echos",
-   "count": 1
-  },
-  {
-   "name": "South China Morning Post",
-   "count": 1
-  },
-  {
-   "name": "صحيفة المرصد",
-   "count": 1
-  },
-  {
-   "name": "Paris Select Book",
-   "count": 1
-  },
-  {
-   "name": "Premium Beauty News",
-   "count": 1
-  },
-  {
-   "name": "Industries Cosmétiques",
-   "count": 1
-  },
-  {
-   "name": "Express and Star",
-   "count": 1
-  },
-  {
-   "name": "Jagran",
-   "count": 1
-  },
-  {
-   "name": "Grazia",
-   "count": 1
-  },
-  {
-   "name": "The Guardian Nigeria News",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "المشهد اليمني",
-   "count": 1
-  },
-  {
-   "name": "Daily Excelsior",
-   "count": 1
-  },
-  {
-   "name": "جريدة الراية",
    "count": 1
   }
  ],
@@ -138,24 +78,6 @@
    }
   },
   {
-   "id": "nizqy4c",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3otbXY1TzNyYkpDQ0xUbDdNdGlhWUYzbmFkdzdsdWV4LTNUTGwzZ0lBR3duUkNITGpqcDdLeUhOT0VzVmd1ZXhNcGJyT25zaXN6TnhrMS1ZazZKU0pBZTRZem5HZjBsVVpEanE1a1ZTUkJCdjhyZGJTSktHYzkyU2N4WW1QSG5fUXZ4Vl94eHB3Z1pkNldUaDNBYmJuRUNQNmhkd2FpTkphejZCR0E?oc=5",
-   "source": "Dosya Haber",
-   "publishedAt": "2026-11-28T19:49:37.000Z",
-   "original": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
-    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
-   },
-   "summary": {
-    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
-    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
-   }
-  },
-  {
    "id": "nk364oi",
    "url": "https://cafleurebon.com/lilith-by-darren-alan-perfumes-winner/?utm_source=rss&utm_medium=rss&utm_campaign=lilith-by-darren-alan-perfumes-winner",
    "source": "CaFleureBon",
@@ -171,6 +93,348 @@
    "summary": {
     "ar": "Lilith by Darren Alan Perfumes is inspired by the biblical figure cast from Eden who stands at the boundary between danger and autonomy. The post Lilith by Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog .",
     "en": "Lilith by Darren Alan Perfumes is inspired by the biblical figure cast from Eden who stands at the boundary between danger and autonomy. The post Lilith by Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "no3dznp",
+   "url": "https://nstperfume.com/2026/11/28/lazy-3-day-weekend-poll-whispering-to-santa-or-the-gift-giving-entity-of-your-choice-2026-edition/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-28T14:08:19.000Z",
+   "original": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition",
+    "en": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition"
+   },
+   "summary": {
+    "ar": "Our nineteenth annual holiday gift poll. Here are the three questions: What is the fragrance-related gift you’d most like to receive this year? Let’s say you were going to ask for just one unsniffed fragrance this year, what would it be? Are you giving any fragrance items for gifts this year, and if so, what? Or, as always, just talk about something else...",
+    "en": "Our nineteenth annual holiday gift poll. Here are the three questions: What is the fragrance-related gift you’d most like to receive this year? Let’s say you were going to ask for just one unsniffed fragrance this year, what would it be? Are you giving any fragrance items for gifts this year, and if so, what? Or, as always, just talk about something else..."
+   }
+  },
+  {
+   "id": "n72rvog",
+   "url": "https://cafleurebon.com/kajal-v-review-sidonie-grandperret-2026-plus-a-transformative-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=kajal-v-review-sidonie-grandperret-2026-plus-a-transformative-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-27T21:07:44.000Z",
+   "original": "KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway",
+    "en": "KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway"
+   },
+   "summary": {
+    "ar": "Kajal V is an oud to kick-start a transformation. Its fruity dark sweetness is beautifully balanced by bold leather. The post KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Kajal V is an oud to kick-start a transformation. Its fruity dark sweetness is beautifully balanced by bold leather. The post KAJAL V Review (Sidonie Grandperret) 2026 + A Transformative Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n1slqhs2",
+   "url": "https://nstperfume.com/2026/11/27/friday-scent-of-the-day-11-27-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-27T15:54:22.000Z",
+   "original": "Friday scent of the day 11/27",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Friday scent of the day 11/27",
+    "en": "Friday scent of the day 11/27"
+   },
+   "summary": {
+    "ar": "It's Black Friday and Native American Heritage Day . Birthdays: James Agee , Jimi Hendrix , Bill Nye . Our community project for today: pick your Black Friday poison...wear the last fragrance you bought, wear a cheap thrill, or wear a fragrance you love but refuse to buy in a full size because it's too expensive. (We've done this project several times.) What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I took",
+    "en": "It's Black Friday and Native American Heritage Day . Birthdays: James Agee , Jimi Hendrix , Bill Nye . Our community project for today: pick your Black Friday poison...wear the last fragrance you bought, wear a cheap thrill, or wear a fragrance you love but refuse to buy in a full size because it's too expensive. (We've done this project several times.) What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I took"
+   }
+  },
+  {
+   "id": "n8qmsej",
+   "url": "https://nstperfume.com/2026/11/27/with-sprawling-vineyards-as-his-playground/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-27T15:16:56.000Z",
+   "original": "With sprawling vineyards as his playground",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "With sprawling vineyards as his playground",
+    "en": "With sprawling vineyards as his playground"
+   },
+   "summary": {
+    "ar": "Growing up in Burgundy, France, with sprawling vineyards as his playground, Epinette was destined to work with scent in some regard. \"My mother owned several fragrance boutiques, so I was introduced to perfume at a very young age,\" he shares. \"Some of my earliest memories are from spending time in [there], smelling different fragrances and […]",
+    "en": "Growing up in Burgundy, France, with sprawling vineyards as his playground, Epinette was destined to work with scent in some regard. \"My mother owned several fragrance boutiques, so I was introduced to perfume at a very young age,\" he shares. \"Some of my earliest memories are from spending time in [there], smelling different fragrances and […]"
+   }
+  },
+  {
+   "id": "n1y5oa8v",
+   "url": "https://cosmeticsbusiness.com/cb-picks-7-beauty-launches-nov26",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-27T12:09:00.000Z",
+   "original": "Cosmetics Business picks: 7 November beauty launches to know",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Cosmetics Business picks: 7 November beauty launches to know",
+    "en": "Cosmetics Business picks: 7 November beauty launches to know"
+   },
+   "summary": {
+    "ar": "This week’s best new-in beauty includes Mielle’s entry into body care, fresh Lip Treatment shades from Ayesha Curry’s Sweet July, skin care from Rodial and Innisfree and a new scent from Memo Paris",
+    "en": "This week’s best new-in beauty includes Mielle’s entry into body care, fresh Lip Treatment shades from Ayesha Curry’s Sweet July, skin care from Rodial and Innisfree and a new scent from Memo Paris"
+   }
+  },
+  {
+   "id": "nqmimx4",
+   "url": "https://cosmeticsbusiness.com/%C3%A9tat-libre-d-orange-acquired-by-weinberg-capital-partners",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-27T11:27:00.000Z",
+   "original": "État Libre D'Orange acquired by Weinberg Capital Partners opening ‘new chapter’ for niche fragrance brand",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "État Libre D'Orange acquired by Weinberg Capital Partners opening ‘new chapter’ for niche fragrance brand",
+    "en": "État Libre D'Orange acquired by Weinberg Capital Partners opening ‘new chapter’ for niche fragrance brand"
+   },
+   "summary": {
+    "ar": "As part of the deal, former Chanel Parfums Beauté and Editions de Parfums Frédéric Malle executive Hélène Lévy will take on the role of CEO",
+    "en": "As part of the deal, former Chanel Parfums Beauté and Editions de Parfums Frédéric Malle executive Hélène Lévy will take on the role of CEO"
+   }
+  },
+  {
+   "id": "n19p7pfr",
+   "url": "https://cosmeticsbusiness.com/prada-beauty-teases-vip-performer-for-prada-piano-pop-up",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-27T11:24:00.000Z",
+   "original": "Prada Beauty teases VIP performer for Prada Piano pop-up in London",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Prada Beauty teases VIP performer for Prada Piano pop-up in London",
+    "en": "Prada Beauty teases VIP performer for Prada Piano pop-up in London"
+   },
+   "summary": {
+    "ar": "The pop-up celebrates the launch of Prada Paradigme Le Parfum, which debuted in summer 2026, with a special guest set to be unveiled",
+    "en": "The pop-up celebrates the launch of Prada Paradigme Le Parfum, which debuted in summer 2026, with a special guest set to be unveiled"
+   }
+  },
+  {
+   "id": "n3fhlam",
+   "url": "https://cosmeticsbusiness.com/essential-parfums-opens-debut-london-flagship-boutique",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-27T11:18:00.000Z",
+   "original": "Essential Parfums opens debut London flagship boutique",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Essential Parfums opens debut London flagship boutique",
+    "en": "Essential Parfums opens debut London flagship boutique"
+   },
+   "summary": {
+    "ar": "The boutique, which has opened in the heart of London shopping destination Carnaby Street, builds on Essential Parfums' launch into the UK – with plans to open in 20 more global doors in the next three years",
+    "en": "The boutique, which has opened in the heart of London shopping destination Carnaby Street, builds on Essential Parfums' launch into the UK – with plans to open in 20 more global doors in the next three years"
+   }
+  },
+  {
+   "id": "n18kbjqh",
+   "url": "https://nstperfume.com/2026/11/26/happy-thanksgiving-2026-open-thread/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-26T15:11:38.000Z",
+   "original": "Happy Thanksgiving 2026 ~ open thread",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Happy Thanksgiving 2026 ~ open thread",
+    "en": "Happy Thanksgiving 2026 ~ open thread"
+   },
+   "summary": {
+    "ar": "Happy Thanksgiving to everyone who is celebrating today! Whether you’re celebrating or not, feel free to talk about anything you like: what fragrance you’re wearing today, what perfume you're especially thankful for, what you’re going to cook or eat today...whatever you like, so long as it doesn’t conflict with our comment policy ...",
+    "en": "Happy Thanksgiving to everyone who is celebrating today! Whether you’re celebrating or not, feel free to talk about anything you like: what fragrance you’re wearing today, what perfume you're especially thankful for, what you’re going to cook or eat today...whatever you like, so long as it doesn’t conflict with our comment policy ..."
+   }
+  },
+  {
+   "id": "n1ewhicf",
+   "url": "https://cafleurebon.com/the-legend-of-tomiris-by-aura-of-kazakhstan-winner/?utm_source=rss&utm_medium=rss&utm_campaign=the-legend-of-tomiris-by-aura-of-kazakhstan-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-26T15:09:46.000Z",
+   "original": "The Legend of Tomiris by Aura of Kazakhstan Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Legend of Tomiris by Aura of Kazakhstan Winner",
+    "en": "The Legend of Tomiris by Aura of Kazakhstan Winner"
+   },
+   "summary": {
+    "ar": "Aura of Kazakhstan turned to perfumer Angela Ciampagna to compose The Legend of Tomiris, a floral chypre inspired by a warrior queen. The post The Legend of Tomiris by Aura of Kazakhstan Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Aura of Kazakhstan turned to perfumer Angela Ciampagna to compose The Legend of Tomiris, a floral chypre inspired by a warrior queen. The post The Legend of Tomiris by Aura of Kazakhstan Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nkbtp5r",
+   "url": "https://nstperfume.com/2026/11/26/219597/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-26T15:05:41.000Z",
+   "original": "At odds",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "At odds",
+    "en": "At odds"
+   },
+   "summary": {
+    "ar": "The European Commission has fined the world's three largest fragrance makers more than €471 million ($517 million) in total for colluding on prices, saying the practice may have driven up the cost of everyday goods for European shoppers. Firmenich, Givaudan and International Flavors & Fragrances (IFF) shared information on prices, costs and other commercially sensitive […]",
+    "en": "The European Commission has fined the world's three largest fragrance makers more than €471 million ($517 million) in total for colluding on prices, saying the practice may have driven up the cost of everyday goods for European shoppers. Firmenich, Givaudan and International Flavors & Fragrances (IFF) shared information on prices, costs and other commercially sensitive […]"
+   }
+  },
+  {
+   "id": "n1knfxpp",
+   "url": "https://cosmeticsbusiness.com/givaudan-firmenich-iff-fined-more-500million-fragrance-cartel",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-26T12:34:00.000Z",
+   "original": "Givaudan, Firmenich and IFF fined more than €500 million over fragrance cartel",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Givaudan, Firmenich and IFF fined more than €500 million over fragrance cartel",
+    "en": "Givaudan, Firmenich and IFF fined more than €500 million over fragrance cartel"
+   },
+   "summary": {
+    "ar": "Investigations by the European Commission (EC) and UK Competition and Markets Authority (CMA) found that the world’s three largest fragrance producers shared commercially sensitive information, breaking competition rules",
+    "en": "Investigations by the European Commission (EC) and UK Competition and Markets Authority (CMA) found that the world’s three largest fragrance producers shared commercially sensitive information, breaking competition rules"
+   }
+  },
+  {
+   "id": "n19bqe5s",
+   "url": "https://cosmeticsbusiness.com/joonbyrd-conquered-advanced-body-care-can-it-crack-hair-care",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-26T11:57:00.000Z",
+   "original": "Joonbyrd conquered advanced body care, but can it crack the hair care market?",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Joonbyrd conquered advanced body care, but can it crack the hair care market?",
+    "en": "Joonbyrd conquered advanced body care, but can it crack the hair care market?"
+   },
+   "summary": {
+    "ar": "After reporting a ‘stellar’ 100% year-on-year ecommerce growth, Joonbyrd – the body care brand founded by dermatologist Dr Alexis Granite, powered by clinically proven actives and mood-supportive scents – will enter the hair care category in 2027 with scalp health-focused products, as well as expand its US reach",
+    "en": "After reporting a ‘stellar’ 100% year-on-year ecommerce growth, Joonbyrd – the body care brand founded by dermatologist Dr Alexis Granite, powered by clinically proven actives and mood-supportive scents – will enter the hair care category in 2027 with scalp health-focused products, as well as expand its US reach"
+   }
+  },
+  {
+   "id": "n46iex6",
+   "url": "https://cafleurebon.com/sine-gloria-by-nobile-1942-winner/?utm_source=rss&utm_medium=rss&utm_campaign=sine-gloria-by-nobile-1942-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-25T20:33:22.000Z",
+   "original": "Sine Gloria by Nobile 1942 Winner",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Sine Gloria by Nobile 1942 Winner",
+    "en": "Sine Gloria by Nobile 1942 Winner"
+   },
+   "summary": {
+    "ar": "Sine Gloria by Nobile 1942 channels the grit, the sweat and determination it takes to endure and stand out in an overly saturated market. The post Sine Gloria by Nobile 1942 Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Sine Gloria by Nobile 1942 channels the grit, the sweat and determination it takes to endure and stand out in an overly saturated market. The post Sine Gloria by Nobile 1942 Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n9jr7ky",
+   "url": "https://nstperfume.com/2026/11/25/the-daily-lemming-1976/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-25T15:19:28.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "From Aedes de Venustas, Bois d'Kyoto Traditional Royal Incense: \"The distinctive character of hinoki wood unfolds with a clean, aromatic freshness, softened by the warmth of smooth, polished timber. Delicate woody nuances lend depth and texture, evoking the natural beauty of finely crafted Japanese architecture. The fragrance is luminous yet grounding, balancing the freshness of […]",
+    "en": "From Aedes de Venustas, Bois d'Kyoto Traditional Royal Incense: \"The distinctive character of hinoki wood unfolds with a clean, aromatic freshness, softened by the warmth of smooth, polished timber. Delicate woody nuances lend depth and texture, evoking the natural beauty of finely crafted Japanese architecture. The fragrance is luminous yet grounding, balancing the freshness of […]"
+   }
+  },
+  {
+   "id": "n15vygoi",
+   "url": "https://nstperfume.com/2026/11/25/so-thoroughly-saturated/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-11-25T14:06:57.000Z",
+   "original": "So thoroughly saturated",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "So thoroughly saturated",
+    "en": "So thoroughly saturated"
+   },
+   "summary": {
+    "ar": "In the summer of 1977, Tea Rose, a potent fragrance made from essential oils unrelated to the actual flower known as the tea rose, arrived with all the subtlety of a Grand Theft Auto launch. Donald Bauchner, a founder of the Perfumer’s Workshop, the company that created the stuff, mounted a full-scale offensive, instructing his […]",
+    "en": "In the summer of 1977, Tea Rose, a potent fragrance made from essential oils unrelated to the actual flower known as the tea rose, arrived with all the subtlety of a Grand Theft Auto launch. Donald Bauchner, a founder of the Perfumer’s Workshop, the company that created the stuff, mounted a full-scale offensive, instructing his […]"
+   }
+  },
+  {
+   "id": "nug842t",
+   "url": "https://cosmeticsbusiness.com/coffee-fragrances-have-grown-in-popularity",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-11-25T12:48:00.000Z",
+   "original": "Coffee fragrances have grown in popularity, becoming the new cool coffee order",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Coffee fragrances have grown in popularity, becoming the new cool coffee order",
+    "en": "Coffee fragrances have grown in popularity, becoming the new cool coffee order"
+   },
+   "summary": {
+    "ar": "As café culture becomes more mainstream, perfumers are once again turning to coffee scents in their new fragrance launches. Cosmetics Business investigates why toasted scents are back on consumers’ radar",
+    "en": "As café culture becomes more mainstream, perfumers are once again turning to coffee scents in their new fragrance launches. Cosmetics Business investigates why toasted scents are back on consumers’ radar"
+   }
+  },
+  {
+   "id": "nhe59a7",
+   "url": "https://cafleurebon.com/aftelier-perfumes-citrus-cordial-mandy-aftel-2026-plus-sparkling-libation-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=aftelier-perfumes-citrus-cordial-mandy-aftel-2026-plus-sparkling-libation-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-24T21:09:55.000Z",
+   "original": "Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway",
+    "en": "Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway"
+   },
+   "summary": {
+    "ar": "Aftelier Perfumes Citrus Cordial by award-winning natural perfumer Mandy Aftel is a sparkling nectarous floral perfect for the festive season The post Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Aftelier Perfumes Citrus Cordial by award-winning natural perfumer Mandy Aftel is a sparkling nectarous floral perfect for the festive season The post Aftelier Perfumes Citrus Cordial (Mandy Aftel) 2026 + Sparkling Libation Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nizqy4c",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3otbXY1TzNyYkpDQ0xUbDdNdGlhWUYzbmFkdzdsdWV4LTNUTGwzZ0lBR3duUkNITGpqcDdLeUhOT0VzVmd1ZXhNcGJyT25zaXN6TnhrMS1ZazZKU0pBZTRZem5HZjBsVVpEanE1a1ZTUkJCdjhyZGJTSktHYzkyU2N4WW1QSG5fUXZ4Vl94eHB3Z1pkNldUaDNBYmJuRUNQNmhkd2FpTkphejZCR0E?oc=5",
+   "source": "Dosya Haber",
+   "publishedAt": "2026-11-28T19:49:37.000Z",
+   "original": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
+    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
+   },
+   "summary": {
+    "ar": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard",
+    "en": "Puig rachète 75 % d'Artessence et Parfums de Marly pour 1,2 milliard"
    }
   },
   {
@@ -243,24 +507,6 @@
    "summary": {
     "ar": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين",
     "en": "إسماعيل العود يكتب التاريخ مع المغرب في مونديال الناشئين"
-   }
-  },
-  {
-   "id": "no3dznp",
-   "url": "https://nstperfume.com/2026/11/28/lazy-3-day-weekend-poll-whispering-to-santa-or-the-gift-giving-entity-of-your-choice-2026-edition/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-11-28T14:08:19.000Z",
-   "original": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition",
-    "en": "Lazy 3-day weekend poll ~ whispering to Santa (or the gift-giving entity of your choice), 2026 edition"
-   },
-   "summary": {
-    "ar": "Our nineteenth annual holiday gift poll. Here are the three questions: What is the fragrance-related gift you’d most like to receive this year? Let’s say you were going to ask for just one unsniffed fragrance this year, what would it be? Are you giving any fragrance items for gifts this year, and if so, what? Or, as always, just talk about something else...",
-    "en": "Our nineteenth annual holiday gift poll. Here are the three questions: What is the fragrance-related gift you’d most like to receive this year? Let’s say you were going to ask for just one unsniffed fragrance this year, what would it be? Are you giving any fragrance items for gifts this year, and if so, what? Or, as always, just talk about something else..."
    }
   },
   {
@@ -351,312 +597,6 @@
    "summary": {
     "ar": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons",
     "en": "À Louviers, Techniplast recharge les parfums sans ouvrir les flacons"
-   }
-  },
-  {
-   "id": "n99o8px",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWRsbkh4T1liaWV5blk4THByRE5vdHNjZ1ZWUEZxT1hLSW5HdzRGRjJ3eGc5ZkVMdnpTcnBpYXBNTFA3UWVva3lNOW1qLUdfRlB4U18tWFFyYjBqNGF6Rm8wOExVd1Iyck9TMkRncWh4S0g4UjdTZjZXSU52aVEwQWprUHp5YmNEVGJtWmV0X0hKOW1wUm9icDN6Z1VwS2NwZ2hlNU5PUW02S2ViaVB6bnpTdXN5amcySzFmWXJn?oc=5",
-   "source": "Fresh Mag Paris",
-   "publishedAt": "2026-11-28T10:52:29.000Z",
-   "original": "Le Bouchon Cassis, parfum Lalique créé en 1920, a été adjugé près de 43 000 euros chez Roseberys",
-   "lang": "fr",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Le Bouchon Cassis, parfum Lalique créé en 1920, a été adjugé près de 43 000 euros chez Roseberys",
-    "en": "Le Bouchon Cassis, parfum Lalique créé en 1920, a été adjugé près de 43 000 euros chez Roseberys"
-   },
-   "summary": {
-    "ar": "Le Bouchon Cassis, parfum Lalique créé en 1920, a été adjugé près de 43 000 euros chez Roseberys",
-    "en": "Le Bouchon Cassis, parfum Lalique créé en 1920, a été adjugé près de 43 000 euros chez Roseberys"
-   }
-  },
-  {
-   "id": "n9j3gg0",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzJpS3d0ZEdjZVhDMk9rcDlRX2h5dF9IT0l0VlJobHRMOVVSVzVTZE92MGFJbzk5RzdNX3lSWm1MY3BIZFhwNWh5VzQwQkt3V2ZiT3F0SXpIVjI0WER1Q3BOMnlORU5lU3dVbVlOZUpEWW5MQThlaENvVFNRMjBsOWcyQld5ZHVtaFR1QTloMUtsZUNYZDVtSjdyR3F0aGVmSzdjOWFPM0JyaVQ1VGN0dEFPRF93MjMtaWlTR0EtZXM5VFp6UXJsV2EwX3B1NFBjWkMydlZ0TkFEZ2RNaWM4Tw?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-11-28T10:15:07.000Z",
-   "original": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه.",
-    "en": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه."
-   },
-   "summary": {
-    "ar": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه.",
-    "en": "قام الرفيق لي كوك تشينه، نائب سكرتير لجنة الحزب الإقليمية ورئيس المجلس الشعبي الإقليمي، بتقديم البخور بمناسبة فعاليات اليونسكو التي أقيمت في نينه بينه."
-   }
-  },
-  {
-   "id": "n9zhoil",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmdndlJkaU1QNVQwdmEzTkxoTkEwSUx3M1lLd0RQYUJYQlNtaXR0bWEtWFpuMTVST1pERFFnSkRxWVA5MDFub3NzOWFMNm1jZWJXaUZER1hCQnM4TVZnZ2V5LWZxTkxFZXdNM0lzSnUzTWIzTGNzWkVwSDFmYjEtdXg4U1N5UTFtU29GNlN1Y19NNVN3VGpjalc0Z2Y2TnAtTEZkcEIyNm5lbHBBNklKYVQ2MjBPZUVhZ2JNZDlXRE1RN3RqLTQzTnltUjQ?oc=5",
-   "source": "LionhearTV",
-   "publishedAt": "2026-11-28T10:03:37.000Z",
-   "original": "The 'Lord of Scents' unveils multi-brand empire at The House of Scents: Perfume Bazaar by Joel Cruz",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "The 'Lord of Scents' unveils multi-brand empire at The House of Scents: Perfume Bazaar by Joel Cruz",
-    "en": "The 'Lord of Scents' unveils multi-brand empire at The House of Scents: Perfume Bazaar by Joel Cruz"
-   },
-   "summary": {
-    "ar": "The 'Lord of Scents' unveils multi-brand empire at The House of Scents: Perfume Bazaar by Joel Cruz",
-    "en": "The 'Lord of Scents' unveils multi-brand empire at The House of Scents: Perfume Bazaar by Joel Cruz"
-   }
-  },
-  {
-   "id": "nukohmy",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUTJZZzhFT1NZZFgtbXFSS1l4ZjJ2QXRoR2l2eGlERno2YmVtdFRRVHN5WFpSdUItZUJvT3pjQjU4bDFoQ054TkZfdkZfYTFvQXhsZmdBUzJsaXJxaThqQzQwSEJFVnpRX1Jxd1BfR1lBeHhxdEhxbm0tLTB5NmFjelR1NkRSU1Q4aXFMTjhUeXJsLXVONXZSaEdpTnI1VWludjdNQTlBeGlqS2JEaWZhQTFpUnJxR0tNc1FfcURwNlNxSXExZklCSFN5SC1kUQ?oc=5",
-   "source": "Les Echos",
-   "publishedAt": "2026-11-28T09:25:07.000Z",
-   "original": "Le livre lifestyle : de Grasse à Beijing, Elisabeth de Feydeau explore la parfumerie",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le livre lifestyle : de Grasse à Beijing, Elisabeth de Feydeau explore la parfumerie",
-    "en": "Le livre lifestyle : de Grasse à Beijing, Elisabeth de Feydeau explore la parfumerie"
-   },
-   "summary": {
-    "ar": "Le livre lifestyle : de Grasse à Beijing, Elisabeth de Feydeau explore la parfumerie",
-    "en": "Le livre lifestyle : de Grasse à Beijing, Elisabeth de Feydeau explore la parfumerie"
-   }
-  },
-  {
-   "id": "nkdgal",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3MzSXZrellNejBZdHllLUp4Ym96T0RPZHBvTzFsTjNiU3gxam05VkI4WTVSUW9wbWJZNjBJcEdBNHJrWWlzSEZjSDNnWHRqSXF1ZDc2VGVJRUJoRElfQXdmaFJ5ZW9jRXV4VWdOSDQ0dVN0LXJOVnVtRGJkaTV0UndrSGJxY1R5NUZxMEFuOGlGcFU1VGlxSGFrRXBRVGRCY2VldDJMb256REJ3eGE3b2pBNjV3Y3hNZnJPcm1FY3p3MkNXLVByUXJCc2XSAcwBQVVfeXFMTk9zM0l2a3pZTXowWXR5ZS1KeGJvek9ET2Rwb08xbE4zYlN4MWptOVZCOFk1UlFvcG1iWTYwSXBHQTRya1lpc0hGY0gzZ1h0aklxdWQ3NlRlSUVCaERJX0F3ZmhSeWVvY0V1eFVnTkg0NHVTdC1yTlZ1bURiZGk1dFJ3a0hicWNUeTVGcTBBbjhpRnBVNVRpcUhha0VwUVRkQmNlZXQyTG9uekRCd3hhN29qQTY1d2N4TWZyT3JtRWN6dzJDVy1QclFyQnNl?oc=5",
-   "source": "South China Morning Post",
-   "publishedAt": "2026-11-28T08:15:06.000Z",
-   "original": "Meet the new wave of Korean fragrance makers going against conventional scents",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Meet the new wave of Korean fragrance makers going against conventional scents",
-    "en": "Meet the new wave of Korean fragrance makers going against conventional scents"
-   },
-   "summary": {
-    "ar": "Meet the new wave of Korean fragrance makers going against conventional scents",
-    "en": "Meet the new wave of Korean fragrance makers going against conventional scents"
-   }
-  },
-  {
-   "id": "n1h60v73",
-   "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxQY0NhWGVHdkxGUVpkTmRKdlVBTFdoTnBfcG9rUElNQnRkUllqczFDbzMzWDltTXpDYW1JeUM2dllHRW5UTlZQbE1fUXh6Z2l4cU50eUowVTRlM28yd3N6WUwtUlFhRjlkTlJ5NHYtSTlLYlQtWXFucFNqWG8yWUpxRElLQVlmYjY3dzl3UG1VYlY1Z3NWV20xWFNkZEJwYnZkbXRaN1BlcXVjOUI3cGFJcXdNTFlxUWNRZlYyN3hVbW5XMVhLOFlZLUJwaFN5bV84bFZDQTQ5VWhyaG5mMlZPNDdSTEt6TE55MkZ6d3Y1OWJvUFBieWlocUJ4dVZuOC1PUFpyeERWRE4yMWlhLXlDRGUwUnZWQXpEblpoend3V09nYXl6MjBqaWZCYl9LVFNxNkl6b3V4WGczcGR5NFBzTWZIOE5VaGs5SUEySk0tcWw3V1lHbFpQbkcwcHpLRC1ETU91Z2FGcWwtaWVzdEd5TkpvWnpTX3RvYUw4QXBFS0pJUDZwNkpRVjIwbmp6ZzNacmpORG5mUUM3bmx2ZXJDckxfNUdvdk5Oa2xmN1RVcHI4LW10SnNNMWtzOE1OamhaS3NoeXdPdE1TOUZVVHZGSlVOWFNLY2VzLUVacWRBb1B2UFRqMTl6OG1iZEtRMG1qaHdiRVJkcDYta25uQnQzci0tR2QwMTJFX1poRWNIQ1NRSkVoN1JHQ1NsWXdUWkp1QWRVMkpfVTdXV2tsVzAwM2FYVzMxU0hweGxQMEdUQ2ZJaHl4Y2ItZUYyWDhhaU5wREI0M3phXzI1QmxyY0ZYZjlZSU54V1ZkRGV2WjV4QXFUbHhtWlNlc3owRGxvaDVjNEpzZHNNeVBfSDd2ajB2U0huakt1TVk1V09aQWZLWmtCRHp5aEFJ?oc=5",
-   "source": "صحيفة المرصد",
-   "publishedAt": "2026-11-28T07:25:43.000Z",
-   "original": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر",
-    "en": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر"
-   },
-   "summary": {
-    "ar": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر",
-    "en": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر"
-   }
-  },
-  {
-   "id": "n1ccwo8c",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd1QwR0NaNGF3d25OWENieFRicl9WQ0FnRXFiUTNEdGRRYmY0Q0NIWkszNDdKVVV2V0JQUkFiMUNmTWlfMlBXZVhWTkFibTZiVkRpOEluVjZkTnk2TGt3b1M5YjJDMnRHUDhWRjNsQ29LbVlNWDloaDIyRjNPRmpvbEpfYzROdFoyNXplVGdhbXo3WkMyR1ZlcWxoWUdvNGFLYnlodjhfZ19CdFN2Q1JLdjRBcGxzRlZxeGszR2hQelNVTndrSW0xY3RoOVhmZw?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-11-28T07:00:23.000Z",
-   "original": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50",
-    "en": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50"
-   },
-   "summary": {
-    "ar": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50",
-    "en": "Virginie Ledoyen tells Gala she still wears the same Chanel fragrance, Coromandel, at 50"
-   }
-  },
-  {
-   "id": "nqlkb37",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlRMRjlwSmRTMF9Pd0UwYWM1N0xZNGRUZjBlWXVUUDh4V19YZWx3UXltcU1IN3U3ZUx3MnprQXE3S0FtOEJNTG5JWkN5QmdSckt2eWRwQlZ5aGlIQ21vX2RPQjVIb1k2WkJGMkF2d1J4WldZdmlwamdoeGt4V0Nicw?oc=5",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-11-28T11:13:46.000Z",
-   "original": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
-    "en": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion"
-   },
-   "summary": {
-    "ar": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
-    "en": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion"
-   }
-  },
-  {
-   "id": "n8b7m8p",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGNXN0VaaU41dTlGY21ZSmRqd2NLTnBlZVB6WGNvRmpfZjIybjlvSW9BTTR1LVktVzRCcndZRkRNWFlWcGdNQnV1MkUwemZ3US1ZMmJTcEhpRjd3LVhrN1VGQWVvQ3VUeGhaRXVSbmlzd3ZpUTlxcTdWYVN3QVNuX09JNURVWHV4Z21ibXhRZzJsbTJTSmNLLVZkby0?oc=5",
-   "source": "Industries Cosmétiques",
-   "publishedAt": "2026-11-28T07:21:22.000Z",
-   "original": "Parfums de Marly et Initio feraient leur entrée chez Puig",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Parfums de Marly et Initio feraient leur entrée chez Puig",
-    "en": "Parfums de Marly et Initio feraient leur entrée chez Puig"
-   },
-   "summary": {
-    "ar": "Parfums de Marly et Initio feraient leur entrée chez Puig",
-    "en": "Parfums de Marly et Initio feraient leur entrée chez Puig"
-   }
-  },
-  {
-   "id": "nko8b86",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPakloZkprVl8xbEZYWmhXN0o0TG01SDVYMkpOT0xWWEVKX01oc0NyNE9nTlRhNzR2cFJ2aXVrQ29aS2VHZ3gtN0I2NVhkbkt2VVdSblExM1dEMmxzSHVYUXdUdk9iMktVNzF6UXhkVmRDclNrTFdKeS1yREVLZS1aZVhZUEZpQ2R1WVdtUnNPdFVCbEkwSlprQ3ZpU2lZMWpPV3B2WHVlajY4Q1NpbEd0SjJSaEJkbHlhcWdtS3pubFF6WURIUGVaS1F3Tnh3OTRsRWt4SXNQWVI?oc=5",
-   "source": "Express and Star",
-   "publishedAt": "2026-11-28T06:00:00.000Z",
-   "original": "Sweet smell of success for perfume brand inspired by memories of Dubai",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Sweet smell of success for perfume brand inspired by memories of Dubai",
-    "en": "Sweet smell of success for perfume brand inspired by memories of Dubai"
-   },
-   "summary": {
-    "ar": "Sweet smell of success for perfume brand inspired by memories of Dubai",
-    "en": "Sweet smell of success for perfume brand inspired by memories of Dubai"
-   }
-  },
-  {
-   "id": "n1w5n139",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaXBySHpKMFM1N2tiQWM2ZWN5ZWs2SkZsRUJfRzEyNzlTSzBnOXhUdFAtS3NCUjlIT0xFRm80ZHcwUWhTaTJwS2RNTHd2dDJwVnY0MG1FN2hlWERYVWNqNF9pSEctcElZcWZrS1RqVlJfMG8xUEhZd2ZFWHlEQUJJbWhpRGUzLWhiNFNxcTc4TmlLRHVUQk95SXZkQ2ZkbGtPdVpGWDVyTl9oQ2h4NWlwdDR6emNsdDQzSHRNdlpXVXQzLWdfQ3dFejlR?oc=5",
-   "source": "Jagran",
-   "publishedAt": "2026-11-28T05:35:36.000Z",
-   "original": "Majees Titans vs Mustafa Fragrance House Strikers",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Majees Titans vs Mustafa Fragrance House Strikers",
-    "en": "Majees Titans vs Mustafa Fragrance House Strikers"
-   },
-   "summary": {
-    "ar": "Majees Titans vs Mustafa Fragrance House Strikers",
-    "en": "Majees Titans vs Mustafa Fragrance House Strikers"
-   }
-  },
-  {
-   "id": "n1a4qqbs",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWDRKRVp0dTZPUnBRYkdqdHJsS2dDMzkxSHhDTDJEbDJBeVJjcEdKZ1F4N2pSWkN4QVI5MlhuRTlJc1pMU29qaWZGX2owOUtXLTN2a0k1WXdlNExqb1BfZDZPX2t1ckR4UzYxdk5TSVFGVzZONnpHeEdvd2xZOGFPQ0xDVXk0MHJfd1hjU0hEUnMzYmZHbDR3b2FRNW9yX2ZhLU50bFk3MDFCNWQ3TGUxQmFMdG04cHdEQmExR0xmNEFGWDZPMS1zRURyaUktajlWdkpDdDhnRHZnOGJJNHgzREhZcWk3VXV4MVMtUjhZcXhoUktmX0ZaNnZQdUktc2tOTkhOQUtkLTNUZnM?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-11-28T05:00:45.000Z",
-   "original": "\"Il s'est peu vendu à l'époque...\" : lancé en 1930, ce parfum Roger & Gallet se revend désormais plus de 1000 euros auprès des collectionneurs",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Il s'est peu vendu à l'époque...\" : lancé en 1930, ce parfum Roger & Gallet se revend désormais plus de 1000 euros auprès des collectionneurs",
-    "en": "\"Il s'est peu vendu à l'époque...\" : lancé en 1930, ce parfum Roger & Gallet se revend désormais plus de 1000 euros auprès des collectionneurs"
-   },
-   "summary": {
-    "ar": "\"Il s'est peu vendu à l'époque...\" : lancé en 1930, ce parfum Roger & Gallet se revend désormais plus de 1000 euros auprès des collectionneurs",
-    "en": "\"Il s'est peu vendu à l'époque...\" : lancé en 1930, ce parfum Roger & Gallet se revend désormais plus de 1000 euros auprès des collectionneurs"
-   }
-  },
-  {
-   "id": "n1o902mn",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWg1Mi1BWHotX1pmNl9INWtQb3h5cXJGbm51UVJFRFhLOFNjcWQ5UVlIcUtNTVFmUF9qVkpyZTBTbU9Ga3hZS2xOMjhyQ0JoOWh2U0JNQXBHcDVhRE9ZMi1fTzhyRUtfQVJKd1ppNk9sd3FCOHh5Z3JsdVlJNFB5LU83allWVXZnRkVvVm44czY0TFB4Q3E4OFpJYjR4Y3ltNzBSeFEtaUF5czZxN2xNTg?oc=5",
-   "source": "The Guardian Nigeria News",
-   "publishedAt": "2026-11-28T03:02:57.000Z",
-   "original": "Nigerian wood, flowers to power next wave of local perfumes for export, says Scentified",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Nigerian wood, flowers to power next wave of local perfumes for export, says Scentified",
-    "en": "Nigerian wood, flowers to power next wave of local perfumes for export, says Scentified"
-   },
-   "summary": {
-    "ar": "Nigerian wood, flowers to power next wave of local perfumes for export, says Scentified",
-    "en": "Nigerian wood, flowers to power next wave of local perfumes for export, says Scentified"
-   }
-  },
-  {
-   "id": "n11xsip2",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVN5VVNLczBaalFURzR1bjBZeGU4RTEtd0hnT1V6VFVGRU40di1VYzNaRmdtYzNKd0k5RUxJM01ONDBVMGRnalpQN3R3c1lpQUs3VmVJbEJuSHp4UzRnXy1WMEVMYWE0cERneHNHN18zamFQU1drRVNDcG01Njhmd3M2Z1h2eThwYnhXdXMzYkN5VWFmZXZtdllSZGhHZ2FMaVRURWJGbTNaMDNfNTBDSXhrVTJYWldTVmh6RXRwcDJtWjJZREE?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-11-27T23:36:05.000Z",
-   "original": "Perfume Gift Set Kit Market To 2035: Premiumization and Experiential Gifting Drive Growth - News and Statistics",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Perfume Gift Set Kit Market To 2035: Premiumization and Experiential Gifting Drive Growth - News and Statistics",
-    "en": "Perfume Gift Set Kit Market To 2035: Premiumization and Experiential Gifting Drive Growth - News and Statistics"
-   },
-   "summary": {
-    "ar": "Perfume Gift Set Kit Market To 2035: Premiumization and Experiential Gifting Drive Growth - News and Statistics",
-    "en": "Perfume Gift Set Kit Market To 2035: Premiumization and Experiential Gifting Drive Growth - News and Statistics"
-   }
-  },
-  {
-   "id": "npaij3y",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5emo0cGdtNzltTmFBZTN0VVJoS1d1eWxOenZmOHl5QjhteFN0MnNRNHVhSXlvZnZUT29oNWNTdzZoN2RSemdzcHU3ZjlKWTQ?oc=5",
-   "source": "المشهد اليمني",
-   "publishedAt": "2026-11-27T22:55:47.000Z",
-   "original": "رئيس الوزراء الهندي ناريندرا مودي يلتقي وكيل وزارة الخارجية اليمني أوسان العود في نيودلهي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "رئيس الوزراء الهندي ناريندرا مودي يلتقي وكيل وزارة الخارجية اليمني أوسان العود في نيودلهي",
-    "en": "رئيس الوزراء الهندي ناريندرا مودي يلتقي وكيل وزارة الخارجية اليمني أوسان العود في نيودلهي"
-   },
-   "summary": {
-    "ar": "رئيس الوزراء الهندي ناريندرا مودي يلتقي وكيل وزارة الخارجية اليمني أوسان العود في نيودلهي",
-    "en": "رئيس الوزراء الهندي ناريندرا مودي يلتقي وكيل وزارة الخارجية اليمني أوسان العود في نيودلهي"
-   }
-  },
-  {
-   "id": "n7utce0",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUQ1eTZPaFNNTGd6YVJ5WHdWVnNpZWxCQVRsc1FmNVVjU0UtWlByeFcyZUcwTWdYZDVMUUtnZUEzRzlDREs5TFdOODg3MTlRdGlHV1FyODFBbFhLLURmV0txSnhzdDRHdHUxbzdaN0diMEw2ZnlnTjVCOTN6cS1NbzdMSjhma2RMYWN2MtIBjAFBVV95cUxNYUQ1eTZPaFNNTGd6YVJ5WHdWVnNpZWxCQVRsc1FmNVVjU0UtWlByeFcyZUcwTWdYZDVMUUtnZUEzRzlDREs5TFdOODg3MTlRdGlHV1FyODFBbFhLLURmV0txSnhzdDRHdHUxbzdaN0diMEw2ZnlnTjVCOTN6cS1NbzdMSjhma2RMYWN2Mg?oc=5",
-   "source": "Daily Excelsior",
-   "publishedAt": "2026-11-27T22:50:27.000Z",
-   "original": "Srinagar entrepreneur bottles Kashmir in perfumes",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Srinagar entrepreneur bottles Kashmir in perfumes",
-    "en": "Srinagar entrepreneur bottles Kashmir in perfumes"
-   },
-   "summary": {
-    "ar": "Srinagar entrepreneur bottles Kashmir in perfumes",
-    "en": "Srinagar entrepreneur bottles Kashmir in perfumes"
-   }
-  },
-  {
-   "id": "n1fo4rsf",
-   "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPOVBSWXJOVnVDR1Y4WlJFUUF0cFMwa01SWWJqWHFFTkxVVVl5RFBVVzFCMGcyenZqSkxLQWNhUURyNTlXbUg3RURjdURzWW9EWHBOOEFBN0RfenJkRWtCbmZUNTNTYl9pcmtSRVdBN2ZMWW9aZmNRaGRJRTNBdmY3RUFWWDNyaFNldWhkQmFrRUVOdi1YZ1owa2V3NFU3RkV3aHZvSUpJQ1BzVjB4RjN5elJaZDdvXzczdloyaHY3ak14a0IzUmtFTlgyV0JudnpKRmhnU2dhSXhSZkFXTV9Rd2ZTa2hPazFmN1BXRE9odVFzcW5POUpMNkMtdVk0SWtpS0lXMVV3OVk0U2xHUFZWY1VzT25JR0FWTzVCcVF4ZmVGQi1Tc3N5NkFvRUxmUDY5OENBdmoxY1pLdTdfa1B5eGhWU0tGQmozam1IeXNTZVRsY1A1a1RLeHZLTkh3UXVPYVE5ZzBxVk45NTRndks4a1hPNTFkbVlkU2hxbzBhWdIBhANBVV95cUxOMkJfcl9ObEtpR1huc0lEbS00azJGanBJZmowdXdXXzNWUVZQVkl3M21BZ0xiOW5KMzV4S2lzb0VYanQ3YUVDUVE2bVdPV2RqRXFfdFlJQ2tRaW1nd00wR0JFc1MtdEFPSjZDcWYyUVp0dTNDcGotN3R1bnJrUjdYN0l3RlZYR3kzSnRVTDhzN0p6MTdOU1FCUWdBeDA5Y3Q1OEpoUGFMVDNDcGNKTXlFSGlhMWxwQ0tnUEs4VE1nLXhtdVBLLVBBSzlIalBQUnEydk91Y0c2bU81V3d5T3UySWN6X3dNZHl6LXljYjBWbUZvWUp1WUdfaVVGVjRfUV94NTdIQ0VRRDU2eEMzenIzcXBCUUE2VXhmd2FzSzR1RTg0akxDVXNDX3o2c19USmpsbzBQbVd3WnNEVVpzRDRfV2lSVFVzUks4RFVEdDNGdVZLTHBibGwzM0E0Szd0am5pX3hHWGpWYnQ0XzhBQklFN1FBSWI4VHpsX3YwdnZuS1hsZ0F5?oc=5",
-   "source": "جريدة الراية",
-   "publishedAt": "2026-11-27T22:24:10.000Z",
-   "original": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»",
-    "en": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»"
-   },
-   "summary": {
-    "ar": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»",
-    "en": "صلاح الملا يشارك بالمسلسل الكويتي «ناعم العود»"
    }
   }
  ]
