@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T03:42:33.776Z",
+ "updatedAt": "2026-11-30T16:08:15.163Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 337,
-  "warn": 777,
+  "ok": 332,
+  "warn": 782,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-11-30T03:41:37.397Z",
+  "at": "2026-11-30T16:07:14.727Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -40,7 +40,7 @@
   "rate": 13.2693,
   "prices": {
    "count": 1063,
-   "min": 640,
+   "min": 580,
    "median": 3240,
    "max": 7970,
    "top": [
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 56410
+  "durationMs": 60473
  },
  "items": [
   {
@@ -3776,6 +3776,7 @@
    "name": "Ode to Rose Royale Eau De Parfum 100ml by Zimaya",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/ode-to-rose-royale-eau-de-parfum-100ml-by-zimaya-367.html"
@@ -3786,6 +3787,7 @@
    "name": "Ode to Rose Bella Eau De Parfum 100ml by Zimaya",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/ode-to-rose-bella-eau-de-parfum-100ml-by-zimaya-368.html"
@@ -3796,6 +3798,7 @@
    "name": "Ghali Imperial Eau De Parfum 100ml by Zimaya",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/ghali-imperial-eau-de-parfum-100ml-by-zimaya-369.html"
@@ -3806,7 +3809,9 @@
    "name": "Yara Eau De Parfum 50ml by Ard Al Zaafaran",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/yara-eau-de-parfum-50ml-by-ard-al-zaafaran-370.html"
   },
@@ -3816,6 +3821,7 @@
    "name": "Afnan 9 PM Night Out Extrait de Parfum 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/afnan-9-pm-night-out-extrait-de-parfum-100ml-371.html"
@@ -3826,6 +3832,7 @@
    "name": "Al Wataniah Rawaee Monarch Eau De Parfum 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -3837,6 +3844,7 @@
    "name": "Badee Al Oud Eau De Parfum 50ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/badee-al-oud-eau-de-parfum-50ml-373.html"
@@ -3847,7 +3855,9 @@
    "name": "Daiman Eden Eau De Parfum 100ml by Zimaya",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/daiman-eden-eau-de-parfum-100ml-by-zimaya-374.html"
   },
@@ -3857,6 +3867,7 @@
    "name": "Leonie Intense by Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -3868,6 +3879,7 @@
    "name": "Jean Lowe Summer Vibes 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -3879,7 +3891,9 @@
    "name": "Sama Dubai 100ml by Ard Al Zaafaran",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/sama-dubai-100ml-by-ard-al-zaafaran-377.html"
   },
@@ -3889,6 +3903,8 @@
    "name": "Glacier Heaven 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/glacier-heaven-100ml-378.html"
@@ -3911,6 +3927,7 @@
    "name": "Avant Ruby Eau De Parfum 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -3922,6 +3939,7 @@
    "name": "Modhesh Noble 100ml by Zimaya",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -3933,9 +3951,31 @@
    "name": "Chic Velvet Vert Secret 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/chic-velvet-vert-secret-100ml-by-maison-alhambra-382.html"
+  },
+  {
+   "sku": "MAI-383",
+   "id": 383,
+   "name": "Victorioso Legend by Maison Alhambra 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/victorioso-legend-by-maison-alhambra-100-ml-for-men-383.html"
+  },
+  {
+   "sku": "AFN-384",
+   "id": 384,
+   "name": "9 PM Rebel by Afnan EDP 100 ml Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/9-pm-rebel-by-afnan-edp-100-ml-men-384.html"
   },
   {
    "sku": "GUL-385",
@@ -3943,6 +3983,8 @@
    "name": "Pomegranate Musk Gulf Orchid 60ml For Her",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/pomegranate-musk-gulf-orchid-60ml-for-her-385.html"
@@ -3953,6 +3995,7 @@
    "name": "jreve Body Spray Woman For Her 200ml",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -3964,9 +4007,22 @@
    "name": "Deep Black Sport X Volare 100ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/deep-black-sport-x-volare-100ml-387.html"
+  },
+  {
+   "sku": "RUE-388",
+   "id": 388,
+   "name": "Hooked Azure by Rue Broca 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/hooked-azure-by-rue-broca-100ml-edp-men-388.html"
   },
   {
    "sku": "MAI-389",
@@ -3978,6 +4034,28 @@
     "غير متوفر عند المورد"
    ],
    "page": "p/maison-alhambra-delilah-pour-femme-edp-100ml-women-s-perfume-389.html"
+  },
+  {
+   "sku": "MAI-390",
+   "id": 390,
+   "name": "Jean Lowe Nouveau by Maison Alhambra 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/jean-lowe-nouveau-by-maison-alhambra-100ml-390.html"
+  },
+  {
+   "sku": "VOL-391",
+   "id": 391,
+   "name": "Celine pour Femme by Volare – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/celine-pour-femme-by-volare-100-ml-for-women-391.html"
   },
   {
    "sku": "ARD-398",
