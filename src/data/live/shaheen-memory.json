@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T22:09:05.408Z",
+ "updatedAt": "2026-11-30T13:25:45.515Z",
  "entries": [
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "For a citrus cologne, Hedione works best as a transparent fixative that gently extends the bright top notes without weighing them down. Use it at around 3% to 5% of the total formula.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne with Hedione\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 4,\n  \"macerationDays\": 21,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"هيديوني\",\n      \"nameEn\": \"Hedione\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"نيرولي\",\n      \"nameEn\": \"Neroli\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 30\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":15,\"concentrationType\":\"edc\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":4}]}\n```",
+   "at": "2026-11-30T13:25:45.515Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "عشان بشرتك جافة وبتشرب العطر بسرعة، أو عشان بترش في أماكن غلط، أو بتستخدم تركيز خفيف.\n\nعلشان تخلي العطر يثبت معاك أطول فترة:\n- **رطّب بشرتك** بمرطب خالي من الريحة قبل ما ترش، العطر بيمسك في الجلد الرطب أحسن بكتير.\n- **رش في أماكن النبض** زي الرقبة، المعصمين، وخلف الأذنين، الحرارة هناك بتساعد العطر يفوح ويثبت.\n- **رش على الهدوم** الأقمشة الطبيعية زي القطن والصوف بتحتفظ بالريحة أيام.\n- **ابعد عن فرك المعصمين ببعض** بعد الرش عشان ده بيuxّر جزيئات العطر ويخليه يطير أسرع.\n\nتحب نرشح لك نوع عطر بتركيز قوي يناسب طبيعة ثبات العطور على جسمك؟",
+   "at": "2026-11-30T13:25:45.515Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|عايز اخفف كحول 96% الي 80% واعمل منه 500 مل، احط كام مية",
    "question": "عايز أخفف كحول 96% إلى 80% وأعمل منه 500 مل، أحط كام مية؟",
@@ -33,16 +53,6 @@
    "source": "probe"
   },
   {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "Ambrettolide is the best fixative for a citrus cologne because it adds a clean, skin-like musk that anchors the fleeting top notes without muddying their brightness. Use it at 2% to 3% of the total formula to maintain that crisp, airy feel.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne with Ambrettolide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2.5,\n  \"macerationDays\": 21,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot EO\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon EO\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبريتوليد\",\n      \"nameEn\": \"Ambrettolide\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":15,\"concentrationType\":\"edc\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":2.5},{\"tool\":\"maceration\",\"macerationDays\":21}]}\n```",
-   "at": "2026-11-29T11:50:16.923Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "lang": "ar",
@@ -58,16 +68,6 @@
    "lang": "ar",
    "style": "auto",
    "answer": "| النوع | نسبة الزيت العطري | الثبات المتوقع |\n|:--- |:--- |:--- |\n| **Parfum** | من 20% إلى 30% أو أكتر | من 8 ساعات لأكتر من يوم |\n| **EDP** | من 15% إلى 20% | من 6 لـ 8 ساعات |\n| **EDT** | من 5% إلى 15% | من 4 لـ 6 ساعات |\n\nالفرق الأساسي إن Parfum بيكون أثقل وأغلى علشان تركيزه العالي، بينما EDP ممتاز للاستخدام اليومي بثبات قوي، وEDT أخف وناسب الأجواء الحارة والخروج السريع.",
-   "at": "2026-11-28T22:08:17.526Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "البشرة الجافة بتشرب العطر وبتخليه يطير بسرعة، ده غير طبيعة جسمك أو نوع العطر لو تركيزه خفيف.\n\nعلشان تثبت العطر لفترة أطول:\n- ركّز الرش على أماكن النبض زي الرقبة، المعصم، وخلف الودان.\n- رطّب بشرتك بكريم مرطب أو فازلين خالي من الريحة قبل ما ترش العطر، لأن الجلد الرطب بيمسك في جزيئات الريحة كويس.\n- ابعد عن فرك المعصمين ببعض بعد الرش عشان ده بيکسر جزيئات العطر وبيخليه يطير أسرع.\n- رشّ جزء على هدومك لو قماشها بيتحمل.\n\n### أسباب ضعف الثبات وطرق حلها\n\n| السبب | الحل العملي |\n|:--- |:--- |\n| البشرة الجافة | استخدم مرطب خالي من العطور قبل الرش |\n| تركيز العطر خفيف | جرب استخدام تركيز عالي زي إكستريه أو بارفان |\n| طريقة الحفظ | احفظ العزوة في مكان بعيد عن الحرارة والشمس |\n\nعطرك الحالي نوعه إيه وتركيزه كام؟",
    "at": "2026-11-28T22:08:17.526Z",
    "hits": 0,
    "source": "probe"
