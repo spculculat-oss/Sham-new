@@ -1,7 +1,37 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T13:25:45.515Z",
+ "updatedAt": "2026-12-01T05:45:28.519Z",
  "entries": [
+  {
+   "id": "ar|auto|صمم لي عطر شرقي بالعود والورد 50 مل تركيز edp",
+   "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "تمام، عشان نعمل عطر شرقي بالعود والورد، هنركز على توازن النوتات دي مع شوية إضافات تبرز جمالهم. ده مقترح تجريبي لتركيبة 50 مل بتركيز EDP:\n\n### تركيبة عطر \"شرقي العود والورد\" (50 مل - EDP)\n\n*   **الزيوت العطرية (20% من الحجم الكلي):** 10 مل\n*   **كحول إيثيلي 96%:** 37.5 مل\n*   **ماء مقطر:** 2 مل\n*   **مثبت عطر (DPG أو Iso E Super):** 0.5 مل\n\n**نِسب الزيوت العطرية (10 مل إجمالي):**\n\n| المادة | الفئة | النسبة من إجمالي الزيت | الكمية بالمل |\n|:---------------- |:----- |:--------------------- |:----------- |\n| زيت الورد الدمشقي | قلب | 35% | 3.5 مل |\n| زيت العود اللاوسي | قاعدة | 30% | 3 مل |\n| خشب الصندل | قاعدة | 15% | 1.5 مل |\n| البرغموت | قمة | 10% | 1 مل |\n| المسك الأبيض | قاعدة | 5% | 0.5 مل |\n| العنبر | قاعدة | 5% | 0.5 مل |\n\n**طريقة التحضير:**\n\n1.  اخلط الزيوت العطرية بالنسب المذكورة في زجاجة صغيرة.\n2.  أضف مثبت العطر للزيوت واخلطهم كويس.\n3.  صب خليط الزيوت والمثبت في زجاجة العطر الرئيسية.\n4.  أضف الكحول الإيثيلي ببطء مع التقليب المستمر.\n5.  أضف الماء المقطر في النهاية وقلب برفق.\n6.  قفل الزجاجة كويس وسيبها تتعتق في مكان مظلم وبارد لمدة 30 يوم على الأقل، وكل كام يوم رجها برفق.\n\n```sham-formula\n{\"title\":\"شرقي العود والورد\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":4,\"fixativePercent\":1,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة والتوافق مع المكونات.\",\"pyramidNotes\":[{\"id\":\"rose-damascus\",\"nameAr\":\"زيت الورد الدمشقي\",\"nameEn\":\"Rose Damascena Oil\",\"category\":\"heart\",\"percentageOfOil\":35},{\"id\":\"oud-laotian\",\"nameAr\":\"زيت العود اللاوسي\",\"nameEn\":\"Laotian Oud Oil\",\"category\":\"base\",\"percentageOfOil\":30},{\"id\":\"sandalwood\",\"nameAr\":\"خشب الصندل\",\"nameEn\":\"Sandalwood Oil\",\"category\":\"base\",\"percentageOfOil\":15},{\"id\":\"bergamot\",\"nameAr\":\"البرغموت\",\"nameEn\":\"Bergamot Oil\",\"category\":\"top\",\"percentageOfOil\":10},{\"id\":\"white-musk\",\"nameAr\":\"المسك الأبيض\",\"nameEn\":\"White Musk\",\"category\":\"base\",\"percentageOfOil\":5},{\"id\":\"amber\",\"nameAr\":\"العنبر\",\"nameEn\":\"Amber Accord\",\"category\":\"base\",\"percentageOfOil\":5}]}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":4,\"fixativePercent\":1},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nالتركيبة دي هتدي عطر شرقي غني بالورد والعود، مع لمسة منعشة من البرغموت في البداية وعمق من الصندل والمسك والعنبر.\n\nإيه رأيك في النوتات دي؟ حابب نعدل حاجة أو نضيف لمسة تانية؟",
+   "at": "2026-12-01T05:45:28.519Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
+   "question": "ايه أفضل خلطة شتوية دافية؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "علشان أقدر أقولك على أفضل خلطة شتوية دافية، محتاج أعرف شوية حاجات:\n\n1.  **لمن العطر؟** يعني للرجالة، للستات، ولا للجنسين؟\n2.  **إيه نوع الروائح اللي بتفضلها عموماً؟** بتحب الروائح الخشبية، الشرقية، السويت، التوابل، ولا حاجة تانية؟\n3.  **في مكونات معينة بتحبها أو بتكرهها؟** زي العود، المسك، الفانيليا، القرفة، أو أي حاجة تانية.\n\nلما أعرف تفضيلاتك دي، هقدر أساعدك في اختيار خلطة تناسبك تماماً.",
+   "at": "2026-12-01T05:45:28.519Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "إجمالي الزيت المطلوب للزجاجات الـ 100 هو 1000 مل (لأن الزجاجة الواحدة بتاخد 10 مل زيت لتركيز 20% في حجم 50 مل)، وتلفته = 1000 × 3 = ‏56.50 US$.\nإجمالي الكحول المطلوب هو 4000 مل، وتكلفته = 4000 × 0.2 = ‏15 US$.\nإجمالي التكلفة الكلية للـ 100 زجاجة هو ‏71.50 US$ (يعني تكلفة الزجاجة الواحدة ‏0.71 US$).\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\"}]}\n```",
+   "at": "2026-12-01T05:45:28.519Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
    "question": "What fixative works best for a citrus cologne, and at what percentage?",
@@ -29,36 +59,6 @@
    "style": "auto",
    "answer": "تحط حوالي 91 مل مية مقطرة على 409 مل كحول علشان تاخد 500 مل كحول تركيز 80%.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"alcohol\",\"alcoholFrom\":96,\"alcoholTo\":80,\"finalVolumeMl\":500}]}\n```",
    "at": "2026-11-29T22:09:05.408Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|صمم لي عطر شرقي بالعود والورد 50 مل تركيز edp",
-   "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "إليك مقترح تجريبي لعطر شرقي بلمسة فخمة من العود والورد بحجم 50 مل وبتركيز ماء عطر (EDP) بنسبة 20 بالمئة:\n\n### نسب التركيبة للزجاجة 50 مل\n- كمية الزيت العطري = 10 مل\n- كمية الكحول (96%) = 40 مل\n\n### هرم النوتات العطرية (إجمالي الزيت 100%)\n- **قمة العطر (Top Notes):**\n  - برغموت (Bergamot) - 15%\n  - زعفران (Saffron) - 10%\n- **قلب العطر (Heart Notes):**\n  - ورد طائفي (Taif Rose) - 40%\n  - إبرة الراعي (Geranium) - 10%\n- **قاعدة العطر (Base Notes):**\n  - عود كمبودي (Cambodian Oud) - 15%\n  - خشب الصندل (Sandalwood) - 10%\n\n```sham-formula\n{\n  \"title\": \"عطر شرقي بالعود والورد\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة والتوافق\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 15\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"زعفران\",\n      \"nameEn\": \"Saffron\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 10\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"ورد طائفي\",\n      \"nameEn\": \"Taif Rose\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"إبرة الراعي\",\n      \"nameEn\": \"Geranium\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 10\n    },\n    {\n      \"id\": \"note-5\",\n      \"nameAr\": \"عود كمبودي\",\n      \"nameEn\": \"Cambodian Oud\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 15\n    },\n    {\n      \"id\": \"note-6\",\n      \"nameAr\": \"خشب الصندل\",\n      \"nameEn\": \"Sandalwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\nتحب نضيف لمسة سكرية أو مسك للقاعدة عشان تنعم ريحة العود شوية؟",
-   "at": "2026-11-29T22:09:05.408Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
-   "question": "ايه أفضل خلطة شتوية دافية؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "أحسن خلطة شتوية دافية بتبدأ بقاعدة خشبية قوية مع لمسة شرقية دافية تملى المكان.\n\n### مقترحات تركيبة عطر «شتاء دافئ»\n- الحجم: 50 مل\n- التركيز: 20 بالمئة (EDP)\n- الكحول: 96 بالمئة\n\n| المكون | الفئة | النسبة من الزيت | الكمية بالمل |\n|:--- |:--- |:--- |:--- |\n| العود الهندي | القاعدة | 40 بالمئة | 4.0 مل |\n| العنبر الخشبي | القاعدة | 30 بالمئة | 3.0 مل |\n| الفانيليا الداكنة | القلب | 20 بالمئة | 2.0 مل |\n| القرفة والهيل | القمة | 10 بالمئة | 1.0 مل |\n\nيعني كمية الزيت الإجمالية هتكون 10 مل، وتكمل الباقي لحد 50 مل كحول (حوالي 38.5 مل كحول نقي مع شوية مياه مقطرة لو حابب تخففه).\n\n```sham-formula\n{\"title\":\"شتاء دافئ\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0,\"macerationDays\":35,\"summary\":\"خلطة شتوية دافية بلمسة شرقية\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"العود الهندي\",\"nameEn\":\"Indian Oud\",\"category\":\"base\",\"percentageOfOil\":40},{\"id\":\"note-2\",\"nameAr\":\"العنبر الخشبي\",\"nameEn\":\"Amber Wood\",\"category\":\"base\",\"percentageOfOil\":30},{\"id\":\"note-3\",\"nameAr\":\"الفانيليا الداكنة\",\"nameEn\":\"Dark Vanilla\",\"category\":\"heart\",\"percentageOfOil\":20},{\"id\":\"note-4\",\"nameAr\":\"القرفة والهيل\",\"nameEn\":\"Cinnamon and Cardamom\",\"category\":\"top\",\"percentageOfOil\":10}]}\n```\n\nتحب نزود لمسة بخورية ولا نخليها سويت أكتر بالفانيليا؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":35}]}\n```",
-   "at": "2026-11-29T22:09:05.408Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "حساب تكلفة الـ 100 زجاجة بيتقسم لجزئين أساسيين لكل زجاجة وبعدين نضرب في العدد:\n\n- كمية الزيت للزجاجة الواحدة (50 مل × 20%) = 10 مل\n- تكلفة الزيت للزجاجة الواحدة (10 مل × ‏0.06 US$) = ‏0.56 US$\n- كمية الكحول للزجاجة الواحدة (50 مل - 10 مل) = 40 مل\n- تكلفة الكحول للزجاجة الواحدة (40 مل × ‏0 US$) = ‏0.15 US$\n- إجمالي تكلفة الزجاجة الواحدة = 30 + 8 = ‏0.71 US$\n- إجمالي تكلفة الـ 100 زجاجة (‏0.71 US$ × 100) = ‏71.50 US$\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\"}]}\n```",
-   "at": "2026-11-29T11:50:16.923Z",
    "hits": 0,
    "source": "probe"
   },
