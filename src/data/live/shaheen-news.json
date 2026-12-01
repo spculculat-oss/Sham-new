@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T13:24:57.527Z",
- "nextUpdateAt": "2026-12-01T01:24:57.527Z",
+ "updatedAt": "2026-12-01T05:44:38.399Z",
+ "nextUpdateAt": "2026-12-01T17:44:38.399Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,16 +10,64 @@
  },
  "sources": [
   {
-   "name": "Martin Cid Magazine",
+   "name": "Auparfum",
+   "count": 4
+  },
+  {
+   "name": "Wisevoter",
    "count": 2
   },
   {
-   "name": "Unidivers",
+   "name": "Premium Beauty News",
    "count": 2
+  },
+  {
+   "name": "7NEWS",
+   "count": 1
+  },
+  {
+   "name": "ELLE",
+   "count": 1
+  },
+  {
+   "name": "ad-hoc-news.de",
+   "count": 1
+  },
+  {
+   "name": "NewBeauty",
+   "count": 1
+  },
+  {
+   "name": "هبة سبور",
+   "count": 1
+  },
+  {
+   "name": "Grazia",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
   },
   {
    "name": "IndexBox",
-   "count": 2
+   "count": 1
+  },
+  {
+   "name": "Retail Beauty",
+   "count": 1
+  },
+  {
+   "name": "The Irish Sun",
+   "count": 1
+  },
+  {
+   "name": "CASRAI",
+   "count": 1
+  },
+  {
+   "name": "lematinsports",
+   "count": 1
   },
   {
    "name": "Happi | Household And Personal Products Industry",
@@ -60,65 +108,369 @@
   {
    "name": "Gulf News",
    "count": 1
-  },
-  {
-   "name": "Il Sole 24 ORE",
-   "count": 1
-  },
-  {
-   "name": "Le Monde.fr",
-   "count": 1
-  },
-  {
-   "name": "Challenges",
-   "count": 1
-  },
-  {
-   "name": "GQ South Africa",
-   "count": 1
-  },
-  {
-   "name": "Investing.com South Africa",
-   "count": 1
-  },
-  {
-   "name": "Bloomberg.com",
-   "count": 1
-  },
-  {
-   "name": "Marie Claire",
-   "count": 1
-  },
-  {
-   "name": "وكالة عمون الاخبارية",
-   "count": 1
-  },
-  {
-   "name": "الإمارات اليوم",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "Daily Record",
-   "count": 1
-  },
-  {
-   "name": "Paris Select Book",
-   "count": 1
-  },
-  {
-   "name": "Vanguard News",
-   "count": 1
-  },
-  {
-   "name": "The Business Standard",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nbfoqii",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTBDQ1luU3NQN0l2V0pSNF85dWVjc0l6MXEtU0xZMVBBc1F1TWppR0dTQ3RRZnYtWnhNZmpvMkx6NW9neENkSXZ5Z0pCNzVzdklxMmxZNmhtUmljc2FDT1ZfcmgzZWdpaTVKRGZreHB2bTVLcHdBODhuSGV6OTB0LWdlRjRHdVZObDQ2MVJ4ZmJRT2pXUUdxb0U3bW4tV3JheVB2VmFDZjA2MVkxSFl5YVZlRk02T0RGd0dWNzZrQjVNbUXSAcgBQVVfeXFMUGVraldZbGc5Vy1tNE9JbnRFZDRUckVWWE1YNEJWY0V5b29uelRIUGNNMjVwbGlYSk1RaTdkbnFiQnRPWHN0QXRzNHFoOWZia2x1SDB2bVRhYWlFcGNmNm9ZckpTQ2V0WTgzNml1Q09JSUJEVWNtSzNVdWJ3VkpkdlN2LWE3cnlKMjNZemdvZF92d0NRNUNGS1RhM2F1WTRlYTJUNTRoMklsU3dueU1HeGNXZXB1dS14TElFVUlKV010bnhsOUI5YjE?oc=5",
+   "source": "7NEWS",
+   "publishedAt": "2026-12-01T04:38:00.000Z",
+   "original": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents",
+    "en": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents"
+   },
+   "summary": {
+    "ar": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents",
+    "en": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents"
+   }
+  },
+  {
+   "id": "n1wsztkv",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlJ5VlJoV0RWRF95dElxdm9rMUJzd0lkenJLWlhrM3U2UmRzanhReFFYa2FEaDZDVUY4WGo4aUZJd0xHa3ltLVhaYUZaZ3FLbHZfWm9iR1V0bmM5WUoyblpxbTVjcEhtQUtIYTNRVXNqOUhWQXhMb0pfaGtxQWRsTg?oc=5",
+   "source": "Wisevoter",
+   "publishedAt": "2026-12-01T00:13:42.000Z",
+   "original": "CPL Aromas Acquires Brazil's Crecência Fragrance House",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "CPL Aromas Acquires Brazil's Crecência Fragrance House",
+    "en": "CPL Aromas Acquires Brazil's Crecência Fragrance House"
+   },
+   "summary": {
+    "ar": "CPL Aromas Acquires Brazil's Crecência Fragrance House",
+    "en": "CPL Aromas Acquires Brazil's Crecência Fragrance House"
+   }
+  },
+  {
+   "id": "n1vyccip",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVptQ29sZzZRemFQQ3RQTEVjbHIyZEVSLVBPR2N2c0U0Uy1oSTJ2Tkp2WVM3UDRrdk82Q2I4eEw5ZW9fTk5NaFpvclJlYlQ0UnVRd1B6T1JMQ1pPUk5BZEJnZjBGQ1hleURUbklwMDhlb0dIc04ydjhTcnFFeUdFYVJZRXFTdDFhYmNGVmJ1MF9CeHk3c09zT1IwMFpYcEhB?oc=5",
+   "source": "Wisevoter",
+   "publishedAt": "2026-11-30T23:51:40.000Z",
+   "original": "Givaudan Names Mayr-Harting Fragrance and Beauty President",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Givaudan Names Mayr-Harting Fragrance and Beauty President",
+    "en": "Givaudan Names Mayr-Harting Fragrance and Beauty President"
+   },
+   "summary": {
+    "ar": "Givaudan Names Mayr-Harting Fragrance and Beauty President",
+    "en": "Givaudan Names Mayr-Harting Fragrance and Beauty President"
+   }
+  },
+  {
+   "id": "n1jtrw0",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2enlkb0pOY2cwajdjZ1Z1WG95R2VpTTRORW8zREZTUW9SamlaZEl2SG8xX2ZRS3NWdDJnTzRac2U0eW1fNkhiZnU2VWVHVWRyWmhvYUk2U1VGX1dLSW5ISF9QdzZNVi1mMml1Xzh3?oc=5",
+   "source": "ELLE",
+   "publishedAt": "2026-11-30T23:50:10.000Z",
+   "original": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer",
+    "en": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer"
+   },
+   "summary": {
+    "ar": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer",
+    "en": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer"
+   }
+  },
+  {
+   "id": "nmvvnkh",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWh6LUhXQ0JUZUtDNy02eFF2ZV9hUDk0c1F1RVp1ZkJLN2l5cjB2WVlaU3pwT1BzT21iYjNJbDhrVTBfcW1GR3UxNXp1akRycG5zbHRyYnhOcFFfRFpXTi1MMF9sSFp5bEt5RkloenJNYjRpRVptb0dmUnJBcmZHdEtPakc3RGx4TDY2RzRUajlJakpQWXlPN1NDOWU4aDAtV19nMkJhTGlWd3BFdzVLeWd6UkF5LW9OcUE?oc=5",
+   "source": "ad-hoc-news.de",
+   "publishedAt": "2026-11-30T23:27:30.000Z",
+   "original": "International Flavors & Fragrances stock faces £24.57m UK fine",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "International Flavors & Fragrances stock faces £24.57m UK fine",
+    "en": "International Flavors & Fragrances stock faces £24.57m UK fine"
+   },
+   "summary": {
+    "ar": "International Flavors & Fragrances stock faces £24.57m UK fine",
+    "en": "International Flavors & Fragrances stock faces £24.57m UK fine"
+   }
+  },
+  {
+   "id": "njl46ay",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XYnQ3aXFXRktiaWpJdmdoNGtyaWVUd2NRMWRScWxKeks5Wi1nSGl0TjlXWXZETUNiS1pFOXBQcVFCZ1h3MjI3dlBkVmVvbml1eEs0TndtQWpWaXluaTZYTVlMWFhab2NoSHhkNEVKOXEyQQ?oc=5",
+   "source": "NewBeauty",
+   "publishedAt": "2026-11-30T22:50:50.000Z",
+   "original": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals",
+    "en": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals"
+   },
+   "summary": {
+    "ar": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals",
+    "en": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals"
+   }
+  },
+  {
+   "id": "n3ik6uc",
+   "url": "https://www.premiumbeautynews.com/fr/cpl-aromas-se-developpe-au-bresil,28625",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-11-30T22:48:00.000Z",
+   "original": "CPL Aromas se développe au Brésil avec l'acquisition de Crecência, à São Paulo",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "CPL Aromas se développe au Brésil avec l'acquisition de Crecência, à São Paulo",
+    "en": "CPL Aromas se développe au Brésil avec l'acquisition de Crecência, à São Paulo"
+   },
+   "summary": {
+    "ar": "La maison de composition britannique a fait l'acquisition de Crecência Industria e Comercio de Fragancias Ltda, un fabricant de parfums basé à São Paulo, au Brésil. Cette transaction marque une nouvelle étape dans le développement de CPL Aromas en Amérique latine, après l'acquisition de Chemarome Brasil en 2022, et renforce sa position sur l'un des principaux marchés de la région. Entreprise familiale spécialisée dans la fabrication de parfums, pour les marchés de la parfumerie fine, des... - Br",
+    "en": "La maison de composition britannique a fait l'acquisition de Crecência Industria e Comercio de Fragancias Ltda, un fabricant de parfums basé à São Paulo, au Brésil. Cette transaction marque une nouvelle étape dans le développement de CPL Aromas en Amérique latine, après l'acquisition de Chemarome Brasil en 2022, et renforce sa position sur l'un des principaux marchés de la région. Entreprise familiale spécialisée dans la fabrication de parfums, pour les marchés de la parfumerie fine, des... - Br"
+   }
+  },
+  {
+   "id": "nncj7dt",
+   "url": "https://www.premiumbeautynews.com/en/cpl-aromas-expands-in-brazil-with,28624",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-11-30T22:46:00.000Z",
+   "original": "CPL Aromas expands in Brazil with the acquisition of São Paulo-based Crecência",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "CPL Aromas expands in Brazil with the acquisition of São Paulo-based Crecência",
+    "en": "CPL Aromas expands in Brazil with the acquisition of São Paulo-based Crecência"
+   },
+   "summary": {
+    "ar": "The British fragrance house has acquired Crecência Industria e Comercio de Fragancias Ltda, a family-owned fragrance company based in São Paulo, Brazil. The transaction marks a new step in CPL Aromas' expansion in Latin America following its 2022 acquisition of Chemarome Brasil and strengthens its position in one of the region's key beauty and personal care markets. Supplying customers in fine fragrance, home care, personal care and air fresheners, Crecência has developed a deep expertise... - I",
+    "en": "The British fragrance house has acquired Crecência Industria e Comercio de Fragancias Ltda, a family-owned fragrance company based in São Paulo, Brazil. The transaction marks a new step in CPL Aromas' expansion in Latin America following its 2022 acquisition of Chemarome Brasil and strengthens its position in one of the region's key beauty and personal care markets. Supplying customers in fine fragrance, home care, personal care and air fresheners, Crecência has developed a deep expertise... - I"
+   }
+  },
+  {
+   "id": "n17r1chs",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aVUE1Z3RqN2ZaR1hqTjZQTW01bER6VE9tVVhtRTZvM1JrU253ZDdkYWtwU2xjd3VVMUsxZnVpZHUwSUFZdGRNRGkwVWNzM2FtODlCRnJYajk?oc=5",
+   "source": "هبة سبور",
+   "publishedAt": "2026-11-30T22:42:47.000Z",
+   "original": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس",
+    "en": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس"
+   },
+   "summary": {
+    "ar": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس",
+    "en": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس"
+   }
+  },
+  {
+   "id": "n50gakx",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdW9xOTdKNVVfVm9SdlphSHRVZXVYeWtJa052YzJ4X1FkSHpjZlhFcUYzWVNoaVg5SjVYb2gwQlByQVRjaFRCTzdQRVNGTUcwV0ZpMUtOQzhFci1wNkVXc0V0RXQ0R0xKX2hfa1B2WjBHU0lpOGR4RzJldkRpWl9fTG5sTDVGTHMwbFc2UFlhQVdwMnJwaVdXRjB2MjZnSzVkT29IN2M0Wm9CeDE1WmNWWEk4T01YQkc1UlFoTW9CLUg3VWdfSnN5Y0FQRjN5R25fYWJ1SDU5UGpKVWZJS2ozOUdCS1RZcWs1eHJWdGV0blQ3RGlvTFl6YThVeXdKN01IVVVPNWFCVmM3aTNLZFY2dzlWdlhDSWRaQWFlUG93NE5EVTNEc0ZBTUpDTTVCS19td0ZuRA?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-11-30T22:00:22.000Z",
+   "original": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
+    "en": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage"
+   },
+   "summary": {
+    "ar": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
+    "en": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage"
+   }
+  },
+  {
+   "id": "n306hs5",
+   "url": "https://cafleurebon.com/nightshade-by-third-eye-fragrance-co-winner/?utm_source=rss&utm_medium=rss&utm_campaign=nightshade-by-third-eye-fragrance-co-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-11-30T21:31:43.000Z",
+   "original": "Nightshade by Third Eye Fragrance Co. Winner",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "Nightshade by Third Eye Fragrance Co. Winner",
+    "en": "Nightshade by Third Eye Fragrance Co. Winner"
+   },
+   "summary": {
+    "ar": "Nightshade by Third Eye Fragrance Co. was composed by award-winning perfumer Michael Nordstrand who created a complex cranberry focused perfume The post Nightshade by Third Eye Fragrance Co. Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Nightshade by Third Eye Fragrance Co. was composed by award-winning perfumer Michael Nordstrand who created a complex cranberry focused perfume The post Nightshade by Third Eye Fragrance Co. Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nb2ue91",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13WVdqX3ZYdk04aXkwN2ZCZ3MzRWkzazdZYjZCQmhVbkcxWDgwVktwakRIVnRxaFRRTVNzLVdNVEhtMkZiUFNVX0JOWERiNmtBMURXMl9teHRLZV9HcDdSMEEwZk5objR4VzVSZDFTTHBMZlla?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-11-30T21:15:21.000Z",
+   "original": "Bois Farine de L'Artisan parfumeur : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
+    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
+   },
+   "summary": {
+    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
+    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
+   }
+  },
+  {
+   "id": "n1u4cte3",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LSFc1T1JWS3d3N3BxNkNKX25HbUtSNVVDY2pqNk1Sa21vemwwRmcxMmtXaVhSU25iTW40Qi1fSHREZ3EyTVFNSkJNdWE0aHVXS0dHRnh5Nk8zd083ZDV3a1k5cWUwSlU?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-11-30T21:05:22.000Z",
+   "original": "Original Musk de Kiehl’s : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Original Musk de Kiehl’s : critique et avis",
+    "en": "Original Musk de Kiehl’s : critique et avis"
+   },
+   "summary": {
+    "ar": "Original Musk de Kiehl’s : critique et avis",
+    "en": "Original Musk de Kiehl’s : critique et avis"
+   }
+  },
+  {
+   "id": "n1vh5xvd",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTk1KbUVaaU5QQmxTZ3FZSVhZYXZZdVp2VEx6UjMzVVFBVThFQWR0NzFjZk94cElZcGpOaGV5TjlhcnluRk1aSU5XbmFKZW5sQ3hHbkNfWGR6Ukl2SlRRM1FqQ1F5NWxIaGc?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-11-30T20:56:42.000Z",
+   "original": "Eau des Baux de L'Occitane : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Eau des Baux de L'Occitane : critique et avis",
+    "en": "Eau des Baux de L'Occitane : critique et avis"
+   },
+   "summary": {
+    "ar": "Eau des Baux de L'Occitane : critique et avis",
+    "en": "Eau des Baux de L'Occitane : critique et avis"
+   }
+  },
+  {
+   "id": "numhd4u",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rLWk4U2xoYkphc2RFNF81STF1RjdyNF8yV0FQakljTm9VajBjS3Vua3BwRlQ0aGRkUVR1eFc1S25sanV1N1lhMnNNNjhKcE81UlVGRk15RXI2Z3EtVWpIWEctcEdmNGw0UWc?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-11-30T20:52:00.000Z",
+   "original": "Aziyadé de Parfum d'empire : critique et avis - Auparfum",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Aziyadé de Parfum d'empire : critique et avis - Auparfum",
+    "en": "Aziyadé de Parfum d'empire : critique et avis - Auparfum"
+   },
+   "summary": {
+    "ar": "Aziyadé de Parfum d'empire : critique et avis - Auparfum",
+    "en": "Aziyadé de Parfum d'empire : critique et avis - Auparfum"
+   }
+  },
+  {
+   "id": "nph1vma",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVp6VUhlT3FpaVZFTkZfSnJNZ1U3Mll5aTllVEpmbTJKNlhGblJ5YXBLaE56NXhQLTAtVmx4ZkduNVA4aFZ3VTR2NmYwR1Zyd2JyVXNnWDNDdnZCNjFIbmNlYmJvVkF5WHN3aW5JUS1DVWJYS1ZVOGVuWEs2U1VXbVFpZG8zYkZDMl9xY1l6cVlzeXplbTRvNG1nNllXWGx5bW1na2RkS3RtYWN2LVozZWFTNWoza25fa2Y4YVNyQ3BGd2c?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-11-30T20:46:07.000Z",
+   "original": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics",
+    "en": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics"
+   },
+   "summary": {
+    "ar": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics",
+    "en": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics"
+   }
+  },
+  {
+   "id": "n6yu8zt",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPalJZbEQyVXpDeENCcVNHc2R0WEs3Y2poNFI0T0F1eHFxTmttN2gwRTdRWjJMT2Z6RmViV1VaWlBpMXBVSDd0ajBJR2NKZXo5azhOa1N6U2d0UDB2Q2pMaWNILWVwanoxUzRuR2NuN0ViQl9hbWhFYmlsYmdXSnZBRmxiRWhFOVRuUXkzTlU0Mjl0R042NGZTRWVSTQ?oc=5",
+   "source": "Retail Beauty",
+   "publishedAt": "2026-11-30T20:41:32.000Z",
+   "original": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal",
+    "en": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal"
+   },
+   "summary": {
+    "ar": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal",
+    "en": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal"
+   }
+  },
+  {
+   "id": "n1ods57z",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRVN6ZmpfeUVNbFdFcHFRaTE0MUdBaC1qVzk0S3pzbFN5NlJVdk5fRmZVQ3hXX3d2Uk42M3pETjBuRnVSc09PamJpcjNPc29qaEMydUIxTlFidVA2eF9PS3NlWDdWbWgxaHpUXzdnTy1kX3VtWXZRWEJFWEpWU0U3S0F0WVMyOEN6N2FPNEdkNEIxNkVNX1BvNTNHQQ?oc=5",
+   "source": "The Irish Sun",
+   "publishedAt": "2026-11-30T19:01:49.000Z",
+   "original": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion",
+    "en": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion"
+   },
+   "summary": {
+    "ar": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion",
+    "en": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion"
+   }
+  },
+  {
+   "id": "nfie5p7",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWpIZjMtbUFKNG4wMnZoV252Vl9nMGRCSUdUSktPRDZaWW15OUhPbzctYlNiLUtTel9YVHpEa1RDUV9JbGIzakMydDh2aTRYdHEwQzZ3QkMybE1lYzdyT05wZjhHamFIVTVSOXBCRDc4U2Mtd0xTSjlhMWxRNmU2Y3o2X2g4Z2VGbXl2Q2YwNG5qZjdQVjFEZ01paW1iSFVxQndaTHZaZmtfbTQ?oc=5",
+   "source": "CASRAI",
+   "publishedAt": "2026-11-30T18:53:32.000Z",
+   "original": "EU Fines Fragrance Chemical Cartel 471.9M Euros",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "EU Fines Fragrance Chemical Cartel 471.9M Euros",
+    "en": "EU Fines Fragrance Chemical Cartel 471.9M Euros"
+   },
+   "summary": {
+    "ar": "EU Fines Fragrance Chemical Cartel 471.9M Euros",
+    "en": "EU Fines Fragrance Chemical Cartel 471.9M Euros"
+   }
+  },
+  {
+   "id": "n1nvmd7e",
+   "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxQdTBnTVB0WW9ZSm1paUdkNkdPVHFKNHo4VlVLQjhlbkZtNzRFVXZFSm1ReEZnV2szWFNHYjVvSUFxTFE1bEdyb1U0THVDaHhvTndRdWQyUm1BZjJIdVo0X21pVU1CNmItRWpKMmlDRWNxdXZsLXVCdVZxaC1ic1BKODZEZkJNcDhBYUhYdUNVUXRIaWc0QS1rdGJBZTEzTmlYSHFCcHE5YlFsME4taElMaFdFUmR2eks4anZySlRxbEUwQWlLdjU4RUVCS0huVzBCM0trV3RXMl9ESnJaekVwVlh6UklhS0hFanZkWU44TnMtSU1KUF9TODB6QkdnUzhGUzM4bTVKdXZrelBDZVN0c3J5b2NYdDFocnZTdy16Y1BYY1BMX3dCcXUyNnRqRnVsN0Y4Mm1CUUQ4QWdRR1ZyR2h6NVVVQVV0STBLZVVXczM5M3dXTHgyZzVGQ3ZOQ3VUTkZncTJVZjk2dTFFUUw4eHJaM3NNTkt1RlBqdVRvWndFX1pkclNGRlUzZVZUZ3dRSGtMSjFJcWhmaUd4MnhGQ2FkWW5PSHJnS2I4X205Q1JEWUtCdDN4R19TVnhmc3lMYWRvUEQxR2pPNXJObnQzZnZ0eU01SFdyNmVCSGhFd09Wc1pBOWZZNmhXNXBBODBqRl9wSEVlRkpva0ZXYl9pVWU1ZHBKNGpyS1k4R1UwVmF3Y0NKUjFtQWVyMERQSkFrMlhENWdqUDgxdHlTWUVaSmxmb3VyaDZkbzRsNkpYSi1OM3dDMVp2cV9pbXRfejhhbTBJeHdXSzktVVp1Wm9CZ3Fpc3QyOGwzNlFwZFNqLUtuQjFnazh3LWRrRnB0cnM4UTBRaFFRdzhpdGJMRmtmSXh3dWN4RFdSS2VxMlRBeGJwQWlXdlQzeXpEUXV6WlQzVEE?oc=5",
+   "source": "lematinsports",
+   "publishedAt": "2026-11-30T18:50:00.000Z",
+   "original": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين",
+    "en": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين"
+   },
+   "summary": {
+    "ar": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين",
+    "en": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين"
+   }
+  },
   {
    "id": "n1bh0xu5",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0dpMlFyaVR4QndLcERwYlExbmpDdjN4bUhMaDN6TUYtT1ZEOXpkUXZJeWFwX0U1WnVwMjFjaXR0UFp4Z3BSb2FiQ0V0Y3pkeklrS215WjVfcU4zTmN0emJOcVJDbkNORGdMWjZiMDdGY0tBakRsSWF5UDk3R25mRi1zMS15UE0ydlRtMkV5LVJiRU1ubEZZ?oc=5",
@@ -297,366 +649,6 @@
    "summary": {
     "ar": "Love oud? These 5 Cyber Monday perfume deals deserve your attention",
     "en": "Love oud? These 5 Cyber Monday perfume deals deserve your attention"
-   }
-  },
-  {
-   "id": "n1akecih",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdTVna2ljXzdZcFlVcFVVcnRzMG1KT1U0ZzBBN29hWU9ZWndlSkVpTHRJaWZnbDlmVzlONEljNjJ2QzE0SDlkZDk5bEw3MXRvbzFDS0hrMlptZ3lHRzMwVnFKTC1mT21IVWs4bWVld3pWR0c1ckttVjhRbTkwMElOdG5Va1o5ak96elV5TlItX3pXbXYyVnJJaWhfYzFueFZXUXlCY2NCMWdPMDFIcXlZSW5IRQ?oc=5",
-   "source": "Il Sole 24 ORE",
-   "publishedAt": "2026-11-30T10:52:57.000Z",
-   "original": "In Madrid, Puig shines thanks to 1.2 billion in luxury perfume sales",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "In Madrid, Puig shines thanks to 1.2 billion in luxury perfume sales",
-    "en": "In Madrid, Puig shines thanks to 1.2 billion in luxury perfume sales"
-   },
-   "summary": {
-    "ar": "In Madrid, Puig shines thanks to 1.2 billion in luxury perfume sales",
-    "en": "In Madrid, Puig shines thanks to 1.2 billion in luxury perfume sales"
-   }
-  },
-  {
-   "id": "n12wse00",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNUxncWgtalQ4VWVhbkp6X0I1ZVpVZEtyc1JfWWh5ZncxM09zYVF2Sl8tNld2TV94OXBpWVltcEtkZFhiQ1RZVUF1OU9NVXVMdEotLVVKRzdacTVaMDJYZVJUUENRYnlsbmw0OGZDUUh3NFRPVmw3eDZOZlgyWUVaTEgtdUFOekxYZ2VPelAyOGFjSFFQN2E0d090R3BQZXlmZ1ZOWEJDb25yMlplSmRJVXlVd0hHOWo5NmFJZzNDZ05RWXJKbVhaT2NTZVI1TkhYSENHWC16VHZIRUtQaDZfNFNLRWlWTXFZd2ppaUEzREdGZjN0REZTUG95NF9yY0V3cUY0ZU8tUjQxQWZzeWxVTENLWjA0VzhWZkl2aVVESm1BOHExXzQ5cXZCZ1A2eV9mZ29R?oc=5",
-   "source": "Le Monde.fr",
-   "publishedAt": "2026-11-30T10:15:25.000Z",
-   "original": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
-    "en": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »"
-   },
-   "summary": {
-    "ar": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
-    "en": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »"
-   }
-  },
-  {
-   "id": "n7icvcy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQV9jS1BzQk1JZ3hYc1VEUVNHdDU3Z2tRemVNY2dRYnFIZHNCY3ZTdUo2TWhPenYzZ055aGFReGJaNWN6SEpUUGNoMDRSTDhtRV8zSUkwVTgwNnppWlhXdHd0Mi1odmpnM2NoVzdoMVM2YUF5akZKaDdsVlI3eHhjZW00QTRxX3pQcFotNXU0MmE?oc=5",
-   "source": "Challenges",
-   "publishedAt": "2026-11-30T10:00:00.000Z",
-   "original": "URBANBEAST : le parfum pour hommes ambitieux",
-   "lang": "fr",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "URBANBEAST : le parfum pour hommes ambitieux",
-    "en": "URBANBEAST : le parfum pour hommes ambitieux"
-   },
-   "summary": {
-    "ar": "URBANBEAST : le parfum pour hommes ambitieux",
-    "en": "URBANBEAST : le parfum pour hommes ambitieux"
-   }
-  },
-  {
-   "id": "nak95yc",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFJKMnRiaHhlT010YVJlY2JXMFRCZ01heVk3TEJKNGdTR3FuOTVFZ3F6STZKZHkyM2JWal96LVdoR3Z4dElwb0l0azQtQ3VHeWVhVXJPS09mT3Z2UmxOcUtiY2NYS0tQUVRNNFIwT3RGWUlwMXN4czdOQTg3SFVJcnpYRFlsUm83bEpNdkcxU1owdEtITG52clNIeFFOS1B5?oc=5",
-   "source": "GQ South Africa",
-   "publishedAt": "2026-11-30T09:53:29.000Z",
-   "original": "The citrusy fragrance with a distinctly Berlin edge",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The citrusy fragrance with a distinctly Berlin edge",
-    "en": "The citrusy fragrance with a distinctly Berlin edge"
-   },
-   "summary": {
-    "ar": "The citrusy fragrance with a distinctly Berlin edge",
-    "en": "The citrusy fragrance with a distinctly Berlin edge"
-   }
-  },
-  {
-   "id": "nki42no",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU291Q25MdVFOWV9HOWFhS1Q3WmJBbk1VUU1CeFk3SFB2UDhNcEFmNVdtTzJDZ3pCcktCa1ZfVTJ2bVFua0QtOWVGLWpPcllwUWFsUG1keUNSSEVvZWU4MkdNcjFIUXVndjhGeEJ0MUcyZzFnMk15NlNVYThvdC01N2NReXNHN3JBWE0wNWs0RkNCdm0zNzc2M3M4S3pZZi1pS1dKV0lRcFZ4akFMNEZfRHVtRGQyT0tZeHlwLWxvYUNjMHV5TzFKSw?oc=5",
-   "source": "Investing.com South Africa",
-   "publishedAt": "2026-11-30T09:33:45.000Z",
-   "original": "Puig shares gain on deal for 75% of Parfums de Marly owner Artessence By Investing.com",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Puig shares gain on deal for 75% of Parfums de Marly owner Artessence By Investing.com",
-    "en": "Puig shares gain on deal for 75% of Parfums de Marly owner Artessence By Investing.com"
-   },
-   "summary": {
-    "ar": "Puig shares gain on deal for 75% of Parfums de Marly owner Artessence By Investing.com",
-    "en": "Puig shares gain on deal for 75% of Parfums de Marly owner Artessence By Investing.com"
-   }
-  },
-  {
-   "id": "n1wwcum3",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQTFyOGh6ZFdQZ01femVoU0daOEl1akh1dzBCZHFONHhheGhLNHI3dkI1eWUzcHJEWmdncFhQTTFtaXhSdDBMaVl6VmU0b2JPSWs0YUlWMldNYWlQTzZHcWw0bDlxM1VGNi11dFJDMjRzMTEwcFZ4aEZNaG9iQUlRLUF1dw?oc=5",
-   "source": "Martin Cid Magazine",
-   "publishedAt": "2026-11-30T09:11:33.000Z",
-   "original": "Puig bets €1.2 billion on Parfums de Marly after Estée Lauder talks failed",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig bets €1.2 billion on Parfums de Marly after Estée Lauder talks failed",
-    "en": "Puig bets €1.2 billion on Parfums de Marly after Estée Lauder talks failed"
-   },
-   "summary": {
-    "ar": "Puig bets €1.2 billion on Parfums de Marly after Estée Lauder talks failed",
-    "en": "Puig bets €1.2 billion on Parfums de Marly after Estée Lauder talks failed"
-   }
-  },
-  {
-   "id": "n1nzyqb2",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3JiM1llVWp2LUprSHNMWHhXSjZ2dHllYzlrazV3a1FyYUx1anItUElMdG1YUTJKdzNZaFV5WGtsWXRRSGpGTzFpWWtjSkQ2VTN2WnE0cVVtZzRpVWFETC1EV0hTWFZMdkdrRjRScXJzSWhtajBvRmhyNlJPUUlCcjRLemhkWGU0eXFsTS1pcEhNODR1aUVNbmJCRWo5WmFiaDV1Q1FJcU51UDdHRkM4TXdtU09uWG5x?oc=5",
-   "source": "Martin Cid Magazine",
-   "publishedAt": "2026-11-30T09:11:33.000Z",
-   "original": "Puig s’offre Parfums de Marly pour 1,2 milliard d’euros après l’échec avec Estée Lauder",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig s’offre Parfums de Marly pour 1,2 milliard d’euros après l’échec avec Estée Lauder",
-    "en": "Puig s’offre Parfums de Marly pour 1,2 milliard d’euros après l’échec avec Estée Lauder"
-   },
-   "summary": {
-    "ar": "Puig s’offre Parfums de Marly pour 1,2 milliard d’euros après l’échec avec Estée Lauder",
-    "en": "Puig s’offre Parfums de Marly pour 1,2 milliard d’euros après l’échec avec Estée Lauder"
-   }
-  },
-  {
-   "id": "nkj3qyz",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUk9FZjdfWm40U3ZQWlFSMmRNUEgwYVlCR1N6bm10QVJ1R0dvUTkycUs3SEJPTkYzVk9qX2ZLZ2hGTnd2dlllZHlVUkJTaEZfaHJjLU5ONmRrZkRaNW0weGNpY3JnaVVlTWZYdXdTeWxkYkhJS2Z2c2lkaTNEbGVPSWQ5UnF0MWhHS0lvN2FVbkF3Qk5zdU5jU0VkaXRMaG5zSGNOSUdjMHE5QjZWelVxdjJMYw?oc=5",
-   "source": "Bloomberg.com",
-   "publishedAt": "2026-11-30T09:01:07.000Z",
-   "original": "Puig Splashes Cash in Deal to Buy Owner of Parfums de Marly",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig Splashes Cash in Deal to Buy Owner of Parfums de Marly",
-    "en": "Puig Splashes Cash in Deal to Buy Owner of Parfums de Marly"
-   },
-   "summary": {
-    "ar": "Puig Splashes Cash in Deal to Buy Owner of Parfums de Marly",
-    "en": "Puig Splashes Cash in Deal to Buy Owner of Parfums de Marly"
-   }
-  },
-  {
-   "id": "n15gj5yf",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXRiM1pvb194SVd2NVhIWTNHOTR0RkdVbkR4b2lxLXNDaDBkNkxhX0xENHFMYjhsWFZNUmJTMGJEeXd3WUNrMlEwSHJ3TFk3N3JZVXd2bE5wSkZPckpwUk1sQXZIeTNRaXFyZlBfT1hmbW5iRHVtZGxla0Y3T05JOHdoZG5UQUtQMHVQNjhpdXBSaXpaTUtxX0t0SXAyN1dxTUljZXhlamphdw?oc=5",
-   "source": "Marie Claire",
-   "publishedAt": "2026-11-30T08:32:44.000Z",
-   "original": "5 belles idées cadeaux à offrir aux amoureux de parfumerie de niche",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "5 belles idées cadeaux à offrir aux amoureux de parfumerie de niche",
-    "en": "5 belles idées cadeaux à offrir aux amoureux de parfumerie de niche"
-   },
-   "summary": {
-    "ar": "5 belles idées cadeaux à offrir aux amoureux de parfumerie de niche",
-    "en": "5 belles idées cadeaux à offrir aux amoureux de parfumerie de niche"
-   }
-  },
-  {
-   "id": "n2mxh29",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NRG5uQnBPbHlfVGNWMHdzRlN5aExyX1N3dnhNWDJfTlZkUDJNM2NuQUlxVGdPMzVfRmY5S0Y2MjhKUlB4VFNsZmtqbmFDSi1qU0lr?oc=5",
-   "source": "وكالة عمون الاخبارية",
-   "publishedAt": "2026-11-30T08:14:14.000Z",
-   "original": "مركز شباب وشابات أدر يختتم برنامج العزف على آلة العود",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "مركز شباب وشابات أدر يختتم برنامج العزف على آلة العود",
-    "en": "مركز شباب وشابات أدر يختتم برنامج العزف على آلة العود"
-   },
-   "summary": {
-    "ar": "مركز شباب وشابات أدر يختتم برنامج العزف على آلة العود",
-    "en": "مركز شباب وشابات أدر يختتم برنامج العزف على آلة العود"
-   }
-  },
-  {
-   "id": "n151r83x",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43cVVPN3Myd0tuOTUzaWR1eUFXR1BCRHdHandXWE1nTDhfM3hYeWtQdkVZUExQX1otWVItOTFoMnlzc0JFMmpTNUxHYVFEUHZhczh3LWZCNWRGODNZTHRBZ1pxSF9mUUtCdmlhcW02dzBRTkFiTFhTbDJpOF8?oc=5",
-   "source": "الإمارات اليوم",
-   "publishedAt": "2026-11-29T21:32:29.000Z",
-   "original": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى",
-    "en": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى"
-   },
-   "summary": {
-    "ar": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى",
-    "en": "شذى الخميّـس تخلّد نساء عائلتها في عطور.. لكل اسم حكاية وذكرى"
-   }
-  },
-  {
-   "id": "ndttvqm",
-   "url": "https://cafleurebon.com/cafleurebon-holiday-perfume-gift-guide-2026-plus-six-festive-scented-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-holiday-perfume-gift-guide-2026-plus-six-festive-scented-giveaways",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-11-29T21:06:14.000Z",
-   "original": "ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways",
-    "en": "ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways"
-   },
-   "summary": {
-    "ar": "Best Holiday Gifts for Perfume Lovers: Six unique scent-inspired finds to delight fragrance lovers throughout the festive season and beyond. The post ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Best Holiday Gifts for Perfume Lovers: Six unique scent-inspired finds to delight fragrance lovers throughout the festive season and beyond. The post ÇaFleureBon Holiday Perfume Gift Guide 2026 + Six Festive Scented Giveaways appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n4xx6px",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGFwbGRiMlVPVU9QSmhrRGhZTDdCNmp4SngycEpKd09UejVTWl84aFozWGhTdzhOb2VBYkd6dHJGSTlRcWdjOGJZSjdXeUFkbmpzUzc1eHVnaUxXeUI2MThleHZDLVpOSXl2MHhmTE9Cc0x3UGtxZXlPVU1wRGhYdU9fRUU5b1J5SlZPSGRRczV5dw?oc=5",
-   "source": "Unidivers",
-   "publishedAt": "2026-11-29T20:03:10.000Z",
-   "original": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille",
-    "en": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille"
-   },
-   "summary": {
-    "ar": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille",
-    "en": "Choco Late : quand la parfumerie met nos souvenirs d’hiver en bouteille"
-   }
-  },
-  {
-   "id": "naa5nup",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05ZlNic2p3TGFDODhZT1B1Ni1GRDJ6QjlCLTQtM3lHakdyU3NQQmg3MF9jaDFVRGIyb0VxbFVGZ2ZyMHhhSDZreDJzTk9Yb2RxMUJnQW1rM0Z5SGFVVnd6aUxBRXU?oc=5",
-   "source": "Unidivers",
-   "publishedAt": "2026-11-29T20:01:01.000Z",
-   "original": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau",
-    "en": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau"
-   },
-   "summary": {
-    "ar": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau",
-    "en": "Eyes On Me : quand le matcha quitte la tasse pour parfumer la peau"
-   }
-  },
-  {
-   "id": "n19x0bcg",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXptUnhBeGRXMGVJRURPWnNIbW1Yek5uNFliQk51TDkyTXV5RFc1NlRyYk1hM3VDbDQ3X1FtUHdGOEcwT2pjZHdadF9CZHlJRnVtejNRVEVDVUZLcGl5a0s4ZE91RU0wdkRFaFJvNVJWSXdlT2pVTjdfZml4VWZCOUlCMzF4YTNXQnJ4VVlJcEU0ellWcnhaQlkzZUI5eldoQmhGLXNKLWJUcDMwS3NpUzNEcTRyUHZGUUNtTkNEdXlLV0xWVmh5Y3BJMTBlT0Q2?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-11-29T19:36:06.000Z",
-   "original": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
-    "en": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics"
-   },
-   "summary": {
-    "ar": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
-    "en": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics"
-   }
-  },
-  {
-   "id": "nvbuu1j",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU3pTaEpVenRwVXJEZThyUE1vZ0F3dzhlTl8tNXRPaldhRTJIVndOZnpTNzJQZEFEeGhFXzFtZ2c0TFlHc3praUtvY21UR21rb3VEbDJiaFZjSlZCektBVjZvVDVKdWx0ZEd6cnJiREo1S3h2c1prWGNfMnVrd3pWUC1sd0dxTVdWcHptVHV6MktiWEpwTEtVNjJac2p6bWdpaDl5UUFjZ1o1Vms3NWVsMUJHNjV3TU9iNjIzdXdWMVM5cTd4dVlpWVhBbWF2UHd5VGZmNw?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-11-29T19:36:06.000Z",
-   "original": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques",
-    "en": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques"
-   },
-   "summary": {
-    "ar": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques",
-    "en": "Marché de la méthylionone à l'horizon 2035 : la parfumerie haut de gamme soutient la croissance - Actualités et statistiques"
-   }
-  },
-  {
-   "id": "nll8lvw",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmFfV0l2QW5HNHRnSmRDNHFScVdtN3c0VFZZMWtnTEU4aFpoMDA0VHZwSVd6TXdBX1AzcnB1Y1IwVGt4elR0cjhvTDNxY0xVVFJfV1hWWjQ5a2NJT2owc24zODBCYnp4WklMOVdicW1ESEZzXzh2Z3k4a2dCWF9nMm85ak82emdrRXRr0gGQAUFVX3lxTE5ibHNfOWtlZ21LRmNKaTY1WW9UcE9YUUxaX0FQYjlhRkh0MmZxNFZlcUF5V3YydHRTd2loVnFUSlNjT25zSVVSWkNCR0JSVzZSQkZFNU9ETExKbGJKa2h1ZTlOVW1hamU0azN3M3FuWFUwVXVhVEw3M1c4cW1sd0xMTFVFajFqaU9iNXhhUkNKZg?oc=5",
-   "source": "Daily Record",
-   "publishedAt": "2026-11-29T17:33:00.000Z",
-   "original": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50",
-    "en": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50"
-   },
-   "summary": {
-    "ar": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50",
-    "en": "'Vibrantly stupendous' designer perfume people ‘instantly fall for’ drops to £50"
-   }
-  },
-  {
-   "id": "n1jf6scv",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdHo4dGJJYWxCQmJMcVhPMThqcGpUSXY0ai00eVlQVHB1dEM3RTg3YmNMdzlDX0VjcFBuWjBveU9aVjdwZGZOZWRjenBpVzdLNVpmTENiWF8zTnNpbzZCeE9BNGZDeVdJdTZmRVdEeUxlSG1KWEJVSHN1ZUd2VWRsZFR4VGUtMkZfa3lueUJoRUZFYTM0MDNWWkRKaGY4YXVrcVZXemtKWGFvLXczS1pIcjNRSWFpN1NINjRVT2VzZ0p1NHdTY0trMEdCOWJvUWlDTHlBQUFFTktNeUgtTXcybENWY2U4aThRdno1TTh1QjNJNFRya2p4ZlJ5V0lobi1GOUF2RE1BMTgwdw?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-11-29T16:50:26.000Z",
-   "original": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille",
-    "en": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille"
-   },
-   "summary": {
-    "ar": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille",
-    "en": "Pour les fêtes, le Montblanc Patchouli Ink Eau de Parfum s'impose comme le cadeau signature aux notes d'encre, de musc blanc et de vanille"
-   }
-  },
-  {
-   "id": "nzx32q2",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVndEbkFGZWpyRXJfdU5JelV5MkVwbUNzLUotR21ndmxUaWFuVk83QmtDb3NuamhPUHlzNngwV21iaE9mRU5LTXRnSjNNQWx3b1ZJSHI3SEhkMEFTZzF0dlNZYjBBYnQwWFFLaEdZQ1RxV25VT0UwVDRNZ0xJN0pIVEp1NzZTZlhRa2ozcnIxb2h0T0ltTjk1U1JNdGVGR2fSAaQBQVVfeXFMUEpsUFBuWW1NRVNCT3VzaGozS3BMdDM3ZmNZY0hFY05lbVFpV1dEZDhsaU9Bamt5dkd6OVFwMzNWSlVSaGJiU1dDekJncFl4ZUNBQlBlanBsM3VSeHhlOGlnT2E5TFgyNU43aDR4OWdIXzVXWEtfQl9pM2R2UjZuR2h6MHQzcVJ5SVRDbXc2U3lJdEt1b20xT3NOUV9EemFCNGxmME8?oc=5",
-   "source": "Vanguard News",
-   "publishedAt": "2026-11-29T16:28:12.000Z",
-   "original": "Scentified to create jobs by exporting Nigerian-made perfumes",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Scentified to create jobs by exporting Nigerian-made perfumes",
-    "en": "Scentified to create jobs by exporting Nigerian-made perfumes"
-   },
-   "summary": {
-    "ar": "Scentified to create jobs by exporting Nigerian-made perfumes",
-    "en": "Scentified to create jobs by exporting Nigerian-made perfumes"
-   }
-  },
-  {
-   "id": "njk1q3",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzZJamc2TTIyVURHR1JZdWItRktxZl9OM1dTNEZvVWNIU1RXVUdsSUdQYzQ2LUhpQVRvdkVuU2lvTzdFYlJmb3VqSkxMb1hmVVVjWFJBbDRlMEdzaTBtMFhhT2sxZzNtNlh3U01HeHF0MV9rMVVnTDN0T2t6RWIzODFWaURiZW1PNzRfTzZqREh2REk?oc=5",
-   "source": "The Business Standard",
-   "publishedAt": "2026-11-29T15:45:50.000Z",
-   "original": "6 hair perfumes that deserve a place on your vanity",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "6 hair perfumes that deserve a place on your vanity",
-    "en": "6 hair perfumes that deserve a place on your vanity"
-   },
-   "summary": {
-    "ar": "6 hair perfumes that deserve a place on your vanity",
-    "en": "6 hair perfumes that deserve a place on your vanity"
    }
   }
  ]
