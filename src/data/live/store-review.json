@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T16:08:15.163Z",
+ "updatedAt": "2026-12-01T07:16:02.008Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 332,
-  "warn": 782,
+  "ok": 316,
+  "warn": 798,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-11-30T16:07:14.727Z",
+  "at": "2026-12-01T07:15:19.695Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.2693,
+    "rate": 13.2004,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.2693,
+  "rate": 13.2004,
   "prices": {
    "count": 1063,
-   "min": 580,
-   "median": 3240,
+   "min": 515,
+   "median": 3195,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 60473
+  "durationMs": 42337
  },
  "items": [
   {
@@ -4058,14 +4058,104 @@
    "page": "p/celine-pour-femme-by-volare-100-ml-for-women-391.html"
   },
   {
+   "sku": "ZIM-392",
+   "id": 392,
+   "name": "Kibria Glory by Zimaya 100ml Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kibria-glory-by-zimaya-100ml-women-392.html"
+  },
+  {
+   "sku": "ARD-393",
+   "id": 393,
+   "name": "Mousuf Wardi by Ard Al Zaafaran 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/mousuf-wardi-by-ard-al-zaafaran-100-ml-for-women-393.html"
+  },
+  {
+   "sku": "ZIM-394",
+   "id": 394,
+   "name": "Kibria Supremo by Zimaya 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kibria-supremo-by-zimaya-100ml-394.html"
+  },
+  {
+   "sku": "AFN-395",
+   "id": 395,
+   "name": "9PM Elixir by Afnan 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/9pm-elixir-by-afnan-100ml-edp-men-395.html"
+  },
+  {
+   "sku": "ZIM-396",
+   "id": 396,
+   "name": "Oscar Platinum by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oscar-platinum-by-zimaya-100ml-edp-unisex-396.html"
+  },
+  {
+   "sku": "AFN-397",
+   "id": 397,
+   "name": "9AM Dive by Afnan EDP 100 ml For Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/9am-dive-by-afnan-edp-100-ml-for-men-397.html"
+  },
+  {
    "sku": "ARD-398",
    "id": 398,
    "name": "Rose Paris Ard Al Zaafaran 100 ml EDP Women",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/rose-paris-ard-al-zaafaran-100-ml-edp-women-398.html"
+  },
+  {
+   "sku": "MAI-399",
+   "id": 399,
+   "name": "Eternal Touch by Maison Alhambra 80ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/eternal-touch-by-maison-alhambra-80ml-edp-399.html"
+  },
+  {
+   "sku": "ARD-400",
+   "id": 400,
+   "name": "Amal Ard Al Zaafaran 100ml Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/amal-ard-al-zaafaran-100ml-women-400.html"
   },
   {
    "sku": "ARD-401",
@@ -4073,6 +4163,7 @@
    "name": "Ameerat Al Arab Princess of Arabia 50ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/ameerat-al-arab-princess-of-arabia-50ml-401.html"
@@ -4095,9 +4186,31 @@
    "name": "Baroque Rouge Extrait 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/baroque-rouge-extrait-100ml-by-maison-alhambra-403.html"
+  },
+  {
+   "sku": "ALW-404",
+   "id": 404,
+   "name": "Al Layl by Al Wataniah 100ml EDP for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-layl-by-al-wataniah-100ml-edp-for-men-404.html"
+  },
+  {
+   "sku": "ARD-405",
+   "id": 405,
+   "name": "Ahubbak Love In Paris EDP 100ml Zaafaran",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ahubbak-love-in-paris-edp-100ml-zaafaran-405.html"
   },
   {
    "sku": "MAI-406",
@@ -4105,9 +4218,55 @@
    "name": "Belgravia by Maison Asrar Eau de Parfum",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/belgravia-by-maison-asrar-eau-de-parfum-406.html"
+  },
+  {
+   "sku": "ALW-407",
+   "id": 407,
+   "name": "Zaeem by Al Wataniah Perfume for Men 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/zaeem-by-al-wataniah-perfume-for-men-100ml-edp-407.html"
+  },
+  {
+   "sku": "ARD-408",
+   "id": 408,
+   "name": "Hayaati Oud by Ard Al Zaafaran 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hayaati-oud-by-ard-al-zaafaran-100ml-edp-unisex-408.html"
+  },
+  {
+   "sku": "ZIM-409",
+   "id": 409,
+   "name": "Noor Oud Dubai by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/noor-oud-dubai-by-zimaya-100ml-edp-unisex-409.html"
+  },
+  {
+   "sku": "MAI-410",
+   "id": 410,
+   "name": "Jean Lowe Fraiche by Maison Alhambra - 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/jean-lowe-fraiche-by-maison-alhambra-100-ml-unisex-410.html"
   },
   {
    "sku": "AFN-411",
@@ -4115,6 +4274,8 @@
    "name": "Supremacy Gold by Afnan Perfumes – 100 ml (Women)",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/supremacy-gold-by-afnan-perfumes-100-ml-women-411.html"
@@ -4125,6 +4286,8 @@
    "name": "Supremacy Silver by Afnan 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/supremacy-silver-by-afnan-100ml-edp-men-412.html"
@@ -4135,6 +4298,8 @@
    "name": "Supremacy Noir by Afnan 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/supremacy-noir-by-afnan-100ml-edp-men-413.html"
@@ -4145,9 +4310,33 @@
    "name": "Your Touch Intense by Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/your-touch-intense-by-maison-alhambra-100ml-414.html"
+  },
+  {
+   "sku": "ZIM-415",
+   "id": 415,
+   "name": "Rabab Gems by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/rabab-gems-by-zimaya-100ml-edp-unisex-415.html"
+  },
+  {
+   "sku": "ARM-416",
+   "id": 416,
+   "name": "Odyssey Wild One Gold Edition by Armaf 100ml Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/odyssey-wild-one-gold-edition-by-armaf-100ml-men-416.html"
   },
   {
    "sku": "ARM-421",
