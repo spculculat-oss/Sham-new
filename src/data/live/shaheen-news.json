@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T05:44:38.399Z",
- "nextUpdateAt": "2026-12-01T17:44:38.399Z",
+ "updatedAt": "2026-12-02T13:04:48.552Z",
+ "nextUpdateAt": "2026-12-03T01:04:48.552Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,8 +10,8 @@
  },
  "sources": [
   {
-   "name": "Auparfum",
-   "count": 4
+   "name": "شبكة تواصل الإخبارية",
+   "count": 3
   },
   {
    "name": "Wisevoter",
@@ -20,6 +20,74 @@
   {
    "name": "Premium Beauty News",
    "count": 2
+  },
+  {
+   "name": "Cebu Daily News",
+   "count": 1
+  },
+  {
+   "name": "جريدة المغرب",
+   "count": 1
+  },
+  {
+   "name": "Cosmetics Business",
+   "count": 1
+  },
+  {
+   "name": "بيلبورد عربية",
+   "count": 1
+  },
+  {
+   "name": "License Global",
+   "count": 1
+  },
+  {
+   "name": "NationalWorld",
+   "count": 1
+  },
+  {
+   "name": "جريدة المال",
+   "count": 1
+  },
+  {
+   "name": "شرشال نيوز",
+   "count": 1
+  },
+  {
+   "name": "WWD",
+   "count": 1
+  },
+  {
+   "name": "TheIndustry.beauty",
+   "count": 1
+  },
+  {
+   "name": "Sortir à Paris",
+   "count": 1
+  },
+  {
+   "name": "Alayam.com",
+   "count": 1
+  },
+  {
+   "name": "جريدة الطريق",
+   "count": 1
+  },
+  {
+   "name": "elghad.news",
+   "count": 1
+  },
+  {
+   "name": "Inc42",
+   "count": 1
+  },
+  {
+   "name": "IFAB MEDIA",
+   "count": 1
+  },
+  {
+   "name": "TheBusinessDesk.com",
+   "count": 1
   },
   {
    "name": "7NEWS",
@@ -44,73 +112,369 @@
   {
    "name": "Grazia",
    "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "Retail Beauty",
-   "count": 1
-  },
-  {
-   "name": "The Irish Sun",
-   "count": 1
-  },
-  {
-   "name": "CASRAI",
-   "count": 1
-  },
-  {
-   "name": "lematinsports",
-   "count": 1
-  },
-  {
-   "name": "Happi | Household And Personal Products Industry",
-   "count": 1
-  },
-  {
-   "name": "RetailDetail EU",
-   "count": 1
-  },
-  {
-   "name": "IOL",
-   "count": 1
-  },
-  {
-   "name": "Liverpool Echo",
-   "count": 1
-  },
-  {
-   "name": "Cosmopolitan",
-   "count": 1
-  },
-  {
-   "name": "إقرأ نيوز",
-   "count": 1
-  },
-  {
-   "name": "TheIndustry.beauty",
-   "count": 1
-  },
-  {
-   "name": "Esquire India",
-   "count": 1
-  },
-  {
-   "name": "The Fashion Law",
-   "count": 1
-  },
-  {
-   "name": "Gulf News",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1c1o4m1",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1FNenloZnZYX2dCYjV3TWtFOEpEb01DX3d5MWVIVERCUTJZcnFlY19jU3VadUtyR2pfdWFIRml6ai1zdGJ3UWRkb0M0bG8wbVJPZHIzQmpHY0JFU3AzZFB0VzhKaUVWRk96Rnk1NlJHOTRRS2dZQmd0NVVFX2U0UlVIMkY5OGJjUWRKcDFGclRiWGk0VE9sZDdMY1lMYmpxTWVzWDJ2ODV2dVUxSTI4Rzd5MVFDemtHN0xibGpB0gHDAUFVX3lxTFBOX3IwR0lOREtVZmRBclhsd3d6UXdlaWczS203ZWFSSk9qMTl0Z05UOE01WVppR3k5cFpRa3VLRnNNaTIzZVFVdmcyTVYxQ3htT2JSQlhxU21PSWpQUm5IT2VkYzVicnJKVG1HaEk4YVNIaVR3VXFpOWFQcXpxQ1NNVTNtSWlwUW5vMmJTYlh3Y2FHblNGMEhzRzRYeXBPVXJTZU1Ka05ObGh5eW1aRkFFSVBoOWVRYlNEVXBBdXRJLTNPOA?oc=5",
+   "source": "Cebu Daily News",
+   "publishedAt": "2026-12-02T12:56:15.000Z",
+   "original": "AMATO launches first-ever perfume collection featuring five distinct fragrances",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "AMATO launches first-ever perfume collection featuring five distinct fragrances",
+    "en": "AMATO launches first-ever perfume collection featuring five distinct fragrances"
+   },
+   "summary": {
+    "ar": "AMATO launches first-ever perfume collection featuring five distinct fragrances",
+    "en": "AMATO launches first-ever perfume collection featuring five distinct fragrances"
+   }
+  },
+  {
+   "id": "n6tx3f0",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DVlhPWGFUZDdUQkhEMDdDSGdZaUVnTlpUN0hldjk1dVNTQy1lSWxNbmtxWWJ4dVh2a0RualVmd2Ria1BoNFVrcXpvdXo0SE10b1RB?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-02T12:51:19.000Z",
+   "original": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
+    "en": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه"
+   },
+   "summary": {
+    "ar": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
+    "en": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه"
+   }
+  },
+  {
+   "id": "n1mfnmvi",
+   "url": "https://news.google.com/rss/articles/CBMirwdBVV95cUxOYkswWTRJbzQxODRzc2w4OUpyWVVoQWw3U281eDc1ZGF5cWZtM1A5aWk1blRvSzlrNmk5Umh4Wml6VmNUMFJqSmxfQlIwZGZDMTVoRHpBYWF1ZlVpc2U1enZEeG41T3ctSDNMcl8xTXVPMWE2d1gwUHJQcUZNZlAybGVxUFF5YzJ5OVRhcHZfOV9tdmxBc0EzcGZfSEhuMWRJd3BhblpUc2U2ZXBYX00xUHVPLWZrMHBSNkhuSzVETGJRVDdGMTdrYXJCbkZQMHRKM1F1WDQxblBuRF9JYmVsUWdRZEl4VERzS1JBQ1psNVpBUVYxLW1jd3FiZFdrZ0hzS3F1dGprTDNzNUFmTmR4UG93RWhYVGl2UHNwQkYyVS1aVnAySExzSjBiamtSODdOVjJjSlQyVDQ3NWJXSTJCUFpoYzN6RWVGZFU2V3M0c0x6RmdPbzF0Yzl3UUJ5TG4xNjhhRzFUbjRYVnlRd3VENTVOS1dCRHg2ZkVjNVk5WGVJTzVwUXNpOVotdi0wY1hCOHRxYlVMS05RbUY0QUx4TzRxME9RdjMzTUQ4c3l3NEQzTE4yd0hnaHpXNTg4cHVOU05LNHlzV3FZLURFOGxIV1ZhZHBLSlVXbUdvN1FsQlZYbXhSZ3NOeW9GNHNSdHFOVWNfRGd2WW03TXphRU9UMk9qRkQwcWpLSGhiOVozMFl6Mzh0blc1dFBuVTg1WWNEZVZ2Und3SVlrUG9ocFZONVR2V080OU1yTVNfQVBTNzVtN3hsT2dQMmtpZnNPdmx0aG5XY3cwV3pEaFROQkhxYnVIalRxU2hTRlpoQmp1aHpGMkRCSlBFQkdlcGlvV2FVQkJfeVhyQ1BYcnlYN214R3dwNldfdEJ2V0Znb0F5NXhadzVMeDMyRnp1RVgzWmpDQ2lLLVRpTlBwWnU3QTAxX21wM3BfdTJEdXZhS0tkVGFfZHVnSlNEcFQ5ZWtzQjJEdDFxWE5STlRGNTdTdmFXVDQ0OExUVkVFcnJDLW5jN2tpc0VBRmwwdExsejJVN3FvRGlOTzRzWW9fcHpUT0NKWnk0bXozNkhBWGxQOVJDQmdBYkQxQXBtbGVsTGZoOGxMUC1kUE1XSFM1REp4MUNrZ2t1Sm81RzJQUVp4eGdtRm5MbjlWUFVnSmhxSUZXdmRNZzBWZTNXVzBpcGNKRmJsNEZLcG5wUnBGeWlrcDJnQjFnMG1peVJ3QnE4ZDZzWWtHWGs0bks2ME1PbWNLVDBn?oc=5",
+   "source": "جريدة المغرب",
+   "publishedAt": "2026-12-02T12:45:03.000Z",
+   "original": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟",
+    "en": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟"
+   },
+   "summary": {
+    "ar": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟",
+    "en": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟"
+   }
+  },
+  {
+   "id": "ncxzn20",
+   "url": "https://cosmeticsbusiness.com/loreal-first-gucci-beauty-launch-2027-licence-coty-end",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-02T12:41:00.000Z",
+   "original": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
+    "en": "L’Oréal’s first Gucci Beauty launch is coming in 2027"
+   },
+   "summary": {
+    "ar": "L’Oréal CFO Christophe Babule has revealed that the French beauty giant is already working on a new fragrance for Gucci, ahead of gaining the Kering-owned fashion brand’s beauty license from Coty",
+    "en": "L’Oréal CFO Christophe Babule has revealed that the French beauty giant is already working on a new fragrance for Gucci, ahead of gaining the Kering-owned fashion brand’s beauty license from Coty"
+   }
+  },
+  {
+   "id": "n11dkze8",
+   "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxNVXVQYXhZRkNId2tJb182VGtoMXlyRi1Vemsxa05UX0tkWldUbEp4WVJxWkhJLXp4WXBHbzRCYlQxS21ScU5VdzV3OWhXcnY5eDhwM1hpbEpuV3piUFlmZ3dHNXNBVWtWSlZsQjdsaVZXUjM2TmJUcWI4Mi1oUmpQV05zbHQ4eXhITzh3OXFVUEtjRWlmXzRuS2R1cmxfNnh5eWxGU3E2amNzdFYtcUJiZWNMN0tzREZmZVRSSl9TNWRwZEF3R2w4SVZRS2lEZ0JMZUR3d1B3bFBiMU1mZjJyVzBHOHpXSUpfNFVFOURScmdsOHVSY2ttUXlYS19OLXFUdW9ZM3BIUThEQmdWQ2xFUExXWjdFRVUyeElYWlJGTjhxSkpWUk5WeTRReWVfal9KWnVnNDJpQXB4bzRENWx1XzZ2WUNnMUVJbjFoMGFxZmI4M1BqcTVCX2l4dzltUkd4TkJzU0RubEw3WHluamtlSU9ZZE5WMGZqcllFd25iZTVOWFd4eEVvS210ZzVneUNwc01yUWE0Q2Fkb2ROR2xUR0hBcmNCRktqaEJ3dlVEZXBLRXZRcVBkaHozRWpaVUpQUHlwblhvQ2lNRWtEVEstdzJMa0w4TUxNRnhzMThWYmduYkJQS2RMNWR4SFhEY3BfWHl5Tng1bDNWM3FmTTBCMEU5dzY2dWUtRktrSzdONlgza1ZzTjhjUWVHMWRiX1BsU3YyV1VQLW8zZVJNaGEtd1NHVXpHV1lYSHc5OEpOUDFfYW9yN0E?oc=5",
+   "source": "بيلبورد عربية",
+   "publishedAt": "2026-12-02T12:31:51.000Z",
+   "original": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟",
+    "en": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟"
+   },
+   "summary": {
+    "ar": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟",
+    "en": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟"
+   }
+  },
+  {
+   "id": "nrb9igx",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTFsRDVLaGdGZV9hSmhROWE2dWZqdkMxM3hDcVJta1Jub2xQeU55ZXh1aXhFbVEweXVmejFKWGhpQWRlZ1ZocnJmc1JtZ1dKRzB2OW5aemlrS1RFWTlNUEEtZ3R5eTJJRGw2S0dwclpzOXBUbGsyZC15YTdXT3BTZXBsYUdhaFFWcXNraERPaWZmMTM1V2JwRmk1dFF6UnBzYXpwU0VRREpNdk9IMDlleE9kcw?oc=5",
+   "source": "License Global",
+   "publishedAt": "2026-12-02T12:15:19.000Z",
+   "original": "Mozi, Pantone Launch Aqua Splash Detergent Scent",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Mozi, Pantone Launch Aqua Splash Detergent Scent",
+    "en": "Mozi, Pantone Launch Aqua Splash Detergent Scent"
+   },
+   "summary": {
+    "ar": "Mozi, Pantone Launch Aqua Splash Detergent Scent",
+    "en": "Mozi, Pantone Launch Aqua Splash Detergent Scent"
+   }
+  },
+  {
+   "id": "nheu6yd",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnhGcHNqVlhWQ3VzT1hodFlGLTd0YzNSeHJfTzNtLWs2REVTUnY1bzhaQVhRSnI3YVVxeUFPbTdJelZMVl9xa2pOa0xtellGNUtjVHBBYk0yOEhZZ1VFSTREeG5ITVNHd1hBQnpzSlRBR0FHWGtrYzYtNW81VzdPMVhYZ3VLaEU?oc=5",
+   "source": "NationalWorld",
+   "publishedAt": "2026-12-02T11:28:58.000Z",
+   "original": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas",
+    "en": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas"
+   },
+   "summary": {
+    "ar": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas",
+    "en": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas"
+   }
+  },
+  {
+   "id": "n1mhnh2h",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxON0VlVmVxYWJVT09DM1QxTTBXd0lWSlZhSU1OVGdCZFdiLUJkelBjSFpQTjhvclJkSEp6dHphYlVOakc2WW5aUE1pX2RFV1lTWXlQSHdhUTdjR1JhLW5vUDJVTU1POUFuOS04eXlIOFhXUTBBd185dWhmMU9IcWl3LUpKSHc0bUpIYXh1ZkdQZnVNNTFwVHlGNzBsa0dYelFFR0FpTEthZWxXMXFKYTJJQzg0UnlWZ3lSWklRRlVwbmNPY3ltUUFEeEZMNnFCV2d3eHFHRXNXVjBVeFZOY3NweDR6ek4tQmRfcE1rTTRxdXN1Sk1seHQzc3c0Y0N3VWVUVFZaMjZZN0xNX29WZC1FV1dCXzhpWG1CTHRDdXdZZW9hWXYxUlhnNGZNZ0FKM1Q4d0hZZWVGblZKdmp1NFQtNTVWYmVTcXZ4dEJjT1ZyMnprNkhDVFRpckNyU1dKY08tSm1rOThMd3pMc0VCOGc?oc=5",
+   "source": "جريدة المال",
+   "publishedAt": "2026-12-02T11:28:48.000Z",
+   "original": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني",
+    "en": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني"
+   },
+   "summary": {
+    "ar": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني",
+    "en": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني"
+   }
+  },
+  {
+   "id": "ns1ak7c",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdGVnellneFA4LThsRmkyemplYmN3bkNEOEFvLXd3THdOUUFNektfbEFXUTFKMWZuaVpUTVBhMV9DVHpYTEFCMGxmYTJmN1pKaXdsQlBTLVRBSXZkeU5qOURWRFJmc1NKT2RoV3llQXNpclZXMVVjWktfVUJDMzM0YVB2S2VzX1lxdDBQNWZWM3BNNjNZNzhDdmV3RDktS1ZtWDlfX0M1c3lWN2V1c2JZWGdNZ2txN3lteFdJZHhWLTRRSWUxbTN2anNjOENLakc5SmZDb0hfbmcxVXh6dUhrdnRoLVhvck40dkV1RWxNeV9Eclg3QUR0NzZOckV4UFFqOFZ3UDllUXJ2MnRlRmpOWV8xSXZKZW80WDE4Qk82Y3RocjNKd2YtZjJLbV9SdGZiZG5rellMMWdWLXhGUXVocjFLcVd2azg?oc=5",
+   "source": "شرشال نيوز",
+   "publishedAt": "2026-12-02T11:15:51.000Z",
+   "original": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو",
+    "en": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو"
+   },
+   "summary": {
+    "ar": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو",
+    "en": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو"
+   }
+  },
+  {
+   "id": "n1g7256i",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KblFZNmp1VXljaFFOOUxIVE13Q29CbDY2RVdKR2NOYVJFLUZzdWx0VEVUN3dUTDV0R3pfMTVHdHdZZ1RGNy1aLWhPeWk3WWZDcngw?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-02T11:10:44.000Z",
+   "original": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو",
+    "en": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو"
+   },
+   "summary": {
+    "ar": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو",
+    "en": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو"
+   }
+  },
+  {
+   "id": "n1rw5uo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObms1Y3l4MnF2dUNuMFJQVW5vWnF2LVcwQ0FNUGZoU2lvcUs1X182dXJiVlRPdmlWQzFrcFdmR1FQMmt0bFBHRmdiMTFsRDRVU1dsdWZ6S1VGdjJlQUFRNTVEUHhQQ0JCZHo3SkZ4ZFBjLUlhenZSX0hybzlNTXdibzdXNUtXMkdHb0VoTFZ2dGM1MWN0cE5jVGJ2RHJka3R4UFo3WXlNNC1EVm1fRkNDbVNn?oc=5",
+   "source": "WWD",
+   "publishedAt": "2026-12-02T10:52:30.000Z",
+   "original": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
+    "en": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders"
+   },
+   "summary": {
+    "ar": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
+    "en": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders"
+   }
+  },
+  {
+   "id": "nz8t2xu",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSndER3U4OEVXenhITlVyWUhXWWZ3cnBsMXg1RGNJSHk1QTNYTXNfNVBzZTZoei1Gc1lWNTRUNms4MVN6SkpzNzdDbmxWbnN1LWNxcUxTQ1l4WlBxSy0tbC11OUpFVGdzLTRGakRMelhFVU1fZEY5ODZRWWVIemJoSGxIc204VmVTbVd2bllwQ2lPN2JmLVJTXzdqd1JHTXRiWFZKWlV6ZzdwUVBQYndfcU9laXU5SUhkV05QRG9HOTZpZWVnSFhrLUFEcUtSbUxDTmFWN0xRM2lmRnRqYVR4NkgzSnBYdWdPSDFlZElWck41WU1zZDVBSlJxaEhqUWM?oc=5",
+   "source": "TheIndustry.beauty",
+   "publishedAt": "2026-12-02T10:28:47.000Z",
+   "original": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand",
+    "en": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand"
+   },
+   "summary": {
+    "ar": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand",
+    "en": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand"
+   }
+  },
+  {
+   "id": "nez2sbg",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVndhNDNCY0pLUXVObDdHdkN0ZmVSRVAxOHBGVEctaUREdlpUY3FRc0szZlBsS2RpQTNGTkJHRkVmQWRQYmJuT1NJTzZ2azRYNFNz?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-02T10:15:09.000Z",
+   "original": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو",
+    "en": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو"
+   },
+   "summary": {
+    "ar": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو",
+    "en": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو"
+   }
+  },
+  {
+   "id": "n35f6eq",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVndKQlI3OTRCUkxiTE5UTk13Z2pLWERMUGxnWW1yNVFUMFZOd1dLOUVVUzZ3WTAyajJPbEpPekNBbHJlWHZfNHRad0t1eGM5Rm9qREVuN09weUV0cFNqNFNZVkd4N0VTb0Vvd1B6YXQ5RUw5N2xleUI5ajE3Y205ZS01MVlaVm9JSmZJMDZDSEVBWGtLM0lXTmtIa2tvY3VFNW9jWnoxcjZMcDVrdUY1a1I5bXB3cTlMTEJsM3VLWEpFdjVISXFxWkpiWnB0MHpkenNXSTloV0FQVmQ4X1Z1VkYtUlZidUhhWlYySnotdmhucGQtRHJJeUh4X3czZw?oc=5",
+   "source": "Sortir à Paris",
+   "publishedAt": "2026-12-02T10:00:02.000Z",
+   "original": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris",
+    "en": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris"
+   },
+   "summary": {
+    "ar": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris",
+    "en": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris"
+   }
+  },
+  {
+   "id": "nbgloaa",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcGlvTjJVdEQzc19PdjJORTc4YkxpQnRmREhGSlYwd3N5S3c0ZGJOQlhQbzJlM3pMb1NRVkhWcU1HQmNEZzZkZmp6ZkUxZWVSdkpMYjBIRzU3czVDamFrV1l6VHFJWXlBaHc?oc=5",
+   "source": "Alayam.com",
+   "publishedAt": "2026-12-02T09:56:37.000Z",
+   "original": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك",
+    "en": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك"
+   },
+   "summary": {
+    "ar": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك",
+    "en": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك"
+   }
+  },
+  {
+   "id": "n1he71qf",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5IRmU0Q2NkdjBmMThTN1doOFFrYmdjeEdkM0EzVDRJYXlwNGhxY3hVdFlOQ3BMUFd0WXlyeHFKMl84T1E4?oc=5",
+   "source": "جريدة الطريق",
+   "publishedAt": "2026-12-02T09:50:48.000Z",
+   "original": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة",
+    "en": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة"
+   },
+   "summary": {
+    "ar": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة",
+    "en": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة"
+   }
+  },
+  {
+   "id": "nqmj105",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE11OW5Db0hyZkdMdkx0VDJ3QU05RFc3WGxIaW9GcElWWU9xMGhpMGpYYk1uejNyamgzOXhISHQyOW8?oc=5",
+   "source": "elghad.news",
+   "publishedAt": "2026-12-02T09:39:37.000Z",
+   "original": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية",
+    "en": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية"
+   },
+   "summary": {
+    "ar": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية",
+    "en": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية"
+   }
+  },
+  {
+   "id": "nzuvioz",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2FuZ1FpV0NUWVJQdDktM3dOdlhwTGhhTXRYU0NTaktOejZ1WVZNUHZzT1lDeGRuTDJ0dmVUamU0NjlmMkFGRWZWUFBfQkg4OFp6VlJULVg2clg0Y3ctcE5KWXJqaWR0d2dxd082UEJuN0cxS093R3dNcEU4YUFwcmJVUlBCZGhUN3pDaEVhcl93R3pLZzFOag?oc=5",
+   "source": "Inc42",
+   "publishedAt": "2026-12-02T09:05:29.000Z",
+   "original": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+    "en": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution"
+   },
+   "summary": {
+    "ar": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+    "en": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution"
+   }
+  },
+  {
+   "id": "nu838f3",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzQmJyVkYyMGlZQVdTY3VxbFFmS094cU5BWi00UTdwMUtKQk5wOEo4V1V2bU43ZlZ0TEc3TnhhTmNkOVNTYlJQc3NSWWExb3UxbXVrU01Ia2JkQ0lWdk9DdEg4VEFjdw?oc=5",
+   "source": "IFAB MEDIA",
+   "publishedAt": "2026-12-02T08:57:43.000Z",
+   "original": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall",
+    "en": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall"
+   },
+   "summary": {
+    "ar": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall",
+    "en": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall"
+   }
+  },
+  {
+   "id": "n11s1q9q",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVJDSGpXY3lkNDVqTkp1Q3o2Smh3YmtSWVVlYkdzY2dZb1AyUlROYi1YMmJoeGpUTGRNNjZ2TS1kZFQ4Z2RjU0oyRnpVcnJLUnpKdkNuSFB5NmktS2pkcGpRWXQySVRCQ0t3R1lLYjd1NG0xcDRZZFktQlNNRGRsS0UxcjNaVjR3M1NJcjJHVGNxTV91dmQ0UFZTOUdrZndCTU9xZm0xTUV2THZCWGFid0NQOHFmeDRSQklYY0FvbjFQRjVYak1NRVRmNA?oc=5",
+   "source": "TheBusinessDesk.com",
+   "publishedAt": "2026-12-02T08:42:59.000Z",
+   "original": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble",
+    "en": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble"
+   },
+   "summary": {
+    "ar": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble",
+    "en": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble"
+   }
+  },
   {
    "id": "nbfoqii",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTBDQ1luU3NQN0l2V0pSNF85dWVjc0l6MXEtU0xZMVBBc1F1TWppR0dTQ3RRZnYtWnhNZmpvMkx6NW9neENkSXZ5Z0pCNzVzdklxMmxZNmhtUmljc2FDT1ZfcmgzZWdpaTVKRGZreHB2bTVLcHdBODhuSGV6OTB0LWdlRjRHdVZObDQ2MVJ4ZmJRT2pXUUdxb0U3bW4tV3JheVB2VmFDZjA2MVkxSFl5YVZlRk02T0RGd0dWNzZrQjVNbUXSAcgBQVVfeXFMUGVraldZbGc5Vy1tNE9JbnRFZDRUckVWWE1YNEJWY0V5b29uelRIUGNNMjVwbGlYSk1RaTdkbnFiQnRPWHN0QXRzNHFoOWZia2x1SDB2bVRhYWlFcGNmNm9ZckpTQ2V0WTgzNml1Q09JSUJEVWNtSzNVdWJ3VkpkdlN2LWE3cnlKMjNZemdvZF92d0NRNUNGS1RhM2F1WTRlYTJUNTRoMklsU3dueU1HeGNXZXB1dS14TElFVUlKV010bnhsOUI5YjE?oc=5",
@@ -289,366 +653,6 @@
    "summary": {
     "ar": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
     "en": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage"
-   }
-  },
-  {
-   "id": "n306hs5",
-   "url": "https://cafleurebon.com/nightshade-by-third-eye-fragrance-co-winner/?utm_source=rss&utm_medium=rss&utm_campaign=nightshade-by-third-eye-fragrance-co-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-11-30T21:31:43.000Z",
-   "original": "Nightshade by Third Eye Fragrance Co. Winner",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Nightshade by Third Eye Fragrance Co. Winner",
-    "en": "Nightshade by Third Eye Fragrance Co. Winner"
-   },
-   "summary": {
-    "ar": "Nightshade by Third Eye Fragrance Co. was composed by award-winning perfumer Michael Nordstrand who created a complex cranberry focused perfume The post Nightshade by Third Eye Fragrance Co. Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Nightshade by Third Eye Fragrance Co. was composed by award-winning perfumer Michael Nordstrand who created a complex cranberry focused perfume The post Nightshade by Third Eye Fragrance Co. Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nb2ue91",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13WVdqX3ZYdk04aXkwN2ZCZ3MzRWkzazdZYjZCQmhVbkcxWDgwVktwakRIVnRxaFRRTVNzLVdNVEhtMkZiUFNVX0JOWERiNmtBMURXMl9teHRLZV9HcDdSMEEwZk5objR4VzVSZDFTTHBMZlla?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-11-30T21:15:21.000Z",
-   "original": "Bois Farine de L'Artisan parfumeur : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
-    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
-   },
-   "summary": {
-    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
-    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
-   }
-  },
-  {
-   "id": "n1u4cte3",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LSFc1T1JWS3d3N3BxNkNKX25HbUtSNVVDY2pqNk1Sa21vemwwRmcxMmtXaVhSU25iTW40Qi1fSHREZ3EyTVFNSkJNdWE0aHVXS0dHRnh5Nk8zd083ZDV3a1k5cWUwSlU?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-11-30T21:05:22.000Z",
-   "original": "Original Musk de Kiehl’s : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Original Musk de Kiehl’s : critique et avis",
-    "en": "Original Musk de Kiehl’s : critique et avis"
-   },
-   "summary": {
-    "ar": "Original Musk de Kiehl’s : critique et avis",
-    "en": "Original Musk de Kiehl’s : critique et avis"
-   }
-  },
-  {
-   "id": "n1vh5xvd",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTk1KbUVaaU5QQmxTZ3FZSVhZYXZZdVp2VEx6UjMzVVFBVThFQWR0NzFjZk94cElZcGpOaGV5TjlhcnluRk1aSU5XbmFKZW5sQ3hHbkNfWGR6Ukl2SlRRM1FqQ1F5NWxIaGc?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-11-30T20:56:42.000Z",
-   "original": "Eau des Baux de L'Occitane : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Eau des Baux de L'Occitane : critique et avis",
-    "en": "Eau des Baux de L'Occitane : critique et avis"
-   },
-   "summary": {
-    "ar": "Eau des Baux de L'Occitane : critique et avis",
-    "en": "Eau des Baux de L'Occitane : critique et avis"
-   }
-  },
-  {
-   "id": "numhd4u",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rLWk4U2xoYkphc2RFNF81STF1RjdyNF8yV0FQakljTm9VajBjS3Vua3BwRlQ0aGRkUVR1eFc1S25sanV1N1lhMnNNNjhKcE81UlVGRk15RXI2Z3EtVWpIWEctcEdmNGw0UWc?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-11-30T20:52:00.000Z",
-   "original": "Aziyadé de Parfum d'empire : critique et avis - Auparfum",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Aziyadé de Parfum d'empire : critique et avis - Auparfum",
-    "en": "Aziyadé de Parfum d'empire : critique et avis - Auparfum"
-   },
-   "summary": {
-    "ar": "Aziyadé de Parfum d'empire : critique et avis - Auparfum",
-    "en": "Aziyadé de Parfum d'empire : critique et avis - Auparfum"
-   }
-  },
-  {
-   "id": "nph1vma",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVp6VUhlT3FpaVZFTkZfSnJNZ1U3Mll5aTllVEpmbTJKNlhGblJ5YXBLaE56NXhQLTAtVmx4ZkduNVA4aFZ3VTR2NmYwR1Zyd2JyVXNnWDNDdnZCNjFIbmNlYmJvVkF5WHN3aW5JUS1DVWJYS1ZVOGVuWEs2U1VXbVFpZG8zYkZDMl9xY1l6cVlzeXplbTRvNG1nNllXWGx5bW1na2RkS3RtYWN2LVozZWFTNWoza25fa2Y4YVNyQ3BGd2c?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-11-30T20:46:07.000Z",
-   "original": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics",
-    "en": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics"
-   },
-   "summary": {
-    "ar": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics",
-    "en": "Travel Size Hair Perfume Market To 2035: Travel Retail and Convenience Drive Growth - News and Statistics"
-   }
-  },
-  {
-   "id": "n6yu8zt",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPalJZbEQyVXpDeENCcVNHc2R0WEs3Y2poNFI0T0F1eHFxTmttN2gwRTdRWjJMT2Z6RmViV1VaWlBpMXBVSDd0ajBJR2NKZXo5azhOa1N6U2d0UDB2Q2pMaWNILWVwanoxUzRuR2NuN0ViQl9hbWhFYmlsYmdXSnZBRmxiRWhFOVRuUXkzTlU0Mjl0R042NGZTRWVSTQ?oc=5",
-   "source": "Retail Beauty",
-   "publishedAt": "2026-11-30T20:41:32.000Z",
-   "original": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal",
-    "en": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal"
-   },
-   "summary": {
-    "ar": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal",
-    "en": "Puig strengthens luxury fragrance portfolio with €1.2 billion deal"
-   }
-  },
-  {
-   "id": "n1ods57z",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRVN6ZmpfeUVNbFdFcHFRaTE0MUdBaC1qVzk0S3pzbFN5NlJVdk5fRmZVQ3hXX3d2Uk42M3pETjBuRnVSc09PamJpcjNPc29qaEMydUIxTlFidVA2eF9PS3NlWDdWbWgxaHpUXzdnTy1kX3VtWXZRWEJFWEpWU0U3S0F0WVMyOEN6N2FPNEdkNEIxNkVNX1BvNTNHQQ?oc=5",
-   "source": "The Irish Sun",
-   "publishedAt": "2026-11-30T19:01:49.000Z",
-   "original": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion",
-    "en": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion"
-   },
-   "summary": {
-    "ar": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion",
-    "en": "Kylie Jenner hits huge milestone with iconic scent as TV star helps boost global perfume market to record £47billion"
-   }
-  },
-  {
-   "id": "nfie5p7",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWpIZjMtbUFKNG4wMnZoV252Vl9nMGRCSUdUSktPRDZaWW15OUhPbzctYlNiLUtTel9YVHpEa1RDUV9JbGIzakMydDh2aTRYdHEwQzZ3QkMybE1lYzdyT05wZjhHamFIVTVSOXBCRDc4U2Mtd0xTSjlhMWxRNmU2Y3o2X2g4Z2VGbXl2Q2YwNG5qZjdQVjFEZ01paW1iSFVxQndaTHZaZmtfbTQ?oc=5",
-   "source": "CASRAI",
-   "publishedAt": "2026-11-30T18:53:32.000Z",
-   "original": "EU Fines Fragrance Chemical Cartel 471.9M Euros",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "EU Fines Fragrance Chemical Cartel 471.9M Euros",
-    "en": "EU Fines Fragrance Chemical Cartel 471.9M Euros"
-   },
-   "summary": {
-    "ar": "EU Fines Fragrance Chemical Cartel 471.9M Euros",
-    "en": "EU Fines Fragrance Chemical Cartel 471.9M Euros"
-   }
-  },
-  {
-   "id": "n1nvmd7e",
-   "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxQdTBnTVB0WW9ZSm1paUdkNkdPVHFKNHo4VlVLQjhlbkZtNzRFVXZFSm1ReEZnV2szWFNHYjVvSUFxTFE1bEdyb1U0THVDaHhvTndRdWQyUm1BZjJIdVo0X21pVU1CNmItRWpKMmlDRWNxdXZsLXVCdVZxaC1ic1BKODZEZkJNcDhBYUhYdUNVUXRIaWc0QS1rdGJBZTEzTmlYSHFCcHE5YlFsME4taElMaFdFUmR2eks4anZySlRxbEUwQWlLdjU4RUVCS0huVzBCM0trV3RXMl9ESnJaekVwVlh6UklhS0hFanZkWU44TnMtSU1KUF9TODB6QkdnUzhGUzM4bTVKdXZrelBDZVN0c3J5b2NYdDFocnZTdy16Y1BYY1BMX3dCcXUyNnRqRnVsN0Y4Mm1CUUQ4QWdRR1ZyR2h6NVVVQVV0STBLZVVXczM5M3dXTHgyZzVGQ3ZOQ3VUTkZncTJVZjk2dTFFUUw4eHJaM3NNTkt1RlBqdVRvWndFX1pkclNGRlUzZVZUZ3dRSGtMSjFJcWhmaUd4MnhGQ2FkWW5PSHJnS2I4X205Q1JEWUtCdDN4R19TVnhmc3lMYWRvUEQxR2pPNXJObnQzZnZ0eU01SFdyNmVCSGhFd09Wc1pBOWZZNmhXNXBBODBqRl9wSEVlRkpva0ZXYl9pVWU1ZHBKNGpyS1k4R1UwVmF3Y0NKUjFtQWVyMERQSkFrMlhENWdqUDgxdHlTWUVaSmxmb3VyaDZkbzRsNkpYSi1OM3dDMVp2cV9pbXRfejhhbTBJeHdXSzktVVp1Wm9CZ3Fpc3QyOGwzNlFwZFNqLUtuQjFnazh3LWRrRnB0cnM4UTBRaFFRdzhpdGJMRmtmSXh3dWN4RFdSS2VxMlRBeGJwQWlXdlQzeXpEUXV6WlQzVEE?oc=5",
-   "source": "lematinsports",
-   "publishedAt": "2026-11-30T18:50:00.000Z",
-   "original": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين",
-    "en": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين"
-   },
-   "summary": {
-    "ar": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين",
-    "en": "إسماعيل العود: أشبال الأطلس لا يكتفون بالمشاركة.. هدفنا التتويج بمونديال الناشئين"
-   }
-  },
-  {
-   "id": "n1bh0xu5",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0dpMlFyaVR4QndLcERwYlExbmpDdjN4bUhMaDN6TUYtT1ZEOXpkUXZJeWFwX0U1WnVwMjFjaXR0UFp4Z3BSb2FiQ0V0Y3pkeklrS215WjVfcU4zTmN0emJOcVJDbkNORGdMWjZiMDdGY0tBakRsSWF5UDk3R25mRi1zMS15UE0ydlRtMkV5LVJiRU1ubEZZ?oc=5",
-   "source": "Happi | Household And Personal Products Industry",
-   "publishedAt": "2026-11-30T13:19:20.000Z",
-   "original": "Puig To Acquire 75% Stake in Parfums de Marly and Initio",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Puig To Acquire 75% Stake in Parfums de Marly and Initio",
-    "en": "Puig To Acquire 75% Stake in Parfums de Marly and Initio"
-   },
-   "summary": {
-    "ar": "Puig To Acquire 75% Stake in Parfums de Marly and Initio",
-    "en": "Puig To Acquire 75% Stake in Parfums de Marly and Initio"
-   }
-  },
-  {
-   "id": "nwzxklo",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHRvYXczWkhhNndCUVFJa2lQMmVhVUhDaXg3MVZNWU8yWk5WSjZhQi03bU44bVVBUjZ4aWhBM21hbnFMd09iOFFuT0ZzRXF4SkNDMzhqS0pUaDVHUDZZWGw2V29sWko2QkcxMEpWWU9aZFlMT0pTN1VFdzlHbUFONmtwWTNSYWlfZ3ZuLUpYMXpHT3ZsdmRlci01R2NMWm1tT19kMktsWVE4YzhDaWh6UlgyZHFCXzhNSzZR?oc=5",
-   "source": "RetailDetail EU",
-   "publishedAt": "2026-11-30T13:04:26.000Z",
-   "original": "Puig pays 1.2 billion euros for the niche perfume brands Marly and Initio",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig pays 1.2 billion euros for the niche perfume brands Marly and Initio",
-    "en": "Puig pays 1.2 billion euros for the niche perfume brands Marly and Initio"
-   },
-   "summary": {
-    "ar": "Puig pays 1.2 billion euros for the niche perfume brands Marly and Initio",
-    "en": "Puig pays 1.2 billion euros for the niche perfume brands Marly and Initio"
-   }
-  },
-  {
-   "id": "n14h987d",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14QkFrLVV2SVhYWWJtcFRRWXZGQTdQYmg1bTYzdWVaaWhtbGtQSWRJcVVQUzZhX2tRRFRuemhnVjhjRWVaUlZNV1VIODZZM1Y4YVZoQkRhLW0xQVJ4RUV3TVROWXB1QWJ0OGc?oc=5",
-   "source": "IOL",
-   "publishedAt": "2026-11-30T12:59:00.000Z",
-   "original": "Top 10 most searched-for women's perfumes in the world ahead of Christmas",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Top 10 most searched-for women's perfumes in the world ahead of Christmas",
-    "en": "Top 10 most searched-for women's perfumes in the world ahead of Christmas"
-   },
-   "summary": {
-    "ar": "Top 10 most searched-for women's perfumes in the world ahead of Christmas",
-    "en": "Top 10 most searched-for women's perfumes in the world ahead of Christmas"
-   }
-  },
-  {
-   "id": "num5bfy",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk9tYW10dmRtZ1pxSURFb2xYdEcwZi02ek1qUDVhSDdCbjYyTnJESlNmc1pNTlNhQlpQUjdSRFFSVHZxX29lcklYQUZlemVkc3dHaUpLN0N0UkxWbTVOa1R1MFd5UjlMWTlocU04ZU5jcE1PNFJxdExHWTYxWDlmS05BUWhlSVZObGZ5QVB5b181ZlN2UDUxNktDa9IBoAFBVV95cUxOb2dETkVpTWJJZkhiRFhmSDBmdWg3bDV5Rno4eWEwbEVibE5OSFdnMlZucGxoVXRJZWdpSEgwRFFkYXNVWDJ2c2Z3VVZpYjlxNkF1a253QjVtdWF5X3hTb3ZjRXBHQ2VCY3hDVG51SEFHXzJXenBmcHdKWFhfb1NNR041Q0k1S0FfcTd3SWJCTGxUa19CSmpPZTk0X1Y3bDUt?oc=5",
-   "source": "Liverpool Echo",
-   "publishedAt": "2026-11-30T12:14:00.000Z",
-   "original": "‘Masterpiece’ perfume that's 'like vanilla heaven’ now £49 in last-chance deal",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "‘Masterpiece’ perfume that's 'like vanilla heaven’ now £49 in last-chance deal",
-    "en": "‘Masterpiece’ perfume that's 'like vanilla heaven’ now £49 in last-chance deal"
-   },
-   "summary": {
-    "ar": "‘Masterpiece’ perfume that's 'like vanilla heaven’ now £49 in last-chance deal",
-    "en": "‘Masterpiece’ perfume that's 'like vanilla heaven’ now £49 in last-chance deal"
-   }
-  },
-  {
-   "id": "n1ib2bbb",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUdYZjRackswcDVmQjlTQld1ZzZYWF9FX2kwaWhoa1gyS0ZrX2hlbFBlVGUxazNBSThUd3gtcTF1eFRqaDlVZW1qQnB0TkRSUlNLcjY5VWIxQm9iMF95cTg5azY5WWVEaVBKeHZYVXJPQjNVaDU4cVoxOW0ySERoNjlqRmo2bjU5SXVOV3hB?oc=5",
-   "source": "Cosmopolitan",
-   "publishedAt": "2026-11-30T11:58:08.000Z",
-   "original": "13 best winter perfumes that smell cosy, delicious and will get you the most compliments, starting at £6",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "13 best winter perfumes that smell cosy, delicious and will get you the most compliments, starting at £6",
-    "en": "13 best winter perfumes that smell cosy, delicious and will get you the most compliments, starting at £6"
-   },
-   "summary": {
-    "ar": "13 best winter perfumes that smell cosy, delicious and will get you the most compliments, starting at £6",
-    "en": "13 best winter perfumes that smell cosy, delicious and will get you the most compliments, starting at £6"
-   }
-  },
-  {
-   "id": "n8ukeyk",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaHQtWGdON2YzQ3l4bW1pMERjaUVZSnE2R3dONjVFemJvd0ZzVDVVakhCY0FuLUVidEhHWTJMU1VUcW1ISEtCWmFmMVAzQlNhbGdKSzVXaUNYNzQ3RXVKM3lPT0Z6bXBfbHF0ZzFEcVM0eDBZbkFPNGF3bF9XMFh3cUhkdVgweEVqQUtRcTZoM2pHRGJuaGltcXphSmJxRHhIRjlwU2JyOTdRbzk3T00xeVlVc3dfR01sRVpNLW4wUS1HU3pLZjh0YUdXVllWTWFVZVBkZUFrTHJ2ejZoZzBlOWR5amRFaTRKeVFUTFl3WlNGSlJmS0hqVjg3Yzc4T2xtTUlHV2NaN2Y5Vlo1SnNLSjNQNF9hLXdYLVVPbUdFMkZ3U3ZxOE1UNGhOMEZvbUoxZkhzSDBxcmVhRXhkSmJuUXVmNGJJYWRIblA0SWNLRQ?oc=5",
-   "source": "إقرأ نيوز",
-   "publishedAt": "2026-11-30T11:19:07.000Z",
-   "original": "جمارك مطار الإسكندرية تضبط محاولة تهريب عدد من عبوات العطور",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "جمارك مطار الإسكندرية تضبط محاولة تهريب عدد من عبوات العطور",
-    "en": "جمارك مطار الإسكندرية تضبط محاولة تهريب عدد من عبوات العطور"
-   },
-   "summary": {
-    "ar": "جمارك مطار الإسكندرية تضبط محاولة تهريب عدد من عبوات العطور",
-    "en": "جمارك مطار الإسكندرية تضبط محاولة تهريب عدد من عبوات العطور"
-   }
-  },
-  {
-   "id": "ns72l2b",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDN4RlZQM24zNS0wZ0xjRERacmtMUndYZ2pwYTVpMF80ZHdXS0ZrWU5IWE1DZVRyNmxtck9sMlZSWFdiS2JmZW5LS1B6cUZMWFhWMndYd2diRkYwZU5NcVN3RDVBOXVzOEs4Rmp5MDVnZ2d1MnduaXdpaGpXSDdPLWlvYmJrT2Q0alI1dUhjeVNkQ092MzN3LXZwVF8?oc=5",
-   "source": "TheIndustry.beauty",
-   "publishedAt": "2026-11-30T11:15:31.000Z",
-   "original": "Puig agrees €1.2bn deal for majority stake in Parfums de Marly owner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Puig agrees €1.2bn deal for majority stake in Parfums de Marly owner",
-    "en": "Puig agrees €1.2bn deal for majority stake in Parfums de Marly owner"
-   },
-   "summary": {
-    "ar": "Puig agrees €1.2bn deal for majority stake in Parfums de Marly owner",
-    "en": "Puig agrees €1.2bn deal for majority stake in Parfums de Marly owner"
-   }
-  },
-  {
-   "id": "n1yr7mmj",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY2lwV3BJRkxGZDlfSG5sSTk1UmVmNUZSaVF1VFItV18tNHhTVXVpalVSQTZVblpqTDJmTWphQ0JCczktcDZsQi01R3NxVlMxNlF6Q0xhb1Q0MTlzVFIwWDlxQXJxR193dVV5VnMwRElmZ1djUlZxZlhtMGpGcTFQUWdSeHFaX2p4TjNIRWozdHRfT1FhNG1vYmVCTXp4b3JsZ0FEMi1mTjYyTjdjVkZYazVIdFNLRmdxT0xyTlFKdDnSAc4BQVVfeXFMTTd3elVyX3VOeHBZLUxNQlZ6VjhaUVlpcTM1ODBpZ3dGbDB2cTdSNUcyUW5PT0dEWjgzaW5jY01GTGZXLTZOYkpJak1EVGVyYnFYYkdPZ1hqelYwODc2Y2tfM1M3M3ZMX3JaUUlTMTduU1JpU21JVnBTck5HWmVheFlvdVhWYTFfdG9hNms1NHJUSFVkTGpVVjhSaGV6RmJsSFJYWGE0SHZnNWUyaEhxV1dfRDBWNHI4NGhuNzRublZxdEtNS2lvVTdKd0xpUmc?oc=5",
-   "source": "Esquire India",
-   "publishedAt": "2026-11-30T11:12:23.000Z",
-   "original": "India's Perfumers Are On a Roll. These Are the Homegrown Fragrances Worth Wearing in 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "India's Perfumers Are On a Roll. These Are the Homegrown Fragrances Worth Wearing in 2026",
-    "en": "India's Perfumers Are On a Roll. These Are the Homegrown Fragrances Worth Wearing in 2026"
-   },
-   "summary": {
-    "ar": "India's Perfumers Are On a Roll. These Are the Homegrown Fragrances Worth Wearing in 2026",
-    "en": "India's Perfumers Are On a Roll. These Are the Homegrown Fragrances Worth Wearing in 2026"
-   }
-  },
-  {
-   "id": "n1w3l0vp",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWIta2tfZDdUS2FRbUo0cks1TTE1X09JbWNtYjN3V0NqYjBBazg3M0JncUtNNmFRUjNlMnZVc2UxQkxnX1FyRktBbzFfVWRqWmhBaUxiTS15elRGTGpBalQtb0FNN3Y4STJFNG16TmtWVkNwZTk5azROSmx3MG5EdHA2b0ppQzJaUW9mRUp1ZTFRVEFlYmFYY3J6QUQ?oc=5",
-   "source": "The Fashion Law",
-   "publishedAt": "2026-11-30T11:02:24.000Z",
-   "original": "What a $625M Fragrance Cartel Reveals About the Business of Beauty",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "What a $625M Fragrance Cartel Reveals About the Business of Beauty",
-    "en": "What a $625M Fragrance Cartel Reveals About the Business of Beauty"
-   },
-   "summary": {
-    "ar": "What a $625M Fragrance Cartel Reveals About the Business of Beauty",
-    "en": "What a $625M Fragrance Cartel Reveals About the Business of Beauty"
-   }
-  },
-  {
-   "id": "n97jmmk",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYW1RS0IwN0VPUXhuaWtlOTdCQmpkWUxDazN5SGhCVGJaNElncEJzRXVoQnBSZWVYVW5wVkVhc0Q0SFZiNWUxeWpOWTQyRlVVeWhhT2ZrbXdhTzlTZWhPUkExTXZOb0d0TWtLWVUxbG1HRXp5RGhMbDVZWS15Y0tKSHpzRE9mSU9sS3BWc3J1UmNPNlBULVBXcGhVYUNTUUhITzcyLWpqdFJPQUs2Nk4yOVF6ZDlIVWF4dmliWll2UDY4WXlIdEo40gHaAUFVX3lxTE9DLUxvZVlUM1Z5V2l4Q3NQck5wenJ6Y1JKanpPQW5YUlVRWlV2UnYzTE1MaDRDYTg3eGxSdnctdlB3NGUxZnFZcmZROF9nVElEY0x4c3ZaWFM5dy11OGtmUHRKVXJlODlyZ3VTV2lNYXk2SE9VXzhsSlVNanNJSjh3ZkV5Nkl2MFNfRUMzbGxyVzc5RjVqNlZzVHNZQlJ6b3A1RTRQaHhZSXExU0J4SUlDVzZleGJSdzkyNWxQYkJvQVpXNzNtbl9udUpnOVlCbkQwU1VUZk5pd0J3?oc=5",
-   "source": "Gulf News",
-   "publishedAt": "2026-11-30T11:00:00.000Z",
-   "original": "Love oud? These 5 Cyber Monday perfume deals deserve your attention",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Love oud? These 5 Cyber Monday perfume deals deserve your attention",
-    "en": "Love oud? These 5 Cyber Monday perfume deals deserve your attention"
-   },
-   "summary": {
-    "ar": "Love oud? These 5 Cyber Monday perfume deals deserve your attention",
-    "en": "Love oud? These 5 Cyber Monday perfume deals deserve your attention"
    }
   }
  ]
