@@ -25175,7 +25175,7 @@
       "nameAr": "Anarch by Maison Alhambra 100ml EDP Women",
       "nameEn": "Anarch by Maison Alhambra 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Anarch by Maison Alhambra – 100 ml Eau de Parfum for Women\nFragrance Notes:\nTop Notes: Bergamot, Mandarin\nHeart Notes: Rose, Jasmine, Orange Blossom\nBase Notes: Amber, Vanilla, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/anarch-alhambra-perfume-wanita-floral-sweet-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/anarch-alhambra-perfume-wanita-floral-sweet-100ml-edp.jpg",
@@ -25189,8 +25189,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.62,
-      "ourPrice": 3320,
+      "supplierPrice": 1243.04,
+      "ourPrice": 1865,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25200,40 +25200,41 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Anarch-Alh-7910",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 169,
-      "supplierSalePrice": 95,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 95,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/anarch/",
       "slug": "anarch-by-maison-alhambra-100ml-edp-women-417",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Mandarin"
-        ],
-        "heart": [
-          "Rose",
-          "Jasmine",
-          "Orange Blossom"
-        ],
-        "base": [
-          "Amber",
-          "Vanilla",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Citrus",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6291107459080",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 418,
@@ -25241,7 +25242,7 @@
       "nameAr": "Al Fouz by Zimaya 100ml EDP Unisex",
       "nameEn": "Al Fouz by Zimaya 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Al Fouz by Zimaya – 100 ml Eau de Parfum Unisex\nTop Notes: Amber, Saffron\nHeart Notes: Rose, Vanilla\nBase Notes: Musk, Oud",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/al-fouz-by-zimaya-100ml-edp-unisex-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/al-fouz-by-zimaya-100ml-edp-unisex-malaysia.jpg",
@@ -25255,8 +25256,8 @@
       ],
       "category": "مختلط",
       "brand": "Zimaya",
-      "supplierPrice": 2080.75,
-      "ourPrice": 3125,
+      "supplierPrice": 1701,
+      "ourPrice": 2555,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25266,39 +25267,41 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Al-Fouz-ed-9771",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 159,
-      "supplierSalePrice": 130,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 130,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/zimaya/al-fouz/",
       "slug": "al-fouz-by-zimaya-100ml-edp-unisex-418",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Amber",
-          "Saffron"
-        ],
-        "heart": [
-          "Rose",
-          "Vanilla"
-        ],
-        "base": [
-          "Musk",
-          "Oud"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Floral",
+        "Oud"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6290171073864",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 419,
@@ -25306,7 +25309,7 @@
       "nameAr": "Odyssey Spectra by Armaf 100ml EDP Men",
       "nameEn": "Odyssey Spectra by Armaf 100ml EDP Men",
       "descriptionAr": "",
-      "descriptionEn": "Odyssey Spectra by Armaf – 100 ml Eau de Parfum for Men\nTop Notes: Apple, Pineapple, Bergamot\nHeart Notes: Lavender, Jasmine, Geranium\nBase Notes: Vanilla, Amber, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/armaf/odyssey-spectra-armaf-lelaki-citrus-berangin-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/odyssey-spectra-armaf-lelaki-citrus-berangin-100ml-edp.jpg",
@@ -25314,13 +25317,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/odyssey-spectra-armaf-perfume-spicy-clean-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/spectra-trx-mall-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/spectra-sun-way-pyramid-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/armaf/spectra-marina-putrajaya-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/armaf/odyssey-spectra-armaf-lelaki-citrus-berangin-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/armaf/spectra-marina-putrajaya-100ml-edp.jpg"
       ],
       "category": "رجالي",
       "brand": "Armaf",
-      "supplierPrice": 2342.48,
-      "ourPrice": 3515,
+      "supplierPrice": 2028.11,
+      "ourPrice": 3045,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25330,31 +25332,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Spectra-Ra-29",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 179,
-      "supplierSalePrice": 155,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 155,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/armaf/odyssey-spectra/",
       "slug": "odyssey-spectra-by-armaf-100ml-edp-men-419",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Apple",
-          "Pineapple",
-          "Bergamot"
-        ],
-        "heart": [
-          "Lavender",
-          "Jasmine",
-          "Geranium"
-        ],
-        "base": [
-          "Vanilla",
-          "Amber",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fruity",
+        "Fresh",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -25362,12 +25356,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294015188653",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 420,
@@ -25375,7 +25374,7 @@
       "nameAr": "Sharaf The Club by Zimaya 100ml Extrait Men",
       "nameEn": "Sharaf The Club by Zimaya 100ml Extrait Men",
       "descriptionAr": "",
-      "descriptionEn": "Sharaf The Club by Zimaya – 100 ml Extrait de Parfum for Men\nTop Notes: Cardamom, Citrus\nHeart Notes: Amber, Lavender\nBase Notes: Musk, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/sharaf-club-zimaya-100ml-extrait-unisex-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/sharaf-club-zimaya-100ml-extrait-unisex-malaysia.jpg",
@@ -25389,8 +25388,8 @@
       ],
       "category": "رجالي",
       "brand": "Zimaya",
-      "supplierPrice": 2996.81,
-      "ourPrice": 4500,
+      "supplierPrice": 2093.54,
+      "ourPrice": 3145,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25400,28 +25399,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Sharaf-The-277",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 229,
-      "supplierSalePrice": 160,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 160,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/zimaya/sharaf-the-club/",
       "slug": "sharaf-the-club-by-zimaya-100ml-extrait-men-420",
       "sizeMl": 100,
-      "concentration": "Extrait de Parfum",
+      "concentration": "Extrait",
       "notes": {
-        "top": [
-          "Cardamom",
-          "Citrus"
-        ],
-        "heart": [
-          "Amber",
-          "Lavender"
-        ],
-        "base": [
-          "Musk",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Woody",
+        "Spicy"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -25429,12 +25423,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171074199",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 421,
@@ -25442,7 +25441,7 @@
       "nameAr": "Armaf Club de Nuit Untold 10ml EDP – Unisex",
       "nameEn": "Armaf Club de Nuit Untold 10ml EDP – Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Armaf Club de Nuit Untold 10ml EDP – Unisex Luxury Perfume for All\nArmaf Club de Nuit Untold 105ml Eau de Parfum is a luxurious unisex fragrance crafted for those who seek elegance and individuality. Opening with a radiant burst of citrus and spicy accords, it transitions into a rich heart of floral and aromatic notes that highlight sophistication. The scent settles into a deep base of amber, musk, and woods, offering warmth, strength, appeal. Versatile and modern, this fragrance is suitable for both men and women, making it perfect for daily wear or special occasions. Club de Nuit Untold is the ultimate Clearly structured fragrance scent for timeless charm and confidence.",
+      "descriptionEn": "Buy Armaf Club de Nuit Untold 10ml EDP – a bold unisex fragrance with citrus, floral, and woody notes elegant. perfect for daily wear.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/armaf/armafclubdenuituntold10mledpdecantunisexluxuryperfumeforall4.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/armafclubdenuituntold10mledpdecantunisexluxuryperfumeforall4.jpg",
@@ -25451,13 +25450,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/armafclubdenuituntold10mledpdecantunisexluxuryperfumeforall2.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/armafclubdenuituntold10mledpdecantunisexluxuryperfumeforall8.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/armafclubdenuituntold10mledpdecantunisexluxuryperfumeforall5.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/armaf/untold-10ml-cdn-10ml-from-usa-armaf-club-de-nuit-man-pen-spray-club-man-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/armaf/armafclubdenuituntold10mledpdecantunisexluxuryperfumeforall4.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/armaf/untold-10ml-cdn-10ml-from-usa-armaf-club-de-nuit-man-pen-spray-club-man-edp.jpg"
       ],
       "category": "مختلط",
       "brand": "Armaf",
-      "supplierPrice": 902.97,
-      "ourPrice": 1355,
+      "supplierPrice": 641.15,
+      "ourPrice": 965,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25467,19 +25465,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Untold-10m-26",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 69,
-      "supplierSalePrice": 49,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 49,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/armaf/armaf-club-de-nuit-untold-10ml/",
       "slug": "armaf-club-de-nuit-untold-10ml-edp-unisex-421",
       "sizeMl": 10,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Woody",
+        "Spicy"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -25487,11 +25489,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6294015175714",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -25503,7 +25506,7 @@
       "nameAr": "Lustre Amour by Volare – 100 ml for Women",
       "nameEn": "Lustre Amour by Volare – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Lustre Amour by Volare – 100 ml Eau De Parfum for Women\nFragrance Notes:Top: Soft Fruits, Light CitrusHeart: Jasmine, Pink Petals, Soft FloralsBase: Musk, Vanilla, Amber, Creamy Woods",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/volare/lustre-amour-volare-perfume-wanita-floral-romantic-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lustre-amour-volare-perfume-wanita-floral-romantic-100ml-edp.jpg",
@@ -25511,13 +25514,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lustre-amour-volare-perfume-sweet-musky-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lustreamour-home-vanity-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lustreamour-home-bed-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/volare/lustreamour-home-kitchen-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/volare/lustre-amour-volare-perfume-wanita-floral-romantic-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/volare/lustreamour-home-kitchen-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Volare",
-      "supplierPrice": 2198.53,
-      "ourPrice": 3300,
+      "supplierPrice": 1570.15,
+      "ourPrice": 2360,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25527,36 +25529,40 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Lustre-Amo-247",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 168,
-      "supplierSalePrice": 120,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 120,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/volare/lustre-amour/",
       "slug": "lustre-amour-by-volare-100-ml-for-women-422",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Vanilla",
-          "Amber",
-          "Creamy Woods"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Fruity",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294019027293",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 423,
@@ -25564,7 +25570,7 @@
       "nameAr": "Amber Lychee Kenzie by Volare – 100 ml for Her",
       "nameEn": "Amber Lychee Kenzie by Volare – 100 ml for Her",
       "descriptionAr": "",
-      "descriptionEn": "Amber Lychee Kenzie by Volare – 100 ml Eau De Parfum for Her\nFragrance Notes:\nTop: Lychee, Red Fruits, Sweet Citrus\nHeart: Soft Florals, Vanilla\nBase: Amber, Musk, Warm Woods",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/volare/amber-lychee-kenzie-volare-100ml-wanita-malaysia-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/volare/amber-lychee-kenzie-volare-100ml-wanita-malaysia-edp.jpg",
@@ -25573,12 +25579,11 @@
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lychee-flatlay-handbag-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lychee-gym-mirror-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/lychee-car-doorpanel-night-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/volare/lychee-flatlay-fruit-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/volare/amber-lychee-kenzie-volare-100ml-wanita-malaysia-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/volare/lychee-flatlay-fruit-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Volare",
-      "supplierPrice": 2421,
+      "supplierPrice": 2420.65,
       "ourPrice": 3635,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -25590,40 +25595,38 @@
       "supplierSku": "Amber-Lych-7046",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 185,
-      "supplierSalePrice": 125,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/volare/amber-lychee-kenzie/",
       "slug": "amber-lychee-kenzie-by-volare-100-ml-for-her-423",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Lychee",
-          "Red Fruits",
-          "Sweet Citrus"
-        ],
-        "heart": [
-          "Soft Florals",
-          "Vanilla"
-        ],
-        "base": [
-          "Amber",
-          "Musk",
-          "Warm Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fruity",
+        "Floral",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6294019026173",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -25633,21 +25636,20 @@
       "nameAr": "Sugar Me Candy Floss by Maison Alhambra 100ml EDP",
       "nameEn": "Sugar Me Candy Floss by Maison Alhambra 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Sugar Me Candy Floss by Maison Alhambra – 100 ml Eau de Parfum.\nSugar Me Candy Floss ni bau dia super sweet, fruity & cotton-candy—cute, fun dan tahan lama. Perfume girly yang ramai suka.\nTop Notes: Sweet Fruits, Sugar Notes\nMiddle Notes: Candy Floss, Soft Florals\nBase Notes: Vanilla, Musk, Creamy Woods",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/c6f4b24a-6891-4937-d033-9f7127d2b400.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-1.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/c6f4b24a-6891-4937-d033-9f7127d2b400.jpg",
-        "https://www.shamperfume.com/cdn/large/7887eecb-eec6-41a8-a260-a0ae8e456700.jpg",
-        "https://www.shamperfume.com/cdn/large/7ca759ee-1fca-414a-acd8-7b79b0248d00.jpg",
-        "https://www.shamperfume.com/cdn/large/8dd391b4-c744-4b80-9326-df6807204400.jpg",
-        "https://www.shamperfume.com/cdn/large/e0b41599-d4e4-4caf-292f-5c9f112d5600.jpg",
-        "https://www.shamperfume.com/cdn/large/bc4c1264-cf34-4d90-7804-910545900700.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/c6f4b24a-6891-4937-d033-9f7127d2b400.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-5.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-6.jpg"
       ],
       "category": "عطور",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2224.71,
-      "ourPrice": 3340,
+      "supplierPrice": 1557.07,
+      "ourPrice": 2340,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25657,44 +25659,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "SUGAR-ME-CANDY-FLOSS",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 170,
-      "supplierSalePrice": 119,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 119,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/sugar-me-candy-floss/",
       "slug": "sugar-me-candy-floss-by-maison-alhambra-100ml-edp-424",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Sweet Fruits",
-          "Sugar Notes"
-        ],
-        "heart": [
-          "Candy Floss",
-          "Soft Florals"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Creamy Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental Vanilla"
+        "Amber",
+        "Oriental",
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
         "Summer"
       ],
       "occasionsSource": [
-        "Daily",
-        "Casual"
+        "Daily"
       ],
       "barcode": "6290362349150",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 425,
@@ -25702,7 +25698,7 @@
       "nameAr": "Rabab Blue by Zimaya 100ml EDP Unisex",
       "nameEn": "Rabab Blue by Zimaya 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Rabab Blue by Zimaya – 100 ml Eau de Parfum Unisex\nTop Notes: Bergamot, Marine NotesHeart Notes: Amber, JasmineBase Notes: Musk, Sandalwood",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/rabab-blue-zimaya-100ml-edp-unisex-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/rabab-blue-zimaya-100ml-edp-unisex-malaysia.jpg",
@@ -25716,8 +25712,8 @@
       ],
       "category": "مختلط",
       "brand": "Zimaya",
-      "supplierPrice": 2551.87,
-      "ourPrice": 3830,
+      "supplierPrice": 1635.58,
+      "ourPrice": 2455,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25727,22 +25723,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Rabab-Blue-466",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 195,
-      "supplierSalePrice": 125,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 125,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/zimaya/rabab-blue/",
       "slug": "rabab-blue-by-zimaya-100ml-edp-unisex-425",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Sandalwood"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Aquatic",
+        "Fresh",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -25750,12 +25747,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171071013",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 426,
@@ -25763,15 +25765,14 @@
       "nameAr": "Ultra Famous Deodorant Body Spray 200mL Grandeur Man",
       "nameEn": "Ultra Famous Deodorant Body Spray 200mL Grandeur Man",
       "descriptionAr": "",
-      "descriptionEn": "Ultra Famous Deodorant :\nUltra Famous Deodorant is a safe and effective body perfume and deodorant that is designed to keep you smelling fresh and clean throughout the day. It is formulated with natural and gentle ingredients that are safe for use on the Soft personal scent. The perfume provides a pleasant scent, while the deodorant helps to control sweat and eliminate odor-causing bacteria. It is suitable for all Soft personal scent types and can be used daily without causing irritation or harm to the Soft personal scent. The product is also free from harsh chemicals and toxins, making it a healthier option for your body. With regular use, you can feel confident and comfortable knowing that you are using a safe and effective body perfume and deodorant.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/ultra-famous-deodorant-body-spray-200ml-grandeur-man-sham-perfume-store-deodorant-59884083-body%20spray.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/ultra-famous-deodorant-body-spray-200ml-grandeur-man-sham-perfume-store-deodorant-59884083-body%20spray.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/ultra-famous-deodorant-body-spray-200ml-grandeur-man-sham-perfume-store-deodorant-59884083-body%20spray.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/ultra-famous-deodorant-body-spray-200ml-grandeur-man-sham-perfume-store-deodorant-59884083-body%20spray.jpg"
       ],
       "category": "رجالي",
       "brand": "Grandeur",
-      "supplierPrice": 497.29,
+      "supplierPrice": 497.21,
       "ourPrice": 750,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -25783,7 +25784,7 @@
       "supplierSku": "Ultra-Famous-200ml",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 38,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/grandeur/ultra-famous-200ml/",
       "slug": "ultra-famous-deodorant-body-spray-200ml-grandeur-man-426",
       "sizeMl": 200,
@@ -25797,9 +25798,11 @@
       "seasonsSource": [],
       "occasionsSource": [],
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T13:05:41.300Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "صورة واحدة فقط",
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -25810,7 +25813,7 @@
       "nameAr": "Candy Rose by Grandeur – 100 ml for Women",
       "nameEn": "Candy Rose by Grandeur – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Candy Rose by Grandeur – 100 ml Eau de Parfum for Women\nFragrance Family: Floral • Sweet • Vanilla Top Notes: Rose, Red Berries Middle Notes: Jasmine, Caramel, Vanilla Base Notes: Musk, Amber",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/haruman-feminin-candy-rose-grandeur-malaysia-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/haruman-feminin-candy-rose-grandeur-malaysia-100ml-edp.jpg",
@@ -25824,8 +25827,8 @@
       ],
       "category": "نسائي",
       "brand": "Grandeur",
-      "supplierPrice": 2080.75,
-      "ourPrice": 3125,
+      "supplierPrice": 1504.73,
+      "ourPrice": 2260,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25835,43 +25838,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Candy-Rose-1694",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 159,
-      "supplierSalePrice": 115,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 115,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/grandeur/candy-rose/",
       "slug": "candy-rose-by-grandeur-100-ml-for-women-427",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Rose",
-          "Red Berries"
-        ],
-        "heart": [
-          "Jasmine",
-          "Caramel",
-          "Vanilla"
-        ],
-        "base": [
-          "Musk",
-          "Amber"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Floral",
-        "Sweet",
-        "Vanilla"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "5055810038540",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 428,
@@ -25879,20 +25877,19 @@
       "nameAr": "Amaranth Niche by Volare – 100 ml for Her",
       "nameEn": "Amaranth Niche by Volare – 100 ml for Her",
       "descriptionAr": "",
-      "descriptionEn": "Amaranth Niche by Volare – 100 ml Eau De Parfum for Her\nFragrance Notes:Top: Sweet Florals, Soft SpicesHeart: Vanilla, Warm Notes, Powdery FloralsBase: Amber, Musk, Woods, Soft Resin",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-niche-volare-perfume-wanita-floral-powdery-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-niche-volare-perfume-wanita-floral-powdery-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-niche-volare-botol-wangian-sweet-floral-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-niche-volare-perfume-powdery-musky-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-home-livingroom-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-home-dining-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/volare/amaranth-niche-volare-perfume-wanita-floral-powdery-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/volare/amaranth-home-dining-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Volare",
-      "supplierPrice": 1897.54,
-      "ourPrice": 2850,
+      "supplierPrice": 1635.58,
+      "ourPrice": 2455,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -25902,35 +25899,41 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Amaranth-N-7",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 145,
-      "supplierSalePrice": 125,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 125,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/volare/amaranth-niche/",
       "slug": "amaranth-niche-by-volare-100-ml-for-her-428",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Amber",
-          "Musk",
-          "Woods",
-          "Soft Resin"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Floral",
+        "Powdery"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6294019021000",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 429,
@@ -25938,7 +25941,7 @@
       "nameAr": "Candy White by Grandeur – 100 ml for Women",
       "nameEn": "Candy White by Grandeur – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Candy White by Grandeur – 100 ml Eau de Parfum for Women\nFragrance Family: Musky • Floral • Sweet Top Notes: White Musk, Pear, Jasmine Middle Notes: Rose, Orange Blossom, Vanilla Base Notes: Amber, Sandalwood, Tonka Bean",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/perfume-wanita-candy-white-original-malaysia-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/perfume-wanita-candy-white-original-malaysia-100ml-edp.jpg",
@@ -25946,12 +25949,11 @@
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-white-grandeur-100ml-edp-women-perfume-malaysia.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-white-edp-100ml-al-wataniha-grandeur-musky-white-valentin-girl.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-white-edp-100ml-al-wataniha-grandeur-musky-white-valentin-girl-fragrance.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/beli-perfume-candy-white-original-malaysia-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/perfume-wanita-candy-white-original-malaysia-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/beli-perfume-candy-white-original-malaysia-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Grandeur",
-      "supplierPrice": 2080.75,
+      "supplierPrice": 2080.45,
       "ourPrice": 3125,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -25963,32 +25965,20 @@
       "supplierSku": "Candy-Whit-6326",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 159,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/grandeur/candy-white/",
       "slug": "candy-white-by-grandeur-100-ml-for-women-429",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "White Musk",
-          "Pear",
-          "Jasmine"
-        ],
-        "heart": [
-          "Rose",
-          "Orange Blossom",
-          "Vanilla"
-        ],
-        "base": [
-          "Amber",
-          "Sandalwood",
-          "Tonka Bean"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Musky",
         "Floral",
-        "Sweet"
+        "Musky",
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -25997,13 +25987,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810038557",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -26013,7 +26006,7 @@
       "nameAr": "Avenue London 100ml EDP – Grandeur Perfume",
       "nameEn": "Avenue London 100ml EDP – Grandeur Perfume",
       "descriptionAr": "",
-      "descriptionEn": "Avenue London by Grandeur Elite – 100 ml Eau de Parfum\nFragrance Family: Woody • Citrus • Amber Top Notes: Bergamot, Lemon, Blackcurrant Middle Notes: Jasmine, Cardamom, Amber Base Notes: Musk, Sandalwood, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/avenue-london-grandeur-perfume-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/avenue-london-grandeur-perfume-100ml-edp.jpg",
@@ -26021,13 +26014,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/grandeur-elite-avenue-london-woody-citrus-perfume-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/grandeur-elite-avenue-london-perfume-men-malaysia-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/avenue-london-perfume-100ml-grandeur-elite-avenue-london-edp-men-perfumed-sham-perfume-store-edp-perfume-60117464.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/perfume-lelaki-avenue-london-haruman-elegan-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/avenue-london-grandeur-perfume-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/perfume-lelaki-avenue-london-haruman-elegan-100ml-edp.jpg"
       ],
       "category": "عطور",
       "brand": "Grandeur",
-      "supplierPrice": 2087.3,
-      "ourPrice": 3135,
+      "supplierPrice": 1570.15,
+      "ourPrice": 2360,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26037,34 +26029,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Avenue-London-100ml",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 159.5,
-      "supplierSalePrice": 120,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 120,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/grandeur/avenue-london/",
       "slug": "avenue-london-100ml-edp-grandeur-perfume-430",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Lemon",
-          "Blackcurrant"
-        ],
-        "heart": [
-          "Jasmine",
-          "Cardamom",
-          "Amber"
-        ],
-        "base": [
-          "Musk",
-          "Sandalwood",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Woody",
         "Citrus",
-        "Amber"
+        "Woody",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -26072,12 +26052,17 @@
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810035655",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 431,
@@ -26085,7 +26070,7 @@
       "nameAr": "Mindset by Maison Alhambra – 100 ml For Man",
       "nameEn": "Mindset by Maison Alhambra – 100 ml For Man",
       "descriptionAr": "",
-      "descriptionEn": "Mindset by Maison Alhambra – 100 ml Eau de Parfum\nFragrance Family: Woody • Floral • Fresh Top Notes: Calabrian Bergamot, Bergamot Middle Notes: Orange Blossom Base Notes: Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/mindset-alhambra-perfume-lelaki-fresh-woody-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/mindset-alhambra-perfume-lelaki-fresh-woody-100ml-edp.jpg",
@@ -26099,7 +26084,7 @@
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.62,
+      "supplierPrice": 2211.3,
       "ourPrice": 3320,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -26111,39 +26096,37 @@
       "supplierSku": "Mindset-Pa-21",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 169,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/mindset/",
       "slug": "mindset-by-maison-alhambra-100-ml-for-man-431",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Calabrian Bergamot",
-          "Bergamot"
-        ],
-        "heart": [
-          "Orange Blossom"
-        ],
-        "base": [
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Woody",
+        "Fresh",
         "Floral",
-        "Fresh"
+        "Woody"
       ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6290362340867",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -26153,7 +26136,7 @@
       "nameAr": "Flaming Elixir by Maison Alhambra 80ml Cherry Women",
       "nameEn": "Flaming Elixir by Maison Alhambra 80ml Cherry Women",
       "descriptionAr": "",
-      "descriptionEn": "Flaming Elixir by Maison Alhambra – 80 ml Eau de Parfum (Unisex)\nFragrance Family: Gourmand • Leather • Woody Top Notes: Sour Cherry, Saffron Middle Notes: Leather, Osmanthus, Apricot Base Notes: Smoke, Woody Tones, Cypress Oil",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/flaming-elixir-80ml-edp-by-maison-alhambra.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/flaming-elixir-80ml-edp-by-maison-alhambra.jpg",
@@ -26167,8 +26150,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1949.89,
-      "ourPrice": 2925,
+      "supplierPrice": 1203.78,
+      "ourPrice": 1810,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26178,44 +26161,39 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Flaming-El-50",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 149,
-      "supplierSalePrice": 92,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 92,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/flaming-elixir/",
       "slug": "flaming-elixir-by-maison-alhambra-80ml-cherry-women-432",
       "sizeMl": 80,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Sour Cherry",
-          "Saffron"
-        ],
-        "heart": [
-          "Leather",
-          "Osmanthus",
-          "Apricot"
-        ],
-        "base": [
-          "Smoke",
-          "Woody Tones",
-          "Cypress Oil"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
+        "Woody",
         "Gourmand",
-        "Leather",
-        "Woody"
+        "Leather"
       ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6290360599205",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 433,
@@ -26223,7 +26201,7 @@
       "nameAr": "Armaf Club De Nuit Urban Man 105ml EDP",
       "nameEn": "Armaf Club De Nuit Urban Man 105ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Armaf Club De Nuit Urban Man 105ml EDP for Men\nTop Notes: Bergamot, Grapefruit, Mint, LemonHeart Notes: Lavender, Ginger, NutmegBase Notes: Cedarwood, Vetiver, Amber, Patchouli\nQ: Is it good for office or daily wear?A: Yes, the fresh–woody scent is perfect for work, casual use and everyday activities.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/armaf/armaf-club-de-nuit-urban-man-105ml-edp-lelaki-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/armaf-club-de-nuit-urban-man-105ml-edp-lelaki-malaysia.jpg",
@@ -26237,9 +26215,9 @@
       ],
       "category": "رجالي",
       "brand": "Armaf",
-      "supplierPrice": 3389.4,
+      "supplierPrice": 3388.91,
       "ourPrice": 5085,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -26249,18 +26227,21 @@
       "supplierSku": "Club-de-Nu-4389",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 259,
-      "supplierSalePrice": 225,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/armaf/armaf-club-de-nuit-urban-man/",
       "slug": "armaf-club-de-nuit-urban-man-105ml-edp-433",
       "sizeMl": 105,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
-      "families": [],
+      "families": [
+        "Fresh",
+        "Aromatic",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -26268,14 +26249,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294015102642",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
-        "المورد لم ينشر نوتات العطر"
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
       ]
     },
     {
@@ -26284,7 +26268,7 @@
       "nameAr": "Armaf Club De Nuit Man 105ml EDT",
       "nameEn": "Armaf Club De Nuit Man 105ml EDT",
       "descriptionAr": "",
-      "descriptionEn": "Armaf Club De Nuit Man 105ml EDT for Men\nTop Notes: Citrus Notes, SpicesHeart Notes: Woody Notes, Floral HintsBase Notes: Musk, Amber, Soft Woods",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/armaf/armaf-club-de-nuit-man-105ml-edt-lelaki-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/armaf-club-de-nuit-man-105ml-edt-lelaki-malaysia.jpg",
@@ -26298,7 +26282,7 @@
       ],
       "category": "رجالي",
       "brand": "Armaf",
-      "supplierPrice": 3258.54,
+      "supplierPrice": 3258.07,
       "ourPrice": 4890,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -26310,20 +26294,21 @@
       "supplierSku": "Armaf-Club-2424",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 249,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/armaf/armaf-club-de-nuit-man/",
       "slug": "armaf-club-de-nuit-man-105ml-edt-434",
       "sizeMl": 105,
-      "concentration": "Eau de Toilette",
+      "concentration": "EDT",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Amber"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Citrus",
+        "Fresh",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -26331,13 +26316,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294015151596",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -26347,7 +26335,7 @@
       "nameAr": "Port La Me r Grandeur Elite 100ml EDP",
       "nameEn": "Port La Me r Grandeur Elite 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Port La Me r Grandeur Elite Ultra For Him – 100 ml Eau de Parfum\nFragrance Notes:Top Notes: Aquatic Blue accords, CitrusHeart Notes: Aromatic Woods, SpicesBase Notes: Amber, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/port-la-mer-perfume-man-grandeur-elite-100ml-edp-ultra-him-elixir-port-la-mer-blue-sham-perfume-store-edp-perfume-64054527.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/port-la-mer-perfume-man-grandeur-elite-100ml-edp-ultra-him-elixir-port-la-mer-blue-sham-perfume-store-edp-perfume-64054527.jpg",
@@ -26361,8 +26349,8 @@
       ],
       "category": "عطور",
       "brand": "Grandeur",
-      "supplierPrice": 1570.38,
-      "ourPrice": 2360,
+      "supplierPrice": 1177.61,
+      "ourPrice": 1770,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26372,34 +26360,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Port-La-Me-67",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 120,
-      "supplierSalePrice": 90,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 90,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/grandeur/port-la-mer/",
       "slug": "port-la-me-r-grandeur-elite-100ml-edp-435",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Amber",
-          "Musk"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Aquatic",
+        "Fresh"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810035662",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 436,
@@ -26407,7 +26399,7 @@
       "nameAr": "Hayat by Al Wataniah 100ml EDP Unisex",
       "nameEn": "Hayat by Al Wataniah 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Hayat by Al Wataniah – 100 ml Eau de Parfum Unisex\nFragrance Notes:Top Notes: Citrus, Floral NotesHeart Notes: Amber, MuskBase Notes: Oud, Vanilla, Woody Notes",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/hayat-perfume-al-wataniah-angell-perfume-wataniah-edp-100-ml-hatat-unisex.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/hayat-perfume-al-wataniah-angell-perfume-wataniah-edp-100-ml-hatat-unisex.jpg",
@@ -26416,13 +26408,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/hayat-al-wataniah-car-night-kl-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/al-wataniah-unisex-hayat-edp-spray-100ml.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/hayat-perfume-al-wataniah-angell-perfume-wataniah-edp-100-ml.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/hayat-perfume-al-wataniah-angell-perfume-wataniah-car-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/al-wataniah/hayat-perfume-al-wataniah-angell-perfume-wataniah-edp-100-ml-hatat-unisex.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/hayat-perfume-al-wataniah-angell-perfume-wataniah-car-100ml-edp.jpg"
       ],
       "category": "مختلط",
       "brand": "Al Wataniah",
-      "supplierPrice": 2237.79,
-      "ourPrice": 3360,
+      "supplierPrice": 1295.38,
+      "ourPrice": 1945,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26432,34 +26423,40 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Hayat-Perf-298",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 171,
-      "supplierSalePrice": 99,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 99,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/hayat/",
       "slug": "hayat-by-al-wataniah-100ml-edp-unisex-436",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Oud",
-          "Vanilla",
-          "Woody Notes"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Oud",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "5055810042813",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 437,
@@ -26467,7 +26464,7 @@
       "nameAr": "Infrad Luxe by Zimaya 100ml EDP for Women",
       "nameEn": "Infrad Luxe by Zimaya 100ml EDP for Women",
       "descriptionAr": "",
-      "descriptionEn": "Infrad Luxe by Zimaya – Eau de Parfum 100 ml\nInfrad Luxe by Zimaya is a rich, premium sweet-creamy fragrance crafted for women (and those preferring gourmand elegance). The opening features luscious vanilla bean, tropical coconut and sweet caramel. A heart of resinous palo santo blends into a warm base of white musk and smooth sandalwood. This fragrance offers a luxurious trail that sophistication and playful opulence.\nFragrance Notes:Top: VanillaMiddle: Coconut, Palo Santo, CaramelBase: White Musk, Sandalwood",
+      "descriptionEn": "Buy Infrad Luxe Zimaya 100 ml EDP – sweet creamy vanilla coconut perfume with sandalwood & musk. Premium scent.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/infrad-luxe-zimaya-perfume-wanita-floral-sweet-malaysia-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/infrad-luxe-zimaya-perfume-wanita-floral-sweet-malaysia-100ml-edp.jpg",
@@ -26481,9 +26478,9 @@
       ],
       "category": "نسائي",
       "brand": "Zimaya",
-      "supplierPrice": 2996.81,
-      "ourPrice": 4500,
-      "stockStatus": "in_stock",
+      "supplierPrice": 2996.37,
+      "ourPrice": 4495,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -26493,21 +26490,21 @@
       "supplierSku": "infrad-luxe-100ml",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 229,
-      "supplierSalePrice": 139,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/zimaya/infrad-luxe/",
       "slug": "infrad-luxe-by-zimaya-100ml-edp-for-women-437",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "White Musk",
-          "Sandalwood"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Gourmand",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -26515,12 +26512,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171074861",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
+      ]
     },
     {
       "id": 438,
@@ -26528,7 +26530,7 @@
       "nameAr": "Rose Mystery Intense Al Wataniah 100 ml EDP",
       "nameEn": "Rose Mystery Intense Al Wataniah 100 ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Rose Mystery Intense by Al Wataniah – 100 ml Eau de Parfum Unisex\nFragrance Family: Floral • Amber • Woody Key Notes: Rose, Saffron, Amber, Patchouli, Musk, Vanilla",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/rose-mystery-intense-perfume-al-wataniah-edp-unisex-100ml.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/rose-mystery-intense-perfume-al-wataniah-edp-unisex-100ml.jpg",
@@ -26542,7 +26544,7 @@
       ],
       "category": "عطور",
       "brand": "Al Wataniah",
-      "supplierPrice": 2342.48,
+      "supplierPrice": 2342.14,
       "ourPrice": 3515,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -26554,12 +26556,11 @@
       "supplierSku": "Rose-Myste-94",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 179,
-      "supplierSalePrice": 135,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/rose-mystery-intense/",
       "slug": "rose-mystery-intense-al-wataniah-100-ml-edp-438",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
@@ -26567,13 +26568,9 @@
       },
       "families": [
         "Floral",
+        "Woody",
         "Amber",
-        "Woody Key Notes: Rose",
-        "Saffron",
-        "Amber",
-        "Patchouli",
-        "Musk",
-        "Vanilla"
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -26581,13 +26578,15 @@
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810035853",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -26598,7 +26597,7 @@
       "nameAr": "Sweet Heaven Extreme by Gulf Orchid 100ml Unisex",
       "nameEn": "Sweet Heaven Extreme by Gulf Orchid 100ml Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Sweet Heaven Extreme by Gulf Orchid – 100 ml Eau de Parfum for Men & Women\nTop Notes: Tonka Bean, Saffron, CinnamonHeart Notes: Amberwood, Rose, CaramelBase Notes: Oud, Musk, Vanilla",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/gulf-orchid/sweet-heaven-extreme-gulf-orchid-100ml-edp-unisex-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/gulf-orchid/sweet-heaven-extreme-gulf-orchid-100ml-edp-unisex-perfume-malaysia.jpg",
@@ -26612,8 +26611,8 @@
       ],
       "category": "مختلط",
       "brand": "Gulf Orchid",
-      "supplierPrice": 2486.44,
-      "ourPrice": 3730,
+      "supplierPrice": 1439.31,
+      "ourPrice": 2160,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26623,32 +26622,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Sweet-Heav-848",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 190,
-      "supplierSalePrice": 110,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 110,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/gulf-orchid/sweet-heaven-extreme/",
       "slug": "sweet-heaven-extreme-by-gulf-orchid-100ml-unisex-439",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Oud",
-          "Musk",
-          "Vanilla"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Oud",
+        "Amber",
+        "Oriental",
+        "Gourmand"
+      ],
       "seasonsSource": [
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event"
+      ],
       "barcode": "6291107019758",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 440,
@@ -26656,7 +26661,7 @@
       "nameAr": "Phantom Paragon by Zimaya EDP 100ml Man",
       "nameEn": "Phantom Paragon by Zimaya EDP 100ml Man",
       "descriptionAr": "",
-      "descriptionEn": "Phantom Paragon by Zimaya (Afnan) – 100 ml Eau de Parfum for Men\nFragrance Family: Woody • Aromatic • Clearly structured fragrance Top Notes: Bergamot, Heliotrope, Jasmine Middle Notes: Bitter Almond, Amber, Vanilla Base Notes: Sandalwood, Musk, Lavender",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/phantom-paragon-by-zimaya-100ml-edp-men-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/phantom-paragon-by-zimaya-100ml-edp-men-malaysia.jpg",
@@ -26670,8 +26675,8 @@
       ],
       "category": "رجالي",
       "brand": "Zimaya",
-      "supplierPrice": 2473.35,
-      "ourPrice": 3715,
+      "supplierPrice": 1570.15,
+      "ourPrice": 2360,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26681,34 +26686,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "phantom-paragon",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 189,
-      "supplierSalePrice": 120,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 120,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/zimaya/phantom-paragon/",
       "slug": "phantom-paragon-by-zimaya-edp-100ml-man-440",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Heliotrope",
-          "Jasmine"
-        ],
-        "heart": [
-          "Bitter Almond",
-          "Amber",
-          "Vanilla"
-        ],
-        "base": [
-          "Sandalwood",
-          "Musk",
-          "Lavender"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Woody",
         "Aromatic",
-        "Signature"
+        "Woody"
       ],
       "seasonsSource": [
         "Spring",
@@ -26717,12 +26708,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171072270",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 441,
@@ -26730,7 +26726,7 @@
       "nameAr": "Ain Emarat Al Wataniah Eternal Extrait Perfume 100ml",
       "nameEn": "Ain Emarat Al Wataniah Eternal Extrait Perfume 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Ain Emarat Al Wataniah :\nAin Emarat Al Wataniah Eternal Extrait Perfume a sumptuous fragrance that fuses elegance and power, designed for men.A Bright OpeningFrom the first notes, the sparkling freshness of bergamot combines with soothing lavender and aromatic sage. In addition, a touch of pink pepper brings a spicy touch, capturing a perfect balance between energy and refinement.A Warm and Intense Heart\nTop notes: Bergamot, Lavender, Sage, Pink pepperHeart notes: Cinnamon, PatchouliBase notes: Tonka bean, Vanilla, Amber, Musk\nExperience the Clearly structured fragrance Scent\nAin Emarat Al Wataniah perfume is more than just a fragrance; it's an experience. The Eternal Extrait Cologne Spray captivates your senses with its rich and elegant aroma. Because of its high concentration, this perfume lasts longer to other sprays, making it perfect for all-day wear.",
+      "descriptionEn": "Buy Ain Emarat Al Wataniah perfume, a sumptuous fragrance that fuses elegance and power, designed for men. touch of pink pepper brings a spicy touch.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/ain-emarat-eternal-extrait-wataniah-amber-vanilla-100ml.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/ain-emarat-eternal-extrait-wataniah-amber-vanilla-100ml.jpg",
@@ -26738,12 +26734,11 @@
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/ain-emarat-eternal-extrait-perfume-warm-amber-100ml.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/kotak-ain-emarat-eternal-extrait-original-edp-100ml.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/ain-emarat-eternal-extrait-unisex-fragrance-amber-vanilla-100ml.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/ain-emarat-eternal-extrait-wangian-unisex-sweet-strong-100ml.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/al-wataniah/ain-emarat-eternal-extrait-wataniah-amber-vanilla-100ml.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/ain-emarat-eternal-extrait-wangian-unisex-sweet-strong-100ml.jpg"
       ],
       "category": "عطور",
       "brand": "Al Wataniah",
-      "supplierPrice": 3271.63,
+      "supplierPrice": 3271.15,
       "ourPrice": 4910,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -26755,33 +26750,38 @@
       "supplierSku": "Ain-Emarat-913",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 250,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 13.0846,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/ain-emarat-al-wataniah/",
       "slug": "ain-emarat-al-wataniah-eternal-extrait-perfume-100ml-441",
       "sizeMl": 100,
-      "concentration": "Extrait de Parfum",
+      "concentration": "— EDP EDP EDP EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Tonka bean",
-          "Vanilla",
-          "Amber"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Aromatic",
+        "Spicy"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "5055810042738",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-02T06:08:01.502Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },

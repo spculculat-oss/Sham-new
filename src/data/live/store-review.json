@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T07:16:02.008Z",
+ "updatedAt": "2026-12-02T06:08:01.518Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 316,
-  "warn": 798,
+  "ok": 300,
+  "warn": 814,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-01T07:15:19.695Z",
+  "at": "2026-12-02T06:07:17.185Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.2004,
+    "rate": 13.0846,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.2004,
+  "rate": 13.0846,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 3195,
+   "median": 3150,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 42337
+  "durationMs": 44374
  },
  "items": [
   {
@@ -4339,6 +4339,50 @@
    "page": "p/odyssey-wild-one-gold-edition-by-armaf-100ml-men-416.html"
   },
   {
+   "sku": "MAI-417",
+   "id": 417,
+   "name": "Anarch by Maison Alhambra 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/anarch-by-maison-alhambra-100ml-edp-women-417.html"
+  },
+  {
+   "sku": "ZIM-418",
+   "id": 418,
+   "name": "Al Fouz by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-fouz-by-zimaya-100ml-edp-unisex-418.html"
+  },
+  {
+   "sku": "ARM-419",
+   "id": 419,
+   "name": "Odyssey Spectra by Armaf 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/odyssey-spectra-by-armaf-100ml-edp-men-419.html"
+  },
+  {
+   "sku": "ZIM-420",
+   "id": 420,
+   "name": "Sharaf The Club by Zimaya 100ml Extrait Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sharaf-the-club-by-zimaya-100ml-extrait-men-420.html"
+  },
+  {
    "sku": "ARM-421",
    "id": 421,
    "name": "Armaf Club de Nuit Untold 10ml EDP – Unisex",
@@ -4349,14 +4393,49 @@
    "page": "p/armaf-club-de-nuit-untold-10ml-edp-unisex-421.html"
   },
   {
+   "sku": "VOL-422",
+   "id": 422,
+   "name": "Lustre Amour by Volare – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/lustre-amour-by-volare-100-ml-for-women-422.html"
+  },
+  {
    "sku": "VOL-423",
    "id": 423,
    "name": "Amber Lychee Kenzie by Volare – 100 ml for Her",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/amber-lychee-kenzie-by-volare-100-ml-for-her-423.html"
+  },
+  {
+   "sku": "MAI-424",
+   "id": 424,
+   "name": "Sugar Me Candy Floss by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sugar-me-candy-floss-by-maison-alhambra-100ml-edp-424.html"
+  },
+  {
+   "sku": "ZIM-425",
+   "id": 425,
+   "name": "Rabab Blue by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/rabab-blue-by-zimaya-100ml-edp-unisex-425.html"
   },
   {
    "sku": "GRA-426",
@@ -4364,10 +4443,34 @@
    "name": "Ultra Famous Deodorant Body Spray 200mL Grandeur Man",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/ultra-famous-deodorant-body-spray-200ml-grandeur-man-426.html"
+  },
+  {
+   "sku": "GRA-427",
+   "id": 427,
+   "name": "Candy Rose by Grandeur – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/candy-rose-by-grandeur-100-ml-for-women-427.html"
+  },
+  {
+   "sku": "VOL-428",
+   "id": 428,
+   "name": "Amaranth Niche by Volare – 100 ml for Her",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/amaranth-niche-by-volare-100-ml-for-her-428.html"
   },
   {
    "sku": "GRA-429",
@@ -4375,9 +4478,22 @@
    "name": "Candy White by Grandeur – 100 ml for Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/candy-white-by-grandeur-100-ml-for-women-429.html"
+  },
+  {
+   "sku": "GRA-430",
+   "id": 430,
+   "name": "Avenue London 100ml EDP – Grandeur Perfume",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/avenue-london-100ml-edp-grandeur-perfume-430.html"
   },
   {
    "sku": "MAI-431",
@@ -4385,9 +4501,22 @@
    "name": "Mindset by Maison Alhambra – 100 ml For Man",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/mindset-by-maison-alhambra-100-ml-for-man-431.html"
+  },
+  {
+   "sku": "MAI-432",
+   "id": 432,
+   "name": "Flaming Elixir by Maison Alhambra 80ml Cherry Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/flaming-elixir-by-maison-alhambra-80ml-cherry-women-432.html"
   },
   {
    "sku": "ARM-433",
@@ -4395,7 +4524,9 @@
    "name": "Armaf Club De Nuit Urban Man 105ml EDP",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/armaf-club-de-nuit-urban-man-105ml-edp-433.html"
   },
@@ -4405,9 +4536,44 @@
    "name": "Armaf Club De Nuit Man 105ml EDT",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/armaf-club-de-nuit-man-105ml-edt-434.html"
+  },
+  {
+   "sku": "GRA-435",
+   "id": 435,
+   "name": "Port La Me r Grandeur Elite 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/port-la-me-r-grandeur-elite-100ml-edp-435.html"
+  },
+  {
+   "sku": "ALW-436",
+   "id": 436,
+   "name": "Hayat by Al Wataniah 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hayat-by-al-wataniah-100ml-edp-unisex-436.html"
+  },
+  {
+   "sku": "ZIM-437",
+   "id": 437,
+   "name": "Infrad Luxe by Zimaya 100ml EDP for Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/infrad-luxe-by-zimaya-100ml-edp-for-women-437.html"
   },
   {
    "sku": "ALW-438",
@@ -4415,10 +4581,33 @@
    "name": "Rose Mystery Intense Al Wataniah 100 ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/rose-mystery-intense-al-wataniah-100-ml-edp-438.html"
+  },
+  {
+   "sku": "GUL-439",
+   "id": 439,
+   "name": "Sweet Heaven Extreme by Gulf Orchid 100ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sweet-heaven-extreme-by-gulf-orchid-100ml-unisex-439.html"
+  },
+  {
+   "sku": "ZIM-440",
+   "id": 440,
+   "name": "Phantom Paragon by Zimaya EDP 100ml Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/phantom-paragon-by-zimaya-edp-100ml-man-440.html"
   },
   {
    "sku": "ALW-441",
@@ -4426,6 +4615,7 @@
    "name": "Ain Emarat Al Wataniah Eternal Extrait Perfume 100ml",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/ain-emarat-al-wataniah-eternal-extrait-perfume-100ml-441.html"
