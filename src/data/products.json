@@ -2445,7 +2445,7 @@
       "nameAr": "Hawas Fire by Rasasi 100ml EDP",
       "nameEn": "Hawas Fire by Rasasi 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Hawas Fire by Rasasi – 100ml\nFresh French clary sage gives Hawas Fire an aromatic, herbal opening rather than a sweet fruit introduction. Egyptian jasmine and marine notes emerge in the heart, combining white flowers with a sea-breeze character. Ambergris and amber bring a warmer, subtly salty finish to the base. The composition develops from crisp herbs to watery florals and then to mineral warmth, making the contrast between freshness and amber its central idea. Fire is appealing to those who enjoy aquatic fragrances with more aromatic texture than a citrus cologne. The scent is presented as a 100ml Eau de Parfum in the Hawas collection.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/rasasi/rasasihawasfireeaudeparfum100mlunisexperfume4-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/rasasi/rasasihawasfireeaudeparfum100mlunisexperfume4-edp.jpg",
@@ -2459,8 +2459,8 @@
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3729.65,
-      "ourPrice": 5595,
+      "supplierPrice": 2462.23,
+      "ourPrice": 3695,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -2470,21 +2470,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Fire-For-Him",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 285,
-      "supplierSalePrice": 190,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 190,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/rasasi/rasasi-hawas-fire/",
       "slug": "hawas-fire-by-rasasi-100ml-edp-72",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Aromatic Aquatic"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -2493,13 +2493,13 @@
       "occasionsSource": [
         "Daily",
         "Office",
-        "Casual",
         "Evening"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -2509,7 +2509,7 @@
       "nameAr": "Hawas Tropical by Rasasi 100ml EDP",
       "nameEn": "Hawas Tropical by Rasasi 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Hawas Tropical by Rasasi – 100ml\nHawas Tropical approaches coconut from a fresh, green angle. Coconut water, fig leaf and ginger create an airy opening, with the ginger adding a lively edge to the leafy notes. Coconut and fig develop in the middle, accompanied by mint that keeps the fragrance from becoming overly creamy. Sandalwood, tonka bean and musk form a smooth base beneath the tropical accord. The effect balances fruit, greenery and soft woods rather than delivering a heavy dessert scent. This offers coconut without excessive sweetness. Hawas Tropical is offered as a 100ml Eau de Parfum with an aromatic green profile for warmer days.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-1.jpg",
@@ -2518,13 +2518,12 @@
         "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-3.jpg",
         "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-5.jpg",
         "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-6.jpg",
-        "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-9.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/hawas-tropical-by-rasasi-100ml-edp-1.jpg"
+        "https://www.shamperfume.com/cdn/large/hawas-tropical-by-rasasi-100ml-edp-9.jpg"
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3402.49,
-      "ourPrice": 5105,
+      "supplierPrice": 3369.37,
+      "ourPrice": 5055,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -2535,33 +2534,33 @@
       "supplierSku": "RASASI-HAWAS-TROPICAL-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 260,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-tropical-rasasi-100ml-edp/",
       "slug": "hawas-tropical-by-rasasi-100ml-edp-73",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Aromatic",
-        "Green"
+        "Fresh",
+        "Aromatic"
       ],
       "seasonsSource": [
         "Spring",
         "Summer"
       ],
       "occasionsSource": [
-        "Daily",
-        "Casual"
+        "Daily"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -2571,7 +2570,7 @@
       "nameAr": "Hawas Ice Freeze by Rasasi 100ml EDP",
       "nameEn": "Hawas Ice Freeze by Rasasi 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Hawas Ice Freeze by Rasasi – 100ml EDP\nBergamot, mandarin and orange create a lively citrus start for Hawas Ice Freeze. The fruit notes are soon sharpened by ginger and mint, with lily of the valley introducing a delicate floral accent. As the brighter notes fade, sandalwood and musk provide a smoother texture while ambergris adds depth. The contrast is between cooling aromatic freshness and a calm, woody base, not a heavy gourmand sweetness. Ice Freeze is suited to those who prefer citrus scents with a noticeable herbal middle. Its 100ml Eau de Parfum presentation keeps the focus on the complete composition, from zesty opening to soft finish.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/hawas-ice-freeze-by-rasasi-100ml-edp-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/hawas-ice-freeze-by-rasasi-100ml-edp-1.jpg",
@@ -2585,8 +2584,8 @@
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3009.9,
-      "ourPrice": 4515,
+      "supplierPrice": 2980.59,
+      "ourPrice": 4475,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -2597,20 +2596,20 @@
       "supplierSku": "RASASI-HAWAS-ICE-FREEZE-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 230,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-ice-freeze-rasasi-100ml-edp/",
       "slug": "hawas-ice-freeze-by-rasasi-100ml-edp-74",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Aromatic",
-        "Fresh"
+        "Fresh",
+        "Aromatic"
       ],
       "seasonsSource": [
         "Spring",
@@ -2618,13 +2617,13 @@
       ],
       "occasionsSource": [
         "Daily",
-        "Office",
-        "Casual"
+        "Office"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -2634,7 +2633,7 @@
       "nameAr": "Hawas Highness by Rasasi 100ml EDP",
       "nameEn": "Hawas Highness by Rasasi 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Hawas Highness by Rasasi – 100ml EDP\nHawas Highness begins with citrus, spice and amber appearing together, so warmth is present from the first impression. The floral centre introduces jasmine, violet and rose, moving away from the sharper opening without losing its underlying richness. Cedarwood, vetiver and patchouli create a dry, earthy final stage. What stands out is the arrangement of amber ahead of the flowers, rather than waiting until the base to introduce depth. The resulting profile combines floral softness with an aromatic, woody structure. Highness is a Rasasi 100ml Eau de Parfum for anyone looking beyond a purely sweet floral or a straightforward citrus fragrance.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-1.jpg",
@@ -2643,13 +2642,12 @@
         "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-3.jpg",
         "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-4.jpg",
         "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-5.jpg",
-        "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-8.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/hawas-highness-by-rasasi-100ml-edp-1.jpg"
+        "https://www.shamperfume.com/cdn/large/hawas-highness-by-rasasi-100ml-edp-8.jpg"
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3206.19,
-      "ourPrice": 4810,
+      "supplierPrice": 3174.98,
+      "ourPrice": 4765,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -2660,19 +2658,21 @@
       "supplierSku": "RASASI-HAWAS-HIGHNESS-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 245,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-highness-rasasi-100ml-edp/",
       "slug": "hawas-highness-by-rasasi-100ml-edp-75",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Oriental Floral"
+        "Floral",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -2684,9 +2684,10 @@
         "Special Event"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -2696,7 +2697,7 @@
       "nameAr": "Hawas Overdose by Rasasi 100ml EDP",
       "nameEn": "Hawas Overdose by Rasasi 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Hawas Overdose by Rasasi – 100ml\nHawas Overdose takes an aromatic opening into a sweeter, amber-rich direction. Spicy and herbal impressions lead before orange blossom adds a floral accent alongside warm amber and guaiac wood. As the fragrance settles, vanilla, chocolate and praline become more prominent, creating a dessert-like effect without losing the underlying woody texture. Ambergris provides a contrasting mineral warmth in the base. The composition is most distinctive in the shift from dry spice to soft confectionery notes. Those who enjoy gourmand fragrances with an aromatic introduction may appreciate this contrast, especially for evenings or cooler surroundings. The 100ml bottle contains Eau de Parfum.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-1.jpg",
@@ -2705,13 +2706,12 @@
         "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-3.jpg",
         "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-4.jpg",
         "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-5.jpg",
-        "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-9.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/hawas-overdose-by-rasasi-100ml-edp-1.jpg"
+        "https://www.shamperfume.com/cdn/large/hawas-overdose-by-rasasi-100ml-edp-9.jpg"
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3664.22,
-      "ourPrice": 5500,
+      "supplierPrice": 3628.55,
+      "ourPrice": 5445,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -2722,18 +2722,19 @@
       "supplierSku": "RASASI-HAWAS-OVERDOSE-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 280,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-overdose-rasasi-100ml-edp/",
       "slug": "hawas-overdose-by-rasasi-100ml-edp-76",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
+        "Amber",
         "Oriental",
         "Spicy",
         "Gourmand"
@@ -2744,13 +2745,13 @@
       ],
       "occasionsSource": [
         "Evening",
-        "Date Night",
         "Special Event"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -3077,7 +3078,7 @@
       "nameAr": "Hawas For Him by Rasasi 100ml EDP",
       "nameEn": "Hawas For Him by Rasasi 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Hawas For Him by Rasasi – 100ml\nHawas for Him opens with apple, lemon and bergamot, sharpened by cinnamon. Watery notes give the heart its aquatic signature, while plum, orange blossom and cardamom introduce fruit, florals and gentle spice. Ambergris, musk, patchouli and driftwood anchor the base with a warm finish. The appeal of Hawas lies in its balance: fruit and citrus stay lively without overwhelming the marine notes, and the deeper base adds contrast rather than heavy sweetness. This 100ml Eau de Parfum works as an aromatic aquatic option for those who favour freshness with a spicy, ambery undertone. Its character reflects the Hawas style.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/hawas-for-him-eau-de-parfum-100ml-by-rasasi-8.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/hawas-for-him-eau-de-parfum-100ml-by-rasasi-8.jpg",
@@ -3091,8 +3092,8 @@
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3782,
-      "ourPrice": 5675,
+      "supplierPrice": 3745.18,
+      "ourPrice": 5620,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -3103,19 +3104,19 @@
       "supplierSku": "HAWAS-FOR-HIM-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 289,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-for-him-rasasi-edp-100ml/",
       "slug": "hawas-for-him-by-rasasi-100ml-edp-82",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Aromatic Aquatic"
+        "Aromatic"
       ],
       "seasonsSource": [
         "Spring",
@@ -3124,13 +3125,13 @@
       "occasionsSource": [
         "Daily",
         "Office",
-        "Casual",
         "Evening"
       ],
       "importedAt": "2026-10-16T07:24:57.489Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -26791,7 +26792,7 @@
       "nameAr": "Kingsman by Maison Alhambra – 100 ml for Him",
       "nameEn": "Kingsman by Maison Alhambra – 100 ml for Him",
       "descriptionAr": "",
-      "descriptionEn": "Kingsman by Maison Alhambra – 100 ml Eau De Parfum for Him\nFragrance Notes:Top: Spicy Woods, PepperHeart: Leather, Amber, PatchouliBase: Musk, Cedarwood, Tonka Bean",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/kingsman-maison-alhambra-perfume-lelaki-woody-spicy-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/kingsman-maison-alhambra-perfume-lelaki-woody-spicy-100ml-edp.jpg",
@@ -26805,8 +26806,8 @@
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1766.68,
-      "ourPrice": 2655,
+      "supplierPrice": 1010.81,
+      "ourPrice": 1520,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26816,23 +26817,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Kingsman-M-1532",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 135,
-      "supplierSalePrice": 78,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 78,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/kingsman/",
       "slug": "kingsman-by-maison-alhambra-100-ml-for-him-442",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Cedarwood",
-          "Tonka Bean"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Woody",
+        "Spicy",
+        "Leather"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -26840,12 +26840,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108730157",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 443,
@@ -26853,7 +26858,7 @@
       "nameAr": "Icon by Zimaya 100ml EDP for Men",
       "nameEn": "Icon by Zimaya 100ml EDP for Men",
       "descriptionAr": "",
-      "descriptionEn": "Icon by Zimaya – Eau de Parfum 100 ml\nIcon by Zimaya is a bold, modern oriental-woody men’s fragrance from the brand Zimaya. It opens with fiery top notes of pink pepper, saffron, mace and nutmeg. The heart reveals aromatic geranium, spicy cardamom, resinous and myrrh. The base is built on deep, rich woods and accords — agarwood (oud), leather, patchouli, incense and musk. This creates a commanding trail that suits evening wear, formal occasions or when you want to make a strong fragrance style.\nFragrance Notes:Top: Pink Pepper, Saffron, Mace, NutmegHeart: Geranium, Cardamom, MyrrhBase: Incense, Agarwood (Oud), Leather, Patchouli, Musk",
+      "descriptionEn": "Buy Icon Zimaya 100 ml EDP – spicy saffron, oud & leather men’s perfume. Bold masculinity.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/icon-by-zimaya-box-bottle-malaysia-hadiah-boyfriend-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/icon-by-zimaya-box-bottle-malaysia-hadiah-boyfriend-100ml-edp.jpg",
@@ -26867,8 +26872,8 @@
       ],
       "category": "رجالي",
       "brand": "Zimaya",
-      "supplierPrice": 2447.18,
-      "ourPrice": 3675,
+      "supplierPrice": 2423.35,
+      "ourPrice": 3640,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26879,23 +26884,21 @@
       "supplierSku": "icon-100ml",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 187,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/zimaya/icon/",
       "slug": "icon-by-zimaya-100ml-edp-for-men-443",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Incense",
-          "Agarwood (Oud)",
-          "Leather",
-          "Patchouli",
-          "Musk"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Oud",
+        "Spicy",
+        "Leather"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -26903,13 +26906,15 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171072263",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -26919,18 +26924,17 @@
       "nameAr": "Victorioso Legacy by Maison Alhambra 100ml EDP",
       "nameEn": "Victorioso Legacy by Maison Alhambra 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Victorioso Legacy by Maison Alhambra 100ml EDP",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/abf15b1c-3b92-4936-2de3-4dcb71320200.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/victorioso-legacy-by-maison-alhambra-100ml-edp-4.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/abf15b1c-3b92-4936-2de3-4dcb71320200.jpg",
-        "https://www.shamperfume.com/cdn/large/38f89735-958f-46ca-8708-bab8283eb000.jpg",
-        "https://www.shamperfume.com/cdn/large/5947097a-3267-44ed-ae1c-a7fd09a98500.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/abf15b1c-3b92-4936-2de3-4dcb71320200.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/victorioso-legacy-by-maison-alhambra-100ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/victorioso-legacy-by-maison-alhambra-100ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/victorioso-legacy-by-maison-alhambra-100ml-edp-3.jpg"
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.62,
-      "ourPrice": 3320,
+      "supplierPrice": 2190.09,
+      "ourPrice": 3290,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -26941,19 +26945,20 @@
       "supplierSku": "VICTORIOSO-LEGACY",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 169,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/victorioso-legacy/",
       "slug": "victorioso-legacy-by-maison-alhambra-100ml-edp-444",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Oriental Amber"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -26967,7 +26972,7 @@
       ],
       "barcode": "6290362340607",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -26981,7 +26986,7 @@
       "nameAr": "Glacier Ultra Man By Maison Alhambra Perfume EDP 100ml",
       "nameEn": "Glacier Ultra Man By Maison Alhambra Perfume EDP 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Glacier Ultra Man By Maison Alhambra : 100ml\nGlacier Ultra Man By Maison Alhambra s a fragrance for women and men. This is a new fragrance. Glacier Ultra launched in 2023. Top notes are Cinnamon, Pepper and Lemon; middle notes are Lavender, Clary Sage and Patchouli; base notes are Vanilla, Amber and Cedarwood.",
+      "descriptionEn": "Glacier Ultra Man By Maison Alhambra is a fragrance for women and men. This is a new fragrance. Glacier Perfume Store",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-63994363.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-63994363.jpg",
@@ -26989,13 +26994,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-65445611.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-63994410.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-65445970.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-65446074.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-63994363.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/glacier-ultra-perfume-man-maison-alhambra-edp-him-100ml-sham-perfume-store-edp-perfume-65446074.jpg"
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1858.28,
-      "ourPrice": 2790,
+      "supplierPrice": 1166.32,
+      "ourPrice": 1750,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27005,19 +27009,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Glacier-Ultra-100ml",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 142,
-      "supplierSalePrice": 90,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 90,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/glacier-ultra/",
       "slug": "glacier-ultra-man-by-maison-alhambra-perfume-edp-100ml-445",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
-      "families": [],
+      "families": [
+        "Spicy",
+        "Aromatic",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -27025,11 +27033,11 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily"
       ],
       "barcode": "6290360590608",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -27041,18 +27049,17 @@
       "nameAr": "Sweet Caramel 50ml EDP Perfume Woman Candy Creamy Grandeur Tubbees For Her - Sweet Caramel",
       "nameEn": "Sweet Caramel 50ml EDP Perfume Woman Candy Creamy Grandeur Tubbees For Her - Sweet Caramel",
       "descriptionAr": "",
-      "descriptionEn": "Explore the Elegant of Sweet Caramel Perfume\nGrandeur Tubbees Sweet Caramel for Woman is a delectable fragrance that captures the essence of indulgent sweetness. Opening with creamy coconut milk, it transitions to a rich heart of buttery caramel and airy cotton candy. Warm vanilla and soft musk add depth, creating a playful yet sophisticated aroma. Perfect for those who love gourmand scents, this perfume the comforting Elegant of sweet while maintaining a refined edge, making it an irresistible choice for any occasion.\nIndulge in the Sweetness of Caramel\nThe Sweet Caramel 50ml EDP perfume for women offers a delightful blend of sweet and creamy notes. Infused with rich caramel, this fragrance entices your senses and brings a touch of indulgence to your day. You will find that its delectable aroma not only enhances your charm but also leaves a lasting fragrance style on those around you. Because of its inviting scent, it becomes a staple for any woman who loves to stand out.\nA Luxurious Fragrance Experience\nCrafted with precision, the Sweet Caramel perfume elevates your fragrance experience. The luxurious blend of candy-like sweetness balances perfectly with deeper undertones, creating a harmonious scent that lasts. However, it's not just about the scent; it's also about how it makes you feel. Wearing this perfume can boost your confidence and make you feel sophisticated and elegant.",
+      "descriptionEn": "Discover the sweet allure of Sweet Caramel 50ml EDP Perfume for women, featuring a creamy candy fragrance that captivates the senses.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman-canddy-creamy-grandeur-tubbees-her-sweet-caramel-sham-perfume-store-perfume-32299727.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman-canddy-creamy-grandeur-tubbees-her-sweet-caramel-sham-perfume-store-perfume-32299727.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman-canddy-creamy-grandeur-tubbees-her-sweet-caramel-sham-perfume-store-perfume-32299865.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman-canddy-creamy-grandeur-tubbees-her-sweet-caramel-sham-perfume-store-perfume-32299946.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman-canddy-creamy-grandeur-tubbees-her-sweet-caramel-sham-perfume-store-perfume-32299727.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman-canddy-creamy-grandeur-tubbees-her-sweet-caramel-sham-perfume-store-perfume-32299946.jpg"
       ],
       "category": "نسائي",
       "brand": "Grandeur",
-      "supplierPrice": 916.06,
-      "ourPrice": 1375,
+      "supplierPrice": 712.75,
+      "ourPrice": 1070,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27062,24 +27069,25 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Sweet-Cara-52",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 70,
-      "supplierSalePrice": 55,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 55,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/grandeur/sweet-caramel-50ml-edp-perfume-woman/",
       "slug": "sweet-caramel-50ml-edp-perfume-woman-candy-creamy-grandeur-tubbees-for-her-sweet-446",
       "sizeMl": 50,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
-      "families": [],
+      "families": [
+        "Gourmand"
+      ],
       "seasonsSource": [],
       "occasionsSource": [],
       "barcode": "5055810099428",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -27091,7 +27099,7 @@
       "nameAr": "Mysterious Amber by Maison Alhambra 80ml",
       "nameEn": "Mysterious Amber by Maison Alhambra 80ml",
       "descriptionAr": "",
-      "descriptionEn": "Mysterious Amber by Maison Alhambra – 80 ml Eau De Parfum (Unisex Woody Amber Edition)\nFragrance Notes:Top: Amber Resin, SpicesHeart: Patchouli, Smoky WoodsBase: Musk, Vanilla",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/mysterious-amber-maison-alhambra-80ml-edp-men-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/mysterious-amber-maison-alhambra-80ml-edp-men-perfume-malaysia.jpg",
@@ -27105,8 +27113,8 @@
       ],
       "category": "عطور",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1897.54,
-      "ourPrice": 2850,
+      "supplierPrice": 1166.32,
+      "ourPrice": 1750,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27116,33 +27124,40 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Mysterious-9",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 145,
-      "supplierSalePrice": 90,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 90,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/mysterious-amber/",
       "slug": "mysterious-amber-by-maison-alhambra-80ml-447",
       "sizeMl": 80,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Vanilla"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6290360599182",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 448,
@@ -27150,19 +27165,18 @@
       "nameAr": "Candy Pop by Grandeur Tubbees 50ml EDP for Her",
       "nameEn": "Candy Pop by Grandeur Tubbees 50ml EDP for Her",
       "descriptionAr": "",
-      "descriptionEn": "Candy Pop by Grandeur Tubbees 50ml EDP for Her\nTop Notes: Fresh Fruits, Sweet BerriesHeart Notes: Vanilla, Soft FloralsBase Notes: Creamy Musk, Sugar Accord\nQ: Is this perfume suitable for teenagers?A: Yes, its sweet and playful scent is perfect for teens, students and young women.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32302076.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32302076.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32301732.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32301894.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32301964.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32302076.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/candy-pop-50ml-edp-perfume-woman-caramel-playful-joy-grandeur-tubbees-her-sham-perfume-store-perfume-32301964.jpg"
       ],
       "category": "نسائي",
       "brand": "Grandeur",
-      "supplierPrice": 1020.75,
-      "ourPrice": 1535,
+      "supplierPrice": 583.16,
+      "ourPrice": 875,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27172,34 +27186,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Candy-Pop-63",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 78,
-      "supplierSalePrice": 45,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 45,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/grandeur/candy-pop/",
       "slug": "candy-pop-by-grandeur-tubbees-50ml-edp-for-her-448",
       "sizeMl": 50,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Creamy Musk",
-          "fun scents"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Gourmand",
+        "Fruity"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810099435",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 449,
@@ -27207,7 +27225,7 @@
       "nameAr": "Armaf Club De Nuit Lionheart 100ml EDP Women",
       "nameEn": "Armaf Club De Nuit Lionheart 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Armaf Club De Nuit Lionheart 100ml EDP for Women\nTop Notes: Citrus, Soft FloralsHeart Notes: Jasmine, Rose, White WoodsBase Notes: Musk, Amber, Warm Woods\nQ: What scent is Lionheart?A: A fresh–floral woody feminine scent that feels elegant, clean and modern.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/armaf/club-de-nuit-lionheart-armaf-perfume-wanita-fruity-floral-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/club-de-nuit-lionheart-armaf-perfume-wanita-fruity-floral-100ml-edp.jpg",
@@ -27221,8 +27239,8 @@
       ],
       "category": "نسائي",
       "brand": "Armaf",
-      "supplierPrice": 3899.78,
-      "ourPrice": 5850,
+      "supplierPrice": 2825.08,
+      "ourPrice": 4240,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27232,23 +27250,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Lion-Heart-914",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 298,
-      "supplierSalePrice": 218,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 218,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/armaf/armaf-club-de-nuit-lionheart-women/",
       "slug": "armaf-club-de-nuit-lionheart-100ml-edp-women-449",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Amber",
-          "premium scents"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Fresh",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -27256,12 +27273,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294015196467",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 450,
@@ -27269,22 +27291,21 @@
       "nameAr": "Sugar Me Carrot Cake by Maison Alhambra 100ml EDP",
       "nameEn": "Sugar Me Carrot Cake by Maison Alhambra 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Sugar Me Carrot Cake by Maison Alhambra – 100ml Eau de Parfum.",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/61cff7e9-047b-40ec-ee6a-723ebfe6d200.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-1.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/61cff7e9-047b-40ec-ee6a-723ebfe6d200.jpg",
-        "https://www.shamperfume.com/cdn/large/19678888-0217-4711-128e-33c2d9b38100.jpg",
-        "https://www.shamperfume.com/cdn/large/5d65394c-5cc7-4827-20d5-d260804e1500.jpg",
-        "https://www.shamperfume.com/cdn/large/28670e9b-31d4-43fc-238e-9d3b7ce67c00.jpg",
-        "https://www.shamperfume.com/cdn/large/0f4d049c-98fe-4a42-a11d-ec080863c500.jpg",
-        "https://www.shamperfume.com/cdn/large/3758a4e1-5313-4e52-b497-b05d220f6500.jpg",
-        "https://www.shamperfume.com/cdn/large/0f2193e6-c77c-4077-287d-28a204aec400.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/61cff7e9-047b-40ec-ee6a-723ebfe6d200.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-5.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-6.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-7.jpg"
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2250.88,
-      "ourPrice": 3380,
+      "supplierPrice": 2228.97,
+      "ourPrice": 3345,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27295,18 +27316,19 @@
       "supplierSku": "SUGAR-ME-CARROT-CAKE",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 172,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/sugar-me-carrot-cake/",
       "slug": "sugar-me-carrot-cake-by-maison-alhambra-100ml-edp-450",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
+        "Amber",
         "Oriental"
       ],
       "seasonsSource": [
@@ -27314,14 +27336,15 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Daily",
-        "Casual"
+        "Evening",
+        "Daily"
       ],
       "barcode": "6290362349136",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -27332,7 +27355,7 @@
       "nameAr": "Jorge Di Profumo by Maison Alhambra 100ml",
       "nameEn": "Jorge Di Profumo by Maison Alhambra 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Experience the Elegant of Jorge Di Profumo by Maison Alhambra\nJorge Di Profumo by Maison Alhambra is a luxurious eau de parfum natural spray with a scent that is both modern and timeless. Crafted with an intriguing blend of top notes of bergamot, neroli and lemon, heart notes of jasmine, rose and lily of the valley, and base notes of musk, sandalwood and amber, this sophisticated and sensual scent will linger on the Soft personal scent Suitable for daily wear. The 100ml natural spray bottle ensures maximum longevity and provides an easy and convenient way to apply the fragrance.\nJorge di Profumo by Maison Alhambra is a Aromatic fragrance for men. Jorge di Profumo launched in 2022. Top notes are Bergamot, Sicilian Lemon and Black Pepper; middle notes are Lavender, Tobacco and Geranium; base notes are Sandalwood, Vetiver and Musk.",
+      "descriptionEn": "Discover the Jorge Di Profumo Mason Alhambra Eau De Parfum, a luxurious natural spray. This 100ml perfume is perfect for those seeking elegance and sophistication.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/jorge-di-profumo-mason-alhambra-eau-de-parfum-natural-spray-100ml-perfume-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/jorge-di-profumo-mason-alhambra-eau-de-parfum-natural-spray-100ml-perfume-edp.jpg",
@@ -27346,9 +27369,9 @@
       ],
       "category": "عطور",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1962.98,
-      "ourPrice": 2945,
-      "stockStatus": "in_stock",
+      "supplierPrice": 1943.87,
+      "ourPrice": 2920,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -27358,30 +27381,37 @@
       "supplierSku": "Jorge-Di-Profumo-00001A",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 150,
-      "supplierSalePrice": 95,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/jorge-di-profumo/",
       "slug": "jorge-di-profumo-by-maison-alhambra-100ml-451",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Citrus",
+        "Musky"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6291108730140",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T14:56:14.462Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
-        "المورد لم ينشر نوتات العطر"
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
       ]
     },
     {
@@ -27390,7 +27420,7 @@
       "nameAr": "La Rouge Baroque 100ml by Maison Alhambra",
       "nameEn": "La Rouge Baroque 100ml by Maison Alhambra",
       "descriptionAr": "",
-      "descriptionEn": "La Rouge Baroque 100ml by Maison Alhambra\nLa Rouge Baroque 100ml by Maison Alhambra The fragrance opens with jasmine grandiflorum and saffron before revealing a refined heart of bitter almond and cedarwood. It settles into a luxurious base of woody musk accords and ambergris, creating an elegant amber woody signature with long-lasting depth.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/la-rouge-baroque-100ml-by-maison-alhambra-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/la-rouge-baroque-100ml-by-maison-alhambra-1.jpg",
@@ -27404,9 +27434,9 @@
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.62,
-      "ourPrice": 3320,
-      "stockStatus": "out_of_stock",
+      "supplierPrice": 2190.09,
+      "ourPrice": 3290,
+      "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -27416,18 +27446,19 @@
       "supplierSku": "LA-ROUGE-BAROQUE-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 169,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/la-rouge-baroque-maison-alhambra-100ml/",
       "slug": "la-rouge-baroque-100ml-by-maison-alhambra-452",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
+        "Amber",
         "Oriental"
       ],
       "seasonsSource": [
@@ -27438,15 +27469,15 @@
       "occasionsSource": [
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6291107459141",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
-        "المورد لم ينشر نوتات العطر",
-        "غير متوفر عند المورد"
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
       ]
     },
     {
@@ -27455,7 +27486,7 @@
       "nameAr": "Florenza (Florence) 100ml by Maison Alhambra",
       "nameEn": "Florenza (Florence) 100ml by Maison Alhambra",
       "descriptionAr": "",
-      "descriptionEn": "Florenza (Florence) 100ml by Maison Alhambra",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/florenza-florence-100ml-by-maison-alhambra-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/florenza-florence-100ml-by-maison-alhambra-1.jpg",
@@ -27469,8 +27500,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.62,
-      "ourPrice": 3320,
+      "supplierPrice": 1619.89,
+      "ourPrice": 2430,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27480,14 +27511,13 @@
       "supplierName": "Sham perfume",
       "supplierSku": "FLORENZA-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 169,
-      "supplierSalePrice": 125,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 125,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/florenza-florence-100ml/",
       "slug": "florenza-florence-100ml-by-maison-alhambra-453",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
@@ -27506,11 +27536,11 @@
         "Office",
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6291107459202",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -27523,7 +27553,7 @@
       "nameAr": "Flower Addiction Edition Rouge 100ml by Maison Alhambra",
       "nameEn": "Flower Addiction Edition Rouge 100ml by Maison Alhambra",
       "descriptionAr": "",
-      "descriptionEn": "Flower Addiction Edition Rouge 100ml by Maison Alhambra\nFlower Addiction Edition Rouge 100ml by Maison Alhambra The fragrance opens with bergamot and pear before revealing a radiant floral heart of jasmine, rose, and orange blossom. It settles into a smooth base of vanilla, patchouli, musk, and cedarwood, creating an elegant floral amber signature with lasting depth.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/flower-addiction-edition-rouge-100ml-by-maison-alhambra-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/flower-addiction-edition-rouge-100ml-by-maison-alhambra-1.jpg",
@@ -27537,8 +27567,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.62,
-      "ourPrice": 3320,
+      "supplierPrice": 1516.21,
+      "ourPrice": 2275,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27548,21 +27578,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "FLOWER-ADDICTION-ROUGE-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 169,
-      "supplierSalePrice": 117,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 117,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/flower-addiction-edition-rouge-maison-alhambra-100ml/",
       "slug": "flower-addiction-edition-rouge-100ml-by-maison-alhambra-454",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Floral Aquatic"
+        "Floral",
+        "Aquatic"
       ],
       "seasonsSource": [
         "Spring",
@@ -27574,13 +27604,14 @@
         "Office",
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6291108732212",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -27590,7 +27621,7 @@
       "nameAr": "Papillon D'Or 100ml by Maison Alhambra",
       "nameEn": "Papillon D'Or 100ml by Maison Alhambra",
       "descriptionAr": "",
-      "descriptionEn": "Papillon D'Or 100ml by Maison Alhambra\nPapillon D'Or Perfume by Maison Alhambra is a 100ml Eau de Parfum that stands as a definitive icon of contemporary luxury and bright, shimmering elegance.\nThis fragrance is a masterclass in the fruity floral genre, offering a high-definition, premium profile that radiates a glamorous, sophisticated energy.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/papillon-dor-100ml-by-maison-alhambra-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/papillon-dor-100ml-by-maison-alhambra-1.jpg",
@@ -27604,8 +27635,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2250.88,
-      "ourPrice": 3380,
+      "supplierPrice": 2190.09,
+      "ourPrice": 3290,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27615,20 +27646,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "PAPILLON-DOR-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 172,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 169,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/papillon-dor-100ml/",
       "slug": "papillon-d-or-100ml-by-maison-alhambra-455",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Floral Fruity"
+        "Fruity",
+        "Floral"
       ],
       "seasonsSource": [
         "Spring",
@@ -27640,13 +27672,14 @@
         "Office",
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6298043160353",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -27657,7 +27690,7 @@
       "nameAr": "Jean Lowe Fantasme 100ml",
       "nameEn": "Jean Lowe Fantasme 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Jean Lowe Fantasme 100ml by Maison Alhambra\nJean Lowe Fantasme by Maison Alhambra is a stronger version of an Oriental Woody scent made for people who want a fragrance with a mysterious personality. It creates a sophisticated balance between raw, earthy notes and refined gourmand sweetness. This high-performance fragrance is great for evening wear and special occasions.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/jean-lowe-fantasme-100ml-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/jean-lowe-fantasme-100ml-1.jpg",
@@ -27671,8 +27704,8 @@
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2290.14,
-      "ourPrice": 3440,
+      "supplierPrice": 2319.68,
+      "ourPrice": 3480,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27682,20 +27715,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "JEAN-LOWE-FANTASME-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 175,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 179,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/jean-lowe-fantasme-perfume-100ml-edp-maison-alhambra/",
       "slug": "jean-lowe-fantasme-100ml-456",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Oriental Woody"
+        "Woody",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -27706,13 +27741,14 @@
         "Office",
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6298043160421",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -27723,7 +27759,7 @@
       "nameAr": "Glacier Flora 100ml by Maison Alhambra",
       "nameEn": "Glacier Flora 100ml by Maison Alhambra",
       "descriptionAr": "",
-      "descriptionEn": "Glacier Flora 100ml by Maison Alhambra\nGlacier Flora by Maison Alhambra is a sun-kissed daydream that is caught in a beautiful bottle. This smooth, shared scent is based on a light, modern Floral Fruity profile that strikes a balance between childlike sweetness and grown-up style.\nIt gives off a charming, uplifting, and very attractive vibe that makes you feel like you're having lunch outside in a flowery European garden on a weekend. During the warm, sunny days of spring and summer.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/glacier-flora-100ml-by-maison-alhambra-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/glacier-flora-100ml-by-maison-alhambra-1.jpg",
@@ -27737,8 +27773,8 @@
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2290.14,
-      "ourPrice": 3440,
+      "supplierPrice": 2190.09,
+      "ourPrice": 3290,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27748,28 +27784,31 @@
       "supplierName": "Sham perfume",
       "supplierSku": "GLACIER-FLORA-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 175,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 169,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/glacier-flora-100ml-edp/",
       "slug": "glacier-flora-100ml-by-maison-alhambra-457",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Oriental Floral"
+        "Floral",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [],
       "occasionsSource": [],
       "barcode": "6298043160360",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -27780,7 +27819,7 @@
       "nameAr": "Moondrift Blue Intense 100ml",
       "nameEn": "Moondrift Blue Intense 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Moondrift Blue Intense 100ml by Maison Alhambra\nMaison Alhambra Moondrift Blue Intense Eau de Parfum is a woody aromatic scent, contemporary and confident, elegantly crafted for men and women who adore subtle depth. This fragrance is perfect for the cooler months of autumn and winter, as well as chilly spring nights, and is a rich evening choice for formal dinners, upmarket business parties, and special celebrations.\nIt has the unique advantage of a dramatic transition, flowing effortlessly from a lively, bright opening to a rich, enigmatic warmth that conveys a highly polished and professional image.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-1.jpg",
@@ -27789,13 +27828,12 @@
         "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-4.jpg",
         "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-5.jpg",
         "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-7.jpg",
-        "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-6.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/moondrift-blue-intense-100ml-1.jpg"
+        "https://www.shamperfume.com/cdn/large/moondrift-blue-intense-100ml-6.jpg"
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2421,
-      "ourPrice": 3635,
+      "supplierPrice": 2319.68,
+      "ourPrice": 3480,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27805,20 +27843,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "MOONDRIFT-BLUE-INTENSE-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 185,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 179,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/moondrift-blue-intense-100ml/",
       "slug": "moondrift-blue-intense-100ml-458",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Moderate",
+      "concentration": "EDP",
+      "longevity": "3–5 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Oriental Woody"
+        "Amber",
+        "Oriental",
+        "Woody"
       ],
       "seasonsSource": [
         "Spring",
@@ -27826,14 +27866,14 @@
       ],
       "occasionsSource": [
         "Office",
-        "Casual",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6298043160230",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -27844,7 +27884,7 @@
       "nameAr": "Mithqal 100ml by Ard Al Zaafaran",
       "nameEn": "Mithqal 100ml by Ard Al Zaafaran",
       "descriptionAr": "",
-      "descriptionEn": "Mithqal 100ml by Ard Al Zaafaran\nMithqal 100ml by Ard Al Zaafaran The fragrance opens with saffron, citrus, and aromatic spices before revealing a refined heart of rose, jasmine, and cedarwood. It settles into a rich base of oud, amber, musk, and patchouli, creating an elegant oriental woody signature with long-lasting depth.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/mithqal-100ml-by-ard-al-zaafaran-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/mithqal-100ml-by-ard-al-zaafaran-1.jpg",
@@ -27858,9 +27898,9 @@
       ],
       "category": "مختلط",
       "brand": "Ard Al Zaafaran",
-      "supplierPrice": 1701.25,
-      "ourPrice": 2555,
-      "stockStatus": "in_stock",
+      "supplierPrice": 1684.68,
+      "ourPrice": 2530,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -27870,19 +27910,21 @@
       "supplierSku": "MITHQAL-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 130,
-      "supplierSalePrice": 89,
-      "exchangeRate": 13.0865,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/ard-al-zaafaran/mithqal-ard-al-zaafaran-100ml/",
       "slug": "mithqal-100ml-by-ard-al-zaafaran-459",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Oriental Woody"
+        "Woody",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -27892,14 +27934,16 @@
       "occasionsSource": [
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6423080622902",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
       "importedVia": "json-ld",
       "reviewIssues": [
-        "المورد لم ينشر نوتات العطر"
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
       ]
     },
     {
@@ -27908,7 +27952,7 @@
       "nameAr": "Shouq Pink by Al Wataniah 100ml EDP Women",
       "nameEn": "Shouq Pink by Al Wataniah 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Shouq Pink by Al Wataniah – 100 ml Eau de Parfum for Women\nTop Notes: Pear, Mandarin, Pink PepperHeart Notes: Rose, Jasmine, Vanilla OrchidBase Notes: Amber, Musk, Creamy Vanilla",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-wataniah-perfume-wanita-fruity-floral-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-wataniah-perfume-wanita-fruity-floral-100ml-edp.jpg",
@@ -27916,13 +27960,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-hijabi-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-shopping-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-klcc-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-car-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/shouq-pink-wataniah-perfume-wanita-fruity-floral-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/shouq-pink-car-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Al Wataniah",
-      "supplierPrice": 2028.41,
-      "ourPrice": 3045,
+      "supplierPrice": 1619.89,
+      "ourPrice": 2430,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -27932,34 +27975,39 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Shouq-Pink-93",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 155,
-      "supplierSalePrice": 125,
-      "exchangeRate": 13.0865,
+      "supplierPriceOriginal": 125,
+      "exchangeRate": 12.9591,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/shouq-pink/",
       "slug": "shouq-pink-by-al-wataniah-100ml-edp-women-460",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Amber",
-          "Musk",
-          "Creamy Vanilla"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Gourmand",
+        "Floral",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810038984",
       "importedAt": "2026-10-16T10:48:24.939Z",
-      "refreshedAt": "2026-10-17T16:57:50.569Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-03T08:12:18.270Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 461,

@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T06:08:01.518Z",
+ "updatedAt": "2026-12-03T08:12:18.283Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 300,
-  "warn": 814,
+  "ok": 295,
+  "warn": 819,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-02T06:07:17.185Z",
+  "at": "2026-12-03T08:11:25.785Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.0846,
+    "rate": 12.9591,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.0846,
+  "rate": 12.9591,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 3150,
+   "median": 3145,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 44374
+  "durationMs": 52519
  },
  "items": [
   {
@@ -909,6 +909,7 @@
    "name": "Hawas Fire by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-fire-by-rasasi-100ml-edp-72.html"
@@ -919,6 +920,7 @@
    "name": "Hawas Tropical by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-tropical-by-rasasi-100ml-edp-73.html"
@@ -929,6 +931,7 @@
    "name": "Hawas Ice Freeze by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-ice-freeze-by-rasasi-100ml-edp-74.html"
@@ -939,6 +942,7 @@
    "name": "Hawas Highness by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-highness-by-rasasi-100ml-edp-75.html"
@@ -949,6 +953,7 @@
    "name": "Hawas Overdose by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-overdose-by-rasasi-100ml-edp-76.html"
@@ -1014,6 +1019,7 @@
    "name": "Hawas For Him by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -4621,11 +4627,23 @@
    "page": "p/ain-emarat-al-wataniah-eternal-extrait-perfume-100ml-441.html"
   },
   {
+   "sku": "MAI-442",
+   "id": 442,
+   "name": "Kingsman by Maison Alhambra – 100 ml for Him",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kingsman-by-maison-alhambra-100-ml-for-him-442.html"
+  },
+  {
    "sku": "ZIM-443",
    "id": 443,
    "name": "Icon by Zimaya 100ml EDP for Men",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/icon-by-zimaya-100ml-edp-for-men-443.html"
@@ -4663,11 +4681,45 @@
    "page": "p/sweet-caramel-50ml-edp-perfume-woman-candy-creamy-grandeur-tubbees-for-her-sweet-446.html"
   },
   {
+   "sku": "MAI-447",
+   "id": 447,
+   "name": "Mysterious Amber by Maison Alhambra 80ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mysterious-amber-by-maison-alhambra-80ml-447.html"
+  },
+  {
+   "sku": "GRA-448",
+   "id": 448,
+   "name": "Candy Pop by Grandeur Tubbees 50ml EDP for Her",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/candy-pop-by-grandeur-tubbees-50ml-edp-for-her-448.html"
+  },
+  {
+   "sku": "ARM-449",
+   "id": 449,
+   "name": "Armaf Club De Nuit Lionheart 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/armaf-club-de-nuit-lionheart-100ml-edp-women-449.html"
+  },
+  {
    "sku": "MAI-450",
    "id": 450,
    "name": "Sugar Me Carrot Cake by Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -4679,7 +4731,8 @@
    "name": "Jorge Di Profumo by Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/jorge-di-profumo-by-maison-alhambra-100ml-451.html"
   },
@@ -4689,8 +4742,8 @@
    "name": "La Rouge Baroque 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/la-rouge-baroque-100ml-by-maison-alhambra-452.html"
   },
@@ -4711,6 +4764,7 @@
    "name": "Flower Addiction Edition Rouge 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/flower-addiction-edition-rouge-100ml-by-maison-alhambra-454.html"
@@ -4721,6 +4775,7 @@
    "name": "Papillon D'Or 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -4732,6 +4787,7 @@
    "name": "Jean Lowe Fantasme 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -4743,6 +4799,7 @@
    "name": "Glacier Flora 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -4754,6 +4811,7 @@
    "name": "Moondrift Blue Intense 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -4765,9 +4823,22 @@
    "name": "Mithqal 100ml by Ard Al Zaafaran",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/mithqal-100ml-by-ard-al-zaafaran-459.html"
+  },
+  {
+   "sku": "ALW-460",
+   "id": 460,
+   "name": "Shouq Pink by Al Wataniah 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/shouq-pink-by-al-wataniah-100ml-edp-women-460.html"
   },
   {
    "sku": "ZIM-462",
