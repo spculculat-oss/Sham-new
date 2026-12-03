@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T13:04:48.552Z",
- "nextUpdateAt": "2026-12-03T01:04:48.552Z",
+ "updatedAt": "2026-12-03T17:14:02.043Z",
+ "nextUpdateAt": "2026-12-04T05:14:02.043Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,26 +11,78 @@
  "sources": [
   {
    "name": "شبكة تواصل الإخبارية",
-   "count": 3
+   "count": 4
   },
   {
-   "name": "Wisevoter",
+   "name": "Now Smell This",
    "count": 2
-  },
-  {
-   "name": "Premium Beauty News",
-   "count": 2
-  },
-  {
-   "name": "Cebu Daily News",
-   "count": 1
-  },
-  {
-   "name": "جريدة المغرب",
-   "count": 1
   },
   {
    "name": "Cosmetics Business",
+   "count": 2
+  },
+  {
+   "name": "Yahoo Finance",
+   "count": 1
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 1
+  },
+  {
+   "name": "Personal Care Insights",
+   "count": 1
+  },
+  {
+   "name": "Susquehanna University",
+   "count": 1
+  },
+  {
+   "name": "Daily Mail",
+   "count": 1
+  },
+  {
+   "name": "Her.ie",
+   "count": 1
+  },
+  {
+   "name": "www.hiamag.com",
+   "count": 1
+  },
+  {
+   "name": "Get the Gloss",
+   "count": 1
+  },
+  {
+   "name": "أخبار 24",
+   "count": 1
+  },
+  {
+   "name": "Fashion Times UK",
+   "count": 1
+  },
+  {
+   "name": "The Sun",
+   "count": 1
+  },
+  {
+   "name": "Ouest-France",
+   "count": 1
+  },
+  {
+   "name": "وكالة الأنباء السعودية",
+   "count": 1
+  },
+  {
+   "name": "SNS Insider",
+   "count": 1
+  },
+  {
+   "name": "France 24",
+   "count": 1
+  },
+  {
+   "name": "Cebu Daily News",
    "count": 1
   },
   {
@@ -56,65 +108,369 @@
   {
    "name": "WWD",
    "count": 1
-  },
-  {
-   "name": "TheIndustry.beauty",
-   "count": 1
-  },
-  {
-   "name": "Sortir à Paris",
-   "count": 1
-  },
-  {
-   "name": "Alayam.com",
-   "count": 1
-  },
-  {
-   "name": "جريدة الطريق",
-   "count": 1
-  },
-  {
-   "name": "elghad.news",
-   "count": 1
-  },
-  {
-   "name": "Inc42",
-   "count": 1
-  },
-  {
-   "name": "IFAB MEDIA",
-   "count": 1
-  },
-  {
-   "name": "TheBusinessDesk.com",
-   "count": 1
-  },
-  {
-   "name": "7NEWS",
-   "count": 1
-  },
-  {
-   "name": "ELLE",
-   "count": 1
-  },
-  {
-   "name": "ad-hoc-news.de",
-   "count": 1
-  },
-  {
-   "name": "NewBeauty",
-   "count": 1
-  },
-  {
-   "name": "هبة سبور",
-   "count": 1
-  },
-  {
-   "name": "Grazia",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n11y2ea5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEswYUdpUEF4OXlIS2pBYmJWdVhLN0twZmpvTnZxYmZGdldYR0tHY1hxS3VpZFAwd2ZVVGswam5xcGlKcHJzaXQ4ZkZkdFF4bkJGNE84YzloS0RhNkoycThKYzY3LWNfeU50ZFJpX3BGYldtZWU5eVhocGNadkhiM2xRMUFpbmpGU0Jjbm5oejhGSUxGQ2RZTFdiWU4?oc=5",
+   "source": "Yahoo Finance",
+   "publishedAt": "2026-12-03T15:45:00.000Z",
+   "original": "Luxury Perfume Market to Reach USD 25.38 Billion by 2034 as Niche Fragrances and Premiumisation Redefine Demand, reports Maximize Market Research",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Luxury Perfume Market to Reach USD 25.38 Billion by 2034 as Niche Fragrances and Premiumisation Redefine Demand, reports Maximize Market Research",
+    "en": "Luxury Perfume Market to Reach USD 25.38 Billion by 2034 as Niche Fragrances and Premiumisation Redefine Demand, reports Maximize Market Research"
+   },
+   "summary": {
+    "ar": "Luxury Perfume Market to Reach USD 25.38 Billion by 2034 as Niche Fragrances and Premiumisation Redefine Demand, reports Maximize Market Research",
+    "en": "Luxury Perfume Market to Reach USD 25.38 Billion by 2034 as Niche Fragrances and Premiumisation Redefine Demand, reports Maximize Market Research"
+   }
+  },
+  {
+   "id": "nqd9lap",
+   "url": "https://nstperfume.com/2026/12/03/thursday-scent-of-the-day-12-3-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-03T15:31:35.000Z",
+   "original": "Thursday scent of the day 12/3",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Thursday scent of the day 12/3",
+    "en": "Thursday scent of the day 12/3"
+   },
+   "summary": {
+    "ar": "Happy Almost-Friday! It's also the International Day of Persons with Disabilities and Joseph Conrad’s birthday. What fragrance are you wearing? I'm in Arielle Shoshana Sunday . Reminder: on 12/4, wear a soapy fragrance, if you have one...",
+    "en": "Happy Almost-Friday! It's also the International Day of Persons with Disabilities and Joseph Conrad’s birthday. What fragrance are you wearing? I'm in Arielle Shoshana Sunday . Reminder: on 12/4, wear a soapy fragrance, if you have one..."
+   }
+  },
+  {
+   "id": "nut7trv",
+   "url": "https://nstperfume.com/2026/12/03/stop-and-smell-the-bacon/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-03T15:14:48.000Z",
+   "original": "Stop and Smell the Bacon",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "Stop and Smell the Bacon",
+    "en": "Stop and Smell the Bacon"
+   },
+   "summary": {
+    "ar": "The New Hampshire Lottery recently received national recognition from the North American Association of State and Provincial Lotteries for its innovative advertising campaign promoting the return of its popular bacon-scented scratch ticket. The lottery won the award in the Out of Home (Experiential/Installation) category for its Stop and Smell the Bacon Rest Stop Activation, which […]",
+    "en": "The New Hampshire Lottery recently received national recognition from the North American Association of State and Provincial Lotteries for its innovative advertising campaign promoting the return of its popular bacon-scented scratch ticket. The lottery won the award in the Out of Home (Experiential/Installation) category for its Stop and Smell the Bacon Rest Stop Activation, which […]"
+   }
+  },
+  {
+   "id": "n1d58kxs",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjQwNWIxbHR0b2N3RHR2ZmZPVGNfeHdJUl8zUmNRZk5sZWQ4clNKSDFvT0ZSNlpYa2tiOXA0cVlCbFNuT2R1d2JROUFHZzVrN0lNRDJIbjhtTFFNSGN2ajNySnhRbVdJeXRIYUh4ank1VWZOaVkzS0w0ZTFybF9HUnpmTWNLYWsxY2xHQkJ1RUl6S2NtUThQNzMwUjhQRWQ3UW9feEI4Y2NaQQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-03T14:48:44.000Z",
+   "original": "قامت المجموعة رقم 2 من جمعية المحاربين القدامى بتقديم البخور وزيارة النماذج الاقتصادية في نغيا لو.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قامت المجموعة رقم 2 من جمعية المحاربين القدامى بتقديم البخور وزيارة النماذج الاقتصادية في نغيا لو.",
+    "en": "قامت المجموعة رقم 2 من جمعية المحاربين القدامى بتقديم البخور وزيارة النماذج الاقتصادية في نغيا لو."
+   },
+   "summary": {
+    "ar": "قامت المجموعة رقم 2 من جمعية المحاربين القدامى بتقديم البخور وزيارة النماذج الاقتصادية في نغيا لو.",
+    "en": "قامت المجموعة رقم 2 من جمعية المحاربين القدامى بتقديم البخور وزيارة النماذج الاقتصادية في نغيا لو."
+   }
+  },
+  {
+   "id": "nch7b9e",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUFoxYVhDa0hOb012cFpZS0tRU2FkTjg4Z1U5M2tfdUVJZjJzQzRrVERXNzR2NGRqMGRYR0F4SlNyeXU5U0hmV09hc1dneXJzQm9YVGhuNWEtV1RSdEhDMkxFekpDc05UX1ZFN0ZsTzlOSXR5YzlFSG02MWZGQmoyNTBkb0U?oc=5",
+   "source": "Personal Care Insights",
+   "publishedAt": "2026-12-03T14:36:28.000Z",
+   "original": "IFF opens US$9.3M Mumbai center to boost fragrance amid India beauty boom",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "IFF opens US$9.3M Mumbai center to boost fragrance amid India beauty boom",
+    "en": "IFF opens US$9.3M Mumbai center to boost fragrance amid India beauty boom"
+   },
+   "summary": {
+    "ar": "IFF opens US$9.3M Mumbai center to boost fragrance amid India beauty boom",
+    "en": "IFF opens US$9.3M Mumbai center to boost fragrance amid India beauty boom"
+   }
+  },
+  {
+   "id": "nzidacx",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmSmZBWVZNaDdmWk5sRlRGS2JyeTRmZnhGZjFMWVRfVXp1eVF0NDV1T0NkRm9JOC12cjVuTHdBSmd4aVliZnRXcWU0djJmQ3lMTlU4?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-03T13:24:05.000Z",
+   "original": "إدراج آلة العود والتراث الموسيقي العربي في اليونسكو 2026",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "إدراج آلة العود والتراث الموسيقي العربي في اليونسكو 2026",
+    "en": "إدراج آلة العود والتراث الموسيقي العربي في اليونسكو 2026"
+   },
+   "summary": {
+    "ar": "إدراج آلة العود والتراث الموسيقي العربي في اليونسكو 2026",
+    "en": "إدراج آلة العود والتراث الموسيقي العربي في اليونسكو 2026"
+   }
+  },
+  {
+   "id": "n1xx9gmb",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KTzF4dWVQMUFteGdQeDh2WUROOXg0UC1CZlZlYzllcUdacFlYNDl5RVRMc0lyV2VEekZoUHRfYUNBNFRHblhXak05WkpOLUQwVy01OXljdHAtemJU?oc=5",
+   "source": "Susquehanna University",
+   "publishedAt": "2026-12-03T13:18:56.000Z",
+   "original": "Where science meets scent",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Where science meets scent",
+    "en": "Where science meets scent"
+   },
+   "summary": {
+    "ar": "Where science meets scent",
+    "en": "Where science meets scent"
+   }
+  },
+  {
+   "id": "n1coz10i",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4YngxSHd4cExBRWdhLXRLcWlXN1l3QloxYmNpOWM4dG5aZDdTSURmZlVfeTloMDVuTk4xU2RqSVBuWUtxVFRyeldNeTE0QnFOTE5Z?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-03T13:17:07.000Z",
+   "original": "تسجيل العود والسعفيات في التراث الثقافي غير المادي لليونسكو",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تسجيل العود والسعفيات في التراث الثقافي غير المادي لليونسكو",
+    "en": "تسجيل العود والسعفيات في التراث الثقافي غير المادي لليونسكو"
+   },
+   "summary": {
+    "ar": "تسجيل العود والسعفيات في التراث الثقافي غير المادي لليونسكو",
+    "en": "تسجيل العود والسعفيات في التراث الثقافي غير المادي لليونسكو"
+   }
+  },
+  {
+   "id": "n1h67vqc",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnNNN1JuX2ZFc0ZFWV8temJ1MUR3VzlKanM4MGJWQ1p3Y1BYYXVfazRMTmVrOVRfLTFiVVh1QmZhZHZmY1pnWWRuZkVjZ0lYNGc2MncyNlFzbW5qQ1k2RlZpdkZ0dDVyZjBRVk9UelE2U3B4VFhHVnBPS1ZHWXNxYUxuRHFJOHJONDhGR2I2ck9iYzB2Y3hRZ1gxVGVZaGF1?oc=5",
+   "source": "Daily Mail",
+   "publishedAt": "2026-12-03T12:32:06.000Z",
+   "original": "Lottie Moss unveils a grunge makeover as she steps out in tiny hotpants and a feathered top at perfume party",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Lottie Moss unveils a grunge makeover as she steps out in tiny hotpants and a feathered top at perfume party",
+    "en": "Lottie Moss unveils a grunge makeover as she steps out in tiny hotpants and a feathered top at perfume party"
+   },
+   "summary": {
+    "ar": "Lottie Moss unveils a grunge makeover as she steps out in tiny hotpants and a feathered top at perfume party",
+    "en": "Lottie Moss unveils a grunge makeover as she steps out in tiny hotpants and a feathered top at perfume party"
+   }
+  },
+  {
+   "id": "n1k6bbwd",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDIwN1Y2bDFSUVRRU09mN2czRmJCN0trNTdrTEp4Tjg2bl90X0V5dlBwNk1Xd0pSZWJ5NzNTVkg0dktTYjYwN2E3bFZMMWFhOWdsX0RtLXFzYzhVamVMSHRFM3huOEtOUHVzTFVMb2RoN09HcnlMakg0VE9oS04zelp6cHk1dnAzeGV6c21paXU5TlYxMmM5NXBsY2JYY3FUVDVJ?oc=5",
+   "source": "Her.ie",
+   "publishedAt": "2026-12-03T12:01:43.000Z",
+   "original": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season",
+    "en": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season"
+   },
+   "summary": {
+    "ar": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season",
+    "en": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season"
+   }
+  },
+  {
+   "id": "n4arfhp",
+   "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPSWtsdzBEd0M3d1VOT0lNbzJBeXFLb3NyaThuTjE5bWc5RURiR2tDSVE0RExXdHpqWjlPdFBkZHNjVEgyZktEZ1ZxQkJiS0lFc3k5SlVGVGVfMTRGV0ZTTmcxNmFSckJUendveVZ2QndKblIxRy1Rc3NLOTh5d1VWWkVZamdKQ0hGa3J0SjBwSlB3a3paSVB3SlZHamc3RnVIZ0xrUU1BbUY5V2NiY0M0dXFhTi14SXpkTE1OaElPOXNYbnJ5MkwyQVdsWXhCZ3owaUZOMlFNbjgyenpYZjFkX2Zha0hTamJLTlNNcHNQcGlJU0hval9DRXpmOUhOWGxOQ1dNYUlmYWhzc2hxMW40TTVhSlY4bEh1MEltTzI1UjR2dW44azh1N0dYTFdzeC1xMzFtNVY3ZTE1YjlkS3pia2dWYUNwNVJUVlZ3bEdqU0ZMamdSVU1LanVDT0xtN2l5ckt1YnZncDEtYUZOOG9hVUw0NUxhVThodUFjQnpnSWh1cTJDcVhaVjBQd2JYTGhBaDhTNDNVZDlITlFwNnJ5ZF9lWXk0RDhPMGY5NkRDNFJBRWRrU2VuTmlYQkxZNDV3Sk1pelZ5Y0EyRmVOQlFmSmZjb0tuQTdJUC1iR1BvcFlOazB3SzRlTHA0ZFVsYUY2Z3E5eHdVbUVPQjM4aG1SeWxJODFWamVNVjVBMlZkWExneElTQUVhVHJwRDBoRnpfS2dNTWlxeHRBeUJpdXlZalJyMkc2ZFFFanFCenJrRC1OYnd6b2Y0NlZrN3FtWFlnVk53dm10LVcyLUl5ZnBxTG41YzZpMFk?oc=5",
+   "source": "www.hiamag.com",
+   "publishedAt": "2026-12-03T11:58:33.000Z",
+   "original": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات",
+    "en": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات"
+   },
+   "summary": {
+    "ar": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات",
+    "en": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات"
+   }
+  },
+  {
+   "id": "n1su9cnv",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYVpid3AyNUtOZEtiT3RkQ3ZTNDcyOWtIVWYyaU53dGlmMkNPMmpOUm9wNGZlR3RwVXZuRVRmaXFGcDhHUENJRjVkaUk3WnpJN3ZXMlpTQWVUZTFFVnE3YndfZmx2Qmo2ekY0QTlMZkhNbWRR?oc=5",
+   "source": "Get the Gloss",
+   "publishedAt": "2026-12-03T11:49:04.000Z",
+   "original": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’",
+    "en": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’"
+   },
+   "summary": {
+    "ar": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’",
+    "en": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’"
+   }
+  },
+  {
+   "id": "njc81au",
+   "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQNUk0RU1DcEpxdWZOV1hrbk1hQkFONktZaE9SUFVZR1N1UmZmaFo1VUZlSHlwQUc5UUc0VDViSUQ2S0syclVncDhjRnVpVHZIamhDMjJtVU5MaEdVSFpkOG5jeURpUExGbFp0MENWYnFRNDZBN1h1OUo3TXJQLXdIYk0xMkx6S1JEcWt0cWNmOXZIanhWMUZaNTZLckxqcEgzSGRjQlVWc1B2LXdmcTV6dUVUTnJGU0RkcjA1VFFpaVJ3U28zSkp1Mkl4TWJxdmxVczFmRjJac3RKUktnMk9SVjRDNVRkWHc1bU0wUlJTUFlsT21waU9lbXp6RXByRldsYTRwYXMxUkFtV3hQLUQ0aVZacE1ydEVHc05oT3lLN1hrTk5VMVNOZlh6V0FKNkJveU5McEhDbURsVm54ZzZpQnpHN2lQSzNRNTVmZ3hVU2lLcmIySzRmc1hNLS1sdW9xTHp6SFRWYWlKaTRQbHY2WkEtQjNMM202RS1MUGtua0JzaUNRZy1hUnMyQzB3RmFFNmo5dVh0NHgwbmRGRVVveTdQQ0VweWtweGFqUW5jZGI0NnpHZkV5X2QzcTdIMWZYRXo0d3haYkNSY2FKSktEUjkxQjN0Qjc3YWIyM1o2TjZPVHFFVnZjNG1Ld3hIUGZ5MEVlemtRczg4SGdfaF93ZUhFSQ?oc=5",
+   "source": "أخبار 24",
+   "publishedAt": "2026-12-03T11:47:08.000Z",
+   "original": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية",
+    "en": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية"
+   },
+   "summary": {
+    "ar": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية",
+    "en": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية"
+   }
+  },
+  {
+   "id": "nqzu6w9",
+   "url": "https://cosmeticsbusiness.com/madame-grey-taps-new-york-knicks-tyler-kolek-holiday-campaign",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-03T11:42:00.000Z",
+   "original": "Madame Grey taps New York Knick’s Tyler Kolek for 2026 holiday campaign",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Madame Grey taps New York Knick’s Tyler Kolek for 2026 holiday campaign",
+    "en": "Madame Grey taps New York Knick’s Tyler Kolek for 2026 holiday campaign"
+   },
+   "summary": {
+    "ar": "‘The One That Got Away’ holiday campaign 2026 for Madame Grey Extrait de Parfum, created by Casandra Grey, the founder and Artistic Director of luxury beauty retailer Violet Grey, taps the basketball player’s ‘desirability’ and ‘distinctly New York sensibility’",
+    "en": "‘The One That Got Away’ holiday campaign 2026 for Madame Grey Extrait de Parfum, created by Casandra Grey, the founder and Artistic Director of luxury beauty retailer Violet Grey, taps the basketball player’s ‘desirability’ and ‘distinctly New York sensibility’"
+   }
+  },
+  {
+   "id": "n1wal7a5",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGYtVnd4R1dpendpMzRjTzhEdDRWb1BnMU9UUG5Ta2hLaUlPdU5zR1Q2bzBIYm14WWpRaUFfUnNtQXZuX21TTVZkTkRDMWNkSkZKamVXVmUyM3h4ZzVaMG9XZ0VXLXFQQUExZ3ZhZldjZzFFdThyQl9kWlhndUtLM0V3?oc=5",
+   "source": "Fashion Times UK",
+   "publishedAt": "2026-12-03T11:40:48.000Z",
+   "original": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy",
+    "en": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy"
+   },
+   "summary": {
+    "ar": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy",
+    "en": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy"
+   }
+  },
+  {
+   "id": "n1wk6lyj",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXBsZGYzVHJBUTg4cEFha1B3T20yT2lPYk1mc0lSY3RSREY5dk5PV09UMEZYM0pIZFdETHZrWDQtQ2tDSWdIcW5NOXZJanhMVjZZN3RobmYyNWJUS21WWHdaZ0FJc1RzY3Y3TU5JeTdHODNqSWhSeS1rV2JLZGZwdnhFczFsM1Bqa2ZSTk5uUWNIRkdLd0lYZnFYSElWNC1oaHdz?oc=5",
+   "source": "The Sun",
+   "publishedAt": "2026-12-03T11:35:00.000Z",
+   "original": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume",
+    "en": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume"
+   },
+   "summary": {
+    "ar": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume",
+    "en": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume"
+   }
+  },
+  {
+   "id": "n6l964o",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYzFIQTZ1dnY0aU9XazNjeXJReGhRLTBqN1oyWnVHSjNpNUoxYUx6ZnJVSF91X3lJdm9lc0twYXhkQVJ4NXR1WktobF9KYktkMm9JOXdodXFkbVBZUWZKc3R3TjNYRTFnMkl0dm42VTA4RjNPaWdPNFkyTV9MRGN6Qi1LMUlpekJlWUVsMUs3U2dUYmZzWktmRFdXU1Z2c181cFV3Y2sxdXFlX3RzVnl1aTNJeXY0MUpoSWRIMVgyalYtUm1GYnBSU05PbVBQX0h1SXdxczBSNzZmUUZ5N01SU0VEbzR1ZlBJcnBIXw?oc=5",
+   "source": "Ouest-France",
+   "publishedAt": "2026-12-03T11:02:03.000Z",
+   "original": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés",
+    "en": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés"
+   },
+   "summary": {
+    "ar": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés",
+    "en": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés"
+   }
+  },
+  {
+   "id": "nuk2fe",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ZckotYkdCaGJVV2Z0Z3BJc3V1SFZ4NG5zdzNwUW1YTUFLblIzMnZSX1k2Q05VRW9SOWk3Z3E1ZGc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "publishedAt": "2026-12-03T11:00:59.000Z",
+   "original": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية",
+    "en": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية"
+   },
+   "summary": {
+    "ar": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية",
+    "en": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية"
+   }
+  },
+  {
+   "id": "njg81zr",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFcDBXa1lVREpoTHItMzFuV2xZeS0tTU9CbXJUY3BOVkFON0E5VnU5b3RfOG5ydldhclN6ZTZVeDJjMHNjT05qb0tBWlpFVWxrMG5XdEVCOFJNYXNuUUdBYUZ3VWdiYjA?oc=5",
+   "source": "SNS Insider",
+   "publishedAt": "2026-12-03T10:40:15.000Z",
+   "original": "Essential Oils Market Growth, Applications and Trends",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Essential Oils Market Growth, Applications and Trends",
+    "en": "Essential Oils Market Growth, Applications and Trends"
+   },
+   "summary": {
+    "ar": "Essential Oils Market Growth, Applications and Trends",
+    "en": "Essential Oils Market Growth, Applications and Trends"
+   }
+  },
+  {
+   "id": "n10oh46u",
+   "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxOTjU2ZXo4RTFQQnNXWUl5Qy1WUkFuUnIyN1JpVTFKYmFTNy1Nc1hqM1VjTFMzZGFieVlBZ2lCaVNBN0lKVWNNbzFMVzZyRlQ1UWI1LXNKWmN2NWxITWcyRFFBWHZrUFdlWlgxclNiTGEtc3hldE9XSjY4eXNLc05FeEpaZXdrTWRqV3BHYTNUN2tTTE5nX29pOE04TjZrdEdsbmVEblN3eGt3V0NpSHZDZk1jN0xnR2JZWUUwQzBlUksyczNCMkIyVEUwM0kyMVBCelFUSTliZ0U0cW8tYkhTdkRTdXk3MkJMNVVDMkNCY0htUEtOZ0N1UGFwamxBa0w5MGJzQUIweTFaMVRoX2ljUDhXeXhWanV2ZklZTC16ajRHZ3BFNDNiWXQwTXQtME9lWXg1TnJaYzRPdHhIMkdTVzdVUVVoa2FmcjJERF9HSGZQMkNXb0R1Um5yQm9MajVUa1h4SGRxanN5UURFT2RmWUVvOHNZM2UwQ2Vqd0wwVjhiV09yYWlfd1RNS3BVOTBnU1hDSF8yZ3NFS25PXzZfVzdVM0oxUXc5ODBRN3lyVEdseE1HNU1JZElUUnJkcS1Kc1VHdEN3eEt4bXhYOXFwbHpTakYxVU9hcGw5bTBNdWZhV0NvVHJ5Skw2UEZsUXpabC1JUkFRX1hnMS1TeUd4U0ZPeXh2Y1dPU1NKNzZ5WVZERUd3d3pSYnBrdERYc0NSSjd5OXY2V1RDaHZ6Mnhxa0RhLWxfSzhsTkZKeFJFamtZU0VTYlpwZmliUmNuSjluaTMzbGVRb1NnYk53Q0hqbXRBbEg2S2FRUXJVcGtCRUdfVHpiMTZjMGJlMVZMUlI1ZEU3cHFfbmp3UjU2MnA4Ynh0bFp6OTJMNFUyM2F4U3ZxTjAwZmdF?oc=5",
+   "source": "France 24",
+   "publishedAt": "2026-12-03T10:18:39.000Z",
+   "original": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
+    "en": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة"
+   },
+   "summary": {
+    "ar": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
+    "en": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة"
+   }
+  },
   {
    "id": "n1c1o4m1",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1FNenloZnZYX2dCYjV3TWtFOEpEb01DX3d5MWVIVERCUTJZcnFlY19jU3VadUtyR2pfdWFIRml6ai1zdGJ3UWRkb0M0bG8wbVJPZHIzQmpHY0JFU3AzZFB0VzhKaUVWRk96Rnk1NlJHOTRRS2dZQmd0NVVFX2U0UlVIMkY5OGJjUWRKcDFGclRiWGk0VE9sZDdMY1lMYmpxTWVzWDJ2ODV2dVUxSTI4Rzd5MVFDemtHN0xibGpB0gHDAUFVX3lxTFBOX3IwR0lOREtVZmRBclhsd3d6UXdlaWczS203ZWFSSk9qMTl0Z05UOE01WVppR3k5cFpRa3VLRnNNaTIzZVFVdmcyTVYxQ3htT2JSQlhxU21PSWpQUm5IT2VkYzVicnJKVG1HaEk4YVNIaVR3VXFpOWFQcXpxQ1NNVTNtSWlwUW5vMmJTYlh3Y2FHblNGMEhzRzRYeXBPVXJTZU1Ka05ObGh5eW1aRkFFSVBoOWVRYlNEVXBBdXRJLTNPOA?oc=5",
@@ -149,24 +505,6 @@
    "summary": {
     "ar": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
     "en": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه"
-   }
-  },
-  {
-   "id": "n1mfnmvi",
-   "url": "https://news.google.com/rss/articles/CBMirwdBVV95cUxOYkswWTRJbzQxODRzc2w4OUpyWVVoQWw3U281eDc1ZGF5cWZtM1A5aWk1blRvSzlrNmk5Umh4Wml6VmNUMFJqSmxfQlIwZGZDMTVoRHpBYWF1ZlVpc2U1enZEeG41T3ctSDNMcl8xTXVPMWE2d1gwUHJQcUZNZlAybGVxUFF5YzJ5OVRhcHZfOV9tdmxBc0EzcGZfSEhuMWRJd3BhblpUc2U2ZXBYX00xUHVPLWZrMHBSNkhuSzVETGJRVDdGMTdrYXJCbkZQMHRKM1F1WDQxblBuRF9JYmVsUWdRZEl4VERzS1JBQ1psNVpBUVYxLW1jd3FiZFdrZ0hzS3F1dGprTDNzNUFmTmR4UG93RWhYVGl2UHNwQkYyVS1aVnAySExzSjBiamtSODdOVjJjSlQyVDQ3NWJXSTJCUFpoYzN6RWVGZFU2V3M0c0x6RmdPbzF0Yzl3UUJ5TG4xNjhhRzFUbjRYVnlRd3VENTVOS1dCRHg2ZkVjNVk5WGVJTzVwUXNpOVotdi0wY1hCOHRxYlVMS05RbUY0QUx4TzRxME9RdjMzTUQ4c3l3NEQzTE4yd0hnaHpXNTg4cHVOU05LNHlzV3FZLURFOGxIV1ZhZHBLSlVXbUdvN1FsQlZYbXhSZ3NOeW9GNHNSdHFOVWNfRGd2WW03TXphRU9UMk9qRkQwcWpLSGhiOVozMFl6Mzh0blc1dFBuVTg1WWNEZVZ2Und3SVlrUG9ocFZONVR2V080OU1yTVNfQVBTNzVtN3hsT2dQMmtpZnNPdmx0aG5XY3cwV3pEaFROQkhxYnVIalRxU2hTRlpoQmp1aHpGMkRCSlBFQkdlcGlvV2FVQkJfeVhyQ1BYcnlYN214R3dwNldfdEJ2V0Znb0F5NXhadzVMeDMyRnp1RVgzWmpDQ2lLLVRpTlBwWnU3QTAxX21wM3BfdTJEdXZhS0tkVGFfZHVnSlNEcFQ5ZWtzQjJEdDFxWE5STlRGNTdTdmFXVDQ0OExUVkVFcnJDLW5jN2tpc0VBRmwwdExsejJVN3FvRGlOTzRzWW9fcHpUT0NKWnk0bXozNkhBWGxQOVJDQmdBYkQxQXBtbGVsTGZoOGxMUC1kUE1XSFM1REp4MUNrZ2t1Sm81RzJQUVp4eGdtRm5MbjlWUFVnSmhxSUZXdmRNZzBWZTNXVzBpcGNKRmJsNEZLcG5wUnBGeWlrcDJnQjFnMG1peVJ3QnE4ZDZzWWtHWGs0bks2ME1PbWNLVDBn?oc=5",
-   "source": "جريدة المغرب",
-   "publishedAt": "2026-12-02T12:45:03.000Z",
-   "original": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟",
-    "en": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟"
-   },
-   "summary": {
-    "ar": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟",
-    "en": "إدراج آلة العود على قائمة التراث الثقافي غير المادي لليونسكو: كيف حجز العود التونسي مكانه في سجل الخلود العالمي؟"
    }
   },
   {
@@ -311,348 +649,6 @@
    "summary": {
     "ar": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
     "en": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders"
-   }
-  },
-  {
-   "id": "nz8t2xu",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSndER3U4OEVXenhITlVyWUhXWWZ3cnBsMXg1RGNJSHk1QTNYTXNfNVBzZTZoei1Gc1lWNTRUNms4MVN6SkpzNzdDbmxWbnN1LWNxcUxTQ1l4WlBxSy0tbC11OUpFVGdzLTRGakRMelhFVU1fZEY5ODZRWWVIemJoSGxIc204VmVTbVd2bllwQ2lPN2JmLVJTXzdqd1JHTXRiWFZKWlV6ZzdwUVBQYndfcU9laXU5SUhkV05QRG9HOTZpZWVnSFhrLUFEcUtSbUxDTmFWN0xRM2lmRnRqYVR4NkgzSnBYdWdPSDFlZElWck41WU1zZDVBSlJxaEhqUWM?oc=5",
-   "source": "TheIndustry.beauty",
-   "publishedAt": "2026-12-02T10:28:47.000Z",
-   "original": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand",
-    "en": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand"
-   },
-   "summary": {
-    "ar": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand",
-    "en": "TheIndustry.beauty Awards Winners’ Interview: LUMIRA founder Almira Armstrong on sensory storytelling and scaling an independent fragrance brand"
-   }
-  },
-  {
-   "id": "nez2sbg",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVndhNDNCY0pLUXVObDdHdkN0ZmVSRVAxOHBGVEctaUREdlpUY3FRc0szZlBsS2RpQTNGTkJHRkVmQWRQYmJuT1NJTzZ2azRYNFNz?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "publishedAt": "2026-12-02T10:15:09.000Z",
-   "original": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو",
-    "en": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو"
-   },
-   "summary": {
-    "ar": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو",
-    "en": "لحن عربي يعبر الأجيال.. العود ينضم إلى قائمة التراث الإنساني باليونسكو"
-   }
-  },
-  {
-   "id": "n35f6eq",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVndKQlI3OTRCUkxiTE5UTk13Z2pLWERMUGxnWW1yNVFUMFZOd1dLOUVVUzZ3WTAyajJPbEpPekNBbHJlWHZfNHRad0t1eGM5Rm9qREVuN09weUV0cFNqNFNZVkd4N0VTb0Vvd1B6YXQ5RUw5N2xleUI5ajE3Y205ZS01MVlaVm9JSmZJMDZDSEVBWGtLM0lXTmtIa2tvY3VFNW9jWnoxcjZMcDVrdUY1a1I5bXB3cTlMTEJsM3VLWEpFdjVISXFxWkpiWnB0MHpkenNXSTloV0FQVmQ4X1Z1VkYtUlZidUhhWlYySnotdmhucGQtRHJJeUh4X3czZw?oc=5",
-   "source": "Sortir à Paris",
-   "publishedAt": "2026-12-02T10:00:02.000Z",
-   "original": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris",
-    "en": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris"
-   },
-   "summary": {
-    "ar": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris",
-    "en": "Fenouil, écorce, foin... une parfumerie inspirée des récoltes françaises ouvre sa première boutique à Paris"
-   }
-  },
-  {
-   "id": "nbgloaa",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcGlvTjJVdEQzc19PdjJORTc4YkxpQnRmREhGSlYwd3N5S3c0ZGJOQlhQbzJlM3pMb1NRVkhWcU1HQmNEZzZkZmp6ZkUxZWVSdkpMYjBIRzU3czVDamFrV1l6VHFJWXlBaHc?oc=5",
-   "source": "Alayam.com",
-   "publishedAt": "2026-12-02T09:56:37.000Z",
-   "original": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك",
-    "en": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك"
-   },
-   "summary": {
-    "ar": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك",
-    "en": "مملكة البحرين تشارك في إدراج آلة العود على القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية ضمن ملف عربي مشترك"
-   }
-  },
-  {
-   "id": "n1he71qf",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5IRmU0Q2NkdjBmMThTN1doOFFrYmdjeEdkM0EzVDRJYXlwNGhxY3hVdFlOQ3BMUFd0WXlyeHFKMl84T1E4?oc=5",
-   "source": "جريدة الطريق",
-   "publishedAt": "2026-12-02T09:50:48.000Z",
-   "original": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة",
-    "en": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة"
-   },
-   "summary": {
-    "ar": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة",
-    "en": "إنجاز عربي جديد.. إدراج العود على قائمة اليونسكو للتراث الثقافي غير المادي بمشاركة 16 دولة"
-   }
-  },
-  {
-   "id": "nqmj105",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE11OW5Db0hyZkdMdkx0VDJ3QU05RFc3WGxIaW9GcElWWU9xMGhpMGpYYk1uejNyamgzOXhISHQyOW8?oc=5",
-   "source": "elghad.news",
-   "publishedAt": "2026-12-02T09:39:37.000Z",
-   "original": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية",
-    "en": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية"
-   },
-   "summary": {
-    "ar": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية",
-    "en": "«التعليم العالي»: إدراج «العود» بقائمة اليونسكو إنجاز عربي يعزز مكانة مصر الثقافية"
-   }
-  },
-  {
-   "id": "nzuvioz",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2FuZ1FpV0NUWVJQdDktM3dOdlhwTGhhTXRYU0NTaktOejZ1WVZNUHZzT1lDeGRuTDJ0dmVUamU0NjlmMkFGRWZWUFBfQkg4OFp6VlJULVg2clg0Y3ctcE5KWXJqaWR0d2dxd082UEJuN0cxS093R3dNcEU4YUFwcmJVUlBCZGhUN3pDaEVhcl93R3pLZzFOag?oc=5",
-   "source": "Inc42",
-   "publishedAt": "2026-12-02T09:05:29.000Z",
-   "original": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
-    "en": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution"
-   },
-   "summary": {
-    "ar": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
-    "en": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution"
-   }
-  },
-  {
-   "id": "nu838f3",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzQmJyVkYyMGlZQVdTY3VxbFFmS094cU5BWi00UTdwMUtKQk5wOEo4V1V2bU43ZlZ0TEc3TnhhTmNkOVNTYlJQc3NSWWExb3UxbXVrU01Ia2JkQ0lWdk9DdEg4VEFjdw?oc=5",
-   "source": "IFAB MEDIA",
-   "publishedAt": "2026-12-02T08:57:43.000Z",
-   "original": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall",
-    "en": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall"
-   },
-   "summary": {
-    "ar": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall",
-    "en": "Maison des Parfums expands Delhi retail presence with new luxury fragrance store at DLF Mall"
-   }
-  },
-  {
-   "id": "n11s1q9q",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVJDSGpXY3lkNDVqTkp1Q3o2Smh3YmtSWVVlYkdzY2dZb1AyUlROYi1YMmJoeGpUTGRNNjZ2TS1kZFQ4Z2RjU0oyRnpVcnJLUnpKdkNuSFB5NmktS2pkcGpRWXQySVRCQ0t3R1lLYjd1NG0xcDRZZFktQlNNRGRsS0UxcjNaVjR3M1NJcjJHVGNxTV91dmQ0UFZTOUdrZndCTU9xZm0xTUV2THZCWGFid0NQOHFmeDRSQklYY0FvbjFQRjVYak1NRVRmNA?oc=5",
-   "source": "TheBusinessDesk.com",
-   "publishedAt": "2026-12-02T08:42:59.000Z",
-   "original": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble",
-    "en": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble"
-   },
-   "summary": {
-    "ar": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble",
-    "en": "£1m fragrance brand turns its back on Black Friday in luxury retail gamble"
-   }
-  },
-  {
-   "id": "nbfoqii",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTBDQ1luU3NQN0l2V0pSNF85dWVjc0l6MXEtU0xZMVBBc1F1TWppR0dTQ3RRZnYtWnhNZmpvMkx6NW9neENkSXZ5Z0pCNzVzdklxMmxZNmhtUmljc2FDT1ZfcmgzZWdpaTVKRGZreHB2bTVLcHdBODhuSGV6OTB0LWdlRjRHdVZObDQ2MVJ4ZmJRT2pXUUdxb0U3bW4tV3JheVB2VmFDZjA2MVkxSFl5YVZlRk02T0RGd0dWNzZrQjVNbUXSAcgBQVVfeXFMUGVraldZbGc5Vy1tNE9JbnRFZDRUckVWWE1YNEJWY0V5b29uelRIUGNNMjVwbGlYSk1RaTdkbnFiQnRPWHN0QXRzNHFoOWZia2x1SDB2bVRhYWlFcGNmNm9ZckpTQ2V0WTgzNml1Q09JSUJEVWNtSzNVdWJ3VkpkdlN2LWE3cnlKMjNZemdvZF92d0NRNUNGS1RhM2F1WTRlYTJUNTRoMklsU3dueU1HeGNXZXB1dS14TElFVUlKV010bnhsOUI5YjE?oc=5",
-   "source": "7NEWS",
-   "publishedAt": "2026-12-01T04:38:00.000Z",
-   "original": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents",
-    "en": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents"
-   },
-   "summary": {
-    "ar": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents",
-    "en": "Fragrance lovers rejoice! Dusk is bringing back your favourite discontinued scents"
-   }
-  },
-  {
-   "id": "n1wsztkv",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlJ5VlJoV0RWRF95dElxdm9rMUJzd0lkenJLWlhrM3U2UmRzanhReFFYa2FEaDZDVUY4WGo4aUZJd0xHa3ltLVhaYUZaZ3FLbHZfWm9iR1V0bmM5WUoyblpxbTVjcEhtQUtIYTNRVXNqOUhWQXhMb0pfaGtxQWRsTg?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-12-01T00:13:42.000Z",
-   "original": "CPL Aromas Acquires Brazil's Crecência Fragrance House",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "CPL Aromas Acquires Brazil's Crecência Fragrance House",
-    "en": "CPL Aromas Acquires Brazil's Crecência Fragrance House"
-   },
-   "summary": {
-    "ar": "CPL Aromas Acquires Brazil's Crecência Fragrance House",
-    "en": "CPL Aromas Acquires Brazil's Crecência Fragrance House"
-   }
-  },
-  {
-   "id": "n1vyccip",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVptQ29sZzZRemFQQ3RQTEVjbHIyZEVSLVBPR2N2c0U0Uy1oSTJ2Tkp2WVM3UDRrdk82Q2I4eEw5ZW9fTk5NaFpvclJlYlQ0UnVRd1B6T1JMQ1pPUk5BZEJnZjBGQ1hleURUbklwMDhlb0dIc04ydjhTcnFFeUdFYVJZRXFTdDFhYmNGVmJ1MF9CeHk3c09zT1IwMFpYcEhB?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-11-30T23:51:40.000Z",
-   "original": "Givaudan Names Mayr-Harting Fragrance and Beauty President",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Givaudan Names Mayr-Harting Fragrance and Beauty President",
-    "en": "Givaudan Names Mayr-Harting Fragrance and Beauty President"
-   },
-   "summary": {
-    "ar": "Givaudan Names Mayr-Harting Fragrance and Beauty President",
-    "en": "Givaudan Names Mayr-Harting Fragrance and Beauty President"
-   }
-  },
-  {
-   "id": "n1jtrw0",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2enlkb0pOY2cwajdjZ1Z1WG95R2VpTTRORW8zREZTUW9SamlaZEl2SG8xX2ZRS3NWdDJnTzRac2U0eW1fNkhiZnU2VWVHVWRyWmhvYUk2U1VGX1dLSW5ISF9QdzZNVi1mMml1Xzh3?oc=5",
-   "source": "ELLE",
-   "publishedAt": "2026-11-30T23:50:10.000Z",
-   "original": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer",
-    "en": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer"
-   },
-   "summary": {
-    "ar": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer",
-    "en": "Perfume Primers Are the Secret to Making Your Signature Scent Last Longer"
-   }
-  },
-  {
-   "id": "nmvvnkh",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWh6LUhXQ0JUZUtDNy02eFF2ZV9hUDk0c1F1RVp1ZkJLN2l5cjB2WVlaU3pwT1BzT21iYjNJbDhrVTBfcW1GR3UxNXp1akRycG5zbHRyYnhOcFFfRFpXTi1MMF9sSFp5bEt5RkloenJNYjRpRVptb0dmUnJBcmZHdEtPakc3RGx4TDY2RzRUajlJakpQWXlPN1NDOWU4aDAtV19nMkJhTGlWd3BFdzVLeWd6UkF5LW9OcUE?oc=5",
-   "source": "ad-hoc-news.de",
-   "publishedAt": "2026-11-30T23:27:30.000Z",
-   "original": "International Flavors & Fragrances stock faces £24.57m UK fine",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "International Flavors & Fragrances stock faces £24.57m UK fine",
-    "en": "International Flavors & Fragrances stock faces £24.57m UK fine"
-   },
-   "summary": {
-    "ar": "International Flavors & Fragrances stock faces £24.57m UK fine",
-    "en": "International Flavors & Fragrances stock faces £24.57m UK fine"
-   }
-  },
-  {
-   "id": "njl46ay",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XYnQ3aXFXRktiaWpJdmdoNGtyaWVUd2NRMWRScWxKeks5Wi1nSGl0TjlXWXZETUNiS1pFOXBQcVFCZ1h3MjI3dlBkVmVvbml1eEs0TndtQWpWaXluaTZYTVlMWFhab2NoSHhkNEVKOXEyQQ?oc=5",
-   "source": "NewBeauty",
-   "publishedAt": "2026-11-30T22:50:50.000Z",
-   "original": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals",
-    "en": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals"
-   },
-   "summary": {
-    "ar": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals",
-    "en": "The Best New Fragrances in November, From Creamy Skin Scents to Modern Fruity-Florals"
-   }
-  },
-  {
-   "id": "n3ik6uc",
-   "url": "https://www.premiumbeautynews.com/fr/cpl-aromas-se-developpe-au-bresil,28625",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-11-30T22:48:00.000Z",
-   "original": "CPL Aromas se développe au Brésil avec l'acquisition de Crecência, à São Paulo",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "CPL Aromas se développe au Brésil avec l'acquisition de Crecência, à São Paulo",
-    "en": "CPL Aromas se développe au Brésil avec l'acquisition de Crecência, à São Paulo"
-   },
-   "summary": {
-    "ar": "La maison de composition britannique a fait l'acquisition de Crecência Industria e Comercio de Fragancias Ltda, un fabricant de parfums basé à São Paulo, au Brésil. Cette transaction marque une nouvelle étape dans le développement de CPL Aromas en Amérique latine, après l'acquisition de Chemarome Brasil en 2022, et renforce sa position sur l'un des principaux marchés de la région. Entreprise familiale spécialisée dans la fabrication de parfums, pour les marchés de la parfumerie fine, des... - Br",
-    "en": "La maison de composition britannique a fait l'acquisition de Crecência Industria e Comercio de Fragancias Ltda, un fabricant de parfums basé à São Paulo, au Brésil. Cette transaction marque une nouvelle étape dans le développement de CPL Aromas en Amérique latine, après l'acquisition de Chemarome Brasil en 2022, et renforce sa position sur l'un des principaux marchés de la région. Entreprise familiale spécialisée dans la fabrication de parfums, pour les marchés de la parfumerie fine, des... - Br"
-   }
-  },
-  {
-   "id": "nncj7dt",
-   "url": "https://www.premiumbeautynews.com/en/cpl-aromas-expands-in-brazil-with,28624",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-11-30T22:46:00.000Z",
-   "original": "CPL Aromas expands in Brazil with the acquisition of São Paulo-based Crecência",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "CPL Aromas expands in Brazil with the acquisition of São Paulo-based Crecência",
-    "en": "CPL Aromas expands in Brazil with the acquisition of São Paulo-based Crecência"
-   },
-   "summary": {
-    "ar": "The British fragrance house has acquired Crecência Industria e Comercio de Fragancias Ltda, a family-owned fragrance company based in São Paulo, Brazil. The transaction marks a new step in CPL Aromas' expansion in Latin America following its 2022 acquisition of Chemarome Brasil and strengthens its position in one of the region's key beauty and personal care markets. Supplying customers in fine fragrance, home care, personal care and air fresheners, Crecência has developed a deep expertise... - I",
-    "en": "The British fragrance house has acquired Crecência Industria e Comercio de Fragancias Ltda, a family-owned fragrance company based in São Paulo, Brazil. The transaction marks a new step in CPL Aromas' expansion in Latin America following its 2022 acquisition of Chemarome Brasil and strengthens its position in one of the region's key beauty and personal care markets. Supplying customers in fine fragrance, home care, personal care and air fresheners, Crecência has developed a deep expertise... - I"
-   }
-  },
-  {
-   "id": "n17r1chs",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aVUE1Z3RqN2ZaR1hqTjZQTW01bER6VE9tVVhtRTZvM1JrU253ZDdkYWtwU2xjd3VVMUsxZnVpZHUwSUFZdGRNRGkwVWNzM2FtODlCRnJYajk?oc=5",
-   "source": "هبة سبور",
-   "publishedAt": "2026-11-30T22:42:47.000Z",
-   "original": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس",
-    "en": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس"
-   },
-   "summary": {
-    "ar": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس",
-    "en": "قبل مواجهة البرازيل.. إسماعيل العود يكشف طموحات أشبال الأطلس"
-   }
-  },
-  {
-   "id": "n50gakx",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdW9xOTdKNVVfVm9SdlphSHRVZXVYeWtJa052YzJ4X1FkSHpjZlhFcUYzWVNoaVg5SjVYb2gwQlByQVRjaFRCTzdQRVNGTUcwV0ZpMUtOQzhFci1wNkVXc0V0RXQ0R0xKX2hfa1B2WjBHU0lpOGR4RzJldkRpWl9fTG5sTDVGTHMwbFc2UFlhQVdwMnJwaVdXRjB2MjZnSzVkT29IN2M0Wm9CeDE1WmNWWEk4T01YQkc1UlFoTW9CLUg3VWdfSnN5Y0FQRjN5R25fYWJ1SDU5UGpKVWZJS2ozOUdCS1RZcWs1eHJWdGV0blQ3RGlvTFl6YThVeXdKN01IVVVPNWFCVmM3aTNLZFY2dzlWdlhDSWRaQWFlUG93NE5EVTNEc0ZBTUpDTTVCS19td0ZuRA?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-11-30T22:00:22.000Z",
-   "original": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
-    "en": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage"
-   },
-   "summary": {
-    "ar": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage",
-    "en": "\"Une ode à l'union parfaite\" : vendu plus de 700 euros aujourd'hui, ce parfum lancé en 1921, est celui que portait la princesse Charlène de Monaco le jour de son mariage"
    }
   }
  ]
