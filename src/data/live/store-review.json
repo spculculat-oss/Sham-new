@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T06:54:53.190Z",
+ "updatedAt": "2026-12-04T17:24:58.411Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 285,
-  "warn": 829,
-  "hidden": 0,
+  "ok": 266,
+  "warn": 846,
+  "hidden": 2,
   "imagesChecked": 80,
-  "brokenImages": 0
+  "brokenImages": 2
  },
  "import": {
-  "at": "2026-12-04T06:53:55.149Z",
+  "at": "2026-12-04T17:24:05.941Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -61,8 +61,8 @@
     {
      "sku": "ARM-480",
      "name": "Club De Nuit Intense Limited by Armaf 105ml EDP Men CDNI",
-     "price": 7755,
-     "supplierEgp": 5169.17,
+     "price": 7655,
+     "supplierEgp": 5102.57,
      "sizeMl": 105
     },
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 58067
+  "durationMs": 52504
  },
  "items": [
   {
@@ -1596,9 +1596,44 @@
    "name": "Dynasty by Lattafa 100ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/dynasty-by-lattafa-100ml-edp-unisex-138.html"
+  },
+  {
+   "sku": "LAT-139",
+   "id": 139,
+   "name": "Suqraat by Lattafa 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/suqraat-by-lattafa-100ml-edp-men-139.html"
+  },
+  {
+   "sku": "LAT-140",
+   "id": 140,
+   "name": "Qaed Al Fursan Unlimited by Lattafa 90ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/qaed-al-fursan-unlimited-by-lattafa-90ml-edp-140.html"
+  },
+  {
+   "sku": "LAT-141",
+   "id": 141,
+   "name": "Eclaire by Lattafa 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/eclaire-by-lattafa-100ml-edp-women-141.html"
   },
   {
    "sku": "ALR-143",
@@ -5006,6 +5041,17 @@
    "page": "p/glacier-bold-by-maison-alhambra-100ml-edp-468.html"
   },
   {
+   "sku": "MAI-469",
+   "id": 469,
+   "name": "Smoked Oud & Vanilla by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/smoked-oud-and-vanilla-by-maison-alhambra-100ml-edp-469.html"
+  },
+  {
    "sku": "MAI-470",
    "id": 470,
    "name": "Yeah! Parfum Man by Maison Alhambra 100ml EDP",
@@ -5029,14 +5075,97 @@
    "page": "p/special-oud-by-al-wataniah-100-ml-eau-de-parfum-471.html"
   },
   {
+   "sku": "MAI-472",
+   "id": 472,
+   "name": "Jean Lowe Matiere by Maison Alhambra 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/jean-lowe-matiere-by-maison-alhambra-100ml-472.html"
+  },
+  {
+   "sku": "ARD-473",
+   "id": 473,
+   "name": "Oud Abyad by Ard Al Zaafaran for Her 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-abyad-by-ard-al-zaafaran-for-her-100ml-473.html"
+  },
+  {
+   "sku": "ARD-474",
+   "id": 474,
+   "name": "Najdia by Ard Al Zaafaran 50ml EDP",
+   "status": "hidden",
+   "issues": [
+    "الصورة لا تفتح: تعذر الاتصال",
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/najdia-by-ard-al-zaafaran-50ml-edp-474.html"
+  },
+  {
+   "sku": "MAI-475",
+   "id": 475,
+   "name": "Montaigne Coco Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/montaigne-coco-maison-alhambra-100ml-edp-475.html"
+  },
+  {
    "sku": "ALW-476",
    "id": 476,
    "name": "Sabah Al Ward Al Wataniah 100ml EDP Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/sabah-al-ward-al-wataniah-100ml-edp-women-476.html"
+  },
+  {
+   "sku": "MAI-477",
+   "id": 477,
+   "name": "Tobacco Your Touch by Maison Alhambra – 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/tobacco-your-touch-by-maison-alhambra-100-ml-unisex-477.html"
+  },
+  {
+   "sku": "ARD-478",
+   "id": 478,
+   "name": "Oud 24 Hours Majestic 100ml EDP Man – Ard Al Zaafaran",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-24-hours-majestic-100ml-edp-man-ard-al-zaafaran-478.html"
+  },
+  {
+   "sku": "GRA-479",
+   "id": 479,
+   "name": "Tribal Gold Man by Grandeur 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/tribal-gold-man-by-grandeur-100ml-edp-men-479.html"
   },
   {
    "sku": "ARM-480",
@@ -5044,6 +5173,8 @@
    "name": "Club De Nuit Intense Limited by Armaf 105ml EDP Men CDNI",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/club-de-nuit-intense-limited-by-armaf-105ml-edp-men-cdni-480.html"
@@ -5054,9 +5185,23 @@
    "name": "Fatima by Zimaya 100ml Extrait de Parfum Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/fatima-by-zimaya-100ml-extrait-de-parfum-women-481.html"
+  },
+  {
+   "sku": "MAI-482",
+   "id": 482,
+   "name": "Toro Pour Homme by Maison Alhambra – 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/toro-pour-homme-by-maison-alhambra-100-ml-for-men-482.html"
   },
   {
    "sku": "ARM-483",
@@ -5064,9 +5209,65 @@
    "name": "Tres Nuit by Armaf 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/tres-nuit-by-armaf-100ml-edp-men-483.html"
+  },
+  {
+   "sku": "GRA-484",
+   "id": 484,
+   "name": "Shooting Stars City by Grandeur Elite 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/shooting-stars-city-by-grandeur-elite-100ml-edp-484.html"
+  },
+  {
+   "sku": "GRA-485",
+   "id": 485,
+   "name": "Optimum Noir by Grandeur – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/optimum-noir-by-grandeur-100-ml-for-women-485.html"
+  },
+  {
+   "sku": "GRA-486",
+   "id": 486,
+   "name": "Tribal Intense by Grandeur 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/tribal-intense-by-grandeur-100ml-edp-men-486.html"
+  },
+  {
+   "sku": "GRA-487",
+   "id": 487,
+   "name": "Ultra Cherry by Grandeur – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ultra-cherry-by-grandeur-100-ml-for-women-487.html"
+  },
+  {
+   "sku": "VOL-488",
+   "id": 488,
+   "name": "Le Beau Gladiator Twilight Volare 100ml for Man",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/le-beau-gladiator-twilight-volare-100ml-for-man-488.html"
   },
   {
    "sku": "VOL-489",
@@ -5074,9 +5275,33 @@
    "name": "Santorini Beaches by Volare – 100 ml for Her",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/santorini-beaches-by-volare-100-ml-for-her-489.html"
+  },
+  {
+   "sku": "MAI-490",
+   "id": 490,
+   "name": "Infini Elixir Maison Alhambra 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/infini-elixir-maison-alhambra-100ml-edp-men-490.html"
+  },
+  {
+   "sku": "ARD-491",
+   "id": 491,
+   "name": "Dirham Gold By Ard Al Zaafaran 100ml For Him",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/dirham-gold-by-ard-al-zaafaran-100ml-for-him-491.html"
   },
   {
    "sku": "ARD-492",
@@ -5092,8 +5317,9 @@
    "sku": "MAI-494",
    "id": 494,
    "name": "Exclusif Oud by Maison Alhambra 100 ml Unisex",
-   "status": "warn",
+   "status": "hidden",
    "issues": [
+    "الصورة لا تفتح: تعذر الاتصال",
     "غير متوفر عند المورد"
    ],
    "page": "p/exclusif-oud-by-maison-alhambra-100-ml-unisex-494.html"
