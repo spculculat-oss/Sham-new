@@ -1,7 +1,37 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T17:14:45.048Z",
+ "updatedAt": "2026-12-04T13:47:23.407Z",
  "entries": [
+  {
+   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
+   "question": "ايه أفضل خلطة شتوية دافية؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "أحلى خلطة شتوية دافية تعتمد على فخامة العود ودفء العنبر مع لمسة بخورية ناعمة، وده مقترح تجريبي ممتاز يناسب الجو البارد.\n\n### مقترح خلطة الشتاء الدافئة (50 مل - تركيز EDP 20٪)\n\n| المكون | النسبة من الزيت | التصنيف |\n|:--- |:--- |:--- |\n| عود هندي | 40٪ | قاعدة (Base) |\n| عنبر أبيض | 30٪ | قاعدة (Base) |\n| باتشولي | 20٪ | قلب (Heart) |\n| فانيليا مدغشقر | 10٪ | مقدمة (Top) |\n\nكمية الزيت = 10 مل، وكمية الكحول (96٪) = 40 مل لإكمال زجاجة حجمها 50 مل، وهي تركيبة تجريبية تحتاج لمراجعة السلامة واختبار ثبات على الجلد.\n\n```sham-formula\n{\n  \"title\": \"خلطة الشتاء الدافئة\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح دافئ للشتاء يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"عود هندي\",\n      \"nameEn\": \"Indian Agarwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"عنبر أبيض\",\n      \"nameEn\": \"White Amber\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"باتشولي\",\n      \"nameEn\": \"Patchouli\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"فانيليا مدغشقر\",\n      \"nameEn\": \"Madagascar Vanilla\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\nتحب نضيف لمسة زهور بيضاء تكسر ثقل العود ولا نسيبها شرقية دافية كده؟",
+   "at": "2026-12-04T13:47:23.407Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|صمم لي عطر شرقي بالعود والورد 50 مل تركيز edp",
+   "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "التركيبة الشرقية المتاحة بالعود والورد للعبوة 50 مل بتركيز EDP بنسبة 20 بالمئة:\n\n| المكون | الفئة | نسبة الزيت | الكمية بالمللي |\n|:--- |:--- |:--- |:--- |\n| زيت العود الطبيعي | القاعدة | 45 بالمئة | 4.5 مل |\n| زيت الورد الطائفي | القلب | 35 بالمئة | 3.5 مل |\n| لمسة مسك أبيض | القاعدة | 15 بالمئة | 1.5 مل |\n| قطرات برغموت | القمة | 5 بالمئة | 0.5 مل |\n| الإجمالي | - | 100 بالمئة | 10 مل زيت |\n\nطريقة التحضير:\nكمية الزيت العطري = 10 مل.\nكمية الكحول العطري 96 بالمئة = 40 مل للحصول على حجم 50 مل تماماً.\nيُمزج الزيت مع الكحول جيداً ويُترك للتعتيق مدة لا تقل عن 3 أسابيع في مكان مظلم وبارد لاندماج النوتات.\n\n```sham-formula\n{\n  \"title\": \"شرقي العود والورد\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 21,\n  \"summary\": \"مقترح متوازن يجمع قوة العود ونعومة الورد\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"زيت العود الطبيعي\",\n      \"nameEn\": \"Natural Agarwood Oil\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 45\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"زيت الورد الطائفي\",\n      \"nameEn\": \"Taif Rose Oil\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 35\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"مسك أبيض\",\n      \"nameEn\": \"White Musk\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 15\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 5\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 20,\n      \"concentrationType\": \"edp\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 0\n    },\n    {\n      \"tool\": \"maceration\",\n      \"macerationDays\": 21\n    }\n  ]\n}\n```",
+   "at": "2026-12-04T13:47:23.407Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|عايز اخفف كحول 96% الي 80% واعمل منه 500 مل، احط كام مية",
+   "question": "عايز أخفف كحول 96% إلى 80% وأعمل منه 500 مل، أحط كام مية؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "تحط 166.7 مل مية على 333.3 مل من الكحول.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"alcohol\",\"alcoholFrom\":96,\"alcoholTo\":80,\"finalVolumeMl\":500}]}\n```",
+   "at": "2026-12-04T13:47:23.407Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
    "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
@@ -33,16 +63,6 @@
    "source": "probe"
   },
   {
-   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
-   "question": "ايه أفضل خلطة شتوية دافية؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "أحلى خلطة شتوية تجمع بين دفء الشرق وعمق الأخشاب هي مزيج العود مع الفانيليا والبنفسج؛ بتدي حضور فخم وفواح ينفع جداً للأيام الباردة.\n\nالنسبة المقترحة لزجاجة 50 مل بتركيز ماء عطر (EDP) بنسبة 20 بالمئة:\n\n- زيت دهن العود: 2 مل (4 بالمئة من الزيت)\n- زيت الفانيليا: 7 مل (35 بالمئة من الزيت)\n- زيت زهرة البنفسج: 6 مل (30 بالمئة من الزيت)\n- زيت خشب الصندل: 5 مل (31 بالمئة من الزيت)\n- كحول عطور 96: 39 مل\n- التعتيق: 30 يوم\n\n```sham-formula\n{\n  \"title\": \"دفء الشتاء الفاخر\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح دافئ ومتوازن للشتاء يحتاج مراجعة السلامة والتوافق\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"زهرة البنفسج\",\n      \"nameEn\": \"Violet\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"خشب الصندل\",\n      \"nameEn\": \"Sandalwood\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 31\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"الفانيليا\",\n      \"nameEn\": \"Vanilla\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 35\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"دهن العود\",\n      \"nameEn\": \"Oud Oil\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 4\n    }\n  ]\n}\n```\n\nتحب نضيف لمسة من التوابل زي القرفة عشان تزود إحساس الدفء ولا نخليها على كده؟",
-   "at": "2026-12-02T13:05:39.818Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "lang": "ar",
@@ -59,26 +79,6 @@
    "style": "auto",
    "answer": "For a bright citrus cologne, **ambroxan** or **hedione** work best as fixatives. They extend the lifespan of volatile top notes without muddying the clean, crisp character. Use them at **1% to 3%** of your total formula volume.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"Shahin — Experimental Guide\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 21,\n  \"summary\": \"Citrus cologne formulation with ambroxan fixative\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"برجموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 15,\n      \"concentrationType\": \"edc\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 2\n    },\n    {\n      \"tool\": \"guide\"\n    }\n  ]\n}\n```",
    "at": "2026-12-02T13:05:39.818Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|صمم لي عطر شرقي بالعود والورد 50 مل تركيز edp",
-   "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "تمام، عشان نعمل عطر شرقي بالعود والورد، هنركز على توازن النوتات دي مع شوية إضافات تبرز جمالهم. ده مقترح تجريبي لتركيبة 50 مل بتركيز EDP:\n\n### تركيبة عطر \"شرقي العود والورد\" (50 مل - EDP)\n\n*   **الزيوت العطرية (20% من الحجم الكلي):** 10 مل\n*   **كحول إيثيلي 96%:** 37.5 مل\n*   **ماء مقطر:** 2 مل\n*   **مثبت عطر (DPG أو Iso E Super):** 0.5 مل\n\n**نِسب الزيوت العطرية (10 مل إجمالي):**\n\n| المادة | الفئة | النسبة من إجمالي الزيت | الكمية بالمل |\n|:---------------- |:----- |:--------------------- |:----------- |\n| زيت الورد الدمشقي | قلب | 35% | 3.5 مل |\n| زيت العود اللاوسي | قاعدة | 30% | 3 مل |\n| خشب الصندل | قاعدة | 15% | 1.5 مل |\n| البرغموت | قمة | 10% | 1 مل |\n| المسك الأبيض | قاعدة | 5% | 0.5 مل |\n| العنبر | قاعدة | 5% | 0.5 مل |\n\n**طريقة التحضير:**\n\n1.  اخلط الزيوت العطرية بالنسب المذكورة في زجاجة صغيرة.\n2.  أضف مثبت العطر للزيوت واخلطهم كويس.\n3.  صب خليط الزيوت والمثبت في زجاجة العطر الرئيسية.\n4.  أضف الكحول الإيثيلي ببطء مع التقليب المستمر.\n5.  أضف الماء المقطر في النهاية وقلب برفق.\n6.  قفل الزجاجة كويس وسيبها تتعتق في مكان مظلم وبارد لمدة 30 يوم على الأقل، وكل كام يوم رجها برفق.\n\n```sham-formula\n{\"title\":\"شرقي العود والورد\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":4,\"fixativePercent\":1,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة والتوافق مع المكونات.\",\"pyramidNotes\":[{\"id\":\"rose-damascus\",\"nameAr\":\"زيت الورد الدمشقي\",\"nameEn\":\"Rose Damascena Oil\",\"category\":\"heart\",\"percentageOfOil\":35},{\"id\":\"oud-laotian\",\"nameAr\":\"زيت العود اللاوسي\",\"nameEn\":\"Laotian Oud Oil\",\"category\":\"base\",\"percentageOfOil\":30},{\"id\":\"sandalwood\",\"nameAr\":\"خشب الصندل\",\"nameEn\":\"Sandalwood Oil\",\"category\":\"base\",\"percentageOfOil\":15},{\"id\":\"bergamot\",\"nameAr\":\"البرغموت\",\"nameEn\":\"Bergamot Oil\",\"category\":\"top\",\"percentageOfOil\":10},{\"id\":\"white-musk\",\"nameAr\":\"المسك الأبيض\",\"nameEn\":\"White Musk\",\"category\":\"base\",\"percentageOfOil\":5},{\"id\":\"amber\",\"nameAr\":\"العنبر\",\"nameEn\":\"Amber Accord\",\"category\":\"base\",\"percentageOfOil\":5}]}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":4,\"fixativePercent\":1},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nالتركيبة دي هتدي عطر شرقي غني بالورد والعود، مع لمسة منعشة من البرغموت في البداية وعمق من الصندل والمسك والعنبر.\n\nإيه رأيك في النوتات دي؟ حابب نعدل حاجة أو نضيف لمسة تانية؟",
-   "at": "2026-12-01T05:45:28.519Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|عايز اخفف كحول 96% الي 80% واعمل منه 500 مل، احط كام مية",
-   "question": "عايز أخفف كحول 96% إلى 80% وأعمل منه 500 مل، أحط كام مية؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "تحط حوالي 91 مل مية مقطرة على 409 مل كحول علشان تاخد 500 مل كحول تركيز 80%.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"alcohol\",\"alcoholFrom\":96,\"alcoholTo\":80,\"finalVolumeMl\":500}]}\n```",
-   "at": "2026-11-29T22:09:05.408Z",
    "hits": 0,
    "source": "probe"
   },
