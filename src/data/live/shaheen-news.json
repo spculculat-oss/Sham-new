@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T17:14:02.043Z",
- "nextUpdateAt": "2026-12-04T05:14:02.043Z",
+ "updatedAt": "2026-12-04T13:46:22.170Z",
+ "nextUpdateAt": "2026-12-05T01:46:22.170Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,23 +10,87 @@
  },
  "sources": [
   {
-   "name": "شبكة تواصل الإخبارية",
-   "count": 4
+   "name": "Cosmetics Business",
+   "count": 2
+  },
+  {
+   "name": "Auparfum",
+   "count": 2
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 2
   },
   {
    "name": "Now Smell This",
    "count": 2
   },
   {
-   "name": "Cosmetics Business",
+   "name": "شبكة تواصل الإخبارية",
    "count": 2
   },
   {
-   "name": "Yahoo Finance",
+   "name": "ميدل ايست اونلاين",
    "count": 1
   },
   {
-   "name": "Vietnam.vn",
+   "name": "LionhearTV",
+   "count": 1
+  },
+  {
+   "name": "Iceland Review",
+   "count": 1
+  },
+  {
+   "name": "Trend Hunter",
+   "count": 1
+  },
+  {
+   "name": "ET Retail",
+   "count": 1
+  },
+  {
+   "name": "Grazia",
+   "count": 1
+  },
+  {
+   "name": "openPR.com",
+   "count": 1
+  },
+  {
+   "name": "L'Union",
+   "count": 1
+  },
+  {
+   "name": "Retail Asia",
+   "count": 1
+  },
+  {
+   "name": "PR Week UK",
+   "count": 1
+  },
+  {
+   "name": "Darts Planet TV",
+   "count": 1
+  },
+  {
+   "name": "Byrdie",
+   "count": 1
+  },
+  {
+   "name": "My London",
+   "count": 1
+  },
+  {
+   "name": "Nice-Matin",
+   "count": 1
+  },
+  {
+   "name": "Alvinology",
+   "count": 1
+  },
+  {
+   "name": "Yahoo Finance",
    "count": 1
   },
   {
@@ -44,73 +108,369 @@
   {
    "name": "Her.ie",
    "count": 1
-  },
-  {
-   "name": "www.hiamag.com",
-   "count": 1
-  },
-  {
-   "name": "Get the Gloss",
-   "count": 1
-  },
-  {
-   "name": "أخبار 24",
-   "count": 1
-  },
-  {
-   "name": "Fashion Times UK",
-   "count": 1
-  },
-  {
-   "name": "The Sun",
-   "count": 1
-  },
-  {
-   "name": "Ouest-France",
-   "count": 1
-  },
-  {
-   "name": "وكالة الأنباء السعودية",
-   "count": 1
-  },
-  {
-   "name": "SNS Insider",
-   "count": 1
-  },
-  {
-   "name": "France 24",
-   "count": 1
-  },
-  {
-   "name": "Cebu Daily News",
-   "count": 1
-  },
-  {
-   "name": "بيلبورد عربية",
-   "count": 1
-  },
-  {
-   "name": "License Global",
-   "count": 1
-  },
-  {
-   "name": "NationalWorld",
-   "count": 1
-  },
-  {
-   "name": "جريدة المال",
-   "count": 1
-  },
-  {
-   "name": "شرشال نيوز",
-   "count": 1
-  },
-  {
-   "name": "WWD",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1ke36pq",
+   "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOby1UWEtLZnN2WFRFUHNGOHJSSkVqR1BmMENIQVpIektuWkVmaldIT0dKN1cwMmpnVXJyYnRNdldTV2VHa3Vzd1IzeWZBZ2MwbTNRQnZjcUJ2RG9nTTNIb1hEbFY1ZG5DR2hjb2NHYkFzUDVfQXZjekpkb0ZwSEZVcm50YUNZVC1PSkRpeFFxNTczZkVrNjBqUHczV3huQTdSRHNDOW9RWENtSmVmdjNraFA1QUJ2c1BuRDd6WkdoekszZ3VMcE0ySTNLWTU5TVZOS2tmSTFweVI1cEZhRU14MF92Zk56V0ZkYVkwU1p2bVBkTzhaZkc2Z1l1bklYRnZvNjdnTlFGbWJoekNzQmpXME1PWmRjWXJ5cGZrOUVpQWlmSnh2RFgyb1cyWmxZLVlNdllBVWVTV2V0ck5lVGI2WTdPQTlxRkZUYlloQ2VrSmFvQkllb3BwdzhqTzFxcUtnUVZaODhxcFBLRzRKT1owSTM2ZlJMdGFzTjViVmhWb2NZeDNoOU9sVHFHb0JkdFhTRFRpR0hSRy1lUEVuZFdoSElEekt6U3BLODVMaElfRjExY1l6Y0Z4VF8yNlhPakk?oc=5",
+   "source": "ميدل ايست اونلاين",
+   "publishedAt": "2026-12-04T13:32:40.000Z",
+   "original": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي",
+    "en": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي"
+   },
+   "summary": {
+    "ar": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي",
+    "en": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي"
+   }
+  },
+  {
+   "id": "n1wsxo79",
+   "url": "https://cosmeticsbusiness.com/ulta-beauty-s-q3-26-sales-top-3-billion",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-04T12:15:00.000Z",
+   "original": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance",
+    "en": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance"
+   },
+   "summary": {
+    "ar": "Ulta Beauty CEO Kecia Steelman reported a net sales increase of 7.8% for Ulta Beauty during its third quarter of trading in 2026, stating ‘we intend to be the number one destination for fragrance, and we are playing to win’",
+    "en": "Ulta Beauty CEO Kecia Steelman reported a net sales increase of 7.8% for Ulta Beauty during its third quarter of trading in 2026, stating ‘we intend to be the number one destination for fragrance, and we are playing to win’"
+   }
+  },
+  {
+   "id": "n1espc00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk92dnRzSlZqRzJpak5kNW5PR1dkMllleHVzdy1DUDhTUWJDSHlaQ2JCRTNNalNDNVNmemtXZ3cybkdydmRUQk1oR3A1bk1Fa0tyVE1uQTB2RWVEYUV2eUtXREE1RGZOVW9VLTczYUFjVmU3VzJjVTkydndtcVBJM3JSYjJ5TEJQMnNQUkpMUDg3SXc2RHA4ZS1VZ3FiNnZEUVhEa3pQRFRBNFVjd1liMVV3dEFxaE1OMGphME80NVQ0alZycTV6Q1plUkpUS3prNmpJ?oc=5",
+   "source": "LionhearTV",
+   "publishedAt": "2026-12-04T11:44:49.000Z",
+   "original": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines",
+    "en": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines"
+   },
+   "summary": {
+    "ar": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines",
+    "en": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines"
+   }
+  },
+  {
+   "id": "n71c7l0",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDVVakduS3N4b21zU3pVZ0J3LWxEZWtlaGdNeXNPNmhfSEY1elIzSFpoNzgwZVdKMXRKa0xwdHRLMUtMdExNNW1Yby1SWVYybzVUVUd2cTl2cld5TXBrVzl6ZFNEMWNxQkdnZl9QNW1qVTUtd2k0QzJWVElhRjN5c3VnWElfaXVUenhscmdzT0JRLUNKT1Z3S196bkszZldSSmlSM1VB?oc=5",
+   "source": "Iceland Review",
+   "publishedAt": "2026-12-04T11:39:10.000Z",
+   "original": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland",
+    "en": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland"
+   },
+   "summary": {
+    "ar": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland",
+    "en": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland"
+   }
+  },
+  {
+   "id": "n1w33v0q",
+   "url": "https://cosmeticsbusiness.com/plouise-breaks-tiktok-live-record-black-friday-uk-biggest-day",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-04T11:37:00.000Z",
+   "original": "P.Louise breaks TikTok Live global record as Black Friday gives TikTok Shop UK its biggest day ever",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "P.Louise breaks TikTok Live global record as Black Friday gives TikTok Shop UK its biggest day ever",
+    "en": "P.Louise breaks TikTok Live global record as Black Friday gives TikTok Shop UK its biggest day ever"
+   },
+   "summary": {
+    "ar": "Paige Williams’ beauty brand P.Louise offered shoppers access to new products, including its first fragrance, over Black Friday and Cyber Monday, generating $11.5 million in sales",
+    "en": "Paige Williams’ beauty brand P.Louise offered shoppers access to new products, including its first fragrance, over Black Friday and Cyber Monday, generating $11.5 million in sales"
+   }
+  },
+  {
+   "id": "n1o3f01m",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52dTdiUjBUMGtXaWk5blhnUjRiQmlDOUg5Zk9pWXRnV0xETGJyTlcyUTJFV0pUQVVxYWpUQjNrUm9ob0pwdjlPR2tmZGpoZm5zME1oZV9Zd2cyQlVWTklZ?oc=5",
+   "source": "Trend Hunter",
+   "publishedAt": "2026-12-04T11:36:25.000Z",
+   "original": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance",
+    "en": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance"
+   },
+   "summary": {
+    "ar": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance",
+    "en": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance"
+   }
+  },
+  {
+   "id": "n6z7umw",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWlxWXlwZDdjUFRyZExrQTM1SzA1a3Fxc3dVT3MxekRPLWJhLVB5YkxGbTRtWmxoTUkxbDg1Q2h2M2lxdGJfLVVvR2gyX2huRmw4N3prUkdWYVRwRmZQZlV2MEdwZUtBdVJuek5Td0RDQUd3am9RTHVITF95UUFEcFdRVFI4YlpfR3FSb0RiRnJ2T0RjSjc2T1EtZGNpTWh2WENuMUpHamd2NlZYdWdYaTBORE5kY2xaSVE1X2pVOTRyWHdHZnZBaWtUcmdDYzJMLTd4TG1uZEZ1S1A5QWFF0gHkAUFVX3lxTE4wVExRUHJfV2h3UENYRmRjaWtYT0JzUU5vc3ZyRzEtZUpMYzVSb3dfNzJ1T0tvOGFRc05ablRHMVFlVHpya2NIU2tGUE9GZVBiRkttcjNEUk91eEpkT29rVkoxRmxwQzJlbzVpLUJFX0RvZEtIWUg3a2RLMngza25FLXVYbGhNU2NZUWtCX2pSOWh2V1dVb1BaNFFvWEhiejNLdWpzcEZMZTBTd3hJOTFqZlY2LVVVZDFqZHZmNm5VUGQ2MDlWRFRvbTkzOWVBSUVaMVdKSVZnSElwOUY3YTJmdG5BTw?oc=5",
+   "source": "ET Retail",
+   "publishedAt": "2026-12-04T10:57:52.000Z",
+   "original": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India",
+    "en": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India"
+   },
+   "summary": {
+    "ar": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India",
+    "en": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India"
+   }
+  },
+  {
+   "id": "no80uvf",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTnFKX0YwY0E0ZEI1T2xDZWU2ZTJBejBwbmFSVExYd2oySFUzMUVRajRTSnRBamgyVTBPUUNTTV9xVVpsakNEQlpEWG0zM09RSElhNFl4ajlCZ3ZKNm9jTlNtNFJsRVJHTm03NDNBTXVBRW1sV2x6Ty1MLUZyLUExTnVLUDFxbnV3a3VLaHdoV09HZzY2a2hGWXYwLTVHQ0tWNVFleUxULTB2M2k1dzg4Y2xjbWFBUEQxblVfWHFwdm0yMWVGaVN4M3R2cENFTUJoQjRNaGRNcExmR2doNGRHRXZpM3lCYnhoeDhIS1lDUG5IQ0UzbzVV?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-04T10:32:36.000Z",
+   "original": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes",
+    "en": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes"
+   },
+   "summary": {
+    "ar": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes",
+    "en": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes"
+   }
+  },
+  {
+   "id": "n1rkckzm",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckZENXRKUV9BN2hMR04xZTNpNmFRLTdyRDhCTW9ranVGRlFWQm5KV1ZqeU9hR05tb2hkdV80UE1OSmY1dEZoZHlLbFNRV2NIc1RwZzNEMGZtR1BlUlZsUW0ycmJMaTBDd2x2WGdWdkV1WHY2Vkp0MWRKZHBuN1lQdEc3ajZBRmtJTlE2TjFaODhHU2ZTZlNXaWVMbEN0akNC?oc=5",
+   "source": "openPR.com",
+   "publishedAt": "2026-12-04T09:31:43.000Z",
+   "original": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR",
+    "en": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR"
+   },
+   "summary": {
+    "ar": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR",
+    "en": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR"
+   }
+  },
+  {
+   "id": "n1xmj8xg",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWhPLTlSaEpYSEhvNm91ZGFjSUtDblhOOWQ4Z084dzRMaWxMYmR5c1VIb0RNZnZHRExCdGNJdzBSc2pVQWJlRlVRNDRjeWhQNDczUFRnVFptUk5yZG5SOW5QRkU2Vmx5R0hmSi1SaWJHWVlDNXZjS093LVdQckYtT1dTYS1wdmVzY2FkMUxlU1BCZVY5NUxQa1lzSDQ5bGFKTnE2N0ZRMGRIaXkwMEVtZHZIbjNPb1RZamE3TmtVd2VQWmh0Yzgw?oc=5",
+   "source": "L'Union",
+   "publishedAt": "2026-12-04T08:51:54.000Z",
+   "original": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826",
+    "en": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826"
+   },
+   "summary": {
+    "ar": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826",
+    "en": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826"
+   }
+  },
+  {
+   "id": "n1vh5xvd",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTk1KbUVaaU5QQmxTZ3FZSVhZYXZZdVp2VEx6UjMzVVFBVThFQWR0NzFjZk94cElZcGpOaGV5TjlhcnluRk1aSU5XbmFKZW5sQ3hHbkNfWGR6Ukl2SlRRM1FqQ1F5NWxIaGc?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-12-04T08:50:23.000Z",
+   "original": "Eau des Baux de L'Occitane : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Eau des Baux de L'Occitane : critique et avis",
+    "en": "Eau des Baux de L'Occitane : critique et avis"
+   },
+   "summary": {
+    "ar": "Eau des Baux de L'Occitane : critique et avis",
+    "en": "Eau des Baux de L'Occitane : critique et avis"
+   }
+  },
+  {
+   "id": "nb2ue91",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13WVdqX3ZYdk04aXkwN2ZCZ3MzRWkzazdZYjZCQmhVbkcxWDgwVktwakRIVnRxaFRRTVNzLVdNVEhtMkZiUFNVX0JOWERiNmtBMURXMl9teHRLZV9HcDdSMEEwZk5objR4VzVSZDFTTHBMZlla?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-12-04T08:47:14.000Z",
+   "original": "Bois Farine de L'Artisan parfumeur : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
+    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
+   },
+   "summary": {
+    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
+    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
+   }
+  },
+  {
+   "id": "ntky72c",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlNaOVZfUlloVTNUQXFSZ2xzSk84Um1pMnpVaWZVT3pwcWJqWWZKN0IxZnM2Sy02aXVlejRXaENfWkVHUWZEZlcyTUs2N1dtUlM5QzlBSUN5VnBtNFJGQVVaLVRjN0FqN2RFZ25wQXl4OE4zbUxXZF85bGpnUk9wS1FBZWhJZk5rVUNxcGliVW5uNHVz?oc=5",
+   "source": "Retail Asia",
+   "publishedAt": "2026-12-04T07:27:56.000Z",
+   "original": "Rising incomes, social media drive luxury perfume market growth",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Rising incomes, social media drive luxury perfume market growth",
+    "en": "Rising incomes, social media drive luxury perfume market growth"
+   },
+   "summary": {
+    "ar": "Rising incomes, social media drive luxury perfume market growth",
+    "en": "Rising incomes, social media drive luxury perfume market growth"
+   }
+  },
+  {
+   "id": "n7ux816",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODM5ZWhVY0dMQ3hjWlN1dzdjMlJHTVZrYWlTOWlfMllLMGtvZzBCYkNObWx3b1FfWUoxX0YwNEptTmRudlZzM0F2eURYdU1ncnRVZnlBN2hDdWlMa3ZiTjhSZDhVRHRvSWFwbVRaR0tsdVMwNWZXYlZZMWh4TUVJMFV5U1FnWXFkZUlRWmpTejFlM0llaDhpWFNOVDVrRVBwcko4b2NoWXpEalVZb2NYSkt6N0t0NVRHUkZQeFFlUzhWVXlkeHJvX1JHUnhSSzdsaHc?oc=5",
+   "source": "PR Week UK",
+   "publishedAt": "2026-12-04T07:05:39.000Z",
+   "original": "Asda and Anton Du Beke, Paddy Power perfume, Tesco secret santa – Campaigns round-up (part two)",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Asda and Anton Du Beke, Paddy Power perfume, Tesco secret santa – Campaigns round-up (part two)",
+    "en": "Asda and Anton Du Beke, Paddy Power perfume, Tesco secret santa – Campaigns round-up (part two)"
+   },
+   "summary": {
+    "ar": "Asda and Anton Du Beke, Paddy Power perfume, Tesco secret santa – Campaigns round-up (part two)",
+    "en": "Asda and Anton Du Beke, Paddy Power perfume, Tesco secret santa – Campaigns round-up (part two)"
+   }
+  },
+  {
+   "id": "ndlb2wr",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EdTgtQ2REOXRPcHVqdmJMVkJzMFFacFNvX2xLdzJUTHFER05tVExJcTBtWUxSdDlSbHRERmRRNUs2UTk5OUhhU1JfdW94dFNzcHBvZQ?oc=5",
+   "source": "Darts Planet TV",
+   "publishedAt": "2026-12-04T06:40:25.000Z",
+   "original": "Paddy Power Bottles the Essence of Ally Pally With Launch of ‘Oche 180’ Fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Paddy Power Bottles the Essence of Ally Pally With Launch of ‘Oche 180’ Fragrance",
+    "en": "Paddy Power Bottles the Essence of Ally Pally With Launch of ‘Oche 180’ Fragrance"
+   },
+   "summary": {
+    "ar": "Paddy Power Bottles the Essence of Ally Pally With Launch of ‘Oche 180’ Fragrance",
+    "en": "Paddy Power Bottles the Essence of Ally Pally With Launch of ‘Oche 180’ Fragrance"
+   }
+  },
+  {
+   "id": "n1oyp9g6",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mYl9nczlYSXN0Nml3dFlUamVuM3ZTUWtpVUNRU1JCeWxkZ2l1bE1rQTBaT29kMkMyMHVtMVp5RXNqeFAtcDMxblJGQU5RRFB6bDRYb3RUd3lLNTNZbFd6N3hYd0d5cXNGQkdQcWJtbzA?oc=5",
+   "source": "Byrdie",
+   "publishedAt": "2026-12-04T05:49:00.000Z",
+   "original": "Today’s Jasmine Fragrances Are Redefining the “White Floral”",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Today’s Jasmine Fragrances Are Redefining the “White Floral”",
+    "en": "Today’s Jasmine Fragrances Are Redefining the “White Floral”"
+   },
+   "summary": {
+    "ar": "Today’s Jasmine Fragrances Are Redefining the “White Floral”",
+    "en": "Today’s Jasmine Fragrances Are Redefining the “White Floral”"
+   }
+  },
+  {
+   "id": "n1wfj362",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGJNazZ5SzJJX19DZFRkTmFhci1BUXlDemhPLWtqMFZuTHlJZmJkNFd6YVNnQ3dveVVGTTRaSTJWb0ljZ3VYYmJqT3hhbjR2UnAzRGRJaGpJWFFnM3MxeGQzNERERVM4RDd4a3Y2XzdwTjBrQXN0RkZhM1Q3WFpoNkhHS1RxQ1NfdkE?oc=5",
+   "source": "My London",
+   "publishedAt": "2026-12-04T04:35:02.000Z",
+   "original": "'Natural smelling' perfume now £18 off as women 'continually gets compliments'",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "'Natural smelling' perfume now £18 off as women 'continually gets compliments'",
+    "en": "'Natural smelling' perfume now £18 off as women 'continually gets compliments'"
+   },
+   "summary": {
+    "ar": "'Natural smelling' perfume now £18 off as women 'continually gets compliments'",
+    "en": "'Natural smelling' perfume now £18 off as women 'continually gets compliments'"
+   }
+  },
+  {
+   "id": "n1cn1gst",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWGI5VU14QUZoS3czWUxiSkV1Q3lKXzFnSlFycnRteDJpUTZFNy1iZHJkd3huelBJOVhQVGxRdjB4VzdrbFpLLUpXY2lOejNUaTZvOHh0RmJ0TTNURU5nU09xNlh2SUNwZFdyV1U1Z2Y1MjhYcFRSNnY5aWlQTDZVLUVJNGNWWGpBNV9RakFodEF6T3o0Ulluci0tMkN2T2xmamZiN1pNOUZwRU1iZUo1QjRn?oc=5",
+   "source": "Nice-Matin",
+   "publishedAt": "2026-12-04T04:23:44.000Z",
+   "original": "Parfums Dior, Chanel et YSL : 252 coffrets cadeaux à -25 % chez Sephora",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfums Dior, Chanel et YSL : 252 coffrets cadeaux à -25 % chez Sephora",
+    "en": "Parfums Dior, Chanel et YSL : 252 coffrets cadeaux à -25 % chez Sephora"
+   },
+   "summary": {
+    "ar": "Parfums Dior, Chanel et YSL : 252 coffrets cadeaux à -25 % chez Sephora",
+    "en": "Parfums Dior, Chanel et YSL : 252 coffrets cadeaux à -25 % chez Sephora"
+   }
+  },
+  {
+   "id": "n1vw61hd",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXBQM2VwR09WQjQxX1Q3aHJ1cmpwVURkWmFyeXREQ05DMkZVUWpEMndqbTRCZWd1bGFvLWNnb1JDaVpLbWJtRHJlbzRTakZucV9lcG40S0M1WXNiOUtjSFdCd3gxdnUxSW9qRXRaMzdFQkpTdWpkSjZOYVZPQkZkcUphdXRwaFYzN0xOb2tBR3ViajdXS29MYTdMTDQ2TWU1U3ZyNkswV29qV0x1LWR1MTFwM2RlQjVfTlpHMjBrWmR3RmF6cVdB?oc=5",
+   "source": "Alvinology",
+   "publishedAt": "2026-12-04T04:00:00.000Z",
+   "original": "HOOGA Launches First Fine Fragrance Collection with 20 Scents Inspired by the Rhythms of Life",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "HOOGA Launches First Fine Fragrance Collection with 20 Scents Inspired by the Rhythms of Life",
+    "en": "HOOGA Launches First Fine Fragrance Collection with 20 Scents Inspired by the Rhythms of Life"
+   },
+   "summary": {
+    "ar": "HOOGA Launches First Fine Fragrance Collection with 20 Scents Inspired by the Rhythms of Life",
+    "en": "HOOGA Launches First Fine Fragrance Collection with 20 Scents Inspired by the Rhythms of Life"
+   }
+  },
+  {
+   "id": "nazlv9y",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNblZUSURIZ3ZvZHhnZmc1X3BaR2FtYmE1bl9LRE9IZGFSeFB3WWlFTmYtSVpvUGhXQWcwUnA5QzJEWjNBOTdYb1VQdTNYOE9YX1prcDVPdnM0OTdWUEVCanctSG9MTXdvN055NWstTm56aVVCQ2xmYWZrYU5LVDNubmJnd3ZPbXRxb2QyVmZla1BzMGJ3Mnp4dUdRdXQ3MmRma2o2WGhjMFJrRmZENmZQSHNVWGs1a1RBQUtv?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-04T03:21:41.000Z",
+   "original": "قام وفد من جمعية قدامى المحاربين الفيتناميين بوضع الزهور وتقديم البخور إحياءً لذكرى الرئيس هو تشي منه.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قام وفد من جمعية قدامى المحاربين الفيتناميين بوضع الزهور وتقديم البخور إحياءً لذكرى الرئيس هو تشي منه.",
+    "en": "قام وفد من جمعية قدامى المحاربين الفيتناميين بوضع الزهور وتقديم البخور إحياءً لذكرى الرئيس هو تشي منه."
+   },
+   "summary": {
+    "ar": "قام وفد من جمعية قدامى المحاربين الفيتناميين بوضع الزهور وتقديم البخور إحياءً لذكرى الرئيس هو تشي منه.",
+    "en": "قام وفد من جمعية قدامى المحاربين الفيتناميين بوضع الزهور وتقديم البخور إحياءً لذكرى الرئيس هو تشي منه."
+   }
+  },
   {
    "id": "n11y2ea5",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEswYUdpUEF4OXlIS2pBYmJWdVhLN0twZmpvTnZxYmZGdldYR0tHY1hxS3VpZFAwd2ZVVGswam5xcGlKcHJzaXQ4ZkZkdFF4bkJGNE84YzloS0RhNkoycThKYzY3LWNfeU50ZFJpX3BGYldtZWU5eVhocGNadkhiM2xRMUFpbmpGU0Jjbm5oejhGSUxGQ2RZTFdiWU4?oc=5",
@@ -289,366 +649,6 @@
    "summary": {
     "ar": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season",
     "en": "Zara’s newest Jo Malone perfume is being tipped as the fragrance of the season"
-   }
-  },
-  {
-   "id": "n4arfhp",
-   "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPSWtsdzBEd0M3d1VOT0lNbzJBeXFLb3NyaThuTjE5bWc5RURiR2tDSVE0RExXdHpqWjlPdFBkZHNjVEgyZktEZ1ZxQkJiS0lFc3k5SlVGVGVfMTRGV0ZTTmcxNmFSckJUendveVZ2QndKblIxRy1Rc3NLOTh5d1VWWkVZamdKQ0hGa3J0SjBwSlB3a3paSVB3SlZHamc3RnVIZ0xrUU1BbUY5V2NiY0M0dXFhTi14SXpkTE1OaElPOXNYbnJ5MkwyQVdsWXhCZ3owaUZOMlFNbjgyenpYZjFkX2Zha0hTamJLTlNNcHNQcGlJU0hval9DRXpmOUhOWGxOQ1dNYUlmYWhzc2hxMW40TTVhSlY4bEh1MEltTzI1UjR2dW44azh1N0dYTFdzeC1xMzFtNVY3ZTE1YjlkS3pia2dWYUNwNVJUVlZ3bEdqU0ZMamdSVU1LanVDT0xtN2l5ckt1YnZncDEtYUZOOG9hVUw0NUxhVThodUFjQnpnSWh1cTJDcVhaVjBQd2JYTGhBaDhTNDNVZDlITlFwNnJ5ZF9lWXk0RDhPMGY5NkRDNFJBRWRrU2VuTmlYQkxZNDV3Sk1pelZ5Y0EyRmVOQlFmSmZjb0tuQTdJUC1iR1BvcFlOazB3SzRlTHA0ZFVsYUY2Z3E5eHdVbUVPQjM4aG1SeWxJODFWamVNVjVBMlZkWExneElTQUVhVHJwRDBoRnpfS2dNTWlxeHRBeUJpdXlZalJyMkc2ZFFFanFCenJrRC1OYnd6b2Y0NlZrN3FtWFlnVk53dm10LVcyLUl5ZnBxTG41YzZpMFk?oc=5",
-   "source": "www.hiamag.com",
-   "publishedAt": "2026-12-03T11:58:33.000Z",
-   "original": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات",
-    "en": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات"
-   },
-   "summary": {
-    "ar": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات",
-    "en": "CARON تفتتح أول بوتيك لها في دبي.. مساحة للعطر والطاقة والوعي بالذات"
-   }
-  },
-  {
-   "id": "n1su9cnv",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYVpid3AyNUtOZEtiT3RkQ3ZTNDcyOWtIVWYyaU53dGlmMkNPMmpOUm9wNGZlR3RwVXZuRVRmaXFGcDhHUENJRjVkaUk3WnpJN3ZXMlpTQWVUZTFFVnE3YndfZmx2Qmo2ekY0QTlMZkhNbWRR?oc=5",
-   "source": "Get the Gloss",
-   "publishedAt": "2026-12-03T11:49:04.000Z",
-   "original": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’",
-    "en": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’"
-   },
-   "summary": {
-    "ar": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’",
-    "en": "‘I’ve tried all the latest winter perfumes. These are the best – and they start at £22’"
-   }
-  },
-  {
-   "id": "njc81au",
-   "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQNUk0RU1DcEpxdWZOV1hrbk1hQkFONktZaE9SUFVZR1N1UmZmaFo1VUZlSHlwQUc5UUc0VDViSUQ2S0syclVncDhjRnVpVHZIamhDMjJtVU5MaEdVSFpkOG5jeURpUExGbFp0MENWYnFRNDZBN1h1OUo3TXJQLXdIYk0xMkx6S1JEcWt0cWNmOXZIanhWMUZaNTZLckxqcEgzSGRjQlVWc1B2LXdmcTV6dUVUTnJGU0RkcjA1VFFpaVJ3U28zSkp1Mkl4TWJxdmxVczFmRjJac3RKUktnMk9SVjRDNVRkWHc1bU0wUlJTUFlsT21waU9lbXp6RXByRldsYTRwYXMxUkFtV3hQLUQ0aVZacE1ydEVHc05oT3lLN1hrTk5VMVNOZlh6V0FKNkJveU5McEhDbURsVm54ZzZpQnpHN2lQSzNRNTVmZ3hVU2lLcmIySzRmc1hNLS1sdW9xTHp6SFRWYWlKaTRQbHY2WkEtQjNMM202RS1MUGtua0JzaUNRZy1hUnMyQzB3RmFFNmo5dVh0NHgwbmRGRVVveTdQQ0VweWtweGFqUW5jZGI0NnpHZkV5X2QzcTdIMWZYRXo0d3haYkNSY2FKSktEUjkxQjN0Qjc3YWIyM1o2TjZPVHFFVnZjNG1Ld3hIUGZ5MEVlemtRczg4SGdfaF93ZUhFSQ?oc=5",
-   "source": "أخبار 24",
-   "publishedAt": "2026-12-03T11:47:08.000Z",
-   "original": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية",
-    "en": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية"
-   },
-   "summary": {
-    "ar": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية",
-    "en": "المملكة تسجل \"العود\" و\"السعفيات\" بالتراث غير المادي للبشرية"
-   }
-  },
-  {
-   "id": "nqzu6w9",
-   "url": "https://cosmeticsbusiness.com/madame-grey-taps-new-york-knicks-tyler-kolek-holiday-campaign",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-03T11:42:00.000Z",
-   "original": "Madame Grey taps New York Knick’s Tyler Kolek for 2026 holiday campaign",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Madame Grey taps New York Knick’s Tyler Kolek for 2026 holiday campaign",
-    "en": "Madame Grey taps New York Knick’s Tyler Kolek for 2026 holiday campaign"
-   },
-   "summary": {
-    "ar": "‘The One That Got Away’ holiday campaign 2026 for Madame Grey Extrait de Parfum, created by Casandra Grey, the founder and Artistic Director of luxury beauty retailer Violet Grey, taps the basketball player’s ‘desirability’ and ‘distinctly New York sensibility’",
-    "en": "‘The One That Got Away’ holiday campaign 2026 for Madame Grey Extrait de Parfum, created by Casandra Grey, the founder and Artistic Director of luxury beauty retailer Violet Grey, taps the basketball player’s ‘desirability’ and ‘distinctly New York sensibility’"
-   }
-  },
-  {
-   "id": "n1wal7a5",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGYtVnd4R1dpendpMzRjTzhEdDRWb1BnMU9UUG5Ta2hLaUlPdU5zR1Q2bzBIYm14WWpRaUFfUnNtQXZuX21TTVZkTkRDMWNkSkZKamVXVmUyM3h4ZzVaMG9XZ0VXLXFQQUExZ3ZhZldjZzFFdThyQl9kWlhndUtLM0V3?oc=5",
-   "source": "Fashion Times UK",
-   "publishedAt": "2026-12-03T11:40:48.000Z",
-   "original": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy",
-    "en": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy"
-   },
-   "summary": {
-    "ar": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy",
-    "en": "Shoppers Slam Dove After Limited-Edition $20 Beauty Bar Perfume Sells Out and Hits $500 Resale Frenzy"
-   }
-  },
-  {
-   "id": "n1wk6lyj",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXBsZGYzVHJBUTg4cEFha1B3T20yT2lPYk1mc0lSY3RSREY5dk5PV09UMEZYM0pIZFdETHZrWDQtQ2tDSWdIcW5NOXZJanhMVjZZN3RobmYyNWJUS21WWHdaZ0FJc1RzY3Y3TU5JeTdHODNqSWhSeS1rV2JLZGZwdnhFczFsM1Bqa2ZSTk5uUWNIRkdLd0lYZnFYSElWNC1oaHdz?oc=5",
-   "source": "The Sun",
-   "publishedAt": "2026-12-03T11:35:00.000Z",
-   "original": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume",
-    "en": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume"
-   },
-   "summary": {
-    "ar": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume",
-    "en": "Perfect Xmas gift for darts fans as Paddy Power launch men's Ally Pally perfume"
-   }
-  },
-  {
-   "id": "n6l964o",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYzFIQTZ1dnY0aU9XazNjeXJReGhRLTBqN1oyWnVHSjNpNUoxYUx6ZnJVSF91X3lJdm9lc0twYXhkQVJ4NXR1WktobF9KYktkMm9JOXdodXFkbVBZUWZKc3R3TjNYRTFnMkl0dm42VTA4RjNPaWdPNFkyTV9MRGN6Qi1LMUlpekJlWUVsMUs3U2dUYmZzWktmRFdXU1Z2c181cFV3Y2sxdXFlX3RzVnl1aTNJeXY0MUpoSWRIMVgyalYtUm1GYnBSU05PbVBQX0h1SXdxczBSNzZmUUZ5N01SU0VEbzR1ZlBJcnBIXw?oc=5",
-   "source": "Ouest-France",
-   "publishedAt": "2026-12-03T11:02:03.000Z",
-   "original": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés",
-    "en": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés"
-   },
-   "summary": {
-    "ar": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés",
-    "en": "Où acheter un parfum au meilleur prix pour Noël ? Voici les sites spécialisés"
-   }
-  },
-  {
-   "id": "nuk2fe",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ZckotYkdCaGJVV2Z0Z3BJc3V1SFZ4NG5zdzNwUW1YTUFLblIzMnZSX1k2Q05VRW9SOWk3Z3E1ZGc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "publishedAt": "2026-12-03T11:00:59.000Z",
-   "original": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية",
-    "en": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية"
-   },
-   "summary": {
-    "ar": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية",
-    "en": "ثقافي / \"اليونسكو\" تدرج \"آلة العود\" و\"السعفيات\" ضمن القائمة التمثيلية للتراث الثقافي غير المادي للبشرية"
-   }
-  },
-  {
-   "id": "njg81zr",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFcDBXa1lVREpoTHItMzFuV2xZeS0tTU9CbXJUY3BOVkFON0E5VnU5b3RfOG5ydldhclN6ZTZVeDJjMHNjT05qb0tBWlpFVWxrMG5XdEVCOFJNYXNuUUdBYUZ3VWdiYjA?oc=5",
-   "source": "SNS Insider",
-   "publishedAt": "2026-12-03T10:40:15.000Z",
-   "original": "Essential Oils Market Growth, Applications and Trends",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Essential Oils Market Growth, Applications and Trends",
-    "en": "Essential Oils Market Growth, Applications and Trends"
-   },
-   "summary": {
-    "ar": "Essential Oils Market Growth, Applications and Trends",
-    "en": "Essential Oils Market Growth, Applications and Trends"
-   }
-  },
-  {
-   "id": "n10oh46u",
-   "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxOTjU2ZXo4RTFQQnNXWUl5Qy1WUkFuUnIyN1JpVTFKYmFTNy1Nc1hqM1VjTFMzZGFieVlBZ2lCaVNBN0lKVWNNbzFMVzZyRlQ1UWI1LXNKWmN2NWxITWcyRFFBWHZrUFdlWlgxclNiTGEtc3hldE9XSjY4eXNLc05FeEpaZXdrTWRqV3BHYTNUN2tTTE5nX29pOE04TjZrdEdsbmVEblN3eGt3V0NpSHZDZk1jN0xnR2JZWUUwQzBlUksyczNCMkIyVEUwM0kyMVBCelFUSTliZ0U0cW8tYkhTdkRTdXk3MkJMNVVDMkNCY0htUEtOZ0N1UGFwamxBa0w5MGJzQUIweTFaMVRoX2ljUDhXeXhWanV2ZklZTC16ajRHZ3BFNDNiWXQwTXQtME9lWXg1TnJaYzRPdHhIMkdTVzdVUVVoa2FmcjJERF9HSGZQMkNXb0R1Um5yQm9MajVUa1h4SGRxanN5UURFT2RmWUVvOHNZM2UwQ2Vqd0wwVjhiV09yYWlfd1RNS3BVOTBnU1hDSF8yZ3NFS25PXzZfVzdVM0oxUXc5ODBRN3lyVEdseE1HNU1JZElUUnJkcS1Kc1VHdEN3eEt4bXhYOXFwbHpTakYxVU9hcGw5bTBNdWZhV0NvVHJ5Skw2UEZsUXpabC1JUkFRX1hnMS1TeUd4U0ZPeXh2Y1dPU1NKNzZ5WVZERUd3d3pSYnBrdERYc0NSSjd5OXY2V1RDaHZ6Mnhxa0RhLWxfSzhsTkZKeFJFamtZU0VTYlpwZmliUmNuSjluaTMzbGVRb1NnYk53Q0hqbXRBbEg2S2FRUXJVcGtCRUdfVHpiMTZjMGJlMVZMUlI1ZEU3cHFfbmp3UjU2MnA4Ynh0bFp6OTJMNFUyM2F4U3ZxTjAwZmdF?oc=5",
-   "source": "France 24",
-   "publishedAt": "2026-12-03T10:18:39.000Z",
-   "original": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
-    "en": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة"
-   },
-   "summary": {
-    "ar": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
-    "en": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة"
-   }
-  },
-  {
-   "id": "n1c1o4m1",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1FNenloZnZYX2dCYjV3TWtFOEpEb01DX3d5MWVIVERCUTJZcnFlY19jU3VadUtyR2pfdWFIRml6ai1zdGJ3UWRkb0M0bG8wbVJPZHIzQmpHY0JFU3AzZFB0VzhKaUVWRk96Rnk1NlJHOTRRS2dZQmd0NVVFX2U0UlVIMkY5OGJjUWRKcDFGclRiWGk0VE9sZDdMY1lMYmpxTWVzWDJ2ODV2dVUxSTI4Rzd5MVFDemtHN0xibGpB0gHDAUFVX3lxTFBOX3IwR0lOREtVZmRBclhsd3d6UXdlaWczS203ZWFSSk9qMTl0Z05UOE01WVppR3k5cFpRa3VLRnNNaTIzZVFVdmcyTVYxQ3htT2JSQlhxU21PSWpQUm5IT2VkYzVicnJKVG1HaEk4YVNIaVR3VXFpOWFQcXpxQ1NNVTNtSWlwUW5vMmJTYlh3Y2FHblNGMEhzRzRYeXBPVXJTZU1Ka05ObGh5eW1aRkFFSVBoOWVRYlNEVXBBdXRJLTNPOA?oc=5",
-   "source": "Cebu Daily News",
-   "publishedAt": "2026-12-02T12:56:15.000Z",
-   "original": "AMATO launches first-ever perfume collection featuring five distinct fragrances",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "AMATO launches first-ever perfume collection featuring five distinct fragrances",
-    "en": "AMATO launches first-ever perfume collection featuring five distinct fragrances"
-   },
-   "summary": {
-    "ar": "AMATO launches first-ever perfume collection featuring five distinct fragrances",
-    "en": "AMATO launches first-ever perfume collection featuring five distinct fragrances"
-   }
-  },
-  {
-   "id": "n6tx3f0",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DVlhPWGFUZDdUQkhEMDdDSGdZaUVnTlpUN0hldjk1dVNTQy1lSWxNbmtxWWJ4dVh2a0RualVmd2Ria1BoNFVrcXpvdXo0SE10b1RB?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "publishedAt": "2026-12-02T12:51:19.000Z",
-   "original": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
-    "en": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه"
-   },
-   "summary": {
-    "ar": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه",
-    "en": "جهود إعداد ملف تسجيل العود في اليونسكو وتميز المدرسة المصرية فيه"
-   }
-  },
-  {
-   "id": "ncxzn20",
-   "url": "https://cosmeticsbusiness.com/loreal-first-gucci-beauty-launch-2027-licence-coty-end",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-02T12:41:00.000Z",
-   "original": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "L’Oréal’s first Gucci Beauty launch is coming in 2027",
-    "en": "L’Oréal’s first Gucci Beauty launch is coming in 2027"
-   },
-   "summary": {
-    "ar": "L’Oréal CFO Christophe Babule has revealed that the French beauty giant is already working on a new fragrance for Gucci, ahead of gaining the Kering-owned fashion brand’s beauty license from Coty",
-    "en": "L’Oréal CFO Christophe Babule has revealed that the French beauty giant is already working on a new fragrance for Gucci, ahead of gaining the Kering-owned fashion brand’s beauty license from Coty"
-   }
-  },
-  {
-   "id": "n11dkze8",
-   "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxNVXVQYXhZRkNId2tJb182VGtoMXlyRi1Vemsxa05UX0tkWldUbEp4WVJxWkhJLXp4WXBHbzRCYlQxS21ScU5VdzV3OWhXcnY5eDhwM1hpbEpuV3piUFlmZ3dHNXNBVWtWSlZsQjdsaVZXUjM2TmJUcWI4Mi1oUmpQV05zbHQ4eXhITzh3OXFVUEtjRWlmXzRuS2R1cmxfNnh5eWxGU3E2amNzdFYtcUJiZWNMN0tzREZmZVRSSl9TNWRwZEF3R2w4SVZRS2lEZ0JMZUR3d1B3bFBiMU1mZjJyVzBHOHpXSUpfNFVFOURScmdsOHVSY2ttUXlYS19OLXFUdW9ZM3BIUThEQmdWQ2xFUExXWjdFRVUyeElYWlJGTjhxSkpWUk5WeTRReWVfal9KWnVnNDJpQXB4bzRENWx1XzZ2WUNnMUVJbjFoMGFxZmI4M1BqcTVCX2l4dzltUkd4TkJzU0RubEw3WHluamtlSU9ZZE5WMGZqcllFd25iZTVOWFd4eEVvS210ZzVneUNwc01yUWE0Q2Fkb2ROR2xUR0hBcmNCRktqaEJ3dlVEZXBLRXZRcVBkaHozRWpaVUpQUHlwblhvQ2lNRWtEVEstdzJMa0w4TUxNRnhzMThWYmduYkJQS2RMNWR4SFhEY3BfWHl5Tng1bDNWM3FmTTBCMEU5dzY2dWUtRktrSzdONlgza1ZzTjhjUWVHMWRiX1BsU3YyV1VQLW8zZVJNaGEtd1NHVXpHV1lYSHc5OEpOUDFfYW9yN0E?oc=5",
-   "source": "بيلبورد عربية",
-   "publishedAt": "2026-12-02T12:31:51.000Z",
-   "original": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟",
-    "en": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟"
-   },
-   "summary": {
-    "ar": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟",
-    "en": "العود خارج حدوده.. كيف وجد مكانه في الجاز والموسيقى العالمية؟"
-   }
-  },
-  {
-   "id": "nrb9igx",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTFsRDVLaGdGZV9hSmhROWE2dWZqdkMxM3hDcVJta1Jub2xQeU55ZXh1aXhFbVEweXVmejFKWGhpQWRlZ1ZocnJmc1JtZ1dKRzB2OW5aemlrS1RFWTlNUEEtZ3R5eTJJRGw2S0dwclpzOXBUbGsyZC15YTdXT3BTZXBsYUdhaFFWcXNraERPaWZmMTM1V2JwRmk1dFF6UnBzYXpwU0VRREpNdk9IMDlleE9kcw?oc=5",
-   "source": "License Global",
-   "publishedAt": "2026-12-02T12:15:19.000Z",
-   "original": "Mozi, Pantone Launch Aqua Splash Detergent Scent",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Mozi, Pantone Launch Aqua Splash Detergent Scent",
-    "en": "Mozi, Pantone Launch Aqua Splash Detergent Scent"
-   },
-   "summary": {
-    "ar": "Mozi, Pantone Launch Aqua Splash Detergent Scent",
-    "en": "Mozi, Pantone Launch Aqua Splash Detergent Scent"
-   }
-  },
-  {
-   "id": "nheu6yd",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnhGcHNqVlhWQ3VzT1hodFlGLTd0YzNSeHJfTzNtLWs2REVTUnY1bzhaQVhRSnI3YVVxeUFPbTdJelZMVl9xa2pOa0xtellGNUtjVHBBYk0yOEhZZ1VFSTREeG5ITVNHd1hBQnpzSlRBR0FHWGtrYzYtNW81VzdPMVhYZ3VLaEU?oc=5",
-   "source": "NationalWorld",
-   "publishedAt": "2026-12-02T11:28:58.000Z",
-   "original": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas",
-    "en": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas"
-   },
-   "summary": {
-    "ar": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas",
-    "en": "This Jawhara perfume is the one I’d choose if you’re stuck for Christmas gift ideas"
-   }
-  },
-  {
-   "id": "n1mhnh2h",
-   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxON0VlVmVxYWJVT09DM1QxTTBXd0lWSlZhSU1OVGdCZFdiLUJkelBjSFpQTjhvclJkSEp6dHphYlVOakc2WW5aUE1pX2RFV1lTWXlQSHdhUTdjR1JhLW5vUDJVTU1POUFuOS04eXlIOFhXUTBBd185dWhmMU9IcWl3LUpKSHc0bUpIYXh1ZkdQZnVNNTFwVHlGNzBsa0dYelFFR0FpTEthZWxXMXFKYTJJQzg0UnlWZ3lSWklRRlVwbmNPY3ltUUFEeEZMNnFCV2d3eHFHRXNXVjBVeFZOY3NweDR6ek4tQmRfcE1rTTRxdXN1Sk1seHQzc3c0Y0N3VWVUVFZaMjZZN0xNX29WZC1FV1dCXzhpWG1CTHRDdXdZZW9hWXYxUlhnNGZNZ0FKM1Q4d0hZZWVGblZKdmp1NFQtNTVWYmVTcXZ4dEJjT1ZyMnprNkhDVFRpckNyU1dKY08tSm1rOThMd3pMc0VCOGc?oc=5",
-   "source": "جريدة المال",
-   "publishedAt": "2026-12-02T11:28:48.000Z",
-   "original": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني",
-    "en": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني"
-   },
-   "summary": {
-    "ar": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني",
-    "en": "قنصوة: إدراج العود على قائمة اليونسكو إضافة لسجل التراث العربي والإنساني"
-   }
-  },
-  {
-   "id": "ns1ak7c",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdGVnellneFA4LThsRmkyemplYmN3bkNEOEFvLXd3THdOUUFNektfbEFXUTFKMWZuaVpUTVBhMV9DVHpYTEFCMGxmYTJmN1pKaXdsQlBTLVRBSXZkeU5qOURWRFJmc1NKT2RoV3llQXNpclZXMVVjWktfVUJDMzM0YVB2S2VzX1lxdDBQNWZWM3BNNjNZNzhDdmV3RDktS1ZtWDlfX0M1c3lWN2V1c2JZWGdNZ2txN3lteFdJZHhWLTRRSWUxbTN2anNjOENLakc5SmZDb0hfbmcxVXh6dUhrdnRoLVhvck40dkV1RWxNeV9Eclg3QUR0NzZOckV4UFFqOFZ3UDllUXJ2MnRlRmpOWV8xSXZKZW80WDE4Qk82Y3RocjNKd2YtZjJLbV9SdGZiZG5rellMMWdWLXhGUXVocjFLcVd2azg?oc=5",
-   "source": "شرشال نيوز",
-   "publishedAt": "2026-12-02T11:15:51.000Z",
-   "original": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو",
-    "en": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو"
-   },
-   "summary": {
-    "ar": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو",
-    "en": "الجزائر و15 دولة عربية تسجل ملف «العود: ممارسات ومعارف وفنون الأداء» في القائمة التمثيلية لليونسكو"
-   }
-  },
-  {
-   "id": "n1g7256i",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KblFZNmp1VXljaFFOOUxIVE13Q29CbDY2RVdKR2NOYVJFLUZzdWx0VEVUN3dUTDV0R3pfMTVHdHdZZ1RGNy1aLWhPeWk3WWZDcngw?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "publishedAt": "2026-12-02T11:10:44.000Z",
-   "original": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو",
-    "en": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو"
-   },
-   "summary": {
-    "ar": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو",
-    "en": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو"
-   }
-  },
-  {
-   "id": "n1rw5uo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObms1Y3l4MnF2dUNuMFJQVW5vWnF2LVcwQ0FNUGZoU2lvcUs1X182dXJiVlRPdmlWQzFrcFdmR1FQMmt0bFBHRmdiMTFsRDRVU1dsdWZ6S1VGdjJlQUFRNTVEUHhQQ0JCZHo3SkZ4ZFBjLUlhenZSX0hybzlNTXdibzdXNUtXMkdHb0VoTFZ2dGM1MWN0cE5jVGJ2RHJka3R4UFo3WXlNNC1EVm1fRkNDbVNn?oc=5",
-   "source": "WWD",
-   "publishedAt": "2026-12-02T10:52:30.000Z",
-   "original": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
-    "en": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders"
-   },
-   "summary": {
-    "ar": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
-    "en": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders"
    }
   }
  ]
