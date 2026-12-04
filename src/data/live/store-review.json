@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T08:12:18.283Z",
+ "updatedAt": "2026-12-04T06:54:53.190Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 295,
-  "warn": 819,
+  "ok": 285,
+  "warn": 829,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-03T08:11:25.785Z",
+  "at": "2026-12-04T06:53:55.149Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9591,
+    "rate": 12.9179,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9591,
+  "rate": 12.9179,
   "prices": {
    "count": 1063,
    "min": 515,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 52519
+  "durationMs": 58067
  },
  "items": [
   {
@@ -1031,6 +1031,7 @@
    "name": "Hawas London by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-london-by-rasasi-100ml-edp-83.html"
@@ -1041,6 +1042,7 @@
    "name": "Hawas Dreams by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-dreams-by-rasasi-100ml-edp-84.html"
@@ -1051,6 +1053,7 @@
    "name": "Hawas Boa by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-boa-by-rasasi-100ml-edp-85.html"
@@ -1061,6 +1064,7 @@
    "name": "Hawas Black For Him by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-black-for-him-by-rasasi-100ml-edp-86.html"
@@ -1471,9 +1475,22 @@
    "name": "Angham Second Song by Lattafa 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/angham-second-song-by-lattafa-100ml-127.html"
+  },
+  {
+   "sku": "LAT-128",
+   "id": 128,
+   "name": "Atlas Canyon Lattafa 55ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/atlas-canyon-lattafa-55ml-unisex-128.html"
   },
   {
    "sku": "LAT-129",
@@ -1481,9 +1498,32 @@
    "name": "Bade'e Al Oud Amethyst Fusion 100ml by Lattafa",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/bade-e-al-oud-amethyst-fusion-100ml-by-lattafa-129.html"
+  },
+  {
+   "sku": "LAT-130",
+   "id": 130,
+   "name": "Oud Mood Lattafa Arabian 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-mood-lattafa-arabian-100ml-edp-130.html"
+  },
+  {
+   "sku": "LAT-131",
+   "id": 131,
+   "name": "Oud Najdia Lattafa 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-najdia-lattafa-100ml-edp-131.html"
   },
   {
    "sku": "LAT-132",
@@ -1491,6 +1531,7 @@
    "name": "Qaed Al Fursan Lattafa 90ml for Men",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/qaed-al-fursan-lattafa-90ml-for-men-132.html"
@@ -1511,9 +1552,43 @@
    "name": "Afeef by Lattafa 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/afeef-by-lattafa-100ml-edp-134.html"
+  },
+  {
+   "sku": "LAT-135",
+   "id": 135,
+   "name": "Her Confession Lattafa 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/her-confession-lattafa-100ml-edp-135.html"
+  },
+  {
+   "sku": "LAT-136",
+   "id": 136,
+   "name": "Yara Candy by Lattafa 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/yara-candy-by-lattafa-100ml-edp-women-136.html"
+  },
+  {
+   "sku": "LAT-137",
+   "id": 137,
+   "name": "Yara Moi by Lattafa 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/yara-moi-by-lattafa-100ml-edp-women-137.html"
   },
   {
    "sku": "LAT-138",
@@ -4841,11 +4916,24 @@
    "page": "p/shouq-pink-by-al-wataniah-100ml-edp-women-460.html"
   },
   {
+   "sku": "ARD-461",
+   "id": 461,
+   "name": "Shams Al Emarat Khususi Pink Blush 100ml by Ard Al Zaafaran",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/shams-al-emarat-khususi-pink-blush-100ml-by-ard-al-zaafaran-461.html"
+  },
+  {
    "sku": "ZIM-462",
    "id": 462,
    "name": "Rabab Pulp by Zimaya 100 ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/rabab-pulp-by-zimaya-100-ml-edp-unisex-462.html"
@@ -4856,6 +4944,8 @@
    "name": "Philos Pura by Maison Alhambra 100ml EDP Man",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/philos-pura-by-maison-alhambra-100ml-edp-man-463.html"
@@ -4866,9 +4956,22 @@
    "name": "Opera Noir by Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/opera-noir-by-maison-alhambra-100ml-edp-464.html"
+  },
+  {
+   "sku": "MAI-465",
+   "id": 465,
+   "name": "Sugar Me Marshmallow Dream by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sugar-me-marshmallow-dream-by-maison-alhambra-100ml-edp-465.html"
   },
   {
    "sku": "VOL-466",
@@ -4876,9 +4979,31 @@
    "name": "Savour Blast Extreme by Volare 100ml EDP Men",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/savour-blast-extreme-by-volare-100ml-edp-men-466.html"
+  },
+  {
+   "sku": "ARD-467",
+   "id": 467,
+   "name": "Silk Mood by Ard Al Zaafaran 100 ml Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/silk-mood-by-ard-al-zaafaran-100-ml-women-467.html"
+  },
+  {
+   "sku": "MAI-468",
+   "id": 468,
+   "name": "Glacier Bold by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/glacier-bold-by-maison-alhambra-100ml-edp-468.html"
   },
   {
    "sku": "MAI-470",
@@ -4886,7 +5011,8 @@
    "name": "Yeah! Parfum Man by Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/yeah-parfum-man-by-maison-alhambra-100ml-edp-470.html"
   },
@@ -4896,6 +5022,8 @@
    "name": "Special Oud by Al Wataniah – 100 ml Eau de Parfum",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/special-oud-by-al-wataniah-100-ml-eau-de-parfum-471.html"
