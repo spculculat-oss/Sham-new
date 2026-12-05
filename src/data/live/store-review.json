@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T01:20:54.587Z",
+ "updatedAt": "2026-12-05T11:09:23.325Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 251,
-  "warn": 863,
+  "ok": 232,
+  "warn": 882,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-05T01:19:54.565Z",
+  "at": "2026-12-05T11:08:20.433Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -39,9 +39,9 @@
   ],
   "rate": 12.8586,
   "prices": {
-   "count": 1061,
+   "count": 1063,
    "min": 515,
-   "median": 3130,
+   "median": 3125,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 60054
+  "durationMs": 62916
  },
  "items": [
   {
@@ -5582,14 +5582,37 @@
    "page": "p/your-touch-man-by-maison-alhambra-100-ml-516.html"
   },
   {
+   "sku": "ARD-517",
+   "id": 517,
+   "name": "Shafaq by Ard Al Zaafaran 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/shafaq-by-ard-al-zaafaran-100ml-edp-men-517.html"
+  },
+  {
    "sku": "GRA-518",
    "id": 518,
    "name": "Strawberry by Grandeur Tubbees 50ml Woman",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/strawberry-by-grandeur-tubbees-50ml-woman-518.html"
+  },
+  {
+   "sku": "ALW-519",
+   "id": 519,
+   "name": "Kenz Al Malik by Al Wataniah – 100 ml for Him",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kenz-al-malik-by-al-wataniah-100-ml-for-him-519.html"
   },
   {
    "sku": "MAI-520",
@@ -5597,9 +5620,64 @@
    "name": "B.A.D. Homme by Maison Alhambra 100 ml for Men",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/b-a-d-homme-by-maison-alhambra-100-ml-for-men-520.html"
+  },
+  {
+   "sku": "VOL-521",
+   "id": 521,
+   "name": "Arctic Breeze by Volare – 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/arctic-breeze-by-volare-100-ml-for-men-521.html"
+  },
+  {
+   "sku": "VOL-522",
+   "id": 522,
+   "name": "Society 971 by Volare 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/society-971-by-volare-100ml-edp-men-522.html"
+  },
+  {
+   "sku": "ARD-523",
+   "id": 523,
+   "name": "Bint Hooran by Ard Al Zaafaran 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/bint-hooran-by-ard-al-zaafaran-100ml-edp-523.html"
+  },
+  {
+   "sku": "ALW-524",
+   "id": 524,
+   "name": "Daim by Al Wataniah 100ml EDP – Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/daim-by-al-wataniah-100ml-edp-women-524.html"
+  },
+  {
+   "sku": "MAI-525",
+   "id": 525,
+   "name": "Purple Wood by Maison Alhambra – 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/purple-wood-by-maison-alhambra-100-ml-unisex-525.html"
   },
   {
    "sku": "MAI-526",
@@ -5607,9 +5685,33 @@
    "name": "Musk Vanille by Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/musk-vanille-by-maison-alhambra-100ml-edp-526.html"
+  },
+  {
+   "sku": "MAI-527",
+   "id": 527,
+   "name": "Luxe Nightlife by Maison Alhambra Unisex 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/luxe-nightlife-by-maison-alhambra-unisex-100-ml-527.html"
+  },
+  {
+   "sku": "ARD-528",
+   "id": 528,
+   "name": "I Am The King by Ard Al Zaafaran 100 ml Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/i-am-the-king-by-ard-al-zaafaran-100-ml-man-528.html"
   },
   {
    "sku": "ALW-529",
@@ -5617,6 +5719,8 @@
    "name": "Ain Emarat by Al Wataniah 100ml EDP – Intense Perfume",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/ain-emarat-by-al-wataniah-100ml-edp-intense-perfume-529.html"
@@ -5627,9 +5731,22 @@
    "name": "R U Serious Him Rue Broca 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/r-u-serious-him-rue-broca-100ml-edp-men-530.html"
+  },
+  {
+   "sku": "ALW-531",
+   "id": 531,
+   "name": "Ameeri by Al Wataniah for Men 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ameeri-by-al-wataniah-for-men-100ml-edp-531.html"
   },
   {
    "sku": "AFN-532",
@@ -5637,9 +5754,107 @@
    "name": "Rare Passion by Afnan 100ml EDP Woman",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/rare-passion-by-afnan-100ml-edp-woman-532.html"
+  },
+  {
+   "sku": "ARD-533",
+   "id": 533,
+   "name": "Oud Romancea by Ard Al Zaafaran 100ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-romancea-by-ard-al-zaafaran-100ml-for-women-533.html"
+  },
+  {
+   "sku": "MAI-534",
+   "id": 534,
+   "name": "Smoky Touch by Maison Alhambra 80ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/smoky-touch-by-maison-alhambra-80ml-edp-534.html"
+  },
+  {
+   "sku": "ARD-535",
+   "id": 535,
+   "name": "Thara Al Oud by Ard Al Zaafaran – 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/thara-al-oud-by-ard-al-zaafaran-100-ml-unisex-535.html"
+  },
+  {
+   "sku": "ARM-536",
+   "id": 536,
+   "name": "Monarque by Armaf Lions Club 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/monarque-by-armaf-lions-club-100ml-edp-536.html"
+  },
+  {
+   "sku": "VOL-537",
+   "id": 537,
+   "name": "Elixir Gladiator Twilight by Volare 100ml Man",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/elixir-gladiator-twilight-by-volare-100ml-man-537.html"
+  },
+  {
+   "sku": "MAI-538",
+   "id": 538,
+   "name": "Aromatic Rouge by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/aromatic-rouge-by-maison-alhambra-100ml-edp-538.html"
+  },
+  {
+   "sku": "ARD-539",
+   "id": 539,
+   "name": "Turab Al Dhahab by Ard Al Zaafaran 100ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/turab-al-dhahab-by-ard-al-zaafaran-100ml-539.html"
+  },
+  {
+   "sku": "AFN-540",
+   "id": 540,
+   "name": "Turathi Blue by Afnan 90ml EDP for Man",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/turathi-blue-by-afnan-90ml-edp-for-man-540.html"
+  },
+  {
+   "sku": "ZIM-541",
+   "id": 541,
+   "name": "Al Barari Coral by Zimaya 100 ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-barari-coral-by-zimaya-100-ml-edp-541.html"
   },
   {
    "sku": "MAI-543",
