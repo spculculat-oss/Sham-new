@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T17:24:58.411Z",
+ "updatedAt": "2026-12-05T01:20:54.587Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 266,
-  "warn": 846,
-  "hidden": 2,
+  "ok": 251,
+  "warn": 863,
+  "hidden": 0,
   "imagesChecked": 80,
-  "brokenImages": 2
+  "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-04T17:24:05.941Z",
+  "at": "2026-12-05T01:19:54.565Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9179,
+    "rate": 12.8586,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 12.9179,
+  "rate": 12.8586,
   "prices": {
-   "count": 1063,
+   "count": 1061,
    "min": 515,
-   "median": 3145,
+   "median": 3130,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 52504
+  "durationMs": 60054
  },
  "items": [
   {
@@ -5100,9 +5100,8 @@
    "sku": "ARD-474",
    "id": 474,
    "name": "Najdia by Ard Al Zaafaran 50ml EDP",
-   "status": "hidden",
+   "status": "warn",
    "issues": [
-    "الصورة لا تفتح: تعذر الاتصال",
     "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
@@ -5309,20 +5308,86 @@
    "name": "Satwa by Ard Al Zaafaran 100 ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/satwa-by-ard-al-zaafaran-100-ml-edp-unisex-492.html"
   },
   {
+   "sku": "GRA-493",
+   "id": 493,
+   "name": "Unicorn Vanilla by Grandeur – 50 ml for Her",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/unicorn-vanilla-by-grandeur-50-ml-for-her-493.html"
+  },
+  {
    "sku": "MAI-494",
    "id": 494,
    "name": "Exclusif Oud by Maison Alhambra 100 ml Unisex",
-   "status": "hidden",
+   "status": "warn",
    "issues": [
-    "الصورة لا تفتح: تعذر الاتصال",
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/exclusif-oud-by-maison-alhambra-100-ml-unisex-494.html"
+  },
+  {
+   "sku": "VOL-495",
+   "id": 495,
+   "name": "Society 991 by Volare 100ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/society-991-by-volare-100ml-unisex-495.html"
+  },
+  {
+   "sku": "MAI-496",
+   "id": 496,
+   "name": "Spectrum by Maison Alhambra 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/spectrum-by-maison-alhambra-100ml-edp-men-496.html"
+  },
+  {
+   "sku": "ZIM-497",
+   "id": 497,
+   "name": "Ilham Al Oud by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ilham-al-oud-by-zimaya-100ml-edp-unisex-497.html"
+  },
+  {
+   "sku": "ZIM-498",
+   "id": 498,
+   "name": "Abadi Saga by Zimaya EDP 100 ml Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/abadi-saga-by-zimaya-edp-100-ml-men-498.html"
+  },
+  {
+   "sku": "ARD-499",
+   "id": 499,
+   "name": "Daar Al Haneen Ard Al Zaafaran Women 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/daar-al-haneen-ard-al-zaafaran-women-100ml-499.html"
   },
   {
    "sku": "ARD-500",
@@ -5330,9 +5395,21 @@
    "name": "Desert Sultan Sapphire Ard Al Zaafaran 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/desert-sultan-sapphire-ard-al-zaafaran-100ml-500.html"
+  },
+  {
+   "sku": "MAI-501",
+   "id": 501,
+   "name": "Jean Lowe Vibe by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/jean-lowe-vibe-by-maison-alhambra-100ml-edp-501.html"
   },
   {
    "sku": "MAI-502",
@@ -5340,9 +5417,22 @@
    "name": "Jorge Di Profumo Deep Blue by Maison Alhambra 100ml Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/jorge-di-profumo-deep-blue-by-maison-alhambra-100ml-men-502.html"
+  },
+  {
+   "sku": "MAI-503",
+   "id": 503,
+   "name": "The White Cloud by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/the-white-cloud-by-maison-alhambra-100ml-edp-503.html"
   },
   {
    "sku": "MAI-504",
@@ -5354,6 +5444,18 @@
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/minerale-gold-by-maison-alhambra-100ml-edp-504.html"
+  },
+  {
+   "sku": "ZIM-505",
+   "id": 505,
+   "name": "Only You by Zimaya Perfume Elixir 100ML EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/only-you-by-zimaya-perfume-elixir-100ml-edp-505.html"
   },
   {
    "sku": "MAI-506",
@@ -5368,14 +5470,59 @@
    "page": "p/your-touch-amber-by-maison-alhambra-100ml-506.html"
   },
   {
+   "sku": "MAI-507",
+   "id": 507,
+   "name": "Yeah by Maison Alhambra 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/yeah-by-maison-alhambra-100ml-edp-men-507.html"
+  },
+  {
+   "sku": "ARM-508",
+   "id": 508,
+   "name": "Yum Yum by Armaf 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/yum-yum-by-armaf-100ml-edp-women-508.html"
+  },
+  {
+   "sku": "MAI-509",
+   "id": 509,
+   "name": "Sugar Me Creme Brulee by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sugar-me-creme-brulee-by-maison-alhambra-100ml-edp-509.html"
+  },
+  {
    "sku": "MAI-510",
    "id": 510,
    "name": "Renee Carmine EDP 100 ml Maison Alhambra",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/renee-carmine-edp-100-ml-maison-alhambra-510.html"
+  },
+  {
+   "sku": "ZIM-511",
+   "id": 511,
+   "name": "Zukhruf Femme Pink by Zimaya 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/zukhruf-femme-pink-by-zimaya-100ml-edp-women-511.html"
   },
   {
    "sku": "MAI-512",
@@ -5383,9 +5530,22 @@
    "name": "Exclusif Tabac by Maison Alhambra – 100 ml Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/exclusif-tabac-by-maison-alhambra-100-ml-unisex-512.html"
+  },
+  {
+   "sku": "ALW-513",
+   "id": 513,
+   "name": "Watani 100ml EDP – Al Wataniah Perfume for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/watani-100ml-edp-al-wataniah-perfume-for-women-513.html"
   },
   {
    "sku": "RUE-514",
@@ -5393,7 +5553,8 @@
    "name": "Carino White Pour Femme Rue Broca 100ml EDP",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/carino-white-pour-femme-rue-broca-100ml-edp-514.html"
   },
@@ -5403,9 +5564,22 @@
    "name": "Shams Al Emarat Khususi 100ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/shams-al-emarat-khususi-100ml-edp-unisex-515.html"
+  },
+  {
+   "sku": "MAI-516",
+   "id": 516,
+   "name": "Your Touch Man by Maison Alhambra – 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/your-touch-man-by-maison-alhambra-100-ml-516.html"
   },
   {
    "sku": "GRA-518",
