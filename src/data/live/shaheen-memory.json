@@ -1,7 +1,37 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T22:28:17.955Z",
+ "updatedAt": "2026-12-05T11:47:45.471Z",
  "entries": [
+  {
+   "id": "ar|auto|ايه الفرق بين edp و edt و parfum في نسبة الزيت والثبات",
+   "question": "ايه الفرق بين EDP و EDT و Parfum في نسبة الزيت والثبات؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "الفرق الأساسي بين التراكيز التلاتة هو نسبة الزيت العطري الخالص، وده بياثر مباشرة على الثبات وقوة الفوحان على الجلد والهدوم.\n\n| التركيز | نسبة الزيت العطري | الثبات التقريبي |\n|:--- |:--- |:--- |\n| **Parfum (بارفان)** | 20 إلى 30 بالمئة | من 8 لحد 12 ساعة وأكتر |\n| **EDP (أو دي بارفان)** | 15 إلى 20 بالمئة | من 6 لحد 8 ساعات |\n| **EDT (أو دي تواليت)** | 5 إلى 15 بالمئة | من 4 لحد 6 ساعات |\n\nالـ Parfum أثقل وأغلى عشان نسبة الزيت العالية، بينما الـ EDP هو الخيار الأكثر شيوعاً عشان بيدي معادلة ممتازة بين الثبات والسعر، والـ EDT خفيف ومنعش ومناسب للاستخدام اليومي الصباحي أو في الأجواء الحارة.",
+   "at": "2026-12-05T11:47:45.471Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
+   "question": "اقترح نوتات لعطر صيفي منعش للرجال",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "عطر صيفي منعش للرجال يجمع بين الحيوية والثبات، ونسبته 20% (EDP) في زجاجة 50 مل:\n\n### مقترح تركيبة العطر الصيفي\n\n| النوتة العطرية | المادة الخام | النسبة من الزيت | التصنيف |\n|:--- |:--- |:--- |:--- |\n| المقدمة | زيت البرغموت الإيطالي | 35% | Top |\n| المقدمة | زيت الليمون الأخضر | 15% | Top |\n| القلب | زيت النعناع البري | 20% | Heart |\n| القاعدة | زيت خشب الأرز | 20% | Base |\n| القاعدة | المسك الأبيض | 10% | Base |\n\n```sham-formula\n{\"title\":\"عطر صيفي منعش رجالي\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"زيت البرغموت الإيطالي\",\"nameEn\":\"Bergamot Italian oil\",\"category\":\"top\",\"percentageOfOil\":35},{\"id\":\"note-2\",\"nameAr\":\"زيت الليمون الأخضر\",\"nameEn\":\"Lime oil\",\"category\":\"top\",\"percentageOfOil\":15},{\"id\":\"note-3\",\"nameAr\":\"زيت النعناع البري\",\"nameEn\":\"Wild mint oil\",\"category\":\"heart\",\"percentageOfOil\":20},{\"id\":\"note-4\",\"nameAr\":\"زيت خشب الأرز\",\"nameEn\":\"Cedarwood oil\",\"category\":\"base\",\"percentageOfOil\":20},{\"id\":\"note-5\",\"nameAr/n\":\"المسك الأبيض\",\"nameEn\":\"White musk\",\"category\":\"base\",\"percentageOfOil\":10}]}\n```\n\nتحب نضيف لمسة خشبية دافئة في القاعدة ولا نخليه خفيف ومنعش بالكامل؟",
+   "at": "2026-12-05T11:47:45.471Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|كم يوم اعتق عطر فيه مسك وعنبر وعود",
+   "question": "كم يوم أعتق عطر فيه مسك وعنبر وعود؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "عطر بالمسك والعنبر والعود محتاج تعتيق مش أقل من 6 أسابيع (يعني 42 يوم) عشان المكونات التقيلة دي تندمج صح وريحتها تهدى وتبقى ناعمة. لو استنيت عليه شهرين (60 يوم) النتيجة هتكون أحسن بكتير والثبات هيفرق معاك واضح.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"maceration\",\"macerationDays\":42}]}\n```",
+   "at": "2026-12-05T11:47:45.471Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ايه افضل خلطة شتوية دافية",
    "question": "ايه أفضل خلطة شتوية دافية؟",
@@ -43,26 +73,6 @@
    "source": "probe"
   },
   {
-   "id": "ar|auto|ايه الفرق بين edp و edt و parfum في نسبة الزيت والثبات",
-   "question": "ايه الفرق بين EDP و EDT و Parfum في نسبة الزيت والثبات؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "| التركيز | نسبة الزيت والعطر | الثبات التقريبي |\n|:--- |:--- |:--- |\n| **Parfum** | من 20 إلى 30 بالمئة | من 8 إلى 12 ساعة |\n| **EDP** | من 15 إلى 20 بالمئة | من 6 إلى 8 ساعات |\n| **EDT** | من 5 إلى 15 بالمئة | من 4 إلى 6 ساعات |\n\nالفرق الأساسي في كمية الزيت العطري الخالص جوه الزجاجة؛ وكل ما زادت نسبة الزيت، زادت قوة الريحة وثباتها على الجلد والهدوم. البارفان بيبقى أثقل ومركز أوي، والـ EDP بيدي توازن ممتاز بين الثبات والسعر، والـ EDT بيبقى خفيف ومنعش للاستخدام اليومي.",
-   "at": "2026-12-03T17:14:45.048Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
-   "question": "اقترح نوتات لعطر صيفي منعش للرجال",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "صيفي منعش وفيه حضور، ابدأ بافتتاحية من البرغموت والنعناع والجريب فروت، وبعدين قلب العطر من الخزامى والهيل لإحساس نضيف، والقاعدة من نجيل الهند وخشب الأرز وثبات خفيف من المسك.\n\n```sham-formula\n{\n  \"title\": \"صيفي رجالي منعش\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\"id\": \"note-1\", \"nameAr\": \"برغموت\", \"nameEn\": \"Bergamot\", \"category\": \"top\", \"percentageOfOil\": 35},\n    {\"id\": \"note-2\", \"nameAr\": \"نعناع\", \"nameEn\": \"Mint\", \"category\": \"top\", \"percentageOfOil\": 15},\n    {\"id\": \"note-3\", \"nameAr\": \"خزامى\", \"nameEn\": \"Lavender\", \"category\": \"heart\", \"percentageOfOil\": 20},\n    {\"id\": \"note-4\", \"nameAr\": \"هيل\", \"nameEn\": \"Cardamom\", \"category\": \"heart\", \"percentageOfOil\": 10},\n    {\"id\": \"note-5\", \"nameAr\": \"نجيل الهند\", \"nameEn\": \"Vetiver\", \"category\": \"base\", \"percentageOfOil\": 15},\n    {\"id\": \"note-6\", \"nameAr\": \"مسك\", \"nameEn\": \"Musk\", \"category\": \"base\", \"percentageOfOil\": 5}\n  ]\n}\n```\n\nتحب نزود نسبة الحمضيات في الافتتاحية ولا نخلي الخشب أثقل في القاعدة؟",
-   "at": "2026-12-03T17:14:45.048Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "lang": "ar",
@@ -79,16 +89,6 @@
    "style": "auto",
    "answer": "For a bright citrus cologne, **ambroxan** or **hedione** work best as fixatives. They extend the lifespan of volatile top notes without muddying the clean, crisp character. Use them at **1% to 3%** of your total formula volume.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"Shahin — Experimental Guide\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 21,\n  \"summary\": \"Citrus cologne formulation with ambroxan fixative\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"برجموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 15,\n      \"concentrationType\": \"edc\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 2\n    },\n    {\n      \"tool\": \"guide\"\n    }\n  ]\n}\n```",
    "at": "2026-12-02T13:05:39.818Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|كم يوم اعتق عطر فيه مسك وعنبر وعود",
-   "question": "كم يوم أعتق عطر فيه مسك وعنبر وعود؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "تعتيق العطور اللي فيها مسك وعنبر وعود بيحتاج وقت أطول شوية من العطور الخفيفة علشان المكونات الثقيلة دي تندمج صح والريحة تستقر.\n\nالمدة المثالية للنوع ده بتكون في حدود **42 إلى 60 يوم** في مكان ضلمة وبارد.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"maceration\",\"macerationDays\":45}]}\n```",
-   "at": "2026-11-28T11:39:12.346Z",
    "hits": 0,
    "source": "probe"
   }
