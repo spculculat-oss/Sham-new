@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T22:27:36.392Z",
- "nextUpdateAt": "2026-12-05T10:27:36.392Z",
+ "updatedAt": "2026-12-05T11:46:55.596Z",
+ "nextUpdateAt": "2026-12-05T23:46:55.596Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,19 +14,63 @@
    "count": 5
   },
   {
-   "name": "Cosmetics Business",
+   "name": "Vietnam.vn",
    "count": 2
-  },
-  {
-   "name": "Auparfum",
-   "count": 2
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
   },
   {
    "name": "Wisevoter",
+   "count": 2
+  },
+  {
+   "name": "DFNI",
+   "count": 1
+  },
+  {
+   "name": "Trend Hunter",
+   "count": 1
+  },
+  {
+   "name": "بوابة أخبار اليوم الإلكترونية",
+   "count": 1
+  },
+  {
+   "name": "التعمير",
+   "count": 1
+  },
+  {
+   "name": "IFAB MEDIA",
+   "count": 1
+  },
+  {
+   "name": "Manchester Evening News",
+   "count": 1
+  },
+  {
+   "name": "FinancialContent",
+   "count": 1
+  },
+  {
+   "name": "경향신문",
+   "count": 1
+  },
+  {
+   "name": "The Japan Times",
+   "count": 1
+  },
+  {
+   "name": "Marketing Edge",
+   "count": 1
+  },
+  {
+   "name": "MSN",
+   "count": 1
+  },
+  {
+   "name": "Coveteur",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
    "count": 1
   },
   {
@@ -50,14 +94,6 @@
    "count": 1
   },
   {
-   "name": "Marketing Edge",
-   "count": 1
-  },
-  {
-   "name": "ET Retail",
-   "count": 1
-  },
-  {
    "name": "NewBeauty",
    "count": 1
   },
@@ -68,45 +104,261 @@
   {
    "name": "TIME France",
    "count": 1
-  },
-  {
-   "name": "Oui Speak Fashion (OSF)",
-   "count": 1
-  },
-  {
-   "name": "ميدل ايست اونلاين",
-   "count": 1
-  },
-  {
-   "name": "Cosmopolitan",
-   "count": 1
-  },
-  {
-   "name": "LionhearTV",
-   "count": 1
-  },
-  {
-   "name": "Iceland Review",
-   "count": 1
-  },
-  {
-   "name": "Trend Hunter",
-   "count": 1
-  },
-  {
-   "name": "Grazia",
-   "count": 1
-  },
-  {
-   "name": "openPR.com",
-   "count": 1
-  },
-  {
-   "name": "L'Union",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1j53mbv",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MNjVnUzhrRXBNTlZaTGNab0t1NEZ6bzRyS096ZGkzWkY2VlB0b0NJbk1WQ3dTSHVPZ3ZHelBuR29oU0hiRndhMXlnYXZOYWQ5NkJDWG9oa0VGUU43YnZYZ2g0S09zeGtLY2ozeEZMZ0ZGeWhLcDRiZXRZWHBFUQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-05T10:50:27.000Z",
+   "original": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
+   },
+   "summary": {
+    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
+   }
+  },
+  {
+   "id": "ngwobqx",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0FmR3ZtZXNiTG5fN0lzRUZaNFJUSGlETFlHRUY1bkc5bzgxYjhRMnVub09WZ1hmNE0xZWFvVjFtMUYwRzBEeTlhMzA4eVlGdEVxWXBrS1lwZzBvOFlIZlhINHZ6R252aXhuY3hVVTYwUnJMM2pQcENnMVBlR1FSVDhRd09CdEN0MUdVUU1HanZiN3pUR2Q0ZTB6ZEp0Q081UU1QTjVEa25FMGpBb3lRQWZTY0Znck9mRC12NmhB?oc=5",
+   "source": "DFNI",
+   "publishedAt": "2026-12-05T10:24:20.000Z",
+   "original": "Niche fragrances: Curated discovery in Middle East and Africa",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Niche fragrances: Curated discovery in Middle East and Africa",
+    "en": "Niche fragrances: Curated discovery in Middle East and Africa"
+   },
+   "summary": {
+    "ar": "Niche fragrances: Curated discovery in Middle East and Africa",
+    "en": "Niche fragrances: Curated discovery in Middle East and Africa"
+   }
+  },
+  {
+   "id": "n16gs5ri",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdS1LZ2s2ZXV6NXhFaTdIZGp3Nm5hMUdOMEpsUXJEaWh0RDQ3UXI0b3BKMjVCcDMwSkhqUWQ3bXp1eVd2QWg3UVhKeEQ5QnhHd2g3RnZDbHRBc2tkY0pVdHpsdkFtUXN5Qi1jV0RZeENFNHpncmZrQjlpcklCOWp0MmdWVExzV1M2RW9nVFN5Y0p5elZuNU9kZUF0UkYtM0xWVUVYQWRDSkUyNTlVRmMyZmRMN2Uxc3VSR0VLVg?oc=5",
+   "source": "Trend Hunter",
+   "publishedAt": "2026-12-05T09:43:51.000Z",
+   "original": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now",
+    "en": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now"
+   },
+   "summary": {
+    "ar": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now",
+    "en": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now"
+   }
+  },
+  {
+   "id": "n1bco9hy",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPSHhyNFBVNGR2UEhFeGloUnE3TEtNbzhMT0dfb3RpRVFBMnBxekE5Yk0xUFRwcC0wNzZ0N0VVMW83dWN2RWVlaDlRdGVqOTVLRzZPb2VjSnA0SWFUajdWUGVFVUVZd0hsUDBHRE9SX3U4bEp4Q092TnZpTU9ZejNNUkRSWk5naVhoYTNIQW9LN2hQM2c3dmctdmNpeFdidUc4MzVheGFOU3IzeEpxdXh6R0k3OS1xUVhUdGpMQXNTUmxvVE5QZnVrRmhtSGZZODVuc01sclJhODRzQTh6a1l3dmp0WGRSd2RCNjBJOEViYmU5TTBHLXJoRlpPNUNVQWFwUVFxMWVmNTlmN1NVdHhOdVhkSUY1WHJtZmJyQmlDZERnWktjOENyb2tqNURBWnRoRmtlNGhZNEU3Nkp6Ujh0MklpOTlmaXFsdGUxNFBJalJKZmdEc0RFU2hJcUZxTGE4NHJXYTlxWG84Q05zbjY5UGUxeGtiMHM?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "publishedAt": "2026-12-05T09:39:10.000Z",
+   "original": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان",
+    "en": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان"
+   },
+   "summary": {
+    "ar": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان",
+    "en": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان"
+   }
+  },
+  {
+   "id": "nvovkcc",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91OVp0bkV0dWNjZHotSXgxQjNvQmkxU3UzMnB4T0VGZElZZ2ljVVFnUnNrN2ZpZ3g0Z091RnBlTzB3TnZOT2NXYkNjeUxhdw?oc=5",
+   "source": "التعمير",
+   "publishedAt": "2026-12-05T08:40:28.000Z",
+   "original": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
+    "en": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية"
+   },
+   "summary": {
+    "ar": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
+    "en": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية"
+   }
+  },
+  {
+   "id": "n1s11ycg",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjZBNndscTlRa3EzSFRGd2N6T2dRelFDbU9SRUJka1ZTT19PMU5Cd0dJUkJrQmpPYzdRd1diWFlZWUszNHBrYkdvcTNCaWpWMFZvVDM0SmZyS1dZNmpsZGJPdHY0WHpxeFdCY0M4d0lGaHJQUXNrVkt0MGx6UDlhRzNnaXpmc3M?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-05T07:06:13.000Z",
+   "original": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد.",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد.",
+    "en": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد."
+   },
+   "summary": {
+    "ar": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد.",
+    "en": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد."
+   }
+  },
+  {
+   "id": "n1mndzpl",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWjdVNnhaUERJNndiN3NWb0FibUQySGN2bDRrZFFVSW9tZ3JTcU5HZnAySmJCRTRrdVAxWEt1aG5ydTZoOUd1NXBDSHZ5UExSOXJOamM4RFI5WXl3VkJSbEx3?oc=5",
+   "source": "IFAB MEDIA",
+   "publishedAt": "2026-12-05T06:15:12.000Z",
+   "original": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
+    "en": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time"
+   },
+   "summary": {
+    "ar": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
+    "en": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time"
+   }
+  },
+  {
+   "id": "n1fgbty2",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObThjTnlYc05GQ0tVQktqNUF4QjhnTFJxNVNIdWdNV3htUFJSWTk2LVhYQzVHVVRnbUkxQ1l1ZHVQdWdSRUlwcDBfR2NoX0VPei1WaVVXNGlMei1JV0pzOHVjbU1iUlNEb1RJMUpKTHhzM2hNU1o2SnhYSzh2bTZhSUJ5R2tRZ053ZlNlQUlkU29yUzZfZVdsbjQ0dHdod9IBowFBVV95cUxPaWdiX181RTZMaE9qWUt2UjFucE12bG9WdWVUbG9JQXJXY3IyWWhoYnM1bDBQYmFuQ181OVVjbFk3MUREc1VLWVJLVXB4b0Y2cU0tNlNlOHZqdGJVTnI2VF9SS1ZfYlFWeFJoNjNqcHJMdy1nME1TY3NnZWdSTktwbXNScmR2N29GYmNjNG81T3FHOWQzLVdKeEF5eXZ5anQ5S3Vz?oc=5",
+   "source": "Manchester Evening News",
+   "publishedAt": "2026-12-05T06:00:00.000Z",
+   "original": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6",
+    "en": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6"
+   },
+   "summary": {
+    "ar": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6",
+    "en": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6"
+   }
+  },
+  {
+   "id": "n1m0ajo2",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZjFscjhrVWFDZjg4SjhJOFM3WUtTbDZLelNOSHhZMXd6MG1NWGNBMTZBRTlmZlZDMjlCZ0FKeDAyZzg0eEkzY015R2ZJWHlOTG9XOWZ3TGtBMUFaMEhjNGR1cGl6ajZaM2VTWWRnMkdPVFBmUzBvanhjbFRUeGdvLVlKTFV3VDRxMGdKQ1hZbDJXMkF2cF9rUDY1Z1lKbHhWaUdIWWRMQzZJSlJ2RGRMTTlEU3VQWjB3M2IyX1lHLXlCT0V2blhENHJCb1NSclNDSnRSZF90OV9PcFhVd2ZSVkFESFBRbDJFUUJxWmgyaU5VeWdHeVB0MzN0UTJmLWxWVFUybllB?oc=5",
+   "source": "FinancialContent",
+   "publishedAt": "2026-12-05T01:08:00.000Z",
+   "original": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa",
+    "en": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa"
+   },
+   "summary": {
+    "ar": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa",
+    "en": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa"
+   }
+  },
+  {
+   "id": "n1q4ct3y",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOW5lXzFFbjRjYlhNeEI5T0JDOEp1aHRKdzVsMFZ0eWROTHAtTmV2UFV3UXpVZTdyYmpxNFU1dVg3d3VuZmEwS3FQYm1HVG40ZTk1dl8xNVd6LWo1SlE?oc=5",
+   "source": "경향신문",
+   "publishedAt": "2026-12-05T00:58:00.000Z",
+   "original": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose",
+    "en": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose"
+   },
+   "summary": {
+    "ar": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose",
+    "en": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose"
+   }
+  },
+  {
+   "id": "n1wymakx",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGd3M05kZU9RR0tCWDY2OHJCMktmV0gxd0RrWVU5SDY3TS1pYmxsR29ZVDRFNGZjYS1UZ0FtQTZNX2RlWFhpcXp0Y2hSdV9GWGNZLVA2R2RYLXJWV29GUnYtQjNPcENzRDZta3BLZlVRNi1ucXFGZDdGbjZiR3ktTUdpYmV4alo5bkE5T1Z2VkFDWS0tdDdZNnRQa2U2VGs?oc=5",
+   "source": "The Japan Times",
+   "publishedAt": "2026-12-04T23:05:00.000Z",
+   "original": "Blood, ink, smoke: Japan’s growing nose for unique perfumes",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Blood, ink, smoke: Japan’s growing nose for unique perfumes",
+    "en": "Blood, ink, smoke: Japan’s growing nose for unique perfumes"
+   },
+   "summary": {
+    "ar": "Blood, ink, smoke: Japan’s growing nose for unique perfumes",
+    "en": "Blood, ink, smoke: Japan’s growing nose for unique perfumes"
+   }
+  },
+  {
+   "id": "n7ilvag",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45WTJVR2xGb2g4c0VRbXVQQkczVUdvNkVyandUaGNlOTdRTUhoUUJfdGl1UklfakJWci1OZEtmajlvZ2RHNE1QQks1NkVLemk4T1duMW8tTFh0Mk9jZ1lkTzJTYlFseS1VQWRyU2FwNWFDQQ?oc=5",
+   "source": "Marketing Edge",
+   "publishedAt": "2026-12-04T22:40:58.000Z",
+   "original": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
+    "en": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance"
+   },
+   "summary": {
+    "ar": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
+    "en": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance"
+   }
+  },
+  {
+   "id": "n1lntwr6",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVEk1OVM5OTdTbmhWLTdwelRwekxaalJGN1B3cnpKenZxdFFRNG5EZzllT0ExeTZ3aV9JVlJmb2J5ZkVqbGd2OWt3REpwOGl2S1p0N2JHUk8zVG5NMk14ekdTWm1waHU4TF9Ja1Z4bzItTUw1TDhXWGlnRF9KQ280U1BPZmFaTVRfbEVGeTNzajlrTnF2WWUwVkdFbXAxVXFYRFpPQ3FRckVYR0xKeE50Y241bk1HMEVjV0gxbXltaw?oc=5",
+   "source": "MSN",
+   "publishedAt": "2026-12-04T22:34:48.000Z",
+   "original": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand",
+    "en": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand"
+   },
+   "summary": {
+    "ar": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand",
+    "en": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand"
+   }
+  },
+  {
+   "id": "n140wsph",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PbXF4aDU5aTdYREpRLVo5UVpSMENqV3BITVZUcWlfZTJka2xSV0xIdFlRQjM1V2ZyaWhrOW5fODVXc0FYbHJTVjZNa3lfcE5XVlk1dDBTcmRadkE?oc=5",
+   "source": "Coveteur",
+   "publishedAt": "2026-12-04T22:17:36.000Z",
+   "original": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage",
+    "en": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage"
+   },
+   "summary": {
+    "ar": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage",
+    "en": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage"
+   }
+  },
   {
    "id": "n7h3ay4",
    "url": "https://cafleurebon.com/darren-alan-perfumes-hearthwood-privee-darren-alan-2026-plus-homeward-bound-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=darren-alan-perfumes-hearthwood-privee-darren-alan-2026-plus-homeward-bound-giveaway",
@@ -147,7 +399,7 @@
    "id": "nil7tvw",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEtRdzZZX0dYUXB1WFBCSWc2ZVNMY2M0QWhzRXJIVnZsam9IS0FkWFRGQzFXUmd2VjZscXN4dDYyb2Z6V2p5Rm0tekd1ZzU3WVU3LUNMZXIyX3VrYll1TExMYjZObEJXNkxiV0txNmczRktFYlBsM2p2dUFDT09qNEdpNnktdjE3N0dScVhtOUgzZ0pLVDY1VDNVSXRsTkZqWTNDWUpnSQ?oc=5",
    "source": "Wisevoter",
-   "publishedAt": "2026-12-04T19:52:42.000Z",
+   "publishedAt": "2026-12-04T19:49:00.000Z",
    "original": "Fragrance Bar Opens Downtown Fort Myers Boutique",
    "lang": "en",
    "category": "industry",
@@ -177,6 +429,24 @@
    "summary": {
     "ar": "Indie perfume house Dawn Spencer Hurwitz has launched Insenso Sacro, the brand's limited edition fragrance for Holiday 2026. Among the other new-ish launches from the brand are In the Jungle Groove, Pashmina 1810, Kashmir and Wafting Smoke in Venice...",
     "en": "Indie perfume house Dawn Spencer Hurwitz has launched Insenso Sacro, the brand's limited edition fragrance for Holiday 2026. Among the other new-ish launches from the brand are In the Jungle Groove, Pashmina 1810, Kashmir and Wafting Smoke in Venice..."
+   }
+  },
+  {
+   "id": "nx820ol",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclo0bFB3dFp4eUo0a0hXNjQtOFdzZWhZT09DdDh3bm5BaTlaRWM2dHRJQ0k1SjJ5RXNyV0gyOHc4b1pDNDRmSzhxbVBoaEROdWNBakwzQ0c3ZlpEd3FROGZDRy1hWGtLamFERnlCaF9sc3hCajQzQ2lvNUY0MlBVVF9JUkxyVmpsdl9J?oc=5",
+   "source": "Wisevoter",
+   "publishedAt": "2026-12-04T19:05:00.000Z",
+   "original": "New Yorker to Launch Pretty Loud Beauty Line",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "New Yorker to Launch Pretty Loud Beauty Line",
+    "en": "New Yorker to Launch Pretty Loud Beauty Line"
+   },
+   "summary": {
+    "ar": "New Yorker to Launch Pretty Loud Beauty Line",
+    "en": "New Yorker to Launch Pretty Loud Beauty Line"
    }
   },
   {
@@ -267,42 +537,6 @@
    "summary": {
     "ar": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum",
     "en": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum"
-   }
-  },
-  {
-   "id": "n7ilvag",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45WTJVR2xGb2g4c0VRbXVQQkczVUdvNkVyandUaGNlOTdRTUhoUUJfdGl1UklfakJWci1OZEtmajlvZ2RHNE1QQks1NkVLemk4T1duMW8tTFh0Mk9jZ1lkTzJTYlFseS1VQWRyU2FwNWFDQQ?oc=5",
-   "source": "Marketing Edge",
-   "publishedAt": "2026-12-04T16:40:58.000Z",
-   "original": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
-    "en": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance"
-   },
-   "summary": {
-    "ar": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
-    "en": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance"
-   }
-  },
-  {
-   "id": "n6z7umw",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWlxWXlwZDdjUFRyZExrQTM1SzA1a3Fxc3dVT3MxekRPLWJhLVB5YkxGbTRtWmxoTUkxbDg1Q2h2M2lxdGJfLVVvR2gyX2huRmw4N3prUkdWYVRwRmZQZlV2MEdwZUtBdVJuek5Td0RDQUd3am9RTHVITF95UUFEcFdRVFI4YlpfR3FSb0RiRnJ2T0RjSjc2T1EtZGNpTWh2WENuMUpHamd2NlZYdWdYaTBORE5kY2xaSVE1X2pVOTRyWHdHZnZBaWtUcmdDYzJMLTd4TG1uZEZ1S1A5QWFF0gHkAUFVX3lxTE4wVExRUHJfV2h3UENYRmRjaWtYT0JzUU5vc3ZyRzEtZUpMYzVSb3dfNzJ1T0tvOGFRc05ablRHMVFlVHpya2NIU2tGUE9GZVBiRkttcjNEUk91eEpkT29rVkoxRmxwQzJlbzVpLUJFX0RvZEtIWUg3a2RLMngza25FLXVYbGhNU2NZUWtCX2pSOWh2V1dVb1BaNFFvWEhiejNLdWpzcEZMZTBTd3hJOTFqZlY2LVVVZDFqZHZmNm5VUGQ2MDlWRFRvbTkzOWVBSUVaMVdKSVZnSElwOUY3YTJmdG5BTw?oc=5",
-   "source": "ET Retail",
-   "publishedAt": "2026-12-04T16:22:28.000Z",
-   "original": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India",
-    "en": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India"
-   },
-   "summary": {
-    "ar": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India",
-    "en": "Myntra Beauty brings Sabrina Carpenter’s Sweet Tooth fragrance range to India"
    }
   },
   {
@@ -411,240 +645,6 @@
    "summary": {
     "ar": "Ulta Beauty’s net sales topped US$3bn in the US retailer’s third quarter of trading in 2026, driven by new stores and a boom in fragrance demand. Net sales increased 7.8% from $2.86bn in the same period last year, with comparable sales growth of 5.8% against 6.3% in 2025, reported the business. [...] Fragrance in particular drove demand […]",
     "en": "Ulta Beauty’s net sales topped US$3bn in the US retailer’s third quarter of trading in 2026, driven by new stores and a boom in fragrance demand. Net sales increased 7.8% from $2.86bn in the same period last year, with comparable sales growth of 5.8% against 6.3% in 2025, reported the business. [...] Fragrance in particular drove demand […]"
-   }
-  },
-  {
-   "id": "nm25mmi",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTU1Jel9Ic1ozWUZRNUZRb0xLQUhqZV9TMzc4TDliOWhmbVJheVg2YzFzQXM5NFF2MThFYzVSQkZxVTJrR2Y3djNic1hTWGFXZHlZTGIwU2FGN2lFaHp6NTVIUWJGUTdLam9taTRNTTZsY2FsLVdBNjAxRFFlcHVCeUprd2Yzdw?oc=5",
-   "source": "Oui Speak Fashion (OSF)",
-   "publishedAt": "2026-12-04T14:33:35.000Z",
-   "original": "Luckyscent Names Bernard Zion Its First CEO as Scent Bar Heads to Dallas",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Luckyscent Names Bernard Zion Its First CEO as Scent Bar Heads to Dallas",
-    "en": "Luckyscent Names Bernard Zion Its First CEO as Scent Bar Heads to Dallas"
-   },
-   "summary": {
-    "ar": "Luckyscent Names Bernard Zion Its First CEO as Scent Bar Heads to Dallas",
-    "en": "Luckyscent Names Bernard Zion Its First CEO as Scent Bar Heads to Dallas"
-   }
-  },
-  {
-   "id": "n1ke36pq",
-   "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOby1UWEtLZnN2WFRFUHNGOHJSSkVqR1BmMENIQVpIektuWkVmaldIT0dKN1cwMmpnVXJyYnRNdldTV2VHa3Vzd1IzeWZBZ2MwbTNRQnZjcUJ2RG9nTTNIb1hEbFY1ZG5DR2hjb2NHYkFzUDVfQXZjekpkb0ZwSEZVcm50YUNZVC1PSkRpeFFxNTczZkVrNjBqUHczV3huQTdSRHNDOW9RWENtSmVmdjNraFA1QUJ2c1BuRDd6WkdoekszZ3VMcE0ySTNLWTU5TVZOS2tmSTFweVI1cEZhRU14MF92Zk56V0ZkYVkwU1p2bVBkTzhaZkc2Z1l1bklYRnZvNjdnTlFGbWJoekNzQmpXME1PWmRjWXJ5cGZrOUVpQWlmSnh2RFgyb1cyWmxZLVlNdllBVWVTV2V0ck5lVGI2WTdPQTlxRkZUYlloQ2VrSmFvQkllb3BwdzhqTzFxcUtnUVZaODhxcFBLRzRKT1owSTM2ZlJMdGFzTjViVmhWb2NZeDNoOU9sVHFHb0JkdFhTRFRpR0hSRy1lUEVuZFdoSElEekt6U3BLODVMaElfRjExY1l6Y0Z4VF8yNlhPakk?oc=5",
-   "source": "ميدل ايست اونلاين",
-   "publishedAt": "2026-12-04T13:34:55.000Z",
-   "original": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي",
-    "en": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي"
-   },
-   "summary": {
-    "ar": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي",
-    "en": "الكويت تشارك في تسجيل 'العود' و'السعفيات' بالتراث العالمي"
-   }
-  },
-  {
-   "id": "n1vks58m",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUV9hZWtlaWhRTzk1OHBEeWRPMHdzX0l1ZmNCUmttZUhXemF4N1k2S21jeTJlVC0wM0RValpOcmI0MjJiU0VpZ0dlTi1BdUpzODd2TlFsNDBqSHAwUTJnZV93NkNBWWNhaXUyZWhybmRueUVDUWdGOFRFTmNGMHhkalRiVS1RdFg5M1E?oc=5",
-   "source": "Cosmopolitan",
-   "publishedAt": "2026-12-04T13:00:32.000Z",
-   "original": "Building Your First Perfume Collection? Start With These Scents",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Building Your First Perfume Collection? Start With These Scents",
-    "en": "Building Your First Perfume Collection? Start With These Scents"
-   },
-   "summary": {
-    "ar": "Building Your First Perfume Collection? Start With These Scents",
-    "en": "Building Your First Perfume Collection? Start With These Scents"
-   }
-  },
-  {
-   "id": "n1wsxo79",
-   "url": "https://cosmeticsbusiness.com/ulta-beauty-s-q3-26-sales-top-3-billion",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-04T12:15:00.000Z",
-   "original": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance",
-    "en": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance"
-   },
-   "summary": {
-    "ar": "Ulta Beauty CEO Kecia Steelman reported a net sales increase of 7.8% for Ulta Beauty during its third quarter of trading in 2026, stating ‘we intend to be the number one destination for fragrance, and we are playing to win’",
-    "en": "Ulta Beauty CEO Kecia Steelman reported a net sales increase of 7.8% for Ulta Beauty during its third quarter of trading in 2026, stating ‘we intend to be the number one destination for fragrance, and we are playing to win’"
-   }
-  },
-  {
-   "id": "n1espc00",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk92dnRzSlZqRzJpak5kNW5PR1dkMllleHVzdy1DUDhTUWJDSHlaQ2JCRTNNalNDNVNmemtXZ3cybkdydmRUQk1oR3A1bk1Fa0tyVE1uQTB2RWVEYUV2eUtXREE1RGZOVW9VLTczYUFjVmU3VzJjVTkydndtcVBJM3JSYjJ5TEJQMnNQUkpMUDg3SXc2RHA4ZS1VZ3FiNnZEUVhEa3pQRFRBNFVjd1liMVV3dEFxaE1OMGphME80NVQ0alZycTV6Q1plUkpUS3prNmpJ?oc=5",
-   "source": "LionhearTV",
-   "publishedAt": "2026-12-04T11:44:49.000Z",
-   "original": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines",
-    "en": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines"
-   },
-   "summary": {
-    "ar": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines",
-    "en": "The Grasse Fragrance Co. Celebrates 20 Years of Bringing French Perfumery Expertise to the Philippines"
-   }
-  },
-  {
-   "id": "n71c7l0",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDVVakduS3N4b21zU3pVZ0J3LWxEZWtlaGdNeXNPNmhfSEY1elIzSFpoNzgwZVdKMXRKa0xwdHRLMUtMdExNNW1Yby1SWVYybzVUVUd2cTl2cld5TXBrVzl6ZFNEMWNxQkdnZl9QNW1qVTUtd2k0QzJWVElhRjN5c3VnWElfaXVUenhscmdzT0JRLUNKT1Z3S196bkszZldSSmlSM1VB?oc=5",
-   "source": "Iceland Review",
-   "publishedAt": "2026-12-04T11:39:10.000Z",
-   "original": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland",
-    "en": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland"
-   },
-   "summary": {
-    "ar": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland",
-    "en": "Tonight: Toast Nicholas Brittain Shaber, The Perfumer in Love with Iceland"
-   }
-  },
-  {
-   "id": "n1w33v0q",
-   "url": "https://cosmeticsbusiness.com/plouise-breaks-tiktok-live-record-black-friday-uk-biggest-day",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-04T11:37:00.000Z",
-   "original": "P.Louise breaks TikTok Live global record as Black Friday gives TikTok Shop UK its biggest day ever",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "P.Louise breaks TikTok Live global record as Black Friday gives TikTok Shop UK its biggest day ever",
-    "en": "P.Louise breaks TikTok Live global record as Black Friday gives TikTok Shop UK its biggest day ever"
-   },
-   "summary": {
-    "ar": "Paige Williams’ beauty brand P.Louise offered shoppers access to new products, including its first fragrance, over Black Friday and Cyber Monday, generating $11.5 million in sales",
-    "en": "Paige Williams’ beauty brand P.Louise offered shoppers access to new products, including its first fragrance, over Black Friday and Cyber Monday, generating $11.5 million in sales"
-   }
-  },
-  {
-   "id": "n1o3f01m",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52dTdiUjBUMGtXaWk5blhnUjRiQmlDOUg5Zk9pWXRnV0xETGJyTlcyUTJFV0pUQVVxYWpUQjNrUm9ob0pwdjlPR2tmZGpoZm5zME1oZV9Zd2cyQlVWTklZ?oc=5",
-   "source": "Trend Hunter",
-   "publishedAt": "2026-12-04T11:36:25.000Z",
-   "original": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance",
-    "en": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance"
-   },
-   "summary": {
-    "ar": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance",
-    "en": "Cinematic Craft Perfumes: Heretic Brings Werewolf Folklore to Life Through Fragrance"
-   }
-  },
-  {
-   "id": "no80uvf",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTnFKX0YwY0E0ZEI1T2xDZWU2ZTJBejBwbmFSVExYd2oySFUzMUVRajRTSnRBamgyVTBPUUNTTV9xVVpsakNEQlpEWG0zM09RSElhNFl4ajlCZ3ZKNm9jTlNtNFJsRVJHTm03NDNBTXVBRW1sV2x6Ty1MLUZyLUExTnVLUDFxbnV3a3VLaHdoV09HZzY2a2hGWXYwLTVHQ0tWNVFleUxULTB2M2k1dzg4Y2xjbWFBUEQxblVfWHFwdm0yMWVGaVN4M3R2cENFTUJoQjRNaGRNcExmR2doNGRHRXZpM3lCYnhoeDhIS1lDUG5IQ0UzbzVV?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-04T10:32:36.000Z",
-   "original": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes",
-    "en": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes"
-   },
-   "summary": {
-    "ar": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes",
-    "en": "\"Il sent encore meilleur 30 ans après\" : adoré de nos mamans, ce parfum culte des années 90 est toujours en tête des ventes"
-   }
-  },
-  {
-   "id": "n1rkckzm",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckZENXRKUV9BN2hMR04xZTNpNmFRLTdyRDhCTW9ranVGRlFWQm5KV1ZqeU9hR05tb2hkdV80UE1OSmY1dEZoZHlLbFNRV2NIc1RwZzNEMGZtR1BlUlZsUW0ycmJMaTBDd2x2WGdWdkV1WHY2Vkp0MWRKZHBuN1lQdEc3ajZBRmtJTlE2TjFaODhHU2ZTZlNXaWVMbEN0akNC?oc=5",
-   "source": "openPR.com",
-   "publishedAt": "2026-12-04T09:31:43.000Z",
-   "original": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR",
-    "en": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR"
-   },
-   "summary": {
-    "ar": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR",
-    "en": "Flavors and Fragrances Market to Reach USD 62.7 Billion by 2036, Advancing at 5.7% CAGR"
-   }
-  },
-  {
-   "id": "n1xmj8xg",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWhPLTlSaEpYSEhvNm91ZGFjSUtDblhOOWQ4Z084dzRMaWxMYmR5c1VIb0RNZnZHRExCdGNJdzBSc2pVQWJlRlVRNDRjeWhQNDczUFRnVFptUk5yZG5SOW5QRkU2Vmx5R0hmSi1SaWJHWVlDNXZjS093LVdQckYtT1dTYS1wdmVzY2FkMUxlU1BCZVY5NUxQa1lzSDQ5bGFKTnE2N0ZRMGRIaXkwMEVtZHZIbjNPb1RZamE3TmtVd2VQWmh0Yzgw?oc=5",
-   "source": "L'Union",
-   "publishedAt": "2026-12-04T08:51:54.000Z",
-   "original": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826",
-    "en": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826"
-   },
-   "summary": {
-    "ar": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826",
-    "en": "Pauline de Medeiros fait revivre la maison de parfum familiale Gellé Frères, fondée en 1826"
-   }
-  },
-  {
-   "id": "n1vh5xvd",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTk1KbUVaaU5QQmxTZ3FZSVhZYXZZdVp2VEx6UjMzVVFBVThFQWR0NzFjZk94cElZcGpOaGV5TjlhcnluRk1aSU5XbmFKZW5sQ3hHbkNfWGR6Ukl2SlRRM1FqQ1F5NWxIaGc?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-04T08:50:23.000Z",
-   "original": "Eau des Baux de L'Occitane : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Eau des Baux de L'Occitane : critique et avis",
-    "en": "Eau des Baux de L'Occitane : critique et avis"
-   },
-   "summary": {
-    "ar": "Eau des Baux de L'Occitane : critique et avis",
-    "en": "Eau des Baux de L'Occitane : critique et avis"
-   }
-  },
-  {
-   "id": "nb2ue91",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13WVdqX3ZYdk04aXkwN2ZCZ3MzRWkzazdZYjZCQmhVbkcxWDgwVktwakRIVnRxaFRRTVNzLVdNVEhtMkZiUFNVX0JOWERiNmtBMURXMl9teHRLZV9HcDdSMEEwZk5objR4VzVSZDFTTHBMZlla?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-04T08:47:14.000Z",
-   "original": "Bois Farine de L'Artisan parfumeur : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
-    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
-   },
-   "summary": {
-    "ar": "Bois Farine de L'Artisan parfumeur : critique et avis",
-    "en": "Bois Farine de L'Artisan parfumeur : critique et avis"
    }
   }
  ]
