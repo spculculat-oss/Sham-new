@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T11:09:23.325Z",
+ "updatedAt": "2026-12-05T20:52:52.672Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 232,
-  "warn": 882,
+  "ok": 213,
+  "warn": 901,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-05T11:08:20.433Z",
+  "at": "2026-12-05T20:52:06.810Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 3125,
+   "median": 3095,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 62916
+  "durationMs": 45886
  },
  "items": [
   {
@@ -5857,6 +5857,17 @@
    "page": "p/al-barari-coral-by-zimaya-100-ml-edp-541.html"
   },
   {
+   "sku": "ARM-542",
+   "id": 542,
+   "name": "Armaf Club De Nuit Untold 105ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/armaf-club-de-nuit-untold-105ml-edp-542.html"
+  },
+  {
    "sku": "MAI-543",
    "id": 543,
    "name": "Galactic Man Elixir by Maison Alhambra 100ml",
@@ -5868,11 +5879,23 @@
    "page": "p/galactic-man-elixir-by-maison-alhambra-100ml-543.html"
   },
   {
+   "sku": "MAI-544",
+   "id": 544,
+   "name": "The Memory Of Oud EDP 100ml Maison Alhambra",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/the-memory-of-oud-edp-100ml-maison-alhambra-544.html"
+  },
+  {
    "sku": "GRA-545",
    "id": 545,
    "name": "Saviour Wood Deodorant Body Spray 200mL Grandeur Man",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -5884,7 +5907,9 @@
    "name": "Riqqa by Ard Al Zaafaran 100 ml EDP Men",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/riqqa-by-ard-al-zaafaran-100-ml-edp-men-546.html"
   },
@@ -5900,14 +5925,200 @@
    "page": "p/armaf-club-de-nuit-iconic-10ml-edp-547.html"
   },
   {
+   "sku": "ALW-548",
+   "id": 548,
+   "name": "Tanzanite by Al Wataniah Nawal 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/tanzanite-by-al-wataniah-nawal-100ml-edp-548.html"
+  },
+  {
+   "sku": "MAI-549",
+   "id": 549,
+   "name": "Infini Intoxicating Cherry by Maison Alhambra 100 ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/infini-intoxicating-cherry-by-maison-alhambra-100-ml-549.html"
+  },
+  {
+   "sku": "ZIM-550",
+   "id": 550,
+   "name": "Red Carpet Paragon EDP 100ml Zimaya",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/red-carpet-paragon-edp-100ml-zimaya-550.html"
+  },
+  {
+   "sku": "ALW-551",
+   "id": 551,
+   "name": "Selena by Al Wataniah – 100nl For Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/selena-by-al-wataniah-100nl-for-women-551.html"
+  },
+  {
+   "sku": "ARD-552",
+   "id": 552,
+   "name": "Jazzab Silver by Ard Al Zaafaran – 100ml for Him",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/jazzab-silver-by-ard-al-zaafaran-100ml-for-him-552.html"
+  },
+  {
+   "sku": "MAI-553",
+   "id": 553,
+   "name": "True Word by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/true-word-by-maison-alhambra-100ml-edp-553.html"
+  },
+  {
+   "sku": "ARD-554",
+   "id": 554,
+   "name": "Laila by Ard Al Zaafaran – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/laila-by-ard-al-zaafaran-100-ml-for-women-554.html"
+  },
+  {
+   "sku": "ARM-555",
+   "id": 555,
+   "name": "Armaf Odyssey Limoni Fresh 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/armaf-odyssey-limoni-fresh-100ml-edp-men-555.html"
+  },
+  {
+   "sku": "ARD-556",
+   "id": 556,
+   "name": "Thara Al Oud Supreme Intense by Ard Al Zaafaran – 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/thara-al-oud-supreme-intense-by-ard-al-zaafaran-100-ml-556.html"
+  },
+  {
+   "sku": "ARD-557",
+   "id": 557,
+   "name": "Fakhar Al Oud by Ard Al Zaafaran – 100 ml Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/fakhar-al-oud-by-ard-al-zaafaran-100-ml-man-557.html"
+  },
+  {
+   "sku": "ARD-558",
+   "id": 558,
+   "name": "Safeer Al Oud by Ard Al Zaafaran – 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/safeer-al-oud-by-ard-al-zaafaran-100-ml-for-men-558.html"
+  },
+  {
+   "sku": "MAI-559",
+   "id": 559,
+   "name": "Dark Door Intense by Maison Alhambra 100ml Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/dark-door-intense-by-maison-alhambra-100ml-men-559.html"
+  },
+  {
+   "sku": "MAI-560",
+   "id": 560,
+   "name": "Glossy By Maison Alhambra 100ml Women EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/glossy-by-maison-alhambra-100ml-women-edp-560.html"
+  },
+  {
+   "sku": "MAI-561",
+   "id": 561,
+   "name": "Black Origami by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/black-origami-by-maison-alhambra-100ml-edp-561.html"
+  },
+  {
    "sku": "ZIM-562",
    "id": 562,
    "name": "Inekas Luna by Zimaya 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/inekas-luna-by-zimaya-100ml-edp-men-562.html"
+  },
+  {
+   "sku": "MAI-563",
+   "id": 563,
+   "name": "No.2 Men by Maison Alhambra 80ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/no-2-men-by-maison-alhambra-80ml-edp-563.html"
+  },
+  {
+   "sku": "GUL-564",
+   "id": 564,
+   "name": "Musk Tahara Vanilla 60ml Gulf Orchid Woman",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/musk-tahara-vanilla-60ml-gulf-orchid-woman-564.html"
+  },
+  {
+   "sku": "MAI-565",
+   "id": 565,
+   "name": "Candid Pour Homme by Maison Alhambra 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/candid-pour-homme-by-maison-alhambra-100ml-565.html"
   },
   {
    "sku": "GRA-566",
@@ -5915,6 +6126,7 @@
    "name": "Snow White 200ml For Man Silver Mountain",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
