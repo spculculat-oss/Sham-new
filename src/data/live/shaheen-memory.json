@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T11:47:45.471Z",
+ "updatedAt": "2026-12-05T22:17:12.229Z",
  "entries": [
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "جلع العطر يطير بسرعة سببه الأبرز إن بشرتك جافة وبتشرب الزيوت العطرية بسرعة، أو إن تركيز العطر خفيف، وطبيعة جلدك وسرعة إفرازاته ليها دور كبير.\n\nعشان تزود الثبات وتخليه يعيش معاك أكتر:\n- رطّب جسمك بمرطب خالي من الريحة (زي كريم فازلين أو جلسرين) قبل ما ترش العطر عشان يعمل حاجز يمسك الريحة.\n- رش على أماكن النبض زي الرقبة ومعصم الإيد، لأن الحرارة هناك بتساعد العطر يفوح ببطء.\n- بخّ العطر على هدومك بحرص لو نوع القماش يستحمل، لأن الأنسجة بتمسك الريحة أكتر بكتير من الجلد.\n- بلاش تفرك معصمك ببعضه بعد الرش عشان جزيئات العطر ما تتكسرش وتطير أسرع.\n\nتحب أقولك إيه التركيزات اللي بتعيش أطول على الجلد وتناسب بشرتك؟",
+   "at": "2026-12-05T22:17:12.229Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "Ambroxan or Iso E Super works great for a citrus cologne to anchor those light top notes without muddying the crisp, fresh vibe.\n\nUse around 2% to 5% of the total formula volume to give it backbone and help it last on skin without overpowering the brightness of the citrus.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne with Fixative\",\n  \"author\": \"Shahin — Experimental Proposal\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 3,\n  \"macerationDays\": 21,\n  \"summary\": \"Experimental proposal requiring safety review\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 15,\n      \"concentrationType\": \"edc\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 3\n    },\n    {\n      \"tool\": \"guide\"\n    }\n  ]\n}\n```",
+   "at": "2026-12-05T22:17:12.229Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ايه الفرق بين edp و edt و parfum في نسبة الزيت والثبات",
    "question": "ايه الفرق بين EDP و EDT و Parfum في نسبة الزيت والثبات؟",
@@ -63,31 +83,11 @@
    "source": "probe"
   },
   {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "اختفاء العطر بسرعة غالباً بيبقا سببه إن جلدك جاف، لأن البشرة الجافة بتمتص الزيوت العطرية بسرعة وتتبخر، أو إنك بترش في مكان بينشف بسرعة.\n\nعلشان تثبت العطر لفترة أطول:\n- رطّب جلدك كويس بمرطب خالي من اليدين أو كريم مرطب قبل ما ترش العطر، لأن الجلد الرطب بيمسك في الريحة ويخليها تعيش أطول.\n- رش العطر على أماكن النبض زي الرقبة، المعصمين، وورا الودان، عشان حرارة الجسم بتساعد العطر يفوح بالتدريج.\n- تجنب فرك المعصمين ببعض بعد الرش، لأن الحركة دي بتكسر جزيئات العطر وتخليه يطير أسرع.\n- رش على هدومك بحرص لو العطر يناسب الأقمشة، لأن الهدوم بتحتفظ بالريحة أكتر بكتير من الجلد.\n\nجرب ترطب مكان الرش المرة الجاية وشوف الفرق في الثبات!",
-   "at": "2026-12-03T17:14:45.048Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "lang": "ar",
    "style": "auto",
    "answer": "إجمالي التكلفة للـ 100 زجاجة بيطلع ‏715 US$، يعني الزجاجة الواحدة تكلفتها ‏7.15 US$.\n\nالحسبة جت كده:\n- حجم الزجاجة: 50 مل\n- كمية الزيت (تركيز 20%): 10 مل للزجاجة الواحدة × ‏0.06 US$ = ‏0.56 US$\n- كمية الكحول (80%): 40 مل للزجاجة الواحدة × ‏0 US$ = ‏0.15 US$\n- تكلفة الزجاجة الواحدة: 30 + 8 = ‏0.71 US$\n- تكلفة الـ 100 زجاجة: 38 × 100 = ‏715 US$\n\nحبايبي، الحسبة دي للزيت والكحول بس من غير سعر الزجاجة نفسها أو العلبة. تحب نحسب حساب زجاجات معينة أو تضيف مكونات تانية زي المثبتات؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"oilCostPerMl\":3,\"alcoholCostPerMl\":0.2,\"quantity\":100}]}\n```",
-   "at": "2026-12-02T13:05:39.818Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "For a bright citrus cologne, **ambroxan** or **hedione** work best as fixatives. They extend the lifespan of volatile top notes without muddying the clean, crisp character. Use them at **1% to 3%** of your total formula volume.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"Shahin — Experimental Guide\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 21,\n  \"summary\": \"Citrus cologne formulation with ambroxan fixative\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"برجموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 15,\n      \"concentrationType\": \"edc\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 2\n    },\n    {\n      \"tool\": \"guide\"\n    }\n  ]\n}\n```",
    "at": "2026-12-02T13:05:39.818Z",
    "hits": 0,
    "source": "probe"
