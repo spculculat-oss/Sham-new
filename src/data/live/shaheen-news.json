@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T11:46:55.596Z",
- "nextUpdateAt": "2026-12-05T23:46:55.596Z",
+ "updatedAt": "2026-12-05T22:16:27.879Z",
+ "nextUpdateAt": "2026-12-06T10:16:27.879Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,16 +10,56 @@
  },
  "sources": [
   {
-   "name": "Now Smell This",
-   "count": 5
-  },
-  {
    "name": "Vietnam.vn",
-   "count": 2
+   "count": 3
   },
   {
-   "name": "Wisevoter",
-   "count": 2
+   "name": "Now Smell This",
+   "count": 3
+  },
+  {
+   "name": "IndexBox",
+   "count": 1
+  },
+  {
+   "name": "القدس العربي",
+   "count": 1
+  },
+  {
+   "name": "Wales Online",
+   "count": 1
+  },
+  {
+   "name": "الإمارات اليوم",
+   "count": 1
+  },
+  {
+   "name": "Canal Zoom",
+   "count": 1
+  },
+  {
+   "name": "Paris Normandie",
+   "count": 1
+  },
+  {
+   "name": "Pixelfy.me",
+   "count": 1
+  },
+  {
+   "name": "Doctissimo",
+   "count": 1
+  },
+  {
+   "name": "جريدة الجريدة الكويتية",
+   "count": 1
+  },
+  {
+   "name": "العين الإخبارية",
+   "count": 1
+  },
+  {
+   "name": "Cincinnati Enquirer",
+   "count": 1
   },
   {
    "name": "DFNI",
@@ -43,10 +83,6 @@
   },
   {
    "name": "Manchester Evening News",
-   "count": 1
-  },
-  {
-   "name": "FinancialContent",
    "count": 1
   },
   {
@@ -74,62 +110,250 @@
    "count": 1
   },
   {
-   "name": "The Economic Times",
-   "count": 1
-  },
-  {
-   "name": "SMH.com.au",
-   "count": 1
-  },
-  {
-   "name": "Grazia Daily UK",
-   "count": 1
-  },
-  {
-   "name": "Newswire",
-   "count": 1
-  },
-  {
-   "name": "La Provence",
-   "count": 1
-  },
-  {
-   "name": "NewBeauty",
-   "count": 1
-  },
-  {
-   "name": "IndyStar",
-   "count": 1
-  },
-  {
-   "name": "TIME France",
+   "name": "Wisevoter",
    "count": 1
   }
  ],
  "items": [
   {
-   "id": "n1j53mbv",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MNjVnUzhrRXBNTlZaTGNab0t1NEZ6bzRyS096ZGkzWkY2VlB0b0NJbk1WQ3dTSHVPZ3ZHelBuR29oU0hiRndhMXlnYXZOYWQ5NkJDWG9oa0VGUU43YnZYZ2g0S09zeGtLY2ozeEZMZ0ZGeWhLcDRiZXRZWHBFUQ?oc=5",
+   "id": "n9n6oos",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOelV5cEg5Y1lEVkExanNEd0dRWXl1YVBSNWZpR0k0anBxeFFsblplai1jbExuNzlOWWpCazI5RmQ3NjctSDZIM2E2S0lqcHBwNzZMUloyWFVaSHRIOVA2X1g2Q0hYeW80MFJNMkozeGRMTVRxV3VsSEVjWl9KRTRsaURfTFlZUmc2aXRGemlkdk1fZw?oc=5",
    "source": "Vietnam.vn",
-   "publishedAt": "2026-12-05T10:50:27.000Z",
-   "original": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+   "publishedAt": "2026-12-05T21:23:38.000Z",
+   "original": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
+    "en": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية."
+   },
+   "summary": {
+    "ar": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
+    "en": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية."
+   }
+  },
+  {
+   "id": "n1on8cd6",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVBPZ1RHZ0R6WDQ3Z2M3YVFiTTlUajZEMTE4QTROMnNlOGFjMTloV0tVU0d6NWxRbG1tWHcxOGhEZlNMQld0T0ZyWEFidzlkanZBVHE0SF9LbWctWmZwbVpxUWhZR0RFbUkyQ3MxQXRqRndFeTY4alBUUEVXT2FBeUpsSGNsVGVfdEdnN2dZOGZyLTh5czVnZ1l5Tk92SzhNOVpiWE9Qbl9qVy0wZTAzbjhQUDItMndMYlFfc2dZSVVfU2VITXdhcW9B?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-05T21:06:06.000Z",
+   "original": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics",
+    "en": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics"
+   },
+   "summary": {
+    "ar": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics",
+    "en": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics"
+   }
+  },
+  {
+   "id": "ngwetoy",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbzJKWEUtMmMwQXBsS01BVDJMbFIxYmd5RmRXWW5FQUhaY3BmVDVTSFotMEk2M250emNteVNORFJvZWdwT1RmZk1TSmhIOVZTci00Q1FEcTlFdlk0Ukw1d1k3ZDN5MGh2b2dVSkxqTTN5Uk03UWZDUWxxdWJQeUMzZE5qYmNIQm5iY1hmYnk1VmRMN0RYZmozMDVmWmgwaHZZMUdTdVA0MEVWdVZ5N1Nia1FTTXVYQ3JhbmhYRlFENDFldUZLOHdnMXZSUFBKczhPdndjdVhrRkxmYTZmVnZaVzhDbGxrZ05GcXBKY0IzTWpabUVsUEI0cDZKbEJLVnRTVjlrdUpyR3R2UmhFcmgtWDEyTlVGSW5iSngzdzVxYm5tdFpid1BITnVNM1dLMEh1cU1wSUozVDF1X1F4MkRuc0EtSWwzc0Ji?oc=5",
+   "source": "القدس العربي",
+   "publishedAt": "2026-12-05T20:44:47.000Z",
+   "original": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
    "lang": "ar",
    "category": "culture",
    "importance": 2,
    "title": {
-    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
-    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
+    "ar": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
+    "en": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو"
    },
    "summary": {
-    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
-    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
+    "ar": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
+    "en": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو"
+   }
+  },
+  {
+   "id": "n1v68qyr",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2pBR0RXRktDVkk4OFVYbndjMVZCQ2s1NXoweU9MUEpFNTI5XzAyLTMwZGtyY2RCU042SzA2Y3ZyMk93M2ljV3hscHFVSHV6SG1nYmxOcnV1djMwT0NMVVJCbmdDbDF6dFFMeWlaSGRCcWV5ZnMzbkRfZGtHeTVMckJFYndGcWRUNWxPNGRGWELSAZYBQVVfeXFMUEEzZkozb1p6WG5XamVBbG84QTFpb2RFWjdCd0kta0djVXdsQV9lVzlBNzFOX2VRSzRDVE5oWmVlYlJ4SVNUU0pkR1J6ZzEzWm82dE4xNnpNRnNNSkNPVUN1Yl9oSkl5ZlVMcXJTZnVWVFZ4TzR5OXQ2RWw2RW5hazlUdVAwSHRZSlhxNkxMbERockV1ZmFB?oc=5",
+   "source": "Wales Online",
+   "publishedAt": "2026-12-05T19:03:00.000Z",
+   "original": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45",
+    "en": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45"
+   },
+   "summary": {
+    "ar": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45",
+    "en": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45"
+   }
+  },
+  {
+   "id": "n1im8wr1",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XeVhKRy1tMzM4TzRnUGJGNmxEbE9oM1ZJRmFfZkJQUHhDZFM0WW43cU5jbG9JTDIyVG12azFDMUQ5OHI4QVMweFdoRDZqM0Fmdk1Kd3NmV25rbzhjRHAzR2FrcDM3dWxGMzJ5RnFoeVVBSV85WGF6TzJJQjY?oc=5",
+   "source": "الإمارات اليوم",
+   "publishedAt": "2026-12-05T18:36:39.000Z",
+   "original": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى",
+   "lang": "ar",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى",
+    "en": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى"
+   },
+   "summary": {
+    "ar": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى",
+    "en": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى"
+   }
+  },
+  {
+   "id": "n1ecnfbd",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzNONFNNQVMwNFB6M3pKYVl0NWRHdHZCd3czYk9SX0tXRkhBQ0R0WGlERks5aGFsYlRiSmwtckprTU45a3paQi15WENxRGkzTk83SnNETVBXQ1pvcnJXMy0yTUdtbFJhWkk3dFNtUHRVNV9yeXBJUGpPc2JfcFFGc25UUnhQOThSZ2tCbm05QlUzc2JOUS1Tdg?oc=5",
+   "source": "Canal Zoom",
+   "publishedAt": "2026-12-05T17:49:34.000Z",
+   "original": "Magali Tesch : quand la peinture rencontre la parfumerie",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Magali Tesch : quand la peinture rencontre la parfumerie",
+    "en": "Magali Tesch : quand la peinture rencontre la parfumerie"
+   },
+   "summary": {
+    "ar": "Magali Tesch : quand la peinture rencontre la parfumerie",
+    "en": "Magali Tesch : quand la peinture rencontre la parfumerie"
+   }
+  },
+  {
+   "id": "n1bpkan5",
+   "url": "https://nstperfume.com/2026/12/05/lazy-3-day-weekend-poll-open-thread-early-december-2026/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-05T17:04:04.000Z",
+   "original": "Lazy 3-day weekend poll ~ open thread, early December 2026",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lazy 3-day weekend poll ~ open thread, early December 2026",
+    "en": "Lazy 3-day weekend poll ~ open thread, early December 2026"
+   },
+   "summary": {
+    "ar": "It's the first weekend in December, and we're relaxing between holidays with our standard open thread poll. Talk about anything you like — the fragrance you’re wearing today, the fragrance you think you'll wear the most this month, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…",
+    "en": "It's the first weekend in December, and we're relaxing between holidays with our standard open thread poll. Talk about anything you like — the fragrance you’re wearing today, the fragrance you think you'll wear the most this month, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…"
+   }
+  },
+  {
+   "id": "nw5vpv7",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnBUMVJReU1EdWs5OE5XWE9NTnliMzYzLVUxYUtwQzNBZDRJVGtQNHJjaU1LY1dPcHN4WUZwdDFTNzRRbkhxOUJLaDhLRW45YnpPNmZBT2RkajJKdEYxUVVqblBsQm9Ddy1LLTRUUUxESlVHNG1kMG9TbUZ4TWxtcGJRVi1Qa1lTNDU2dFMybWJ6clcxLVZlbmFkT1gycFFXVHN1Mk5QUXoxa1FZc25GZFE4dDItRVlFbFJEbHlkSXlxVnRERkg1c2tZLUZDQQ?oc=5",
+   "source": "Paris Normandie",
+   "publishedAt": "2026-12-05T16:00:00.000Z",
+   "original": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
+    "en": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes"
+   },
+   "summary": {
+    "ar": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
+    "en": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes"
+   }
+  },
+  {
+   "id": "nbd9kuj",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UdGIybU1YR21TX1FFbFF0eEZMOGdobHdvakcyOVZnWkxJdkdLLWQ1WG5wRlk1TXRoRFVCOENUZnliamVjM1NBazVCY0J2YnB6S1RuZ0Vzemw2THBBazdfb1d2MXNzbndlUVNHNnVUM1ZzaVJRRjZDODlR?oc=5",
+   "source": "Pixelfy.me",
+   "publishedAt": "2026-12-05T14:35:05.000Z",
+   "original": "Top 5 Best Lavender Essential Oil Diffuser 2026",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Top 5 Best Lavender Essential Oil Diffuser 2026",
+    "en": "Top 5 Best Lavender Essential Oil Diffuser 2026"
+   },
+   "summary": {
+    "ar": "Top 5 Best Lavender Essential Oil Diffuser 2026",
+    "en": "Top 5 Best Lavender Essential Oil Diffuser 2026"
+   }
+  },
+  {
+   "id": "n1n1t53z",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPb01mWG5mbWpKRV9RYW9sZFFtMU50cjVPWWtiZHBTeHdyU0xfUEM3UFhnMy1DQ0JVeUdjQl8zV1hyamhQQ1lFTWtndnNsMFIydkk5UGZ4alI1Qk9tQkNmRGkyaHduYlZhQ1ZQYzUwR1FWdlFiOXVkOHgweVZ6VW9NTVFOMzkxd25ZVnc1OWpQRmxOOGpGNWhuNEd4SVZ4TUdOOGlNb3BqWkI3b21QOVpfOFoxZ0tFM1VTRnlQc09meGo0Q2lmN1BIMUMxNjZzZUxXUEdzS3R3dVV5ZVBhUFp3eERJd1hVWWJ1ZUlEZ0NyWTdOTDA?oc=5",
+   "source": "Doctissimo",
+   "publishedAt": "2026-12-05T14:00:57.000Z",
+   "original": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro",
+   "lang": "fr",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro",
+    "en": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro"
+   },
+   "summary": {
+    "ar": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro",
+    "en": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro"
+   }
+  },
+  {
+   "id": "n11s7q8y",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoWGJNQUtpWEdNXzdRbEh0RkVjZTBuNlFyVG0xUlpZYjhoVFpJc0Z6VGJ0V3lnYzkyTGYwc0V5TDJ0bk9MMWdHd080TmVwNzJl0gFWQVVfeXFMTkQ1bTFSVHhUVS1jVFJrRzFhcUVrU0p3bTFGaGEyQVpiQWJnNDJyWnF2WmJ2d3ZsYmVyTnZaT2pqakVIcEJKT2FObWVmYVllYkdNN2taNGc?oc=5",
+   "source": "جريدة الجريدة الكويتية",
+   "publishedAt": "2026-12-05T13:03:00.000Z",
+   "original": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا",
+    "en": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا"
+   },
+   "summary": {
+    "ar": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا",
+    "en": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا"
+   }
+  },
+  {
+   "id": "n6x1r2o",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrZW1fVGdzazFDV216S0NVbUhJazFaY3llUTJYOEcyRDhhanR6eFlha3JLOUIyclVSWVJMcEpxQXVfMjl6eHVlb2tvVGk1NlNFLXVjWTFqT1U4dw?oc=5",
+   "source": "العين الإخبارية",
+   "publishedAt": "2026-12-05T12:19:12.000Z",
+   "original": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية",
+    "en": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية"
+   },
+   "summary": {
+    "ar": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية",
+    "en": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية"
+   }
+  },
+  {
+   "id": "n1uyhp33",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNGlMYTktWnlmT3ZBRHppdUVXN3BndjNXeFBoYjRWRm1ReFFSRzVuQTBXT25wTG1lb3VpaHJfOUkyM0hVNEcxNmFVTzh5cDFEMlduU184VDRwcFBKWm81ZDl5bmh3SnZFN3pkaFNIMHUtSmdnMkxxZE13MFhmOFlLSV9KZ0J6azVvU1VObmpUWnpvLUsyM2dSUGhuUFZ3ZkhOMDJOTmdOeDM3Rk9JMTRoZkFuSm9HQjE3NmtUdHl4TndoTVZiX3RmTE9xYV9hT1hfRkUzSDdiZw?oc=5",
+   "source": "Cincinnati Enquirer",
+   "publishedAt": "2026-12-05T12:13:02.000Z",
+   "original": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials",
+    "en": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials"
+   },
+   "summary": {
+    "ar": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials",
+    "en": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials"
    }
   },
   {
    "id": "ngwobqx",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0FmR3ZtZXNiTG5fN0lzRUZaNFJUSGlETFlHRUY1bkc5bzgxYjhRMnVub09WZ1hmNE0xZWFvVjFtMUYwRzBEeTlhMzA4eVlGdEVxWXBrS1lwZzBvOFlIZlhINHZ6R252aXhuY3hVVTYwUnJMM2pQcENnMVBlR1FSVDhRd09CdEN0MUdVUU1HanZiN3pUR2Q0ZTB6ZEp0Q081UU1QTjVEa25FMGpBb3lRQWZTY0Znck9mRC12NmhB?oc=5",
    "source": "DFNI",
-   "publishedAt": "2026-12-05T10:24:20.000Z",
+   "publishedAt": "2026-12-05T10:24:55.000Z",
    "original": "Niche fragrances: Curated discovery in Middle East and Africa",
    "lang": "en",
    "category": "industry",
@@ -216,10 +440,10 @@
    }
   },
   {
-   "id": "n1mndzpl",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWjdVNnhaUERJNndiN3NWb0FibUQySGN2bDRrZFFVSW9tZ3JTcU5HZnAySmJCRTRrdVAxWEt1aG5ydTZoOUd1NXBDSHZ5UExSOXJOamM4RFI5WXl3VkJSbEx3?oc=5",
+   "id": "n1dca7aa",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yYzBVU1UtU1psTzZUU00yLXhuMWRXbS1QNnAyZXB2WjJ5OThMSTFyU1hfc1UtX2pfZ1RFdGpEQ2ZZSERxSy1oQ19TQzR1MVpBU0ZualI0YkJWeDVYX3VqaF9yYmNKdw?oc=5",
    "source": "IFAB MEDIA",
-   "publishedAt": "2026-12-05T06:15:12.000Z",
+   "publishedAt": "2026-12-05T06:44:25.000Z",
    "original": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
    "lang": "en",
    "category": "industry",
@@ -252,21 +476,21 @@
    }
   },
   {
-   "id": "n1m0ajo2",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZjFscjhrVWFDZjg4SjhJOFM3WUtTbDZLelNOSHhZMXd6MG1NWGNBMTZBRTlmZlZDMjlCZ0FKeDAyZzg0eEkzY015R2ZJWHlOTG9XOWZ3TGtBMUFaMEhjNGR1cGl6ajZaM2VTWWRnMkdPVFBmUzBvanhjbFRUeGdvLVlKTFV3VDRxMGdKQ1hZbDJXMkF2cF9rUDY1Z1lKbHhWaUdIWWRMQzZJSlJ2RGRMTTlEU3VQWjB3M2IyX1lHLXlCT0V2blhENHJCb1NSclNDSnRSZF90OV9PcFhVd2ZSVkFESFBRbDJFUUJxWmgyaU5VeWdHeVB0MzN0UTJmLWxWVFUybllB?oc=5",
-   "source": "FinancialContent",
-   "publishedAt": "2026-12-05T01:08:00.000Z",
-   "original": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa",
-   "lang": "en",
-   "category": "industry",
+   "id": "n1j53mbv",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MNjVnUzhrRXBNTlZaTGNab0t1NEZ6bzRyS096ZGkzWkY2VlB0b0NJbk1WQ3dTSHVPZ3ZHelBuR29oU0hiRndhMXlnYXZOYWQ5NkJDWG9oa0VGUU43YnZYZ2g0S09zeGtLY2ozeEZMZ0ZGeWhLcDRiZXRZWHBFUQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-05T10:50:27.000Z",
+   "original": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+   "lang": "ar",
+   "category": "culture",
    "importance": 2,
    "title": {
-    "ar": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa",
-    "en": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa"
+    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
    },
    "summary": {
-    "ar": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa",
-    "en": "Scentopia Singapore Partners with Mastercard Priceless to Offer Personalised Perfume-Making Experience at Sentosa"
+    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
+    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
    }
   },
   {
@@ -429,222 +653,6 @@
    "summary": {
     "ar": "Indie perfume house Dawn Spencer Hurwitz has launched Insenso Sacro, the brand's limited edition fragrance for Holiday 2026. Among the other new-ish launches from the brand are In the Jungle Groove, Pashmina 1810, Kashmir and Wafting Smoke in Venice...",
     "en": "Indie perfume house Dawn Spencer Hurwitz has launched Insenso Sacro, the brand's limited edition fragrance for Holiday 2026. Among the other new-ish launches from the brand are In the Jungle Groove, Pashmina 1810, Kashmir and Wafting Smoke in Venice..."
-   }
-  },
-  {
-   "id": "nx820ol",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclo0bFB3dFp4eUo0a0hXNjQtOFdzZWhZT09DdDh3bm5BaTlaRWM2dHRJQ0k1SjJ5RXNyV0gyOHc4b1pDNDRmSzhxbVBoaEROdWNBakwzQ0c3ZlpEd3FROGZDRy1hWGtLamFERnlCaF9sc3hCajQzQ2lvNUY0MlBVVF9JUkxyVmpsdl9J?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-12-04T19:05:00.000Z",
-   "original": "New Yorker to Launch Pretty Loud Beauty Line",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "New Yorker to Launch Pretty Loud Beauty Line",
-    "en": "New Yorker to Launch Pretty Loud Beauty Line"
-   },
-   "summary": {
-    "ar": "New Yorker to Launch Pretty Loud Beauty Line",
-    "en": "New Yorker to Launch Pretty Loud Beauty Line"
-   }
-  },
-  {
-   "id": "nbrfgnf",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNWV91dFdKMUJWanRMZE5Nak1LWVp2bVVKd2d0OFFTRjVadmEzSWI4blZOQXVaYXNsaHEweEhmYlFJM0VUYllUb096UUV4SkFsbzA5UE5EYjg4U2lxYWpERVNOaXNKZnAycmd0Rkh5aUM1T0dsSTY3Ny1hb3AxWWxKeERxVDlacnhIT28wUTAzU25ILVBmRzFQQ1ZWQVl0emM1b3pxQjNiajlUamxNaGU1VTg0UUwzcnp2QkpWVzBBN3BKaGhxeFdEQmFyT0ZCUWQteTFSYy01SHFrQTJJbEtHQldWeHZFdnZwTS01Tjc4a1U5UEtFams1RkhpcTZ2WkpfMVY4R2VjT3VDWDktcDRkbkEyVHQ5cW0tTGliaDIwb3MtTW1qRmhQU2V0QU5QcU9RdHU5TG1BVlJmdWF4MGJoenYxNDZyZE3SAcACQVVfeXFMTWZyRjFXalBWZUxDNXktMWdyN3pyYVpRangtd3dLMUcwWXc2bFRqWEtmS2V5WXZkLWstX1V5dy1haUpoQUc2WUNObFBVVUhxbXNEeUJRRU5LNlE0Y2FqMEluRHN4bV9mNm44d1R1b1dQUzZfQnJ5RG9ySVdfQTFpOEJnZ3dVdjJ4by01OW02N25md1FzNGFydnF4MmR4bnNnZG5UaFY3Z3FwVUhKZTY5cFFWeFFKb3FQZDFkeElNMklwbW5DREhydmZ4MDYwTW5lcnNjUEZiSkptWHlsNmxiVGdCVXljV1FOXzNYLXZiYk15U1huekRQXzJHREwxQ01uSS02NHMzWjl0S2FOMGRZU2drV0kwTzNDRzZhMXUyV2FTN0g1RFlIcVN6UWZEU1VKS0xyY0NBcmtzTWprcDJFQ0o?oc=5",
-   "source": "The Economic Times",
-   "publishedAt": "2026-12-04T19:02:16.000Z",
-   "original": "Indians enjoy the fragrance, sales to double in five years: IFF CEO Erik Fyrwald",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Indians enjoy the fragrance, sales to double in five years: IFF CEO Erik Fyrwald",
-    "en": "Indians enjoy the fragrance, sales to double in five years: IFF CEO Erik Fyrwald"
-   },
-   "summary": {
-    "ar": "Indians enjoy the fragrance, sales to double in five years: IFF CEO Erik Fyrwald",
-    "en": "Indians enjoy the fragrance, sales to double in five years: IFF CEO Erik Fyrwald"
-   }
-  },
-  {
-   "id": "nomykmx",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeDBYajBpUmI1R1VpY29YbHAxbTR2VFN4M0g0M0lmdGVlOXNBWUtnZWFCMUF5dTBaRzVtTk9sSFIydmY5S2dSSjFmbXkwVTh5NXJkVWVpeENWRGFBYVZmaUNRcW9pXzhLbWpTcWhKREc1bF81WkVBYjJQUkZtaU5hRzVuWnFqeWk5YmtTQUxKRGg0bHhKZHhZU2FBV0pfQQ?oc=5",
-   "source": "SMH.com.au",
-   "publishedAt": "2026-12-04T18:00:00.000Z",
-   "original": "5 Australian fragrances with a story to tell",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "5 Australian fragrances with a story to tell",
-    "en": "5 Australian fragrances with a story to tell"
-   },
-   "summary": {
-    "ar": "5 Australian fragrances with a story to tell",
-    "en": "5 Australian fragrances with a story to tell"
-   }
-  },
-  {
-   "id": "naidhn1",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiQzVYWnVCTXpLMGxHYmRfYVo2LTI4VjMySXBiYUZrYWY3TDhCdEwyQXgtWlFINlJua2JDTE1ya2I1N1dIazdrTG1mODZKMUMxd2xjYmtwR0tBMDJ0VjBJdWRONXYyTkptRFVrTDEtYVZTb2dfVEN6aWpxM0tUQQ?oc=5",
-   "source": "Grazia Daily UK",
-   "publishedAt": "2026-12-04T17:45:43.000Z",
-   "original": "Zara perfume dupes smell just as good as designer perfumes and they're perfect for autumn 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Zara perfume dupes smell just as good as designer perfumes and they're perfect for autumn 2026",
-    "en": "Zara perfume dupes smell just as good as designer perfumes and they're perfect for autumn 2026"
-   },
-   "summary": {
-    "ar": "Zara perfume dupes smell just as good as designer perfumes and they're perfect for autumn 2026",
-    "en": "Zara perfume dupes smell just as good as designer perfumes and they're perfect for autumn 2026"
-   }
-  },
-  {
-   "id": "n9o6sau",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0xZQW5TSnE1cS1IdktTOGxvZDA0QWowQjdhM1Q3ZUhaQU8wRkVQVE9saWRvQ1Q4TkUxTi1odlBiTnJPUlpYbTlUS0xoUVpiN0pwb2lOSHA2ZGtUek1kNEpRdkl1ZUJ5dkFjdm5QWDg5R3NlNzNqWXdJSE9nNjVrdzhmcXlhLVRWRmlDUzFLd0xPaWRIVW43N1dqY0hGaHBnaVMyUkpWQ2dnSmNNRnpsZGw1VTFFcS1Sb0FZeGRRVmlPZHRTM0djc0Z5MmI1NEE?oc=5",
-   "source": "Newswire",
-   "publishedAt": "2026-12-04T17:30:00.000Z",
-   "original": "Fragrance Outlet Celebrates Grand Opening at Mall of America",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Outlet Celebrates Grand Opening at Mall of America",
-    "en": "Fragrance Outlet Celebrates Grand Opening at Mall of America"
-   },
-   "summary": {
-    "ar": "Fragrance Outlet Celebrates Grand Opening at Mall of America",
-    "en": "Fragrance Outlet Celebrates Grand Opening at Mall of America"
-   }
-  },
-  {
-   "id": "nvi8swd",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNXlEdGhwZlluS18wWFpRemxmRGRsbFBMUHRha1ZVUHRSeXVDcndSNXVZZFVkblZfS1hadnVnQll6bjVGNVdVTTc1ZTV2SW43ZzJWbGx0d1pPNno2SDI0emJOd0tONHFseld0NTkwU0dfeFZFZUo1U3VWUE1zTGxxMDJwVGVYQVpiWGp5WTYyQlJPWEZOSHpuRXZod1JYTGJPUk5mMk9ma090VXFIVm9qMFVob3ZoVEo2VDJlcjUwdWFPQjJ3emoybU1GUS1pQ3lnM1BQMXRnbXZsdHRM?oc=5",
-   "source": "La Provence",
-   "publishedAt": "2026-12-04T17:29:00.000Z",
-   "original": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum",
-    "en": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum"
-   },
-   "summary": {
-    "ar": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum",
-    "en": "Cadeaux de Noël : Sephora offre 25 % de remise sur une sélection de coffrets parfum"
-   }
-  },
-  {
-   "id": "n1siei3t",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWUE9hZEVaUnMwdkdMcGxPaDJhVlJhUTA2b3lBNUNlMkpTNkFvV1YyRTRuTDRmd0xSOE8xVWdiRlY3Z2gtaS1fak9pWHVPVnNHalBXZllGZWFyemR3SzhPNDhB?oc=5",
-   "source": "NewBeauty",
-   "publishedAt": "2026-12-04T16:00:00.000Z",
-   "original": "11 Colognes With 1,000+ Five-Star Reviews at Sephora",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "11 Colognes With 1,000+ Five-Star Reviews at Sephora",
-    "en": "11 Colognes With 1,000+ Five-Star Reviews at Sephora"
-   },
-   "summary": {
-    "ar": "11 Colognes With 1,000+ Five-Star Reviews at Sephora",
-    "en": "11 Colognes With 1,000+ Five-Star Reviews at Sephora"
-   }
-  },
-  {
-   "id": "noipi1x",
-   "url": "https://nstperfume.com/2026/12/04/tom-ford-noir-extreme-leau-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-04T15:54:23.000Z",
-   "original": "Tom Ford Noir Extreme L’Eau ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Tom Ford Noir Extreme L’Eau ~ new fragrance",
-    "en": "Tom Ford Noir Extreme L’Eau ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Tom Ford has introduced Noir Extreme L'Eau, a new fragrance for men. Noir Extreme L'Eau is a flanker to 2015's Noir Extreme , which was a variation on 2012's Tom Ford Noir fragrance for men...",
-    "en": "Tom Ford has introduced Noir Extreme L'Eau, a new fragrance for men. Noir Extreme L'Eau is a flanker to 2015's Noir Extreme , which was a variation on 2012's Tom Ford Noir fragrance for men..."
-   }
-  },
-  {
-   "id": "n9l1sgt",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUhZbTlUazhTejEzTnloR0ZFamRZenAzVnVlRmVWa2ZUMUdEZFRXMGJoZGhuUG9Nd2JMOGhjZGstQmpHcFlScXFZM296THcyQ2N2bUx3Q1FFRU5ITjY4Mjl3TmhuSmwwRFdaZHg3M1VzektDcG52WWpJbi1LeS1pOFhkYXU2U1dodWxxQ2R2S1hNR1lDR0NUZEFWdzV3a2F5UTRlODFicjJVVlVXN0p3NTUwSmlVR2dFYnc?oc=5",
-   "source": "IndyStar",
-   "publishedAt": "2026-12-04T15:40:16.000Z",
-   "original": "Fragrance Creators Association Applauds Signing of BAAJA Into Law",
-   "lang": "en",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Creators Association Applauds Signing of BAAJA Into Law",
-    "en": "Fragrance Creators Association Applauds Signing of BAAJA Into Law"
-   },
-   "summary": {
-    "ar": "Fragrance Creators Association Applauds Signing of BAAJA Into Law",
-    "en": "Fragrance Creators Association Applauds Signing of BAAJA Into Law"
-   }
-  },
-  {
-   "id": "ngc4p2l",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40OEljUWRZZDV5d2wxS1BrcUFyMjBWOHQ4X0E4eVRDM0ozUzhTNDAwek9RRk9oZkcwMFVXZzR0djk3Qm1ZQkNaTGlpVTZXQkxEM3lZcllOMlozWGVSWnJiVkoxRHo2SW14MWVWVC1TbWJTbktMcFZuNFF5QQ?oc=5",
-   "source": "TIME France",
-   "publishedAt": "2026-12-04T15:36:39.000Z",
-   "original": "Le flacon de parfum, ce chef-d’œuvre qu’on jetait",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le flacon de parfum, ce chef-d’œuvre qu’on jetait",
-    "en": "Le flacon de parfum, ce chef-d’œuvre qu’on jetait"
-   },
-   "summary": {
-    "ar": "Le flacon de parfum, ce chef-d’œuvre qu’on jetait",
-    "en": "Le flacon de parfum, ce chef-d’œuvre qu’on jetait"
-   }
-  },
-  {
-   "id": "npfqjek",
-   "url": "https://nstperfume.com/2026/12/04/friday-scent-of-the-day-12-4-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-04T14:53:13.000Z",
-   "original": "Friday scent of the day 12/4",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Friday scent of the day 12/4",
-    "en": "Friday scent of the day 12/4"
-   },
-   "summary": {
-    "ar": "Happy Friday and happy National Cookie Day ! Birthdays: Rainer Maria Rilke , Jeff Bridges , Jay-Z . Our community project for today: wear a soapy fragrance, if you have one. If you don't, wear a fragrance that reminds you of a favorite bath and body product. Suggested by majokkobiachan. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I'm in my favorite classic soap (and I don't know why I don't wear it more",
-    "en": "Happy Friday and happy National Cookie Day ! Birthdays: Rainer Maria Rilke , Jeff Bridges , Jay-Z . Our community project for today: wear a soapy fragrance, if you have one. If you don't, wear a fragrance that reminds you of a favorite bath and body product. Suggested by majokkobiachan. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I'm in my favorite classic soap (and I don't know why I don't wear it more"
-   }
-  },
-  {
-   "id": "nky1akg",
-   "url": "https://nstperfume.com/2026/12/04/us3bn/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-04T14:44:32.000Z",
-   "original": "US$3bn",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "US$3bn",
-    "en": "US$3bn"
-   },
-   "summary": {
-    "ar": "Ulta Beauty’s net sales topped US$3bn in the US retailer’s third quarter of trading in 2026, driven by new stores and a boom in fragrance demand. Net sales increased 7.8% from $2.86bn in the same period last year, with comparable sales growth of 5.8% against 6.3% in 2025, reported the business. [...] Fragrance in particular drove demand […]",
-    "en": "Ulta Beauty’s net sales topped US$3bn in the US retailer’s third quarter of trading in 2026, driven by new stores and a boom in fragrance demand. Net sales increased 7.8% from $2.86bn in the same period last year, with comparable sales growth of 5.8% against 6.3% in 2025, reported the business. [...] Fragrance in particular drove demand […]"
    }
   }
  ]
