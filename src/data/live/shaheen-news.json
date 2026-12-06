@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T11:44:22.803Z",
- "nextUpdateAt": "2026-12-06T23:44:22.803Z",
+ "updatedAt": "2026-12-06T22:21:16.280Z",
+ "nextUpdateAt": "2026-12-07T10:21:16.280Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,8 +10,40 @@
  },
  "sources": [
   {
+   "name": "CaFleureBon",
+   "count": 2
+  },
+  {
    "name": "Vietnam.vn",
    "count": 2
+  },
+  {
+   "name": "BeautyMatter",
+   "count": 1
+  },
+  {
+   "name": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+   "count": 1
+  },
+  {
+   "name": "Retail News Asia",
+   "count": 1
+  },
+  {
+   "name": "Le Parisien",
+   "count": 1
+  },
+  {
+   "name": "Manila Bulletin",
+   "count": 1
+  },
+  {
+   "name": "Les Echos",
+   "count": 1
+  },
+  {
+   "name": "The Zoe Report",
+   "count": 1
   },
   {
    "name": "مونت كارلو الدولية",
@@ -22,7 +54,11 @@
    "count": 1
   },
   {
-   "name": "The Mirror",
+   "name": "Oise Hebdo",
+   "count": 1
+  },
+  {
+   "name": "Mirror",
    "count": 1
   },
   {
@@ -34,15 +70,11 @@
    "count": 1
   },
   {
-   "name": "إقرأ نيوز",
-   "count": 1
-  },
-  {
-   "name": "بوابة مولانا",
-   "count": 1
-  },
-  {
    "name": "Brand Spur",
+   "count": 1
+  },
+  {
+   "name": "WWD",
    "count": 1
   },
   {
@@ -50,7 +82,11 @@
    "count": 1
   },
   {
-   "name": "CaFleureBon",
+   "name": "إقرأ نيوز",
+   "count": 1
+  },
+  {
+   "name": "بوابة مولانا",
    "count": 1
   },
   {
@@ -74,10 +110,6 @@
    "count": 1
   },
   {
-   "name": "الإمارات اليوم",
-   "count": 1
-  },
-  {
    "name": "Canal Zoom",
    "count": 1
   },
@@ -88,45 +120,153 @@
   {
    "name": "Paris Normandie",
    "count": 1
-  },
-  {
-   "name": "Pixelfy.me",
-   "count": 1
-  },
-  {
-   "name": "Doctissimo",
-   "count": 1
-  },
-  {
-   "name": "جريدة الجريدة الكويتية",
-   "count": 1
-  },
-  {
-   "name": "العين الإخبارية",
-   "count": 1
-  },
-  {
-   "name": "Cincinnati Enquirer",
-   "count": 1
-  },
-  {
-   "name": "DFNI",
-   "count": 1
-  },
-  {
-   "name": "Trend Hunter",
-   "count": 1
-  },
-  {
-   "name": "بوابة أخبار اليوم الإلكترونية",
-   "count": 1
-  },
-  {
-   "name": "التعمير",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n16wog9w",
+   "url": "https://cafleurebon.com/cafleurebon-modern-masterpieces-tom-ford-2013-dinner-at-the-plum-room/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-modern-masterpieces-tom-ford-2013-dinner-at-the-plum-room",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-06T21:04:44.000Z",
+   "original": "ÇaFleureBon Modern Masterpieces: Tom Ford Plum Japonais (Yann Vasnier) 2013 “Dinner at the Plum Room”",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "ÇaFleureBon Modern Masterpieces: Tom Ford Plum Japonais (Yann Vasnier) 2013 “Dinner at the Plum Room”",
+    "en": "ÇaFleureBon Modern Masterpieces: Tom Ford Plum Japonais (Yann Vasnier) 2013 “Dinner at the Plum Room”"
+   },
+   "summary": {
+    "ar": "Tom Ford Plum Japonais by perfumer Yann Vasnier was remarkably ahead of its time in pioneering a grown-up take on gourmand perfumery The post ÇaFleureBon Modern Masterpieces: Tom Ford Plum Japonais (Yann Vasnier) 2013 “Dinner at the Plum Room” appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Tom Ford Plum Japonais by perfumer Yann Vasnier was remarkably ahead of its time in pioneering a grown-up take on gourmand perfumery The post ÇaFleureBon Modern Masterpieces: Tom Ford Plum Japonais (Yann Vasnier) 2013 “Dinner at the Plum Room” appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n1gw03f5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVhQRWV3TWdTdHBtNVJseDNmNGItSXNHUkVXX1dvdkZDWUlIeVJsdmZXQWlpVU9uanFsOGVUSi1SVnQ2TVdNcWY2Q050Y0ZWZVUwLThvczZtdGRHeWVUSldDSjFqZ0F3VHRDMmxwN1hOdnZYcDZJRjNCTC1UQ0E4bWlDWExPQ3BvYWh5QWNZOXdjN18t?oc=5",
+   "source": "BeautyMatter",
+   "publishedAt": "2026-12-06T20:05:56.000Z",
+   "original": "Indian Fragrance Brand Secret Alchemist Raises $6 Million",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Indian Fragrance Brand Secret Alchemist Raises $6 Million",
+    "en": "Indian Fragrance Brand Secret Alchemist Raises $6 Million"
+   },
+   "summary": {
+    "ar": "Indian Fragrance Brand Secret Alchemist Raises $6 Million",
+    "en": "Indian Fragrance Brand Secret Alchemist Raises $6 Million"
+   }
+  },
+  {
+   "id": "nl65je6",
+   "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQTkNuZEY3NkY4M3JFZS15ZGZSdndKQ0ROd2lLcGVyd2Nkb2hzVHM2NmdOYVlDQkZWNVZ4X2ZkZDNNbUU3Z1M1enRSRG15QllZRU56bTNxSUJtemV0M2ItOWZsX1BocTlQYXlSZkllaXgtLU1JUmtXdW16ZWR3SnN6bjg1QlEzU2dUeG9TUU83Y3NENGNBaEpYRU5FNkFRVkJaRGNvWFJTVlZZelRSaXBXeUp3anlxYXdlX2ZjZmFsQm5jT0d5THp0VjZmSkpYVnpRcGxxM1hLNVE5aTRzVjVCVVY5VlVCU3VBSFg3bUk0bGVtcGtNZ3dhUXZMR25BRVlmenVSZTYyY2FyTE8zYVNQdDZBT3RPX1N2c2dVRFZjRk81QVZ4U1VkS0w0aml4ZUN1Ym1HbXhzcDBpbTN4eDl0RmNiTTVQRHlnSUFWZFFfeTU1LVU1dWNGTm9lWXE1Q3QyV1FMTHZqZnBvMGRhaVNSRFlQcGFZb2lWWmVFdkZmMXVNSUoxVHVvRVFidVNITlJ2Snc3c1N2blNfRVlvWjcwcFE4TU9yME5Nb3Z6QXpNYWRFNDBfWkZ2RFpGTTdIaEhqa01SVlQyOHIzYzY2UUd1b3VsY3BuX1dBbnNndVNtNU1rUE1EdWVGeXdRYXROdC1YdHdtME5vdHVkM2hDU2JaMTB1TEdkN25OVHRoQVlQMk5BWVNtMkpJeF9n?oc=5",
+   "source": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+   "publishedAt": "2026-12-06T18:50:47.000Z",
+   "original": "الصحة الكويتية تحظر التبغ والعطور والبخور والتصوير في غرف المرضى",
+   "lang": "ar",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "الصحة الكويتية تحظر التبغ والعطور والبخور والتصوير في غرف المرضى",
+    "en": "الصحة الكويتية تحظر التبغ والعطور والبخور والتصوير في غرف المرضى"
+   },
+   "summary": {
+    "ar": "الصحة الكويتية تحظر التبغ والعطور والبخور والتصوير في غرف المرضى",
+    "en": "الصحة الكويتية تحظر التبغ والعطور والبخور والتصوير في غرف المرضى"
+   }
+  },
+  {
+   "id": "n1iku23h",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkItZ1h1SHRzNld4a3k0NEpvMmhQNWxYTG5yXzRWU0NscmxFWkF5OGJCTWNxRWozWUh2WGhVdzBpdkJ0QUNDZzVRcm92cnRCSWhFVHNxVW9qUHpHY21fZEVoU2ZXSVhfTjdHV2trUmVyMjJSNzZDVUFMaGtfNEw3bHhSQ1lXdGVQTXJSTEZR?oc=5",
+   "source": "Retail News Asia",
+   "publishedAt": "2026-12-06T18:09:27.000Z",
+   "original": "APAC Holds Top Share As Luxury Perfume Market Targets $25b",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "APAC Holds Top Share As Luxury Perfume Market Targets $25b",
+    "en": "APAC Holds Top Share As Luxury Perfume Market Targets $25b"
+   },
+   "summary": {
+    "ar": "APAC Holds Top Share As Luxury Perfume Market Targets $25b",
+    "en": "APAC Holds Top Share As Luxury Perfume Market Targets $25b"
+   }
+  },
+  {
+   "id": "nc7y893",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFpGbE9NMDhDMk5ZUU1zM3JmdG9aZU1lb2VjdGZqQ08xbjloQzI3enlYU2F3SWk5Z0tWNG4tSTJ0dE4zLURGRy1YbXlYM1FtNV9TOG9pc1c3U0xFRnYxR250V2liVTRtbEUyZHNlV3o2Zi1WeG1YMlpFNHBPTnBIM1VxaU42ODhlTVlJeGZpa3pIT1ktankwVmg3QVdCSHN0YmhxZ0plc3dwUWxXYjktOE5aMERrbVl4U1d1Rl9mUnNUbXhqbTVvdVplRlAyMjdsdHc?oc=5",
+   "source": "Le Parisien",
+   "publishedAt": "2026-12-06T16:00:00.000Z",
+   "original": "Six parfums français aux notes inattendues à offrir à Noël",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Six parfums français aux notes inattendues à offrir à Noël",
+    "en": "Six parfums français aux notes inattendues à offrir à Noël"
+   },
+   "summary": {
+    "ar": "Six parfums français aux notes inattendues à offrir à Noël",
+    "en": "Six parfums français aux notes inattendues à offrir à Noël"
+   }
+  },
+  {
+   "id": "npt487f",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZkZyUFFza2pmbk14NFpHd1hSZ3locEhZVFRCUW1XX1hEVmFpSnc0bVRjei1rSldmSkw1ODhsQ1F3cHhtNjh4dEY3RFI5THc0V1hKRVdHOWE5STkyUWNadmpsR1h0aUlJVjdIVzJn?oc=5",
+   "source": "Manila Bulletin",
+   "publishedAt": "2026-12-06T14:17:34.000Z",
+   "original": "Six local fragrances to try next",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Six local fragrances to try next",
+    "en": "Six local fragrances to try next"
+   },
+   "summary": {
+    "ar": "Six local fragrances to try next",
+    "en": "Six local fragrances to try next"
+   }
+  },
+  {
+   "id": "n89kaa0",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTRlS0UyVUpjTnpPVVo0c1Z1OXRydl9WQU0xbk9GVTluUmwwci1DQUxQX3NUaS1yREs0eDFjN1dvTlZ1cm1zNXQxVVJ3UXhkZUhBRnV6cGxHZkxEXzhnRTRmWkh5R2dhRUNzN0NHRV9uQ3RtVEZUNzF3bE04ZzhnYzhBYXd1VjgwcmZlOXROYUd3eXRlWXdmUkdMcmhYaE42OUliNnBtRzd6VExUZ2xLSzBFak14V2k5b1ZQZURJMG5rdjc1a2xWYk41ZjVzX3o1ZkZxcg?oc=5",
+   "source": "Les Echos",
+   "publishedAt": "2026-12-06T14:05:07.000Z",
+   "original": "Mona Kattan, fondatrice de Kayali : « Dubaï, c'est un super terrain de jeu pour la parfumerie »",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Mona Kattan, fondatrice de Kayali : « Dubaï, c'est un super terrain de jeu pour la parfumerie »",
+    "en": "Mona Kattan, fondatrice de Kayali : « Dubaï, c'est un super terrain de jeu pour la parfumerie »"
+   },
+   "summary": {
+    "ar": "Mona Kattan, fondatrice de Kayali : « Dubaï, c'est un super terrain de jeu pour la parfumerie »",
+    "en": "Mona Kattan, fondatrice de Kayali : « Dubaï, c'est un super terrain de jeu pour la parfumerie »"
+   }
+  },
+  {
+   "id": "n1jh6nrg",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYWxYV0pza0NGSy1vWFpGWjlFN0tGT3VRSF94Wmh5VE1idmw0cWJoSklMVUNhQ1lDMnppX3B4MnVMUnVldFNqNlM3ZFY3dnhlbTlPOVVnU0hKMkI0dXF6NVN1bkJtaXdiMUdkT1JUTFVOeTNlUmFLZU5YMnRudmVoeE8wd0RjbzVqOVJRczdR?oc=5",
+   "source": "The Zoe Report",
+   "publishedAt": "2026-12-06T13:00:25.000Z",
+   "original": "These Celeb Fragrance Campaigns Live In Our Heads Rent-Free",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "These Celeb Fragrance Campaigns Live In Our Heads Rent-Free",
+    "en": "These Celeb Fragrance Campaigns Live In Our Heads Rent-Free"
+   },
+   "summary": {
+    "ar": "These Celeb Fragrance Campaigns Live In Our Heads Rent-Free",
+    "en": "These Celeb Fragrance Campaigns Live In Our Heads Rent-Free"
+   }
+  },
   {
    "id": "n95pcs3",
    "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQZlE5VkFhVDFLcHI4bWRVZGpfS3dick9QUG13SXcwTFZQdGpUMVZ4dGFWMHZIY1VPUzZJbkFlcGQ4RlhNV3pLVmxGQTVxN3ROUFFaYXBjQk5XUkh2RVViME9BYzMzOEczVzExbFZjUWdrZjBqOEVkNm1PaVZwOEFWWTVZR3hyVzVfWVpTSDFKRERXT1dDWHhQcGtUQ1VQSGdnQlVQX1dWWVJvNnQ2Z3hDZmhFYWlIY0VtdElFOUo0cTIyMUFoZ2ZVdWdIQ3BEN3hTc0JTRnNfU2NuQVpQaW1lTkJpSWpMbVlwV3NCdWdzUjBMRHRkQTF4ZW5fSk4xbVRJdEt4elNlWXNZQ290YUM1dnBJczVXX0hmdnNXYTFaUHI1bkRQSzVpVEZJbWJhYUFRTlVvN3IwbHFvTU44T1VUSS1oVC1JLWZIcFFVakdzWkQ5SXRQUUllZURzWnoyNm0yT09LaVlvODNwTXpmZjdsbmRtWC1PSEc4SHMzelNNS2t0WF9mclZNYk5DcXEySGZ3UF9BaDkycVRlNXVUWUtJS3BKRkVVN2VWNlhyYm84OUpYNG1pWmZxWDN1NmJHY21lYjlqRldweTZObUV5U2ljM1R4dkJjNzlCdXVsRVktaER1b1g1V1ZYcGRROXN1SXhFdWtVOGUzYXkwb2YtYzhjWi03MTRkb3lwd3dHc3QxbDdFaVd5N0kwY0hjQlliNVJ5Q0ZETjdXTmxoOTFqbnRXUFFPMEVsWGNhWVFUdmxnTGpnU21MY2tzU05BMGNtSHBXSlpZSkVRRXVQZDFpVkZJVDhoaE1JM3Mza203WnFqZnNWSlFNcUxiS0l2a3h0V2c?oc=5",
@@ -149,7 +289,7 @@
    "id": "n1u3nepu",
    "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxQZThFaWVWYktiX2t6MU9uRVo0akc0WmJKdTdPLUVkbU0zUEs4UTB1alNBM3pldEVrLU9uRXhuUFBtS2hlamV6VEtjUFJlRGlCU2VRd0hvZDh1QV9SMXdOM0QzWk9IeVhUY3poNHpKbE5IY1hLQWZpb294MlN5XzlXeDNWZGVRV3hFSHVIZGR6N19pZEhYOVdGRGNIYm1uQ1ZZZlo0d19YQ1VuTkVHMXV4SFlXa3h5OXJWWC1lN1ZfTGJRYTJHUTR6V1VnckptYmZvZEw5bUE2eFByQS1FYUZJYjhldkJ4anBEb0hZODVhSzBuN3hLX25XcDZoVjItcVJ1SG44VWYxcngxM2JwVVNxMGt2Nk1lYU9XUGZfR3FkNFpWQ0ZEcnQ2SjdMeWFlLUNDU1JOVlpOdkZtS0FRbmVjLTNJbXlzMXotRG5oWC1FRENUNHNnam1kZ1VHQ2h5Q2xISG1KVFBaMXVvMTdKOFA0XzE5Y0NrR002U0RGX3pNbU5DRi1RMHV3TE9POWJCZjN6Ty1JZ0NxMjNlZjVqSG1jekg4MmZwMFhiMHpDb2dRWkU0dG9LeWdMUHdRZm05UVI4UWJEQ3dMNW9DajBlQWRwSW5ieVYyTXBjbHNJQ1M1SHhVMjJmMVFCNE5VbTJQZ21SbU5kODM1ZUlOTXJHU2Qyakd6U3BXSGN2Q3pKWUJuaEI3YWs4aTJnd2I4eEl3VUo3cjZuVm9STlJtT0FqM01KZnNUZUJNZTRXQmd2bmxYYWVwQ0taTE9tclNxUGZQR21YS1dPVWZ2M3F1RUlnRzZWUlhldmRoaXlzSWNtdUxGU3hodjNQVUd3NjkyZ1I2N2k3aFZ1VXEyQkdvN2VqU2VvZFVYcjRoM1NPTEhDamozOXI?oc=5",
    "source": "مجلة هي",
-   "publishedAt": "2026-12-06T11:11:35.000Z",
+   "publishedAt": "2026-12-06T09:18:40.000Z",
    "original": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز",
    "lang": "ar",
    "category": "industry",
@@ -164,9 +304,27 @@
    }
   },
   {
-   "id": "nxq0rmp",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2ZfaHFfN29COGZRcFZ2aG1JdzByQkVJOUwtSzFWRG9NcVNXXzF5TXZBc3A3OF90bWdWa1FVbmhyQUgxRkVaQ05WUUx1djBUVjFQVGx0RVZwcEZXeUd0NjVtZWhOeVJCcHdqSDJHTkhmQkNyY2E3TnJIUlJyU2FxaW5EaS13djJManROdHdkT2I2UGdNcXA2TTZHRdIBmwFBVV95cUxOM2ZfaHFfN29COGZRcFZ2aG1JdzByQkVJOUwtSzFWRG9NcVNXXzF5TXZBc3A3OF90bWdWa1FVbmhyQUgxRkVaQ05WUUx1djBUVjFQVGx0RVZwcEZXeUd0NjVtZWhOeVJCcHdqSDJHTkhmQkNyY2E3TnJIUlJyU2FxaW5EaS13djJManROdHdkT2I2UGdNcXA2TTZHRQ?oc=5",
-   "source": "The Mirror",
+   "id": "n1v88cql",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbE1faHp5V0Z0Z3dZTm9pN20tZ3l1Y1RvcDZSV3JldFlZOG1LQ0pPQkE4YndEN0N3WktPeHBQYnZEVTFxZWgxbDVTblB6ZjJKa05ZeGtYUDlOVTJ0and6ZkxoWXl3Y3h5TU1pdFNNdDItY0s0Vm9nUHdTSTZkV2pQUFdON3Zab2NtbTNtSHZTVG1YMlJVenpfYTFNZHJnTy1BeFExenZlTkRtZzFWOGlhTnczRlZYNEFKMmYxckpHMHZJanY5YmtYaHVTUDNTazVVRU5iZQ?oc=5",
+   "source": "Oise Hebdo",
+   "publishedAt": "2026-12-06T09:15:09.000Z",
+   "original": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé",
+    "en": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé"
+   },
+   "summary": {
+    "ar": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé",
+    "en": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé"
+   }
+  },
+  {
+   "id": "nbwqw2r",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0g4ck5CSWxBTldDMExkX2Rjd2tsOFl2UW94R2dfdDVWQUprSG9IbjZvbUJjdl9mR042SUQ4eHJaWVFyYkE2WFNYZWh4UDdaNG9CTjJwb0FjVlhjdVNOckFBOGRyUE8yZjkwTnl2S0c4MFQtVjF4eHVsUmV3eWxTczNWZG5IVVdfQWFhbzZGMzV3eFhFMFHSAZsBQVVfeXFMTjNmX2hxXzdvQjhmUXBWdmhtSXcwckJFSTlMLUsxVkRvTXFTV18xeU12QXNwNzhfdG1nVmtRVW5ockFIMUZFWkNOVlFMdXYwVFYxUFRsdEVWcHBGV3lHdDY1bWVoTnlSQnB3akgyR05IZkJDcmNhN05ySFJSclNhcWluRGktd3YyTGp0TnR3ZE9iNlBnTXFwNk02R0U?oc=5",
+   "source": "Mirror",
    "publishedAt": "2026-12-06T07:35:00.000Z",
    "original": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
    "lang": "en",
@@ -236,42 +394,6 @@
    }
   },
   {
-   "id": "nckw8in",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOeU01cWtPTjBFTENjX01KdUVHdG9aVUY1d0F2TEVHQW9rZUFEQXRhd3Myc1pyZ1YzOG1jMDZ3LUwyWmRsR2NmMEozcUhTU25RemI2aTVSc2xiUU1ZckdXV3kzdmo3SHFPR2FvS3lGbXFNN3gwc3J1NkExOWRoamhIR01aTUZYUFlFVUVLWkVkcXhZaENmdHJYVVVzT3o1Zkw1YzFNMVF6OXhyUlhNOWlPVnFYbDYyaXlOYlFUM3lDYjhjRHFWNzgtSlBUY1J4U1pyNjdJRXloM0VyMnFCTHhWaXRGYlN3NXRzeGNWMmZkUlJyYXNyTDhPaWFjbS1RdUlTczhmWWNjOENib3hKT1RNajJ0V1piQmdlQTlnRFBabmNWbUp5VHRNM1NEdjVZNHBIR0NPTEkxaHdSWXJyQWxDTnZWajVlZXNkS3I0YQ?oc=5",
-   "source": "إقرأ نيوز",
-   "publishedAt": "2026-12-06T05:01:05.000Z",
-   "original": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
-    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
-   },
-   "summary": {
-    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
-    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
-   }
-  },
-  {
-   "id": "nivaq2o",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XckZVMnhRZ1JVOThTYTk4a2tWY2ZwWi02OFU5YnYyTmZudDhNbTl2VWs1Qnh3WlpQVV9kanhnYl9hR0NqaXdEcUt3?oc=5",
-   "source": "بوابة مولانا",
-   "publishedAt": "2026-12-06T05:00:26.000Z",
-   "original": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
-    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
-   },
-   "summary": {
-    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
-    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
-   }
-  },
-  {
    "id": "nryrnke",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVE1mZG5lV25ZeGNQQ3N6ZUlLMEZhZHpSOW9RVVRZVEctenIxSXd0THhpd25aYnA5ajVhWGJPaUlSMlhWOXRDSlNMbktMXzNoS29IRlVodVd0UFljM1Y1N0JYTmZIODVPVlE0ank4dVdvbDhZSTRv0gF8QVVfeXFMTWZZOEJwSVMxNUtUT2QzMncyNXJSaXVRdVB0S2pDSUsxejdJc3FMVHgzMVl6MjdoRkFTbTdsTjdfel9nZEk3NENrSUNBRGpTamdKS2ppR2xObFBHQjYxMVA2dEY3WVF3VjhMaGdBc1FZQjZjR21QNllCUHg1Sw?oc=5",
    "source": "Brand Spur",
@@ -290,8 +412,26 @@
    }
   },
   {
-   "id": "n1td7699",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWljOVgxTnJkRTdHZU5TcF9OQXRaaHdTUVhPUjhIZmdhSFpHWmRaSjBzZUg0NFA2UU81ZUFOSjk0YTBhanVPbExwMzUtMldpZ2JTYUwxc2Y3YV9iOTV6UXdPYURGekFFbmh2Z0otNGJYODZReGlFNnBPdzJDdnROb245czl0WHZJbURIY0E5MXo0Mm8?oc=5",
+   "id": "n1df19q9",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjVFS0tqbmZ0a09GdFZEbDNNTHhWdE9veXMwdkNjR1pMamJ5aFMtcWRUWU8tVEU0YVlFUUdJejFtRE84dnpQUENRYU1FRXZRTExnU241aVlnZ3lsTmVZTEgtdnZoSUtMR0I0UEx2WTNyY3VpY05VVkZIOE11OVd4VVh1bmw5bUpWTE5TTGtvT0FxcklldUpqdWJOTzdnaDdtS3N0dmJ4TWFkaXcxeld3SUdscGZmUQ?oc=5",
+   "source": "WWD",
+   "publishedAt": "2026-12-06T00:00:52.000Z",
+   "original": "Scentbird Is Leading the Charge In Personalized Fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Scentbird Is Leading the Charge In Personalized Fragrance",
+    "en": "Scentbird Is Leading the Charge In Personalized Fragrance"
+   },
+   "summary": {
+    "ar": "Scentbird Is Leading the Charge In Personalized Fragrance",
+    "en": "Scentbird Is Leading the Charge In Personalized Fragrance"
+   }
+  },
+  {
+   "id": "n1yf1raj",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWljOVgxTnJkRTdHZU5TcF9OQXRaaHdTUVhPUjhIZmdhSFpHWmRaSjBzZUg0NFA2UU81ZUFOSjk0YTBhanVPbExwMzUtMldpZ2JTYUwxc2Y3YV9iOTV6UXdPYURGekFFbmh2Z0otNGJYODZReGlFNnBPdzJDdnROb245czl0WHZJbURIY0E5MXo0Mm_SAZgBQVVfeXFMTzdVOVd1UkhGWlNxSk5Idl9yY3lSckxnUXlobV9yTk9MUjV3c25feEVFTUJqb181Q0pzbDIzN1RGOUhoQjl3c0c2NEhLQ3huSlEtU0d6S1dLN2hKekdZbWRkN0lqS3ktb3JnNHhPS3NPOEYxN3FjUG5CZWRRcGJaMUptMXBLVExiTEFqYzRoTGFyUFo5Ukw1SGg?oc=5",
    "source": "العربي الجديد",
    "publishedAt": "2026-12-05T23:53:38.000Z",
    "original": "عودك رنّان",
@@ -341,6 +481,42 @@
    "summary": {
     "ar": "Smelling through time at Fragrance Vault: An account of experiencing three iterations of Caron Tabac Blond from 1950s to present day The post Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day) appeared first on ÇaFleureBon Perfume Blog .",
     "en": "Smelling through time at Fragrance Vault: An account of experiencing three iterations of Caron Tabac Blond from 1950s to present day The post Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day) appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nckw8in",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOeU01cWtPTjBFTENjX01KdUVHdG9aVUY1d0F2TEVHQW9rZUFEQXRhd3Myc1pyZ1YzOG1jMDZ3LUwyWmRsR2NmMEozcUhTU25RemI2aTVSc2xiUU1ZckdXV3kzdmo3SHFPR2FvS3lGbXFNN3gwc3J1NkExOWRoamhIR01aTUZYUFlFVUVLWkVkcXhZaENmdHJYVVVzT3o1Zkw1YzFNMVF6OXhyUlhNOWlPVnFYbDYyaXlOYlFUM3lDYjhjRHFWNzgtSlBUY1J4U1pyNjdJRXloM0VyMnFCTHhWaXRGYlN3NXRzeGNWMmZkUlJyYXNyTDhPaWFjbS1RdUlTczhmWWNjOENib3hKT1RNajJ0V1piQmdlQTlnRFBabmNWbUp5VHRNM1NEdjVZNHBIR0NPTEkxaHdSWXJyQWxDTnZWajVlZXNkS3I0YQ?oc=5",
+   "source": "إقرأ نيوز",
+   "publishedAt": "2026-12-06T05:01:05.000Z",
+   "original": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
+    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
+   },
+   "summary": {
+    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
+    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
+   }
+  },
+  {
+   "id": "nivaq2o",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XckZVMnhRZ1JVOThTYTk4a2tWY2ZwWi02OFU5YnYyTmZudDhNbTl2VWs1Qnh3WlpQVV9kanhnYl9hR0NqaXdEcUt3?oc=5",
+   "source": "بوابة مولانا",
+   "publishedAt": "2026-12-06T05:00:26.000Z",
+   "original": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
+    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
+   },
+   "summary": {
+    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
+    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
    }
   },
   {
@@ -434,24 +610,6 @@
    }
   },
   {
-   "id": "n1im8wr1",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XeVhKRy1tMzM4TzRnUGJGNmxEbE9oM1ZJRmFfZkJQUHhDZFM0WW43cU5jbG9JTDIyVG12azFDMUQ5OHI4QVMweFdoRDZqM0Fmdk1Kd3NmV25rbzhjRHAzR2FrcDM3dWxGMzJ5RnFoeVVBSV85WGF6TzJJQjY?oc=5",
-   "source": "الإمارات اليوم",
-   "publishedAt": "2026-12-05T18:36:39.000Z",
-   "original": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى",
-   "lang": "ar",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى",
-    "en": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى"
-   },
-   "summary": {
-    "ar": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى",
-    "en": "«الصحة» الكويتية تحظر التبغ والعطور والبخور في غرف المرضى"
-   }
-  },
-  {
    "id": "n1ecnfbd",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzNONFNNQVMwNFB6M3pKYVl0NWRHdHZCd3czYk9SX0tXRkhBQ0R0WGlERks5aGFsYlRiSmwtckprTU45a3paQi15WENxRGkzTk83SnNETVBXQ1pvcnJXMy0yTUdtbFJhWkk3dFNtUHRVNV9yeXBJUGpPc2JfcFFGc25UUnhQOThSZ2tCbm05QlUzc2JOUS1Tdg?oc=5",
    "source": "Canal Zoom",
@@ -503,168 +661,6 @@
    "summary": {
     "ar": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
     "en": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes"
-   }
-  },
-  {
-   "id": "nbd9kuj",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UdGIybU1YR21TX1FFbFF0eEZMOGdobHdvakcyOVZnWkxJdkdLLWQ1WG5wRlk1TXRoRFVCOENUZnliamVjM1NBazVCY0J2YnB6S1RuZ0Vzemw2THBBazdfb1d2MXNzbndlUVNHNnVUM1ZzaVJRRjZDODlR?oc=5",
-   "source": "Pixelfy.me",
-   "publishedAt": "2026-12-05T14:35:05.000Z",
-   "original": "Top 5 Best Lavender Essential Oil Diffuser 2026",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Top 5 Best Lavender Essential Oil Diffuser 2026",
-    "en": "Top 5 Best Lavender Essential Oil Diffuser 2026"
-   },
-   "summary": {
-    "ar": "Top 5 Best Lavender Essential Oil Diffuser 2026",
-    "en": "Top 5 Best Lavender Essential Oil Diffuser 2026"
-   }
-  },
-  {
-   "id": "n1n1t53z",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPb01mWG5mbWpKRV9RYW9sZFFtMU50cjVPWWtiZHBTeHdyU0xfUEM3UFhnMy1DQ0JVeUdjQl8zV1hyamhQQ1lFTWtndnNsMFIydkk5UGZ4alI1Qk9tQkNmRGkyaHduYlZhQ1ZQYzUwR1FWdlFiOXVkOHgweVZ6VW9NTVFOMzkxd25ZVnc1OWpQRmxOOGpGNWhuNEd4SVZ4TUdOOGlNb3BqWkI3b21QOVpfOFoxZ0tFM1VTRnlQc09meGo0Q2lmN1BIMUMxNjZzZUxXUEdzS3R3dVV5ZVBhUFp3eERJd1hVWWJ1ZUlEZ0NyWTdOTDA?oc=5",
-   "source": "Doctissimo",
-   "publishedAt": "2026-12-05T14:00:57.000Z",
-   "original": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro",
-   "lang": "fr",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro",
-    "en": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro"
-   },
-   "summary": {
-    "ar": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro",
-    "en": "Parfums femme : ce classement dévoile les 5 fragrances les plus recherchées en 2026, avec une surprise rétro"
-   }
-  },
-  {
-   "id": "n11s7q8y",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoWGJNQUtpWEdNXzdRbEh0RkVjZTBuNlFyVG0xUlpZYjhoVFpJc0Z6VGJ0V3lnYzkyTGYwc0V5TDJ0bk9MMWdHd080TmVwNzJl0gFWQVVfeXFMTkQ1bTFSVHhUVS1jVFJrRzFhcUVrU0p3bTFGaGEyQVpiQWJnNDJyWnF2WmJ2d3ZsYmVyTnZaT2pqakVIcEJKT2FObWVmYVllYkdNN2taNGc?oc=5",
-   "source": "جريدة الجريدة الكويتية",
-   "publishedAt": "2026-12-05T13:03:00.000Z",
-   "original": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا",
-    "en": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا"
-   },
-   "summary": {
-    "ar": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا",
-    "en": "الراشد والعماني يستعيدان أجواء الثمانينيات بمسرح العود في المارينا"
-   }
-  },
-  {
-   "id": "n6x1r2o",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrZW1fVGdzazFDV216S0NVbUhJazFaY3llUTJYOEcyRDhhanR6eFlha3JLOUIyclVSWVJMcEpxQXVfMjl6eHVlb2tvVGk1NlNFLXVjWTFqT1U4dw?oc=5",
-   "source": "العين الإخبارية",
-   "publishedAt": "2026-12-05T12:19:12.000Z",
-   "original": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية",
-    "en": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية"
-   },
-   "summary": {
-    "ar": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية",
-    "en": "من رائحة الدم إلى الحبر والدخان.. عطور غريبة تقتحم الأسواق اليابانية"
-   }
-  },
-  {
-   "id": "n1uyhp33",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNGlMYTktWnlmT3ZBRHppdUVXN3BndjNXeFBoYjRWRm1ReFFSRzVuQTBXT25wTG1lb3VpaHJfOUkyM0hVNEcxNmFVTzh5cDFEMlduU184VDRwcFBKWm81ZDl5bmh3SnZFN3pkaFNIMHUtSmdnMkxxZE13MFhmOFlLSV9KZ0J6azVvU1VObmpUWnpvLUsyM2dSUGhuUFZ3ZkhOMDJOTmdOeDM3Rk9JMTRoZkFuSm9HQjE3NmtUdHl4TndoTVZiX3RmTE9xYV9hT1hfRkUzSDdiZw?oc=5",
-   "source": "Cincinnati Enquirer",
-   "publishedAt": "2026-12-05T12:13:02.000Z",
-   "original": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials",
-    "en": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials"
-   },
-   "summary": {
-    "ar": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials",
-    "en": "Scentopia Sentosa Perfume-Making Experience Featured on Mastercard Priceless Specials"
-   }
-  },
-  {
-   "id": "ngwobqx",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0FmR3ZtZXNiTG5fN0lzRUZaNFJUSGlETFlHRUY1bkc5bzgxYjhRMnVub09WZ1hmNE0xZWFvVjFtMUYwRzBEeTlhMzA4eVlGdEVxWXBrS1lwZzBvOFlIZlhINHZ6R252aXhuY3hVVTYwUnJMM2pQcENnMVBlR1FSVDhRd09CdEN0MUdVUU1HanZiN3pUR2Q0ZTB6ZEp0Q081UU1QTjVEa25FMGpBb3lRQWZTY0Znck9mRC12NmhB?oc=5",
-   "source": "DFNI",
-   "publishedAt": "2026-12-05T10:24:55.000Z",
-   "original": "Niche fragrances: Curated discovery in Middle East and Africa",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Niche fragrances: Curated discovery in Middle East and Africa",
-    "en": "Niche fragrances: Curated discovery in Middle East and Africa"
-   },
-   "summary": {
-    "ar": "Niche fragrances: Curated discovery in Middle East and Africa",
-    "en": "Niche fragrances: Curated discovery in Middle East and Africa"
-   }
-  },
-  {
-   "id": "n16gs5ri",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdS1LZ2s2ZXV6NXhFaTdIZGp3Nm5hMUdOMEpsUXJEaWh0RDQ3UXI0b3BKMjVCcDMwSkhqUWQ3bXp1eVd2QWg3UVhKeEQ5QnhHd2g3RnZDbHRBc2tkY0pVdHpsdkFtUXN5Qi1jV0RZeENFNHpncmZrQjlpcklCOWp0MmdWVExzV1M2RW9nVFN5Y0p5elZuNU9kZUF0UkYtM0xWVUVYQWRDSkUyNTlVRmMyZmRMN2Uxc3VSR0VLVg?oc=5",
-   "source": "Trend Hunter",
-   "publishedAt": "2026-12-05T09:43:51.000Z",
-   "original": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now",
-    "en": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now"
-   },
-   "summary": {
-    "ar": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now",
-    "en": "Why the Fresh, Green Scent of Tomato Leaves Is Taking Over Fragrance Right Now"
-   }
-  },
-  {
-   "id": "n1bco9hy",
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPSHhyNFBVNGR2UEhFeGloUnE3TEtNbzhMT0dfb3RpRVFBMnBxekE5Yk0xUFRwcC0wNzZ0N0VVMW83dWN2RWVlaDlRdGVqOTVLRzZPb2VjSnA0SWFUajdWUGVFVUVZd0hsUDBHRE9SX3U4bEp4Q092TnZpTU9ZejNNUkRSWk5naVhoYTNIQW9LN2hQM2c3dmctdmNpeFdidUc4MzVheGFOU3IzeEpxdXh6R0k3OS1xUVhUdGpMQXNTUmxvVE5QZnVrRmhtSGZZODVuc01sclJhODRzQTh6a1l3dmp0WGRSd2RCNjBJOEViYmU5TTBHLXJoRlpPNUNVQWFwUVFxMWVmNTlmN1NVdHhOdVhkSUY1WHJtZmJyQmlDZERnWktjOENyb2tqNURBWnRoRmtlNGhZNEU3Nkp6Ujh0MklpOTlmaXFsdGUxNFBJalJKZmdEc0RFU2hJcUZxTGE4NHJXYTlxWG84Q05zbjY5UGUxeGtiMHM?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "publishedAt": "2026-12-05T09:39:10.000Z",
-   "original": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان",
-    "en": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان"
-   },
-   "summary": {
-    "ar": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان",
-    "en": "رائحة الدم والحبر والدخان.. عطور تحكي القصص وتستحضر الذكريات في اليابان"
-   }
-  },
-  {
-   "id": "nvovkcc",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91OVp0bkV0dWNjZHotSXgxQjNvQmkxU3UzMnB4T0VGZElZZ2ljVVFnUnNrN2ZpZ3g0Z091RnBlTzB3TnZOT2NXYkNjeUxhdw?oc=5",
-   "source": "التعمير",
-   "publishedAt": "2026-12-05T08:40:28.000Z",
-   "original": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
-    "en": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية"
-   },
-   "summary": {
-    "ar": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
-    "en": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية"
    }
   }
  ]
