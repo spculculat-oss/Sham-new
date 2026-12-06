@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T20:52:52.672Z",
+ "updatedAt": "2026-12-06T03:29:11.102Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 213,
-  "warn": 901,
+  "ok": 203,
+  "warn": 911,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-05T20:52:06.810Z",
+  "at": "2026-12-06T03:28:18.764Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.8586,
+    "rate": 12.8679,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 12.8586,
+  "rate": 12.8679,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 3095,
+   "median": 3065,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 45886
+  "durationMs": 52359
  },
  "items": [
   {
@@ -6133,14 +6133,80 @@
    "page": "p/snow-white-200ml-for-man-silver-mountain-566.html"
   },
   {
+   "sku": "ARD-567",
+   "id": 567,
+   "name": "Midnight Oud by Ard Al Zaafaran 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/midnight-oud-by-ard-al-zaafaran-100ml-edp-men-567.html"
+  },
+  {
+   "sku": "ARD-568",
+   "id": 568,
+   "name": "Ahlam Al Arab EDP 80 ml Ard Al Zaafaran",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ahlam-al-arab-edp-80-ml-ard-al-zaafaran-568.html"
+  },
+  {
+   "sku": "ZIM-569",
+   "id": 569,
+   "name": "Happy Oud by Zimaya 100ml Extrait Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/happy-oud-by-zimaya-100ml-extrait-unisex-569.html"
+  },
+  {
+   "sku": "MAI-570",
+   "id": 570,
+   "name": "Pride by Maison Alhambra 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/pride-by-maison-alhambra-100ml-edp-women-570.html"
+  },
+  {
    "sku": "AFN-571",
    "id": 571,
    "name": "Supremacy In Heaven by Afnan Perfumes – 100 ml for Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/supremacy-in-heaven-by-afnan-perfumes-100-ml-for-men-571.html"
+  },
+  {
+   "sku": "MAI-572",
+   "id": 572,
+   "name": "Terra by Maison Alhambra – 50 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/terra-by-maison-alhambra-50-ml-unisex-572.html"
+  },
+  {
+   "sku": "ARD-573",
+   "id": 573,
+   "name": "Oudi by Ard Al Zaafaran – 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oudi-by-ard-al-zaafaran-100-ml-for-men-573.html"
   },
   {
    "sku": "MAI-574",
@@ -6152,6 +6218,16 @@
     "غير متوفر عند المورد"
    ],
    "page": "p/alpine-homme-sport-by-maison-alhambra-men-100ml-574.html"
+  },
+  {
+   "sku": "ZIM-575",
+   "id": 575,
+   "name": "Evolution by Zimaya 100ml EDP For Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/evolution-by-zimaya-100ml-edp-for-men-575.html"
   },
   {
    "sku": "AFN-576",
@@ -6166,11 +6242,23 @@
    "page": "p/9-am-by-afnan-100-ml-edp-unisex-576.html"
   },
   {
+   "sku": "ZIM-577",
+   "id": 577,
+   "name": "Hayam by Zimaya 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hayam-by-zimaya-100ml-edp-women-577.html"
+  },
+  {
    "sku": "ARD-578",
    "id": 578,
    "name": "Qaed Al Fursan by Ard Al Zaafaran 50ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/qaed-al-fursan-by-ard-al-zaafaran-50ml-578.html"
@@ -6181,6 +6269,7 @@
    "name": "Instinct Noir Deodorant Body Spray 200mL Grandeur unisex",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6192,6 +6281,7 @@
    "name": "Leyden by Maison Alhambra Eau De Parfum 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6203,6 +6293,7 @@
    "name": "Chic Velvet Pink Secret for Women 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6214,6 +6305,7 @@
    "name": "Opera Rouge by Maison Alhambra for Women 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6225,6 +6317,8 @@
    "name": "Rave Now 50ml EDP for Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/rave-now-50ml-edp-for-men-583.html"
@@ -6235,6 +6329,7 @@
    "name": "Muheeb Perfume Man by Al Wataniah 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/muheeb-perfume-man-by-al-wataniah-100ml-584.html"
@@ -6245,9 +6340,20 @@
    "name": "Cashmere Luxe 100ml by Grandeur",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/cashmere-luxe-100ml-by-grandeur-585.html"
+  },
+  {
+   "sku": "ZIM-586",
+   "id": 586,
+   "name": "Zimaya Grandeur 100ml EDP for Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/zimaya-grandeur-100ml-edp-for-unisex-586.html"
   },
   {
    "sku": "RUE-587",
@@ -6255,6 +6361,8 @@
    "name": "Pride Pour Homme Rue Broca 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/pride-pour-homme-rue-broca-100ml-edp-587.html"
@@ -6265,9 +6373,21 @@
    "name": "Arome de Reverie by Volare – 100 ml for Her",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/arome-de-reverie-by-volare-100-ml-for-her-588.html"
+  },
+  {
+   "sku": "MAI-589",
+   "id": 589,
+   "name": "La Vivacite by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/la-vivacite-by-maison-alhambra-100ml-edp-589.html"
   },
   {
    "sku": "GRA-590",
@@ -6275,6 +6395,7 @@
    "name": "Levin Angel Deodorant Body Spray 200mL Grandeur unisex",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6286,6 +6407,7 @@
    "name": "Noire Deodorant Body Spray 200mL Grandeur Man lather",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
