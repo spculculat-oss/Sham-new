@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T03:29:11.102Z",
+ "updatedAt": "2026-12-06T13:55:42.405Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 203,
-  "warn": 911,
+  "ok": 196,
+  "warn": 918,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-06T03:28:18.764Z",
+  "at": "2026-12-06T13:54:39.732Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -25,23 +25,23 @@
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
-    "listingProducts": 1048,
+    "listingProducts": 1000,
     "listingOnly": 0,
-    "listingComplete": true,
+    "listingComplete": false,
     "added": 0,
     "refreshed": 25,
     "failed": [],
     "failedCount": 0,
     "viaShaheen": 0,
     "deferred": 0,
-    "gone": 15
+    "gone": 0
    }
   ],
   "rate": 12.8679,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 3065,
+   "median": 3055,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 52359
+  "durationMs": 62714
  },
  "items": [
   {
@@ -1075,6 +1075,7 @@
    "name": "Hawas Crystelle by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-crystelle-by-rasasi-100ml-edp-87.html"
@@ -1085,6 +1086,7 @@
    "name": "Hawas Pink by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-pink-by-rasasi-100ml-edp-88.html"
@@ -1105,6 +1107,7 @@
    "name": "Hawas Elixir by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-elixir-by-rasasi-100ml-edp-90.html"
@@ -1115,6 +1118,7 @@
    "name": "Hawas Glitz by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-glitz-by-rasasi-100ml-edp-91.html"
@@ -6414,11 +6418,22 @@
    "page": "p/noire-deodorant-body-spray-200ml-grandeur-man-lather-591.html"
   },
   {
+   "sku": "ALW-592",
+   "id": 592,
+   "name": "Nawal Fluorite by Al Wataniah 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/nawal-fluorite-by-al-wataniah-100ml-edp-592.html"
+  },
+  {
    "sku": "GRA-593",
    "id": 593,
    "name": "League Deodorant Body Spray 200mL Grandeur Man",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6430,6 +6445,7 @@
    "name": "Madrone 200ml For Her deodorant",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6441,6 +6457,7 @@
    "name": "Brulant Oud Maison Alhambra for Men 100ml",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/brulant-oud-maison-alhambra-for-men-100ml-595.html"
@@ -6451,6 +6468,7 @@
    "name": "Above the Clouds by Volare 100 ml Men",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/above-the-clouds-by-volare-100-ml-men-596.html"
@@ -6461,10 +6479,21 @@
    "name": "La Vie Femme Pink Deodorant Body Spray 200mL Grandeur woman",
    "status": "warn",
    "issues": [
+    "صورة واحدة فقط",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/la-vie-femme-pink-deodorant-body-spray-200ml-grandeur-woman-597.html"
+  },
+  {
+   "sku": "ZIM-598",
+   "id": 598,
+   "name": "Reserved Black Cedar by Zimaya EDP 100 ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/reserved-black-cedar-by-zimaya-edp-100-ml-598.html"
   },
   {
    "sku": "MAI-599",
@@ -6472,6 +6501,7 @@
    "name": "Maitre De Blue by Maison Alhambra 100ml for Men",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/maitre-de-blue-by-maison-alhambra-100ml-for-men-599.html"
@@ -6482,9 +6512,43 @@
    "name": "Armaf Odyssey Homme 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/armaf-odyssey-homme-100ml-edp-men-600.html"
+  },
+  {
+   "sku": "ZIM-601",
+   "id": 601,
+   "name": "Oscar by Zimaya 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oscar-by-zimaya-100ml-edp-men-601.html"
+  },
+  {
+   "sku": "ARD-602",
+   "id": 602,
+   "name": "Hayaati by Ard Al Zaafaran 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hayaati-by-ard-al-zaafaran-100ml-edp-women-602.html"
+  },
+  {
+   "sku": "VOL-603",
+   "id": 603,
+   "name": "Vanilla 70 Kenzie by Volare – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/vanilla-70-kenzie-by-volare-100-ml-for-women-603.html"
   },
   {
    "sku": "MAI-604",
@@ -6492,9 +6556,33 @@
    "name": "Infini Musk by Maison Alhambra – 100 ml Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/infini-musk-by-maison-alhambra-100-ml-unisex-604.html"
+  },
+  {
+   "sku": "ZIM-605",
+   "id": 605,
+   "name": "Charisma Pour Homme by Zimaya 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/charisma-pour-homme-by-zimaya-100ml-edp-men-605.html"
+  },
+  {
+   "sku": "ALW-606",
+   "id": 606,
+   "name": "Sevilla by Al Wataniah 75ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sevilla-by-al-wataniah-75ml-edp-women-606.html"
   },
   {
    "sku": "ARM-607",
@@ -6502,6 +6590,8 @@
    "name": "Rugir Lions Club by Armaf 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/rugir-lions-club-by-armaf-100ml-edp-men-607.html"
@@ -6512,6 +6602,8 @@
    "name": "Club De Nuit Woman by Armaf 105ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/club-de-nuit-woman-by-armaf-105ml-edp-608.html"
@@ -10125,6 +10217,8 @@
    "name": "Anatolia Absolus Les Extraits by French Avenue Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/anatolia-absolus-les-extraits-by-french-avenue-unisex-1112.html"
@@ -10135,6 +10229,8 @@
    "name": "Shadow Absolus by French Avenue Extrait Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/shadow-absolus-by-french-avenue-extrait-unisex-1113.html"
@@ -10145,6 +10241,8 @@
    "name": "Unknown Absolus Les Extraits by French Avenue",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/unknown-absolus-les-extraits-by-french-avenue-1114.html"
