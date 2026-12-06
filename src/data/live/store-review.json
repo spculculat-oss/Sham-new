@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T13:55:42.405Z",
+ "updatedAt": "2026-12-06T22:04:01.999Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 196,
-  "warn": 918,
+  "ok": 183,
+  "warn": 931,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-06T13:54:39.732Z",
+  "at": "2026-12-06T22:03:16.000Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -25,23 +25,23 @@
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
-    "listingProducts": 1000,
+    "listingProducts": 1048,
     "listingOnly": 0,
-    "listingComplete": false,
+    "listingComplete": true,
     "added": 0,
     "refreshed": 25,
     "failed": [],
     "failedCount": 0,
     "viaShaheen": 0,
     "deferred": 0,
-    "gone": 0
+    "gone": 15
    }
   ],
   "rate": 12.8679,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 3055,
+   "median": 3045,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 62714
+  "durationMs": 46030
  },
  "items": [
   {
@@ -1129,7 +1129,9 @@
    "name": "Hawas Private Luceo by Rasasi Extrait de Parfum 100ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/hawas-private-luceo-by-rasasi-extrait-de-parfum-100ml-92.html"
   },
@@ -1139,9 +1141,20 @@
    "name": "Hawas For Him Alpha by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-for-him-alpha-by-rasasi-100ml-edp-93.html"
+  },
+  {
+   "sku": "LAT-094",
+   "id": 94,
+   "name": "Ana Abiyedh Rouge Lattafa 60ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ana-abiyedh-rouge-lattafa-60ml-edp-94.html"
   },
   {
    "sku": "LAT-095",
@@ -1159,9 +1172,22 @@
    "name": "Fearless by Lattafa 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/fearless-by-lattafa-100ml-edp-men-96.html"
+  },
+  {
+   "sku": "LAT-097",
+   "id": 97,
+   "name": "Yara by Lattafa 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/yara-by-lattafa-100ml-edp-women-97.html"
   },
   {
    "sku": "LAT-098",
@@ -1169,6 +1195,8 @@
    "name": "Blue Oud Elixir by Lattafa 100ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/blue-oud-elixir-by-lattafa-100ml-edp-unisex-98.html"
@@ -1179,9 +1207,22 @@
    "name": "Beyond Precious by Lattafa 100ml EDP Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/beyond-precious-by-lattafa-100ml-edp-women-99.html"
+  },
+  {
+   "sku": "LAT-100",
+   "id": 100,
+   "name": "Bade'e Al Oud Black Exposed Lattafa 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/bade-e-al-oud-black-exposed-lattafa-100ml-100.html"
   },
   {
    "sku": "LAT-101",
@@ -1189,6 +1230,8 @@
    "name": "Jouri Lattafa Women 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/jouri-lattafa-women-100ml-edp-101.html"
@@ -1640,11 +1683,22 @@
    "page": "p/eclaire-by-lattafa-100ml-edp-women-141.html"
   },
   {
+   "sku": "LAT-142",
+   "id": 142,
+   "name": "Simply Oud by Lattafa 100ml EDP for Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/simply-oud-by-lattafa-100ml-edp-for-men-142.html"
+  },
+  {
    "sku": "ALR-143",
    "id": 143,
    "name": "French Coffee Al Rehab 100ml EDP Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/french-coffee-al-rehab-100ml-edp-women-143.html"
@@ -1655,6 +1709,8 @@
    "name": "Angel by LaMuse (Lattafa) – 100 ml for Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/angel-by-lamuse-lattafa-100-ml-for-women-144.html"
@@ -6609,14 +6665,102 @@
    "page": "p/club-de-nuit-woman-by-armaf-105ml-edp-608.html"
   },
   {
+   "sku": "MAI-609",
+   "id": 609,
+   "name": "Forbidden Love by Maison Alhambra 80ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/forbidden-love-by-maison-alhambra-80ml-edp-women-609.html"
+  },
+  {
+   "sku": "ARD-610",
+   "id": 610,
+   "name": "Dirham By Ard Al Zaafaran Perfume For Him 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/dirham-by-ard-al-zaafaran-perfume-for-him-100ml-610.html"
+  },
+  {
+   "sku": "ARD-611",
+   "id": 611,
+   "name": "Heibah by Ard Al Zaafaran 100ml For Her",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/heibah-by-ard-al-zaafaran-100ml-for-her-611.html"
+  },
+  {
+   "sku": "MAI-612",
+   "id": 612,
+   "name": "Pacific Blue by Maison Alhambra 80ml Man",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/pacific-blue-by-maison-alhambra-80ml-man-612.html"
+  },
+  {
+   "sku": "GRA-613",
+   "id": 613,
+   "name": "Calabria Cerulean by Grandeur Elite 50ml for Him",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/calabria-cerulean-by-grandeur-elite-50ml-for-him-613.html"
+  },
+  {
+   "sku": "GRA-614",
+   "id": 614,
+   "name": "Instinct Noir by Grandeur 100ml For Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/instinct-noir-by-grandeur-100ml-for-men-614.html"
+  },
+  {
    "sku": "RUE-615",
    "id": 615,
    "name": "Pride Intense Rue Broca 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/pride-intense-rue-broca-100ml-edp-men-615.html"
+  },
+  {
+   "sku": "ARD-616",
+   "id": 616,
+   "name": "Dirham Wardi by Ard Al Zaafaran 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/dirham-wardi-by-ard-al-zaafaran-100ml-edp-616.html"
+  },
+  {
+   "sku": "ARD-617",
+   "id": 617,
+   "name": "Sayaad Al Quloob by Ard Al Zaafaran – 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sayaad-al-quloob-by-ard-al-zaafaran-100-ml-for-men-617.html"
   },
   {
    "sku": "MAI-618",
@@ -6624,6 +6768,7 @@
    "name": "The Tux by Maison Alhambra 90ml EDP for Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/the-tux-by-maison-alhambra-90ml-edp-for-men-618.html"
@@ -6634,9 +6779,22 @@
    "name": "Rare Carbon by Afnan Perfumes – 100 ml for Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/rare-carbon-by-afnan-perfumes-100-ml-for-men-619.html"
+  },
+  {
+   "sku": "GRA-620",
+   "id": 620,
+   "name": "Paradox Gold by Grandeur Elite 100 ml Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/paradox-gold-by-grandeur-elite-100-ml-man-620.html"
   },
   {
    "sku": "MAI-621",
@@ -6644,6 +6802,8 @@
    "name": "Dark Aoud by Maison Alhambra 80ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/dark-aoud-by-maison-alhambra-80ml-edp-621.html"
