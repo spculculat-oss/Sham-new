@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T22:16:27.879Z",
- "nextUpdateAt": "2026-12-06T10:16:27.879Z",
+ "updatedAt": "2026-12-06T11:44:22.803Z",
+ "nextUpdateAt": "2026-12-06T23:44:22.803Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,11 +11,51 @@
  "sources": [
   {
    "name": "Vietnam.vn",
-   "count": 3
+   "count": 2
   },
   {
-   "name": "Now Smell This",
-   "count": 3
+   "name": "مونت كارلو الدولية",
+   "count": 1
+  },
+  {
+   "name": "مجلة هي",
+   "count": 1
+  },
+  {
+   "name": "The Mirror",
+   "count": 1
+  },
+  {
+   "name": "The Peninsula Qatar",
+   "count": 1
+  },
+  {
+   "name": "NYLON SINGAPORE",
+   "count": 1
+  },
+  {
+   "name": "إقرأ نيوز",
+   "count": 1
+  },
+  {
+   "name": "بوابة مولانا",
+   "count": 1
+  },
+  {
+   "name": "Brand Spur",
+   "count": 1
+  },
+  {
+   "name": "العربي الجديد",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "Everything-PR",
+   "count": 1
   },
   {
    "name": "IndexBox",
@@ -23,6 +63,10 @@
   },
   {
    "name": "القدس العربي",
+   "count": 1
+  },
+  {
+   "name": "The Hans India",
    "count": 1
   },
   {
@@ -35,6 +79,10 @@
   },
   {
    "name": "Canal Zoom",
+   "count": 1
+  },
+  {
+   "name": "Now Smell This",
    "count": 1
   },
   {
@@ -76,45 +124,189 @@
   {
    "name": "التعمير",
    "count": 1
-  },
-  {
-   "name": "IFAB MEDIA",
-   "count": 1
-  },
-  {
-   "name": "Manchester Evening News",
-   "count": 1
-  },
-  {
-   "name": "경향신문",
-   "count": 1
-  },
-  {
-   "name": "The Japan Times",
-   "count": 1
-  },
-  {
-   "name": "Marketing Edge",
-   "count": 1
-  },
-  {
-   "name": "MSN",
-   "count": 1
-  },
-  {
-   "name": "Coveteur",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "Wisevoter",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n95pcs3",
+   "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxQZlE5VkFhVDFLcHI4bWRVZGpfS3dick9QUG13SXcwTFZQdGpUMVZ4dGFWMHZIY1VPUzZJbkFlcGQ4RlhNV3pLVmxGQTVxN3ROUFFaYXBjQk5XUkh2RVViME9BYzMzOEczVzExbFZjUWdrZjBqOEVkNm1PaVZwOEFWWTVZR3hyVzVfWVpTSDFKRERXT1dDWHhQcGtUQ1VQSGdnQlVQX1dWWVJvNnQ2Z3hDZmhFYWlIY0VtdElFOUo0cTIyMUFoZ2ZVdWdIQ3BEN3hTc0JTRnNfU2NuQVpQaW1lTkJpSWpMbVlwV3NCdWdzUjBMRHRkQTF4ZW5fSk4xbVRJdEt4elNlWXNZQ290YUM1dnBJczVXX0hmdnNXYTFaUHI1bkRQSzVpVEZJbWJhYUFRTlVvN3IwbHFvTU44T1VUSS1oVC1JLWZIcFFVakdzWkQ5SXRQUUllZURzWnoyNm0yT09LaVlvODNwTXpmZjdsbmRtWC1PSEc4SHMzelNNS2t0WF9mclZNYk5DcXEySGZ3UF9BaDkycVRlNXVUWUtJS3BKRkVVN2VWNlhyYm84OUpYNG1pWmZxWDN1NmJHY21lYjlqRldweTZObUV5U2ljM1R4dkJjNzlCdXVsRVktaER1b1g1V1ZYcGRROXN1SXhFdWtVOGUzYXkwb2YtYzhjWi03MTRkb3lwd3dHc3QxbDdFaVd5N0kwY0hjQlliNVJ5Q0ZETjdXTmxoOTFqbnRXUFFPMEVsWGNhWVFUdmxnTGpnU21MY2tzU05BMGNtSHBXSlpZSkVRRXVQZDFpVkZJVDhoaE1JM3Mza203WnFqZnNWSlFNcUxiS0l2a3h0V2c?oc=5",
+   "source": "مونت كارلو الدولية",
+   "publishedAt": "2026-12-06T11:17:53.000Z",
+   "original": "كافيه شو - شربل روحانا: \"لا نرمي تراثنا بحجة المعاصرة، والعود يواصل رحلة التجديد\"",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "كافيه شو - شربل روحانا: \"لا نرمي تراثنا بحجة المعاصرة، والعود يواصل رحلة التجديد\"",
+    "en": "كافيه شو - شربل روحانا: \"لا نرمي تراثنا بحجة المعاصرة، والعود يواصل رحلة التجديد\""
+   },
+   "summary": {
+    "ar": "كافيه شو - شربل روحانا: \"لا نرمي تراثنا بحجة المعاصرة، والعود يواصل رحلة التجديد\"",
+    "en": "كافيه شو - شربل روحانا: \"لا نرمي تراثنا بحجة المعاصرة، والعود يواصل رحلة التجديد\""
+   }
+  },
+  {
+   "id": "n1u3nepu",
+   "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxQZThFaWVWYktiX2t6MU9uRVo0akc0WmJKdTdPLUVkbU0zUEs4UTB1alNBM3pldEVrLU9uRXhuUFBtS2hlamV6VEtjUFJlRGlCU2VRd0hvZDh1QV9SMXdOM0QzWk9IeVhUY3poNHpKbE5IY1hLQWZpb294MlN5XzlXeDNWZGVRV3hFSHVIZGR6N19pZEhYOVdGRGNIYm1uQ1ZZZlo0d19YQ1VuTkVHMXV4SFlXa3h5OXJWWC1lN1ZfTGJRYTJHUTR6V1VnckptYmZvZEw5bUE2eFByQS1FYUZJYjhldkJ4anBEb0hZODVhSzBuN3hLX25XcDZoVjItcVJ1SG44VWYxcngxM2JwVVNxMGt2Nk1lYU9XUGZfR3FkNFpWQ0ZEcnQ2SjdMeWFlLUNDU1JOVlpOdkZtS0FRbmVjLTNJbXlzMXotRG5oWC1FRENUNHNnam1kZ1VHQ2h5Q2xISG1KVFBaMXVvMTdKOFA0XzE5Y0NrR002U0RGX3pNbU5DRi1RMHV3TE9POWJCZjN6Ty1JZ0NxMjNlZjVqSG1jekg4MmZwMFhiMHpDb2dRWkU0dG9LeWdMUHdRZm05UVI4UWJEQ3dMNW9DajBlQWRwSW5ieVYyTXBjbHNJQ1M1SHhVMjJmMVFCNE5VbTJQZ21SbU5kODM1ZUlOTXJHU2Qyakd6U3BXSGN2Q3pKWUJuaEI3YWs4aTJnd2I4eEl3VUo3cjZuVm9STlJtT0FqM01KZnNUZUJNZTRXQmd2bmxYYWVwQ0taTE9tclNxUGZQR21YS1dPVWZ2M3F1RUlnRzZWUlhldmRoaXlzSWNtdUxGU3hodjNQVUd3NjkyZ1I2N2k3aFZ1VXEyQkdvN2VqU2VvZFVYcjRoM1NPTEhDamozOXI?oc=5",
+   "source": "مجلة هي",
+   "publishedAt": "2026-12-06T11:11:35.000Z",
+   "original": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز",
+    "en": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز"
+   },
+   "summary": {
+    "ar": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز",
+    "en": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز"
+   }
+  },
+  {
+   "id": "nxq0rmp",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2ZfaHFfN29COGZRcFZ2aG1JdzByQkVJOUwtSzFWRG9NcVNXXzF5TXZBc3A3OF90bWdWa1FVbmhyQUgxRkVaQ05WUUx1djBUVjFQVGx0RVZwcEZXeUd0NjVtZWhOeVJCcHdqSDJHTkhmQkNyY2E3TnJIUlJyU2FxaW5EaS13djJManROdHdkT2I2UGdNcXA2TTZHRdIBmwFBVV95cUxOM2ZfaHFfN29COGZRcFZ2aG1JdzByQkVJOUwtSzFWRG9NcVNXXzF5TXZBc3A3OF90bWdWa1FVbmhyQUgxRkVaQ05WUUx1djBUVjFQVGx0RVZwcEZXeUd0NjVtZWhOeVJCcHdqSDJHTkhmQkNyY2E3TnJIUlJyU2FxaW5EaS13djJManROdHdkT2I2UGdNcXA2TTZHRQ?oc=5",
+   "source": "The Mirror",
+   "publishedAt": "2026-12-06T07:35:00.000Z",
+   "original": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
+    "en": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts"
+   },
+   "summary": {
+    "ar": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
+    "en": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts"
+   }
+  },
+  {
+   "id": "n9df6gp",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdXVCNWd1WmxVWFhlSnQ5UjRqWDZRTlNqTlNWd3U0cXdYcWtwcTJxRTJGQUZSRGd0T3JiZElGZ3pDaUxpMDE0Ym1wVHp0cHYxY2FPbnYwOU90M0NhU0lmWVg1UWxfM01WR2hIQzQ4RUxlckxJN2FoamViTVNFMWptZEY3OFNhQ2h5Nzg4akxJWmVrWXZMUzJiZVNMRi1yamI0UUJWWGo5UlFIWHFyR25ETFVQOUpPQW9mcFlZdFFfRHA4cFQxeUJQNmxOYjJQcGNzRTk1bVF1aWM?oc=5",
+   "source": "The Peninsula Qatar",
+   "publishedAt": "2026-12-06T07:20:00.000Z",
+   "original": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery",
+    "en": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery"
+   },
+   "summary": {
+    "ar": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery",
+    "en": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery"
+   }
+  },
+  {
+   "id": "nbchj11",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWlFRTlOYl94SWNidFhhNzAtOW1XNXVoaGxGQVRlcm5QeHROYjFMc1IzclExUEszZ0JIcWk0RHB2ZFpZOXMxNHkwdkNleWw4blBEaU1NTGRmYUNTUXhFSHBKTjFJYzVBdnBaaTg3LVhlVG02bl9YZy02VWkyN2ltRjh0VXI1eXpL?oc=5",
+   "source": "NYLON SINGAPORE",
+   "publishedAt": "2026-12-06T06:31:52.000Z",
+   "original": "The Newest Fragrances To Add To Your Collection This Season",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Newest Fragrances To Add To Your Collection This Season",
+    "en": "The Newest Fragrances To Add To Your Collection This Season"
+   },
+   "summary": {
+    "ar": "The Newest Fragrances To Add To Your Collection This Season",
+    "en": "The Newest Fragrances To Add To Your Collection This Season"
+   }
+  },
+  {
+   "id": "nce2d3p",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1JzUVdoY2Iyd01mdUQzdVJHX1BNaExYRkdRVUNKS3BQcGVsUi1hazhXYTlnLUVsRURiTW1yRWhqMkdhNzhZM0MzZElRSE1aLTBOVWc1aUhqWlVxcHQ5N09IMXlKYTltUGxjUEx2VmRhUkdQWk9rTFl5SjZ1OHlsRWlvLXdOQjV5cm51SDNTVTFVYlRYQmlyWjNBUzFBMENFc2duczFDNnAtY19HUG1wa2UtZw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-06T06:02:12.000Z",
+   "original": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي.",
+    "en": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي."
+   },
+   "summary": {
+    "ar": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي.",
+    "en": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي."
+   }
+  },
+  {
+   "id": "nckw8in",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOeU01cWtPTjBFTENjX01KdUVHdG9aVUY1d0F2TEVHQW9rZUFEQXRhd3Myc1pyZ1YzOG1jMDZ3LUwyWmRsR2NmMEozcUhTU25RemI2aTVSc2xiUU1ZckdXV3kzdmo3SHFPR2FvS3lGbXFNN3gwc3J1NkExOWRoamhIR01aTUZYUFlFVUVLWkVkcXhZaENmdHJYVVVzT3o1Zkw1YzFNMVF6OXhyUlhNOWlPVnFYbDYyaXlOYlFUM3lDYjhjRHFWNzgtSlBUY1J4U1pyNjdJRXloM0VyMnFCTHhWaXRGYlN3NXRzeGNWMmZkUlJyYXNyTDhPaWFjbS1RdUlTczhmWWNjOENib3hKT1RNajJ0V1piQmdlQTlnRFBabmNWbUp5VHRNM1NEdjVZNHBIR0NPTEkxaHdSWXJyQWxDTnZWajVlZXNkS3I0YQ?oc=5",
+   "source": "إقرأ نيوز",
+   "publishedAt": "2026-12-06T05:01:05.000Z",
+   "original": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
+    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
+   },
+   "summary": {
+    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
+    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
+   }
+  },
+  {
+   "id": "nivaq2o",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XckZVMnhRZ1JVOThTYTk4a2tWY2ZwWi02OFU5YnYyTmZudDhNbTl2VWs1Qnh3WlpQVV9kanhnYl9hR0NqaXdEcUt3?oc=5",
+   "source": "بوابة مولانا",
+   "publishedAt": "2026-12-06T05:00:26.000Z",
+   "original": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
+    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
+   },
+   "summary": {
+    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
+    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
+   }
+  },
+  {
+   "id": "nryrnke",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVE1mZG5lV25ZeGNQQ3N6ZUlLMEZhZHpSOW9RVVRZVEctenIxSXd0THhpd25aYnA5ajVhWGJPaUlSMlhWOXRDSlNMbktMXzNoS29IRlVodVd0UFljM1Y1N0JYTmZIODVPVlE0ank4dVdvbDhZSTRv0gF8QVVfeXFMTWZZOEJwSVMxNUtUT2QzMncyNXJSaXVRdVB0S2pDSUsxejdJc3FMVHgzMVl6MjdoRkFTbTdsTjdfel9nZEk3NENrSUNBRGpTamdKS2ppR2xObFBHQjYxMVA2dEY3WVF3VjhMaGdBc1FZQjZjR21QNllCUHg1Sw?oc=5",
+   "source": "Brand Spur",
+   "publishedAt": "2026-12-06T01:53:39.000Z",
+   "original": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur",
+    "en": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur"
+   },
+   "summary": {
+    "ar": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur",
+    "en": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur"
+   }
+  },
+  {
+   "id": "n1td7699",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWljOVgxTnJkRTdHZU5TcF9OQXRaaHdTUVhPUjhIZmdhSFpHWmRaSjBzZUg0NFA2UU81ZUFOSjk0YTBhanVPbExwMzUtMldpZ2JTYUwxc2Y3YV9iOTV6UXdPYURGekFFbmh2Z0otNGJYODZReGlFNnBPdzJDdnROb245czl0WHZJbURIY0E5MXo0Mm8?oc=5",
+   "source": "العربي الجديد",
+   "publishedAt": "2026-12-05T23:53:38.000Z",
+   "original": "عودك رنّان",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "عودك رنّان",
+    "en": "عودك رنّان"
+   },
+   "summary": {
+    "ar": "عودك رنّان",
+    "en": "عودك رنّان"
+   }
+  },
   {
    "id": "n9n6oos",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOelV5cEg5Y1lEVkExanNEd0dRWXl1YVBSNWZpR0k0anBxeFFsblplai1jbExuNzlOWWpCazI5RmQ3NjctSDZIM2E2S0lqcHBwNzZMUloyWFVaSHRIOVA2X1g2Q0hYeW80MFJNMkozeGRMTVRxV3VsSEVjWl9KRTRsaURfTFlZUmc2aXRGemlkdk1fZw?oc=5",
@@ -131,6 +323,42 @@
    "summary": {
     "ar": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
     "en": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية."
+   }
+  },
+  {
+   "id": "n4j3qia",
+   "url": "https://cafleurebon.com/smelling-through-time-at-fragrance-vault-caron-tabac-blond-1950s-to-present-day/?utm_source=rss&utm_medium=rss&utm_campaign=smelling-through-time-at-fragrance-vault-caron-tabac-blond-1950s-to-present-day",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-05T21:15:17.000Z",
+   "original": "Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day)",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day)",
+    "en": "Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day)"
+   },
+   "summary": {
+    "ar": "Smelling through time at Fragrance Vault: An account of experiencing three iterations of Caron Tabac Blond from 1950s to present day The post Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day) appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Smelling through time at Fragrance Vault: An account of experiencing three iterations of Caron Tabac Blond from 1950s to present day The post Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day) appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n13i42a7",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TdFVWM3ZZdVVIZVIteVJMX2xyQkxwNGRRSWNIek5yRWN6MVFiaGp4TXpmRlJUN1NBdTBGMy1RTXdlREc1V3RUcWhHcWRnMmxmOU9pMFlKUjdjQ2twNi0tQUxvZ216c3pXVTNrZXNB?oc=5",
+   "source": "Everything-PR",
+   "publishedAt": "2026-12-05T21:10:00.000Z",
+   "original": "Fragrance and Body Care Marketing: 2025 Sales by Segment",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance and Body Care Marketing: 2025 Sales by Segment",
+    "en": "Fragrance and Body Care Marketing: 2025 Sales by Segment"
+   },
+   "summary": {
+    "ar": "Fragrance and Body Care Marketing: 2025 Sales by Segment",
+    "en": "Fragrance and Body Care Marketing: 2025 Sales by Segment"
    }
   },
   {
@@ -155,7 +383,7 @@
    "id": "ngwetoy",
    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbzJKWEUtMmMwQXBsS01BVDJMbFIxYmd5RmRXWW5FQUhaY3BmVDVTSFotMEk2M250emNteVNORFJvZWdwT1RmZk1TSmhIOVZTci00Q1FEcTlFdlk0Ukw1d1k3ZDN5MGh2b2dVSkxqTTN5Uk03UWZDUWxxdWJQeUMzZE5qYmNIQm5iY1hmYnk1VmRMN0RYZmozMDVmWmgwaHZZMUdTdVA0MEVWdVZ5N1Nia1FTTXVYQ3JhbmhYRlFENDFldUZLOHdnMXZSUFBKczhPdndjdVhrRkxmYTZmVnZaVzhDbGxrZ05GcXBKY0IzTWpabUVsUEI0cDZKbEJLVnRTVjlrdUpyR3R2UmhFcmgtWDEyTlVGSW5iSngzdzVxYm5tdFpid1BITnVNM1dLMEh1cU1wSUozVDF1X1F4MkRuc0EtSWwzc0Ji?oc=5",
    "source": "القدس العربي",
-   "publishedAt": "2026-12-05T20:44:47.000Z",
+   "publishedAt": "2026-12-05T21:04:56.000Z",
    "original": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
    "lang": "ar",
    "category": "culture",
@@ -167,6 +395,24 @@
    "summary": {
     "ar": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
     "en": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو"
+   }
+  },
+  {
+   "id": "n2x52fu",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmV3Q1JVeEg2YmpPNmd1ZjN5bkdfRGh2Tm5UQUJxQ2hNaEJHRmZyT2h2MERFVG05VllGZkNIQm12dWZxcDlCcFNhaWFlTTE2OXJHeTMtYkNBWG5lZWYwTUFRQlBQNkJtSEJ3V01oM2djZnR5S3BlMVR5dGNNWlVGQnRiV19SX0tvOTBtUHd1eE9PMGNpSENCSjlpeWVnUnVFalBlUmJmdExlaGw1THhUQnpwalV5QVJqN0VITFNfSGbSAcYBQVVfeXFMTUJXeXdoeVBmbzFGcEVCVDdhOTAyYWRQZEdmMDBfMmdQeHRWZ1RtQ011eXN0VXJodENJN182LUtWdFlZTmhXWWhnd2lwamw4azctcUJKUXcwWUpNMG1MMWg5c0lxaDZiVEs5QTRMWGRaVnVNMEl6Q256bTFpYW9UUDBFR1NablRlUTQ0UTlFbzVUdFR1NHR5Z0N0WXEyRkIwbzIzTXZwVnZuUml2eUpySHpEYnNjRGFzLW15NVNNTkp2bGhhRVh3?oc=5",
+   "source": "The Hans India",
+   "publishedAt": "2026-12-05T19:45:28.000Z",
+   "original": "India has a City of Perfumes, but no global Eau de Parfum brand",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "India has a City of Perfumes, but no global Eau de Parfum brand",
+    "en": "India has a City of Perfumes, but no global Eau de Parfum brand"
+   },
+   "summary": {
+    "ar": "India has a City of Perfumes, but no global Eau de Parfum brand",
+    "en": "India has a City of Perfumes, but no global Eau de Parfum brand"
    }
   },
   {
@@ -419,240 +665,6 @@
    "summary": {
     "ar": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية",
     "en": "بنك قناة السويس يتيح خصمًا 15% على العطور ومستحضرات العناية بالبشرة عند الدفع ببطاقاته الائتمانية"
-   }
-  },
-  {
-   "id": "n1s11ycg",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjZBNndscTlRa3EzSFRGd2N6T2dRelFDbU9SRUJka1ZTT19PMU5Cd0dJUkJrQmpPYzdRd1diWFlZWUszNHBrYkdvcTNCaWpWMFZvVDM0SmZyS1dZNmpsZGJPdHY0WHpxeFdCY0M4d0lGaHJQUXNrVkt0MGx6UDlhRzNnaXpmc3M?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-05T07:06:13.000Z",
-   "original": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد.",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد.",
-    "en": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد."
-   },
-   "summary": {
-    "ar": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد.",
-    "en": "تشهد قرية ثانه هوا، التي يعود تاريخها إلى 300 عام وتشتهر بصناعة البخور، نشاطاً مكثفاً احتفالاً بالعام القمري الجديد."
-   }
-  },
-  {
-   "id": "n1dca7aa",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yYzBVU1UtU1psTzZUU00yLXhuMWRXbS1QNnAyZXB2WjJ5OThMSTFyU1hfc1UtX2pfZ1RFdGpEQ2ZZSERxSy1oQ19TQzR1MVpBU0ZualI0YkJWeDVYX3VqaF9yYmNKdw?oc=5",
-   "source": "IFAB MEDIA",
-   "publishedAt": "2026-12-05T06:44:25.000Z",
-   "original": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
-    "en": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time"
-   },
-   "summary": {
-    "ar": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time",
-    "en": "Myntra Beauty Brings Sabrina Carpenter’s Sweet Tooth fragrance range to India for the first time"
-   }
-  },
-  {
-   "id": "n1fgbty2",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObThjTnlYc05GQ0tVQktqNUF4QjhnTFJxNVNIdWdNV3htUFJSWTk2LVhYQzVHVVRnbUkxQ1l1ZHVQdWdSRUlwcDBfR2NoX0VPei1WaVVXNGlMei1JV0pzOHVjbU1iUlNEb1RJMUpKTHhzM2hNU1o2SnhYSzh2bTZhSUJ5R2tRZ053ZlNlQUlkU29yUzZfZVdsbjQ0dHdod9IBowFBVV95cUxPaWdiX181RTZMaE9qWUt2UjFucE12bG9WdWVUbG9JQXJXY3IyWWhoYnM1bDBQYmFuQ181OVVjbFk3MUREc1VLWVJLVXB4b0Y2cU0tNlNlOHZqdGJVTnI2VF9SS1ZfYlFWeFJoNjNqcHJMdy1nME1TY3NnZWdSTktwbXNScmR2N29GYmNjNG81T3FHOWQzLVdKeEF5eXZ5anQ5S3Vz?oc=5",
-   "source": "Manchester Evening News",
-   "publishedAt": "2026-12-05T06:00:00.000Z",
-   "original": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6",
-    "en": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6"
-   },
-   "summary": {
-    "ar": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6",
-    "en": "Jo Malone has a lesser-known perfume brand - and you can get a bottle for £6"
-   }
-  },
-  {
-   "id": "n1j53mbv",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MNjVnUzhrRXBNTlZaTGNab0t1NEZ6bzRyS096ZGkzWkY2VlB0b0NJbk1WQ3dTSHVPZ3ZHelBuR29oU0hiRndhMXlnYXZOYWQ5NkJDWG9oa0VGUU43YnZYZ2g0S09zeGtLY2ozeEZMZ0ZGeWhLcDRiZXRZWHBFUQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-05T10:50:27.000Z",
-   "original": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
-    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
-   },
-   "summary": {
-    "ar": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت).",
-    "en": "تشهد قرية صناعة البخور في كومونة تران فو نشاطاً محموماً مع اقتراب عيد رأس السنة الفيتنامية (تيت)."
-   }
-  },
-  {
-   "id": "n1q4ct3y",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOW5lXzFFbjRjYlhNeEI5T0JDOEp1aHRKdzVsMFZ0eWROTHAtTmV2UFV3UXpVZTdyYmpxNFU1dVg3d3VuZmEwS3FQYm1HVG40ZTk1dl8xNVd6LWo1SlE?oc=5",
-   "source": "경향신문",
-   "publishedAt": "2026-12-05T00:58:00.000Z",
-   "original": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose",
-    "en": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose"
-   },
-   "summary": {
-    "ar": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose",
-    "en": "Gourmand perfumes, the moment you spray you smell good enough to eat…tasting gastronomy through the nose"
-   }
-  },
-  {
-   "id": "n1wymakx",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGd3M05kZU9RR0tCWDY2OHJCMktmV0gxd0RrWVU5SDY3TS1pYmxsR29ZVDRFNGZjYS1UZ0FtQTZNX2RlWFhpcXp0Y2hSdV9GWGNZLVA2R2RYLXJWV29GUnYtQjNPcENzRDZta3BLZlVRNi1ucXFGZDdGbjZiR3ktTUdpYmV4alo5bkE5T1Z2VkFDWS0tdDdZNnRQa2U2VGs?oc=5",
-   "source": "The Japan Times",
-   "publishedAt": "2026-12-04T23:05:00.000Z",
-   "original": "Blood, ink, smoke: Japan’s growing nose for unique perfumes",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Blood, ink, smoke: Japan’s growing nose for unique perfumes",
-    "en": "Blood, ink, smoke: Japan’s growing nose for unique perfumes"
-   },
-   "summary": {
-    "ar": "Blood, ink, smoke: Japan’s growing nose for unique perfumes",
-    "en": "Blood, ink, smoke: Japan’s growing nose for unique perfumes"
-   }
-  },
-  {
-   "id": "n7ilvag",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45WTJVR2xGb2g4c0VRbXVQQkczVUdvNkVyandUaGNlOTdRTUhoUUJfdGl1UklfakJWci1OZEtmajlvZ2RHNE1QQks1NkVLemk4T1duMW8tTFh0Mk9jZ1lkTzJTYlFseS1VQWRyU2FwNWFDQQ?oc=5",
-   "source": "Marketing Edge",
-   "publishedAt": "2026-12-04T22:40:58.000Z",
-   "original": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
-    "en": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance"
-   },
-   "summary": {
-    "ar": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance",
-    "en": "Aspira launches Perfume Boost by Viva Plus to enhance fabric fragrance"
-   }
-  },
-  {
-   "id": "n1lntwr6",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVEk1OVM5OTdTbmhWLTdwelRwekxaalJGN1B3cnpKenZxdFFRNG5EZzllT0ExeTZ3aV9JVlJmb2J5ZkVqbGd2OWt3REpwOGl2S1p0N2JHUk8zVG5NMk14ekdTWm1waHU4TF9Ja1Z4bzItTUw1TDhXWGlnRF9KQ280U1BPZmFaTVRfbEVGeTNzajlrTnF2WWUwVkdFbXAxVXFYRFpPQ3FRckVYR0xKeE50Y241bk1HMEVjV0gxbXltaw?oc=5",
-   "source": "MSN",
-   "publishedAt": "2026-12-04T22:34:48.000Z",
-   "original": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand",
-    "en": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand"
-   },
-   "summary": {
-    "ar": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand",
-    "en": "The new Cyklar Tonka resin perfume oil is the perfect clean girl gourmand"
-   }
-  },
-  {
-   "id": "n140wsph",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PbXF4aDU5aTdYREpRLVo5UVpSMENqV3BITVZUcWlfZTJka2xSV0xIdFlRQjM1V2ZyaWhrOW5fODVXc0FYbHJTVjZNa3lfcE5XVlk1dDBTcmRadkE?oc=5",
-   "source": "Coveteur",
-   "publishedAt": "2026-12-04T22:17:36.000Z",
-   "original": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage",
-    "en": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage"
-   },
-   "summary": {
-    "ar": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage",
-    "en": "Coveteur Treats Art Basel to an Evening of Style and Scent with Amouage"
-   }
-  },
-  {
-   "id": "n7h3ay4",
-   "url": "https://cafleurebon.com/darren-alan-perfumes-hearthwood-privee-darren-alan-2026-plus-homeward-bound-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=darren-alan-perfumes-hearthwood-privee-darren-alan-2026-plus-homeward-bound-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-04T22:01:27.000Z",
-   "original": "Darren Alan Perfumes Hearthwood Privée (Darren Alan) 2026 + Homeward Bound Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Darren Alan Perfumes Hearthwood Privée (Darren Alan) 2026 + Homeward Bound Giveaway",
-    "en": "Darren Alan Perfumes Hearthwood Privée (Darren Alan) 2026 + Homeward Bound Giveaway"
-   },
-   "summary": {
-    "ar": "Darren Alan Perfumes Hearthwood Privée, an updated version of 2025's HEARTHWOOD, is a photorealistic perfumes which truly capture a fireplace The post Darren Alan Perfumes Hearthwood Privée (Darren Alan) 2026 + Homeward Bound Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Darren Alan Perfumes Hearthwood Privée, an updated version of 2025's HEARTHWOOD, is a photorealistic perfumes which truly capture a fireplace The post Darren Alan Perfumes Hearthwood Privée (Darren Alan) 2026 + Homeward Bound Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n15eak5v",
-   "url": "https://nstperfume.com/2026/12/04/zoologist-raccoon-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-04T20:21:39.000Z",
-   "original": "Zoologist Raccoon ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Zoologist Raccoon ~ new fragrance",
-    "en": "Zoologist Raccoon ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Indie Canadian line Zoologist has launched Raccoon Urban Edition, a new unisex fragrance...",
-    "en": "Indie Canadian line Zoologist has launched Raccoon Urban Edition, a new unisex fragrance..."
-   }
-  },
-  {
-   "id": "nil7tvw",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEtRdzZZX0dYUXB1WFBCSWc2ZVNMY2M0QWhzRXJIVnZsam9IS0FkWFRGQzFXUmd2VjZscXN4dDYyb2Z6V2p5Rm0tekd1ZzU3WVU3LUNMZXIyX3VrYll1TExMYjZObEJXNkxiV0txNmczRktFYlBsM2p2dUFDT09qNEdpNnktdjE3N0dScVhtOUgzZ0pLVDY1VDNVSXRsTkZqWTNDWUpnSQ?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-12-04T19:49:00.000Z",
-   "original": "Fragrance Bar Opens Downtown Fort Myers Boutique",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Bar Opens Downtown Fort Myers Boutique",
-    "en": "Fragrance Bar Opens Downtown Fort Myers Boutique"
-   },
-   "summary": {
-    "ar": "Fragrance Bar Opens Downtown Fort Myers Boutique",
-    "en": "Fragrance Bar Opens Downtown Fort Myers Boutique"
-   }
-  },
-  {
-   "id": "nmwv1jf",
-   "url": "https://nstperfume.com/2026/12/04/dawn-spencer-hurwitz-insenso-sacro-more-new-fragrances/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-04T19:40:38.000Z",
-   "original": "Dawn Spencer Hurwitz Insenso Sacro & more ~ new fragrances",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Dawn Spencer Hurwitz Insenso Sacro & more ~ new fragrances",
-    "en": "Dawn Spencer Hurwitz Insenso Sacro & more ~ new fragrances"
-   },
-   "summary": {
-    "ar": "Indie perfume house Dawn Spencer Hurwitz has launched Insenso Sacro, the brand's limited edition fragrance for Holiday 2026. Among the other new-ish launches from the brand are In the Jungle Groove, Pashmina 1810, Kashmir and Wafting Smoke in Venice...",
-    "en": "Indie perfume house Dawn Spencer Hurwitz has launched Insenso Sacro, the brand's limited edition fragrance for Holiday 2026. Among the other new-ish launches from the brand are In the Jungle Groove, Pashmina 1810, Kashmir and Wafting Smoke in Venice..."
    }
   }
  ]
