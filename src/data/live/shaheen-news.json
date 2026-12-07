@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T22:21:16.280Z",
- "nextUpdateAt": "2026-12-07T10:21:16.280Z",
+ "updatedAt": "2026-12-07T13:07:17.488Z",
+ "nextUpdateAt": "2026-12-08T01:07:17.488Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,12 +10,80 @@
  },
  "sources": [
   {
-   "name": "CaFleureBon",
-   "count": 2
+   "name": "Cosmetics Business",
+   "count": 3
+  },
+  {
+   "name": "Who What Wear",
+   "count": 1
+  },
+  {
+   "name": "مباشر بلس",
+   "count": 1
+  },
+  {
+   "name": "جريدة القدس",
+   "count": 1
+  },
+  {
+   "name": "Sharjah24",
+   "count": 1
+  },
+  {
+   "name": "كل العرب",
+   "count": 1
+  },
+  {
+   "name": "BusinessToday Malaysia",
+   "count": 1
+  },
+  {
+   "name": "Auparfum",
+   "count": 1
   },
   {
    "name": "Vietnam.vn",
-   "count": 2
+   "count": 1
+  },
+  {
+   "name": "مجلة المجلة",
+   "count": 1
+  },
+  {
+   "name": "Howl.Link",
+   "count": 1
+  },
+  {
+   "name": "صحيفة صراحة الالكترونية",
+   "count": 1
+  },
+  {
+   "name": "Wisevoter",
+   "count": 1
+  },
+  {
+   "name": "InfoTravel.fr",
+   "count": 1
+  },
+  {
+   "name": "Journal de Québec",
+   "count": 1
+  },
+  {
+   "name": "The Mirror",
+   "count": 1
+  },
+  {
+   "name": "Popbee",
+   "count": 1
+  },
+  {
+   "name": "Marketing-Interactive",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
   },
   {
    "name": "BeautyMatter",
@@ -52,77 +120,369 @@
   {
    "name": "مجلة هي",
    "count": 1
-  },
-  {
-   "name": "Oise Hebdo",
-   "count": 1
-  },
-  {
-   "name": "Mirror",
-   "count": 1
-  },
-  {
-   "name": "The Peninsula Qatar",
-   "count": 1
-  },
-  {
-   "name": "NYLON SINGAPORE",
-   "count": 1
-  },
-  {
-   "name": "Brand Spur",
-   "count": 1
-  },
-  {
-   "name": "WWD",
-   "count": 1
-  },
-  {
-   "name": "العربي الجديد",
-   "count": 1
-  },
-  {
-   "name": "إقرأ نيوز",
-   "count": 1
-  },
-  {
-   "name": "بوابة مولانا",
-   "count": 1
-  },
-  {
-   "name": "Everything-PR",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "القدس العربي",
-   "count": 1
-  },
-  {
-   "name": "The Hans India",
-   "count": 1
-  },
-  {
-   "name": "Wales Online",
-   "count": 1
-  },
-  {
-   "name": "Canal Zoom",
-   "count": 1
-  },
-  {
-   "name": "Now Smell This",
-   "count": 1
-  },
-  {
-   "name": "Paris Normandie",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n10topc",
+   "url": "https://cosmeticsbusiness.com/joonbyrd-founder-dr-alexis-granite-opens-no-j",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-07T12:26:00.000Z",
+   "original": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J",
+    "en": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J"
+   },
+   "summary": {
+    "ar": "No. J, the new clinic from Joonbyrd founder Dr Alexis Granite, has opened in London, UK, offering dermatology, aesthetics and wellness under one roof alongside a retail home from her growing body and fragrance brand",
+    "en": "No. J, the new clinic from Joonbyrd founder Dr Alexis Granite, has opened in London, UK, offering dermatology, aesthetics and wellness under one roof alongside a retail home from her growing body and fragrance brand"
+   }
+  },
+  {
+   "id": "n1f2hksq",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWJnMGpfcnRxeldnaTZjZXRVZHhMdVhyUEtLQTMtM3NHSlZDSGtWVlFBbm1uRzN1UXJmOGFYOWcxWDU2bHdLX3A2ZDZKWl9XSU5XWGF5a3BmaDduQmpjdmtyQy1tUWVXOTJFRUl1bUJlMFMwZTlzaWQxQTEyQmpyMXBNOXg2NkhSV3hlczI2UVVPLWc?oc=5",
+   "source": "Who What Wear",
+   "publishedAt": "2026-12-07T12:00:00.000Z",
+   "original": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month",
+    "en": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month"
+   },
+   "summary": {
+    "ar": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month",
+    "en": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month"
+   }
+  },
+  {
+   "id": "nsi13xj",
+   "url": "https://cosmeticsbusiness.com/estee-lauder-companies-strategy-for-accelerating-luxury-fragrance-innovation",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-07T11:23:00.000Z",
+   "original": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation",
+    "en": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation"
+   },
+   "summary": {
+    "ar": "Estée Lauder Companies is investing heavily in its end-to-end luxury fragrance journey to deliver more world-class scent innovation. Its L'Atelier innovation hub in Paris is turning the traditional luxury fragrance creation model on its head, with the aim of delivering up to 50% faster fragrance development. Here’s how…",
+    "en": "Estée Lauder Companies is investing heavily in its end-to-end luxury fragrance journey to deliver more world-class scent innovation. Its L'Atelier innovation hub in Paris is turning the traditional luxury fragrance creation model on its head, with the aim of delivering up to 50% faster fragrance development. Here’s how…"
+   }
+  },
+  {
+   "id": "nx1tmzm",
+   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxOUUhfUnBGMndENlg5QXFGUEg5NFFiM283alNvb1JkU3M2U0xLRE8ydDV6S2hqSnprNXVfaFdqTFZUTjI1RG1xMnVaV3ExOFZIclR5RGF0aGc3NmJBZTFDNmR2WU1PcGp2VWhaVFlCUENWcTZfWlVLQ09KRmYwQWYxd2pKR29OUXU5d0s2UEZmUW5VUTgxdVk1UGxWbmR1N3Q4Nm5FeVRseGZGcnptZmIyOVdVNkxGMUpvU3ZyM0hSVG4yeFd0aHNBV3VyaWtGYVJOQzMxNWw5OUE0MnFPbEU5SFpxdGFtTEpGRjZCZ2hKbjdha3FrRnI0VjBRbVJlT3VMdU9JbjhvaGxoMXBEMXVNeVFKQk9tdWdjV0RiTFBMMXNnaldYd3ZFazZjaGZhVk1BR19KaXNUWlJnM2JrNDBPeG1jR3R0Z3RmUXl3UnRRX3czLUhQY1g4VVlNVl9YWTQ5NVNhVGNZOUZRc19kVjJLbjdpODhlem5OYWVDeHpWVVR3M1pHQk44eEpxQWl5d1IteGd2VkhNU0JsbHZwT0RIZGFETklqdXBlRjRFUkxMckhHRVJTd0lfV0JUTERzMXQ1XzZPQzMyN3lfSEhlUVI3dTNOaDlUeHNHcVo2aUxGb3FTSVd6YXlKcS1QcEpVdlhmcDlYbHY0bWxIOG9MZkpSTA?oc=5",
+   "source": "مباشر بلس",
+   "publishedAt": "2026-12-07T11:20:16.000Z",
+   "original": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية",
+   "lang": "ar",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية",
+    "en": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية"
+   },
+   "summary": {
+    "ar": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية",
+    "en": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية"
+   }
+  },
+  {
+   "id": "n1tu33uh",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXRiRDNzcTNCRVZZRFB0dWw0Zi1MNWZ6ODgteTBYRElRbWh6TnlvbjA1VVd5dnQ0OXA0ODJ5czVzUXl2VHhHR0NUdlVtT0U2LVVYQnhKdnRXS0ZpSEVlT0ktMkx4WUxLcDdlNzl1bVp6WTFsRUsyQnBhX3VMSExlYw?oc=5",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-07T11:15:58.000Z",
+   "original": "The New Darkness: fragrance takes centre stage",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The New Darkness: fragrance takes centre stage",
+    "en": "The New Darkness: fragrance takes centre stage"
+   },
+   "summary": {
+    "ar": "The New Darkness: fragrance takes centre stage",
+    "en": "The New Darkness: fragrance takes centre stage"
+   }
+  },
+  {
+   "id": "npjl2zn",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GZXFReG84R2dsOW0wZlJ3QlRnbUUxWjVPTWlSN2EwQ0hvLW5FWVVlWFJLcDFtUGJNRU4wUjFMVDVocnVsNVVoV0VFWF9lYWpSeHZINmhZcDIzdVZGQUtNcGdRV2NBVXBMeVFQeDhvNjBEcUM0WVAzTnNlTQ?oc=5",
+   "source": "جريدة القدس",
+   "publishedAt": "2026-12-07T09:58:05.000Z",
+   "original": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة",
+    "en": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة"
+   },
+   "summary": {
+    "ar": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة",
+    "en": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة"
+   }
+  },
+  {
+   "id": "nhokg09",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZVZGUXY1RkFzU1ZPejhhemxmbkcyNktlNUxUZFhONml4dXBNMklycms2aE4tcndIOVE0T25SVTE0NEMyTFBsQWluazF6TmV1d1VwT1M5bHN5NTE4?oc=5",
+   "source": "Sharjah24",
+   "publishedAt": "2026-12-07T09:21:16.000Z",
+   "original": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر",
+   "lang": "ar",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر",
+    "en": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر"
+   },
+   "summary": {
+    "ar": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر",
+    "en": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر"
+   }
+  },
+  {
+   "id": "ntmd91s",
+   "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQN1ZiOF9QNk81VkZKZktCTURMelowZENHS0k4YzJsVklQQkdnUmJmdzRPcEt3VVJzSG5qaG1FNWpYdW1QRnVoYmJ3bjFRelN6Wk51VWd2bWRlakJmaHREaV9yZFNDVy1rZ3JQRHBlQUJtcXJBb0lRTldGRnBxdk01UXVqN3lmdlk3Z3lfcW5lY1RxQkNvWFVadUNiektlLVprb2MtaUhEMGJaLVVYbmdsRkdqYTFVeW9lV2V3UG51MHlQWWEyU3hDeU1yWnNSQUZUTXVhd0dROHJRVmtQSWUwMFFRckV2RWhXcm53UHpnZ2JqYXlKSXZDaVJDMDJ6UW5EM1VZdlBWSDl3cFJDSWhwb2luOWtkT2JNWV93d2RQUUhkT0JDZ19helZtNzBTZUZJbElYc1J5N2tBY2psa0libFlULUJsSjF6S2dpNGZFdTZ3NXZJNW9uYnMtM2prMGUwOE5WenVfeGlvZkhTeXVHNGZ3bFd6N3RfRzVkcjl1SThSLWlYNnRiS1M3ZGI2VEpGUDc2NDRDQWNrbWd1ZHl2eVpFLWlSbHZHQjRmTFBiWkNaOVlnOFptcDdtVTdjbnhBRi0ybnA4Y2h1YzZUT2x6T2d0OVVxTUpXR21FVTMyNGt3SUhhQld1OVF1aFdlVjZ5M3FKeW1FS2hUMFA4OFQ1c0lRM0pvNG84SS0wRkg0Sy1XMGxXQ2tyVUlRVnU1TkpEX1lkLXh1aEgtRHZlbkpTX2tYQThJbHZVN2oyYkh0ZXVqc01nRWpneXBRd1hPczhBSzRZaVNIZUlvbk80WWFib21faEU1MTRFQXNmNDRPcVlZZTNVU2l0eVcyOUE1eG9zbkkwMmZ1VHFLM0pVaTUwS1QxTG1vY2Zfa0HSAU9BVV95cUxQVkZ4QTFKRE50RndvM0o0RWM4X1NvdF9fNVMxYjJ0R3AyWkR5cHd4V2ctRTkxc2dpS2x4eUlTaEZicDlqTEhjUHozR3dkTk8w?oc=5",
+   "source": "كل العرب",
+   "publishedAt": "2026-12-07T09:04:17.000Z",
+   "original": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\"",
+   "lang": "ar",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\"",
+    "en": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\""
+   },
+   "summary": {
+    "ar": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\"",
+    "en": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\""
+   }
+  },
+  {
+   "id": "n8bc47a",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkt1YTlpeHNSSGJQWUFWTjM4UVlKdWVTTDd2cThfQmhvSVhYaXRUcXpPaTdtandpa1gtWjZBLVJDMzY4d1JRMzhualZiNzVRLVNjWXlFWUtFMGNpNTlKTFMxUXBOa3k0YjN3Vlh2XzdEdEFxV0FDVHdIUklKRTJqQzFwbDVPZU83bm40UUVxYjFFNVhWRnpsUTdB?oc=5",
+   "source": "BusinessToday Malaysia",
+   "publishedAt": "2026-12-07T08:32:04.000Z",
+   "original": "The Art of Scent Discovery for the Holiday Season",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Art of Scent Discovery for the Holiday Season",
+    "en": "The Art of Scent Discovery for the Holiday Season"
+   },
+   "summary": {
+    "ar": "The Art of Scent Discovery for the Holiday Season",
+    "en": "The Art of Scent Discovery for the Holiday Season"
+   }
+  },
+  {
+   "id": "now22ul",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUllQYnFsTmpjMk5Md3NhLV9pdWpPenh2VzRKLUVXYjdodnlWRDFvT09GSUJ5TGNaSXRiSVRaZ3EwRV8zQjJHR2NseHpEVFoyWjR6a05GNEVnb2VBNElKR0xTVW0zSWZuUmlIdnVLdUtsSVRhVmRQLWdCdXc4dzlJb2hxQll5WlU?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-12-07T08:16:59.000Z",
+   "original": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis",
+    "en": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis"
+   },
+   "summary": {
+    "ar": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis",
+    "en": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis"
+   }
+  },
+  {
+   "id": "nx1zx0",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUxjUVN1YV83QmFCaS15WlhMTUtlS1ZDYUl1d2ZXUDJwS1U2ZnAxU1Z1OFJNNXpqYVUxcU9QN0JVbjA0YnV2UHJnaXU5R2ZaNENkdzVlMWxRcXg3RWgzSTdLSS1aRjVROVBncGRuRHhJeENrcnNBNXpXdmlteTFfbmZVMVdkS1BJck9ZRWRXX1NQM1JtcVBtS0lVcnJUVnJIMVpKZ1hqdWtQSFNVZldfXy0tX2xHdw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-07T07:41:07.000Z",
+   "original": "قامت لجنة الحزب التابعة لإدارة الأمن العام المركزية وقيادة وزارة الأمن العام بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قامت لجنة الحزب التابعة لإدارة الأمن العام المركزية وقيادة وزارة الأمن العام بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه.",
+    "en": "قامت لجنة الحزب التابعة لإدارة الأمن العام المركزية وقيادة وزارة الأمن العام بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه."
+   },
+   "summary": {
+    "ar": "قامت لجنة الحزب التابعة لإدارة الأمن العام المركزية وقيادة وزارة الأمن العام بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه.",
+    "en": "قامت لجنة الحزب التابعة لإدارة الأمن العام المركزية وقيادة وزارة الأمن العام بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه."
+   }
+  },
+  {
+   "id": "n1pgiw24",
+   "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxNMUR3Q0I1V2lZSGY4U3V0RUZRRE9SMmxfTXEtUC13dkRHb1VWSXdKaG1hYzB6Tk5xeGp2QWNUbnFLWnJQMlRsN0VqY0NRSVNoUXpvWHBkS1QzazI4ZVdhU0UwQkx3UkpuRm4yNUI0Z21qb3BTVHd2c1BEOFRmTWxvNEE4cVhBUURQOXFOYV9sQUJmVlJneklNbHg0RzRyVmhSeUZnU1lVbDdnZ05oRnlyNGZ3TFVvY0xSNlJjVndRT1QzYS1jbnRVVmxoY0oySFhSenY2LUhWc3ZyRzNpaEM1aWpHMmlPQzlJdm41U3ViQ3ltVVRXSUhUVl9KbGpraUpfZ1BMV2F5TUs4MWx5VUJqNlJXQXhVUElhZ0V4bDh6Z2pCYi1CcjUxSlVjMENqRzdsazhXLVNfVjNZZUNxWUJJTVhnMERqbU1ORUJHMi1SdlV2YjZQZnIwejZqZmo5elBWcGgxX2F2WGdXc3JHZzhUNFlOaFhlRmR5STZNRFVCTE42U1ZxRGRqZTdxdjZmQnFHQmdZVGdpakpMYXQ4NmJXWW9XSnlBVUtnYWFDdlFrT3J4UlZEbTZfbm1EN29kVWQzUnIxQkNiSDhRbzA5Q0hzZ01aV2NTLUd0UFY5d2hwaEVWaXpsbkZIdElWN012MzU0akkyaVF6NU1jak1VaktHUTFDX0IyUWtOdm0xbHJLczBvWHJxaVpxYmE1c3pJdDg3dUZDeGgyUTlYTkZNcWZ3Ui1hS0g4Tjkya3doYVZBWGhJaWNQZ3ZIQWZzdVJlSXJZMXRnUG9URUx3TDdIZGVpUVZXVFRFeldvM2ozN0VibWJSQ3lkbDZoS2JFNA?oc=5",
+   "source": "مجلة المجلة",
+   "publishedAt": "2026-12-07T07:24:38.000Z",
+   "original": "العود واليونسكو... تراث مشترك لا ملكية حصرية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "العود واليونسكو... تراث مشترك لا ملكية حصرية",
+    "en": "العود واليونسكو... تراث مشترك لا ملكية حصرية"
+   },
+   "summary": {
+    "ar": "العود واليونسكو... تراث مشترك لا ملكية حصرية",
+    "en": "العود واليونسكو... تراث مشترك لا ملكية حصرية"
+   }
+  },
+  {
+   "id": "nqpap0i",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BUkVyVmdVd1hKVVQxVnBmSGh3S0RUdE02NnFWc0NLNVRRTjQtVUFLMlUxZU5fdVNpU3Mw?oc=5",
+   "source": "Howl.Link",
+   "publishedAt": "2026-12-07T07:22:59.000Z",
+   "original": "مجلة المجلة / العود على قائمة اليونسكو... تاريخ الآلة الموسيقية وجدلية ملكية التراث",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مجلة المجلة / العود على قائمة اليونسكو... تاريخ الآلة الموسيقية وجدلية ملكية التراث",
+    "en": "مجلة المجلة / العود على قائمة اليونسكو... تاريخ الآلة الموسيقية وجدلية ملكية التراث"
+   },
+   "summary": {
+    "ar": "مجلة المجلة / العود على قائمة اليونسكو... تاريخ الآلة الموسيقية وجدلية ملكية التراث",
+    "en": "مجلة المجلة / العود على قائمة اليونسكو... تاريخ الآلة الموسيقية وجدلية ملكية التراث"
+   }
+  },
+  {
+   "id": "n1g51wda",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOblFoYzZsR1FZVnU4bzN2Y2hiT2EyWWZ3MUMzNmUxa2pLQmNaME5DXzBrX3E5UzhUNUtXckRjcWNPMHQwY3VlTC13cmpDVkZCM051YXVXXzhzdkM0dndzUHFLT0xHcVpfazFTMEJWYnV5X0RJMDg5RmctRmIwYmNPOERFVmpwNmVLa3RsQzJTTnU5US1WcmlVQzVFOHBQNG5pbVRObkhEWWd5cVRtY19DeFpDOXVma0h6cURFMy15WDQ3OEYwMUdMYmpWendZUElybEhYTWd5NGhOdl83TDZJS20zeGNTcko4TEhRMnlZODkzRmtHczJoVmZIeWFQUUlIUWlHVGVsb3oteFFINFZualpvcmpnSmJfS29vRFEzMjA1X3VkOVFZbVVReDU5dFNTdk51ZVZaTHBQX2hfY3J6V2R3?oc=5",
+   "source": "صحيفة صراحة الالكترونية",
+   "publishedAt": "2026-12-07T07:12:03.000Z",
+   "original": "ريف السعودية: إنتاج الورد يتجاوز مليار وردة في 2026 بنمو (100%)",
+   "lang": "ar",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "ريف السعودية: إنتاج الورد يتجاوز مليار وردة في 2026 بنمو (100%)",
+    "en": "ريف السعودية: إنتاج الورد يتجاوز مليار وردة في 2026 بنمو (100%)"
+   },
+   "summary": {
+    "ar": "ريف السعودية: إنتاج الورد يتجاوز مليار وردة في 2026 بنمو (100%)",
+    "en": "ريف السعودية: إنتاج الورد يتجاوز مليار وردة في 2026 بنمو (100%)"
+   }
+  },
+  {
+   "id": "n5ttajj",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRVJNNXJNdkdTTlc1NEJRR3Rja295MmNZTlJ2b2xzZnNmQVRvSktRVWxXdHpfdGpwQUlXZUFfZWdmeG1pakRuZ2tPcGh3aDNqdHB1SnJPRm1PX1R6ek5KT241cXZpZE16ZXpqRmRJM29VcFFZYWZ3Vl95Yk8tSmFRdjg3X2l1Ykl6dG1wS3l4VVR1QQ?oc=5",
+   "source": "Wisevoter",
+   "publishedAt": "2026-12-07T05:28:00.000Z",
+   "original": "Fragrance Market Returning to Normal, Interparfums Says",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance Market Returning to Normal, Interparfums Says",
+    "en": "Fragrance Market Returning to Normal, Interparfums Says"
+   },
+   "summary": {
+    "ar": "Fragrance Market Returning to Normal, Interparfums Says",
+    "en": "Fragrance Market Returning to Normal, Interparfums Says"
+   }
+  },
+  {
+   "id": "n10wbima",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZjBycU5QZUJpNXh1MFdYWDVITHY0NWQ1N2hsRVZvUkVBV09aakZCaWcyX3Frc0tCSll2OUlyTjhuN0w3UkxhU25BcFpGb2Q0MlVGbWZ6eDBhQURvampRYXFvZnlPOXJyUE01b0ZNQVBXOENNMnA3TzVHYTVvdHdJc2pISG5Cc3Q1Ty1LQnh3X2hMcHF6?oc=5",
+   "source": "InfoTravel.fr",
+   "publishedAt": "2026-12-07T05:24:59.000Z",
+   "original": "Quand le parfum devient une expérience personnalisée",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Quand le parfum devient une expérience personnalisée",
+    "en": "Quand le parfum devient une expérience personnalisée"
+   },
+   "summary": {
+    "ar": "Quand le parfum devient une expérience personnalisée",
+    "en": "Quand le parfum devient une expérience personnalisée"
+   }
+  },
+  {
+   "id": "n8iiq55",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWFLdkZJTWNUczRBWEcxdGU4UkJIZHZCc1dGSEtBUGo0S0NZbFpLMHJpcThLMVR4SGVfVWV1cWhQZGI3Yk5iRXlvdGN1YzFxNnFuTnZ4dHdkcFZWczVhYzFtMmk3ZUNuTEU4cDZZeVo5djZQNFRjM1F5dkhCaE1wa2Vqb0x1alJnekVscVBpUEVlWTBZX09mVmREODRDNE84OEtRTE1YRkdNanVFY1h4bHloWDhHQjh2SXZtM0xzZEI?oc=5",
+   "source": "Journal de Québec",
+   "publishedAt": "2026-12-07T05:00:00.000Z",
+   "original": "Un jeune créateur de contenu québécois veut s'imposer comme le « Ricardo du parfum »",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Un jeune créateur de contenu québécois veut s'imposer comme le « Ricardo du parfum »",
+    "en": "Un jeune créateur de contenu québécois veut s'imposer comme le « Ricardo du parfum »"
+   },
+   "summary": {
+    "ar": "Un jeune créateur de contenu québécois veut s'imposer comme le « Ricardo du parfum »",
+    "en": "Un jeune créateur de contenu québécois veut s'imposer comme le « Ricardo du parfum »"
+   }
+  },
+  {
+   "id": "nhg7j6l",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWZnS3pyVlRpX0JjbnZKZWZ6TlQ0SzVreDh3Z29VSUxJYkYyd0JJQkc4azNhazFIczFseVlYbTg2YTBpWThzT2s3UzdHOEQ2cmtjZEtKYnh1SWpZeHZMMGJYUUcyXy1BRTVVNko0ZTROMml0VFc5YmNGSU5NMDhXTkt6WFllbUdfRGRXVlprejY0Yy1KT0VEVzlERmPSAaIBQVVfeXFMTllmTmdmbjBCdFZkUFJNM293aXRMRUFWejJCSnV6eWxfbFBLX0xrdkpSaGZyUDk4VS1FcHh1ZEdjXzhQYW5pTGEtRUtPN2tGcmg0eDdOcGpQSl9OU2ZOYUt0WlVaRWxSUm9HLUcwQk9KSU1pbGpoWmNYVWliZ1p6SUJYOGJWQzFkVHU1TG1EVWFsMTJIM2wxU2M0TEhkem10SzRn?oc=5",
+   "source": "The Mirror",
+   "publishedAt": "2026-12-07T04:03:00.000Z",
+   "original": "Boots shoppers find 'sophisticated' perfume that 'smells expensive' but costs £15",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Boots shoppers find 'sophisticated' perfume that 'smells expensive' but costs £15",
+    "en": "Boots shoppers find 'sophisticated' perfume that 'smells expensive' but costs £15"
+   },
+   "summary": {
+    "ar": "Boots shoppers find 'sophisticated' perfume that 'smells expensive' but costs £15",
+    "en": "Boots shoppers find 'sophisticated' perfume that 'smells expensive' but costs £15"
+   }
+  },
+  {
+   "id": "nxm2bu3",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcmp4VFJYeDNNdXRVMGZNamlRNFdjcE9rU21OeXpKVGlrS3RYZGo0R1FsRlRad0ZYTWNMNmd2ck1zQTl0SWw3eG42eVFKWVJUcmVHaGhiVFRyQzJpRzlQNV83elVsZDZnc1VReDBjZnpnSGM0bThtdDdQWDBnbi1INFlTbVgxVkE3Wkh6S3RkWXlFNjNNQzczVDU4bHhQdw?oc=5",
+   "source": "Popbee",
+   "publishedAt": "2026-12-07T04:00:44.000Z",
+   "original": "Let Fragrance Write a Love Letter for You: Perfumer H Launches 2026 Holiday Collection, Turning Paper and Ink Into Captivating Scents!",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Let Fragrance Write a Love Letter for You: Perfumer H Launches 2026 Holiday Collection, Turning Paper and Ink Into Captivating Scents!",
+    "en": "Let Fragrance Write a Love Letter for You: Perfumer H Launches 2026 Holiday Collection, Turning Paper and Ink Into Captivating Scents!"
+   },
+   "summary": {
+    "ar": "Let Fragrance Write a Love Letter for You: Perfumer H Launches 2026 Holiday Collection, Turning Paper and Ink Into Captivating Scents!",
+    "en": "Let Fragrance Write a Love Letter for You: Perfumer H Launches 2026 Holiday Collection, Turning Paper and Ink Into Captivating Scents!"
+   }
+  },
+  {
+   "id": "njtrqar",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFZOM0hBc3o0TERBbTZHZUxscWthZWlnNDlaQlJ6RXNmSDdjbGc1M2VMamF6MkdVU28xOVdlUmFjM2xNSnJfRGpBcGNHcXNneFIya3VDcldaUHdjakpEYm1kWklHWlBoU0xfdjdkRlNJWURYVW9oS2ttQVhDdEc2cXJoR3dQN294cFdMcU9OQ0szenJwOVpaOWlaVGRjTm8xdFBZT0VDejgxQXVrZ2lhdk55OXhUbndMZ0N4Tg?oc=5",
+   "source": "Marketing-Interactive",
+   "publishedAt": "2026-12-07T03:08:57.000Z",
+   "original": "From scent to self-care: Eternal Beauty Holdings connects fragrance with emotional wellbeing",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "From scent to self-care: Eternal Beauty Holdings connects fragrance with emotional wellbeing",
+    "en": "From scent to self-care: Eternal Beauty Holdings connects fragrance with emotional wellbeing"
+   },
+   "summary": {
+    "ar": "From scent to self-care: Eternal Beauty Holdings connects fragrance with emotional wellbeing",
+    "en": "From scent to self-care: Eternal Beauty Holdings connects fragrance with emotional wellbeing"
+   }
+  },
   {
    "id": "n16wog9w",
    "url": "https://cafleurebon.com/cafleurebon-modern-masterpieces-tom-ford-2013-dinner-at-the-plum-room/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-modern-masterpieces-tom-ford-2013-dinner-at-the-plum-room",
@@ -301,366 +661,6 @@
    "summary": {
     "ar": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز",
     "en": "عطور موسم الأعياد الأكثر سحراً.. 6 إصدارات فاخرة تجمع الأنوثة والدفء والتميّز"
-   }
-  },
-  {
-   "id": "n1v88cql",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbE1faHp5V0Z0Z3dZTm9pN20tZ3l1Y1RvcDZSV3JldFlZOG1LQ0pPQkE4YndEN0N3WktPeHBQYnZEVTFxZWgxbDVTblB6ZjJKa05ZeGtYUDlOVTJ0and6ZkxoWXl3Y3h5TU1pdFNNdDItY0s0Vm9nUHdTSTZkV2pQUFdON3Zab2NtbTNtSHZTVG1YMlJVenpfYTFNZHJnTy1BeFExenZlTkRtZzFWOGlhTnczRlZYNEFKMmYxckpHMHZJanY5YmtYaHVTUDNTazVVRU5iZQ?oc=5",
-   "source": "Oise Hebdo",
-   "publishedAt": "2026-12-06T09:15:09.000Z",
-   "original": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé",
-    "en": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé"
-   },
-   "summary": {
-    "ar": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé",
-    "en": "Compiègne. Le réseau Vigi-Commerce permet l'arrestation d'un voleur de parfums chez Marionnaud et Nocibé"
-   }
-  },
-  {
-   "id": "nbwqw2r",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0g4ck5CSWxBTldDMExkX2Rjd2tsOFl2UW94R2dfdDVWQUprSG9IbjZvbUJjdl9mR042SUQ4eHJaWVFyYkE2WFNYZWh4UDdaNG9CTjJwb0FjVlhjdVNOckFBOGRyUE8yZjkwTnl2S0c4MFQtVjF4eHVsUmV3eWxTczNWZG5IVVdfQWFhbzZGMzV3eFhFMFHSAZsBQVVfeXFMTjNmX2hxXzdvQjhmUXBWdmhtSXcwckJFSTlMLUsxVkRvTXFTV18xeU12QXNwNzhfdG1nVmtRVW5ockFIMUZFWkNOVlFMdXYwVFYxUFRsdEVWcHBGV3lHdDY1bWVoTnlSQnB3akgyR05IZkJDcmNhN05ySFJSclNhcWluRGktd3YyTGp0TnR3ZE9iNlBnTXFwNk02R0U?oc=5",
-   "source": "Mirror",
-   "publishedAt": "2026-12-06T07:35:00.000Z",
-   "original": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
-    "en": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts"
-   },
-   "summary": {
-    "ar": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts",
-    "en": "We've tried dozens of perfumes and these are the 7 we'd buy as Christmas gifts"
-   }
-  },
-  {
-   "id": "n9df6gp",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdXVCNWd1WmxVWFhlSnQ5UjRqWDZRTlNqTlNWd3U0cXdYcWtwcTJxRTJGQUZSRGd0T3JiZElGZ3pDaUxpMDE0Ym1wVHp0cHYxY2FPbnYwOU90M0NhU0lmWVg1UWxfM01WR2hIQzQ4RUxlckxJN2FoamViTVNFMWptZEY3OFNhQ2h5Nzg4akxJWmVrWXZMUzJiZVNMRi1yamI0UUJWWGo5UlFIWHFyR25ETFVQOUpPQW9mcFlZdFFfRHA4cFQxeUJQNmxOYjJQcGNzRTk1bVF1aWM?oc=5",
-   "source": "The Peninsula Qatar",
-   "publishedAt": "2026-12-06T07:20:00.000Z",
-   "original": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery",
-    "en": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery"
-   },
-   "summary": {
-    "ar": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery",
-    "en": "Doha Festival City hosts ‘The Beauty Buzz’: Three days of expert-led beauty and scent discovery"
-   }
-  },
-  {
-   "id": "nbchj11",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWlFRTlOYl94SWNidFhhNzAtOW1XNXVoaGxGQVRlcm5QeHROYjFMc1IzclExUEszZ0JIcWk0RHB2ZFpZOXMxNHkwdkNleWw4blBEaU1NTGRmYUNTUXhFSHBKTjFJYzVBdnBaaTg3LVhlVG02bl9YZy02VWkyN2ltRjh0VXI1eXpL?oc=5",
-   "source": "NYLON SINGAPORE",
-   "publishedAt": "2026-12-06T06:31:52.000Z",
-   "original": "The Newest Fragrances To Add To Your Collection This Season",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Newest Fragrances To Add To Your Collection This Season",
-    "en": "The Newest Fragrances To Add To Your Collection This Season"
-   },
-   "summary": {
-    "ar": "The Newest Fragrances To Add To Your Collection This Season",
-    "en": "The Newest Fragrances To Add To Your Collection This Season"
-   }
-  },
-  {
-   "id": "nce2d3p",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1JzUVdoY2Iyd01mdUQzdVJHX1BNaExYRkdRVUNKS3BQcGVsUi1hazhXYTlnLUVsRURiTW1yRWhqMkdhNzhZM0MzZElRSE1aLTBOVWc1aUhqWlVxcHQ5N09IMXlKYTltUGxjUEx2VmRhUkdQWk9rTFl5SjZ1OHlsRWlvLXdOQjV5cm51SDNTVTFVYlRYQmlyWjNBUzFBMENFc2duczFDNnAtY19HUG1wa2UtZw?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-06T06:02:12.000Z",
-   "original": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي.",
-    "en": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي."
-   },
-   "summary": {
-    "ar": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي.",
-    "en": "يقدم قادة المدينة والمركز البخور تكريماً للشهداء الأبطال في قلعة دين هاي."
-   }
-  },
-  {
-   "id": "nryrnke",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVE1mZG5lV25ZeGNQQ3N6ZUlLMEZhZHpSOW9RVVRZVEctenIxSXd0THhpd25aYnA5ajVhWGJPaUlSMlhWOXRDSlNMbktMXzNoS29IRlVodVd0UFljM1Y1N0JYTmZIODVPVlE0ank4dVdvbDhZSTRv0gF8QVVfeXFMTWZZOEJwSVMxNUtUT2QzMncyNXJSaXVRdVB0S2pDSUsxejdJc3FMVHgzMVl6MjdoRkFTbTdsTjdfel9nZEk3NENrSUNBRGpTamdKS2ppR2xObFBHQjYxMVA2dEY3WVF3VjhMaGdBc1FZQjZjR21QNllCUHg1Sw?oc=5",
-   "source": "Brand Spur",
-   "publishedAt": "2026-12-06T01:53:39.000Z",
-   "original": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur",
-    "en": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur"
-   },
-   "summary": {
-    "ar": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur",
-    "en": "Perfume Boost: 3 Proven Reasons Aspira's Sachet Bet Could Pay Off - Brand Spur"
-   }
-  },
-  {
-   "id": "n1df19q9",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjVFS0tqbmZ0a09GdFZEbDNNTHhWdE9veXMwdkNjR1pMamJ5aFMtcWRUWU8tVEU0YVlFUUdJejFtRE84dnpQUENRYU1FRXZRTExnU241aVlnZ3lsTmVZTEgtdnZoSUtMR0I0UEx2WTNyY3VpY05VVkZIOE11OVd4VVh1bmw5bUpWTE5TTGtvT0FxcklldUpqdWJOTzdnaDdtS3N0dmJ4TWFkaXcxeld3SUdscGZmUQ?oc=5",
-   "source": "WWD",
-   "publishedAt": "2026-12-06T00:00:52.000Z",
-   "original": "Scentbird Is Leading the Charge In Personalized Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scentbird Is Leading the Charge In Personalized Fragrance",
-    "en": "Scentbird Is Leading the Charge In Personalized Fragrance"
-   },
-   "summary": {
-    "ar": "Scentbird Is Leading the Charge In Personalized Fragrance",
-    "en": "Scentbird Is Leading the Charge In Personalized Fragrance"
-   }
-  },
-  {
-   "id": "n1yf1raj",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWljOVgxTnJkRTdHZU5TcF9OQXRaaHdTUVhPUjhIZmdhSFpHWmRaSjBzZUg0NFA2UU81ZUFOSjk0YTBhanVPbExwMzUtMldpZ2JTYUwxc2Y3YV9iOTV6UXdPYURGekFFbmh2Z0otNGJYODZReGlFNnBPdzJDdnROb245czl0WHZJbURIY0E5MXo0Mm_SAZgBQVVfeXFMTzdVOVd1UkhGWlNxSk5Idl9yY3lSckxnUXlobV9yTk9MUjV3c25feEVFTUJqb181Q0pzbDIzN1RGOUhoQjl3c0c2NEhLQ3huSlEtU0d6S1dLN2hKekdZbWRkN0lqS3ktb3JnNHhPS3NPOEYxN3FjUG5CZWRRcGJaMUptMXBLVExiTEFqYzRoTGFyUFo5Ukw1SGg?oc=5",
-   "source": "العربي الجديد",
-   "publishedAt": "2026-12-05T23:53:38.000Z",
-   "original": "عودك رنّان",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "عودك رنّان",
-    "en": "عودك رنّان"
-   },
-   "summary": {
-    "ar": "عودك رنّان",
-    "en": "عودك رنّان"
-   }
-  },
-  {
-   "id": "n9n6oos",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOelV5cEg5Y1lEVkExanNEd0dRWXl1YVBSNWZpR0k0anBxeFFsblplai1jbExuNzlOWWpCazI5RmQ3NjctSDZIM2E2S0lqcHBwNzZMUloyWFVaSHRIOVA2X1g2Q0hYeW80MFJNMkozeGRMTVRxV3VsSEVjWl9KRTRsaURfTFlZUmc2aXRGemlkdk1fZw?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-05T21:23:38.000Z",
-   "original": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
-    "en": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية."
-   },
-   "summary": {
-    "ar": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية.",
-    "en": "إطلاق العنان لقيمة خشب العود، وبناء علامة تجارية انطلاقاً من قرى الحرف التقليدية."
-   }
-  },
-  {
-   "id": "n4j3qia",
-   "url": "https://cafleurebon.com/smelling-through-time-at-fragrance-vault-caron-tabac-blond-1950s-to-present-day/?utm_source=rss&utm_medium=rss&utm_campaign=smelling-through-time-at-fragrance-vault-caron-tabac-blond-1950s-to-present-day",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-05T21:15:17.000Z",
-   "original": "Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day)",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day)",
-    "en": "Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day)"
-   },
-   "summary": {
-    "ar": "Smelling through time at Fragrance Vault: An account of experiencing three iterations of Caron Tabac Blond from 1950s to present day The post Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day) appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Smelling through time at Fragrance Vault: An account of experiencing three iterations of Caron Tabac Blond from 1950s to present day The post Smelling through time at Fragrance Vault: Caron Tabac Blond (1950s to present day) appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nckw8in",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOeU01cWtPTjBFTENjX01KdUVHdG9aVUY1d0F2TEVHQW9rZUFEQXRhd3Myc1pyZ1YzOG1jMDZ3LUwyWmRsR2NmMEozcUhTU25RemI2aTVSc2xiUU1ZckdXV3kzdmo3SHFPR2FvS3lGbXFNN3gwc3J1NkExOWRoamhIR01aTUZYUFlFVUVLWkVkcXhZaENmdHJYVVVzT3o1Zkw1YzFNMVF6OXhyUlhNOWlPVnFYbDYyaXlOYlFUM3lDYjhjRHFWNzgtSlBUY1J4U1pyNjdJRXloM0VyMnFCTHhWaXRGYlN3NXRzeGNWMmZkUlJyYXNyTDhPaWFjbS1RdUlTczhmWWNjOENib3hKT1RNajJ0V1piQmdlQTlnRFBabmNWbUp5VHRNM1NEdjVZNHBIR0NPTEkxaHdSWXJyQWxDTnZWajVlZXNkS3I0YQ?oc=5",
-   "source": "إقرأ نيوز",
-   "publishedAt": "2026-12-06T05:01:05.000Z",
-   "original": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
-    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
-   },
-   "summary": {
-    "ar": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح",
-    "en": "حكم صرف الأدوية بالتأمين الصحي واستبدالها بالعطور ومستحضرات التجميل.. الإفتاء توضح"
-   }
-  },
-  {
-   "id": "nivaq2o",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XckZVMnhRZ1JVOThTYTk4a2tWY2ZwWi02OFU5YnYyTmZudDhNbTl2VWs1Qnh3WlpQVV9kanhnYl9hR0NqaXdEcUt3?oc=5",
-   "source": "بوابة مولانا",
-   "publishedAt": "2026-12-06T05:00:26.000Z",
-   "original": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
-    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
-   },
-   "summary": {
-    "ar": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل",
-    "en": "دار الإفتاء تحرم استغلال التأمين العلاجي في شراء العطور والتجميل"
-   }
-  },
-  {
-   "id": "n13i42a7",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TdFVWM3ZZdVVIZVIteVJMX2xyQkxwNGRRSWNIek5yRWN6MVFiaGp4TXpmRlJUN1NBdTBGMy1RTXdlREc1V3RUcWhHcWRnMmxmOU9pMFlKUjdjQ2twNi0tQUxvZ216c3pXVTNrZXNB?oc=5",
-   "source": "Everything-PR",
-   "publishedAt": "2026-12-05T21:10:00.000Z",
-   "original": "Fragrance and Body Care Marketing: 2025 Sales by Segment",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance and Body Care Marketing: 2025 Sales by Segment",
-    "en": "Fragrance and Body Care Marketing: 2025 Sales by Segment"
-   },
-   "summary": {
-    "ar": "Fragrance and Body Care Marketing: 2025 Sales by Segment",
-    "en": "Fragrance and Body Care Marketing: 2025 Sales by Segment"
-   }
-  },
-  {
-   "id": "n1on8cd6",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVBPZ1RHZ0R6WDQ3Z2M3YVFiTTlUajZEMTE4QTROMnNlOGFjMTloV0tVU0d6NWxRbG1tWHcxOGhEZlNMQld0T0ZyWEFidzlkanZBVHE0SF9LbWctWmZwbVpxUWhZR0RFbUkyQ3MxQXRqRndFeTY4alBUUEVXT2FBeUpsSGNsVGVfdEdnN2dZOGZyLTh5czVnZ1l5Tk92SzhNOVpiWE9Qbl9qVy0wZTAzbjhQUDItMndMYlFfc2dZSVVfU2VITXdhcW9B?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-05T21:06:06.000Z",
-   "original": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics",
-    "en": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics"
-   },
-   "summary": {
-    "ar": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics",
-    "en": "Solid Perfume Kit Market To 2035: Premiumization and Refillable Formats Drive Forward Growth - News and Statistics"
-   }
-  },
-  {
-   "id": "ngwetoy",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbzJKWEUtMmMwQXBsS01BVDJMbFIxYmd5RmRXWW5FQUhaY3BmVDVTSFotMEk2M250emNteVNORFJvZWdwT1RmZk1TSmhIOVZTci00Q1FEcTlFdlk0Ukw1d1k3ZDN5MGh2b2dVSkxqTTN5Uk03UWZDUWxxdWJQeUMzZE5qYmNIQm5iY1hmYnk1VmRMN0RYZmozMDVmWmgwaHZZMUdTdVA0MEVWdVZ5N1Nia1FTTXVYQ3JhbmhYRlFENDFldUZLOHdnMXZSUFBKczhPdndjdVhrRkxmYTZmVnZaVzhDbGxrZ05GcXBKY0IzTWpabUVsUEI0cDZKbEJLVnRTVjlrdUpyR3R2UmhFcmgtWDEyTlVGSW5iSngzdzVxYm5tdFpid1BITnVNM1dLMEh1cU1wSUozVDF1X1F4MkRuc0EtSWwzc0Ji?oc=5",
-   "source": "القدس العربي",
-   "publishedAt": "2026-12-05T21:04:56.000Z",
-   "original": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
-    "en": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو"
-   },
-   "summary": {
-    "ar": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو",
-    "en": "من أنغام العود إلى سعف النخيل وسحر الزليج… التراث يحتفي بذاكرته في اليونسكو"
-   }
-  },
-  {
-   "id": "n2x52fu",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmV3Q1JVeEg2YmpPNmd1ZjN5bkdfRGh2Tm5UQUJxQ2hNaEJHRmZyT2h2MERFVG05VllGZkNIQm12dWZxcDlCcFNhaWFlTTE2OXJHeTMtYkNBWG5lZWYwTUFRQlBQNkJtSEJ3V01oM2djZnR5S3BlMVR5dGNNWlVGQnRiV19SX0tvOTBtUHd1eE9PMGNpSENCSjlpeWVnUnVFalBlUmJmdExlaGw1THhUQnpwalV5QVJqN0VITFNfSGbSAcYBQVVfeXFMTUJXeXdoeVBmbzFGcEVCVDdhOTAyYWRQZEdmMDBfMmdQeHRWZ1RtQ011eXN0VXJodENJN182LUtWdFlZTmhXWWhnd2lwamw4azctcUJKUXcwWUpNMG1MMWg5c0lxaDZiVEs5QTRMWGRaVnVNMEl6Q256bTFpYW9UUDBFR1NablRlUTQ0UTlFbzVUdFR1NHR5Z0N0WXEyRkIwbzIzTXZwVnZuUml2eUpySHpEYnNjRGFzLW15NVNNTkp2bGhhRVh3?oc=5",
-   "source": "The Hans India",
-   "publishedAt": "2026-12-05T19:45:28.000Z",
-   "original": "India has a City of Perfumes, but no global Eau de Parfum brand",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "India has a City of Perfumes, but no global Eau de Parfum brand",
-    "en": "India has a City of Perfumes, but no global Eau de Parfum brand"
-   },
-   "summary": {
-    "ar": "India has a City of Perfumes, but no global Eau de Parfum brand",
-    "en": "India has a City of Perfumes, but no global Eau de Parfum brand"
-   }
-  },
-  {
-   "id": "n1v68qyr",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2pBR0RXRktDVkk4OFVYbndjMVZCQ2s1NXoweU9MUEpFNTI5XzAyLTMwZGtyY2RCU042SzA2Y3ZyMk93M2ljV3hscHFVSHV6SG1nYmxOcnV1djMwT0NMVVJCbmdDbDF6dFFMeWlaSGRCcWV5ZnMzbkRfZGtHeTVMckJFYndGcWRUNWxPNGRGWELSAZYBQVVfeXFMUEEzZkozb1p6WG5XamVBbG84QTFpb2RFWjdCd0kta0djVXdsQV9lVzlBNzFOX2VRSzRDVE5oWmVlYlJ4SVNUU0pkR1J6ZzEzWm82dE4xNnpNRnNNSkNPVUN1Yl9oSkl5ZlVMcXJTZnVWVFZ4TzR5OXQ2RWw2RW5hazlUdVAwSHRZSlhxNkxMbERockV1ZmFB?oc=5",
-   "source": "Wales Online",
-   "publishedAt": "2026-12-05T19:03:00.000Z",
-   "original": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45",
-    "en": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45"
-   },
-   "summary": {
-    "ar": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45",
-    "en": "'Powerful' Liz Earle perfume that 'continually gets compliments' drops below £45"
-   }
-  },
-  {
-   "id": "n1ecnfbd",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzNONFNNQVMwNFB6M3pKYVl0NWRHdHZCd3czYk9SX0tXRkhBQ0R0WGlERks5aGFsYlRiSmwtckprTU45a3paQi15WENxRGkzTk83SnNETVBXQ1pvcnJXMy0yTUdtbFJhWkk3dFNtUHRVNV9yeXBJUGpPc2JfcFFGc25UUnhQOThSZ2tCbm05QlUzc2JOUS1Tdg?oc=5",
-   "source": "Canal Zoom",
-   "publishedAt": "2026-12-05T17:49:34.000Z",
-   "original": "Magali Tesch : quand la peinture rencontre la parfumerie",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Magali Tesch : quand la peinture rencontre la parfumerie",
-    "en": "Magali Tesch : quand la peinture rencontre la parfumerie"
-   },
-   "summary": {
-    "ar": "Magali Tesch : quand la peinture rencontre la parfumerie",
-    "en": "Magali Tesch : quand la peinture rencontre la parfumerie"
-   }
-  },
-  {
-   "id": "n1bpkan5",
-   "url": "https://nstperfume.com/2026/12/05/lazy-3-day-weekend-poll-open-thread-early-december-2026/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-05T17:04:04.000Z",
-   "original": "Lazy 3-day weekend poll ~ open thread, early December 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Lazy 3-day weekend poll ~ open thread, early December 2026",
-    "en": "Lazy 3-day weekend poll ~ open thread, early December 2026"
-   },
-   "summary": {
-    "ar": "It's the first weekend in December, and we're relaxing between holidays with our standard open thread poll. Talk about anything you like — the fragrance you’re wearing today, the fragrance you think you'll wear the most this month, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…",
-    "en": "It's the first weekend in December, and we're relaxing between holidays with our standard open thread poll. Talk about anything you like — the fragrance you’re wearing today, the fragrance you think you'll wear the most this month, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…"
-   }
-  },
-  {
-   "id": "nw5vpv7",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnBUMVJReU1EdWs5OE5XWE9NTnliMzYzLVUxYUtwQzNBZDRJVGtQNHJjaU1LY1dPcHN4WUZwdDFTNzRRbkhxOUJLaDhLRW45YnpPNmZBT2RkajJKdEYxUVVqblBsQm9Ddy1LLTRUUUxESlVHNG1kMG9TbUZ4TWxtcGJRVi1Qa1lTNDU2dFMybWJ6clcxLVZlbmFkT1gycFFXVHN1Mk5QUXoxa1FZc25GZFE4dDItRVlFbFJEbHlkSXlxVnRERkg1c2tZLUZDQQ?oc=5",
-   "source": "Paris Normandie",
-   "publishedAt": "2026-12-05T16:00:00.000Z",
-   "original": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
-    "en": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes"
-   },
-   "summary": {
-    "ar": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes",
-    "en": "Mute Haute Parfumerie, la nouvelle boutique qui invite à casser les habitudes"
    }
   }
  ]
