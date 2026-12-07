@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T22:04:01.999Z",
+ "updatedAt": "2026-12-07T03:47:58.085Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 183,
-  "warn": 931,
+  "ok": 167,
+  "warn": 947,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-06T22:03:16.000Z",
+  "at": "2026-12-07T03:47:11.873Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.8679,
+    "rate": 12.8755,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.8679,
+  "rate": 12.8755,
   "prices": {
    "count": 1063,
    "min": 515,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 46030
+  "durationMs": 46235
  },
  "items": [
   {
@@ -1727,11 +1727,34 @@
    "page": "p/al-nashama-caprice-by-lattafa-100ml-edp-145.html"
   },
   {
+   "sku": "LAT-146",
+   "id": 146,
+   "name": "Rouat Al Oud by Lattafa 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/rouat-al-oud-by-lattafa-100ml-edp-unisex-146.html"
+  },
+  {
+   "sku": "LAT-147",
+   "id": 147,
+   "name": "Pure Musk by Lattafa (Khalis Musk) 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/pure-musk-by-lattafa-khalis-musk-100ml-edp-147.html"
+  },
+  {
    "sku": "LAT-148",
    "id": 148,
    "name": "Maahir Honor 100ml by Lattafa",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -1744,9 +1767,32 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/al-qiam-gold-by-lattafa-pride-100ml-edp-149.html"
+  },
+  {
+   "sku": "LAT-150",
+   "id": 150,
+   "name": "Qaed Al Fursan Untamed Lattafa 90ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/qaed-al-fursan-untamed-lattafa-90ml-edp-150.html"
+  },
+  {
+   "sku": "LAT-151",
+   "id": 151,
+   "name": "Nebras Elixir by Lattafa for Her – 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/nebras-elixir-by-lattafa-for-her-100-ml-151.html"
   },
   {
    "sku": "LAT-155",
@@ -6809,11 +6855,80 @@
    "page": "p/dark-aoud-by-maison-alhambra-80ml-edp-621.html"
   },
   {
+   "sku": "GRA-622",
+   "id": 622,
+   "name": "Dakota by Grandeur Elite 100ml EDP – Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/dakota-by-grandeur-elite-100ml-edp-women-622.html"
+  },
+  {
+   "sku": "ARD-623",
+   "id": 623,
+   "name": "Mousuf Ramadi by Ard Al Zaafaran 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mousuf-ramadi-by-ard-al-zaafaran-100-ml-for-men-623.html"
+  },
+  {
+   "sku": "ARM-624",
+   "id": 624,
+   "name": "Club De Nuit Lionheart by Armaf 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/club-de-nuit-lionheart-by-armaf-100ml-edp-men-624.html"
+  },
+  {
+   "sku": "MAI-625",
+   "id": 625,
+   "name": "Salvo Elixir by Maison Alhambra – 60 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/salvo-elixir-by-maison-alhambra-60-ml-for-men-625.html"
+  },
+  {
+   "sku": "LAT-626",
+   "id": 626,
+   "name": "Najdia Tribute by Lattafa 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/najdia-tribute-by-lattafa-100ml-edp-626.html"
+  },
+  {
+   "sku": "ZIM-627",
+   "id": 627,
+   "name": "Oud Is Great by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-is-great-by-zimaya-100ml-edp-unisex-627.html"
+  },
+  {
    "sku": "MAI-628",
    "id": 628,
    "name": "Fortnight by Maison Alhambra 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/fortnight-by-maison-alhambra-100ml-edp-men-628.html"
@@ -6824,6 +6939,8 @@
    "name": "Armaf Aoud Odyssey 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/armaf-aoud-odyssey-100ml-edp-men-629.html"
@@ -6834,6 +6951,7 @@
    "name": "Magnate Noble by Khadlaj 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -6845,9 +6963,33 @@
    "name": "Opulence Leather by Maison Alhambra – 100 ml Man",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/opulence-leather-by-maison-alhambra-100-ml-man-631.html"
+  },
+  {
+   "sku": "ZIM-632",
+   "id": 632,
+   "name": "Modhesh Elegant Pour Homme by Zimaya 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/modhesh-elegant-pour-homme-by-zimaya-100ml-edp-632.html"
+  },
+  {
+   "sku": "GUL-633",
+   "id": 633,
+   "name": "Sweet Heaven by Gulf Orchid 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sweet-heaven-by-gulf-orchid-100ml-edp-unisex-633.html"
   },
   {
    "sku": "VOL-634",
@@ -6855,10 +6997,34 @@
    "name": "Society 974 Volare 100 ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/society-974-volare-100-ml-edp-unisex-634.html"
+  },
+  {
+   "sku": "ARD-635",
+   "id": 635,
+   "name": "Hareem Al Sultan by Ard Al Zaafaran – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hareem-al-sultan-by-ard-al-zaafaran-100-ml-for-women-635.html"
+  },
+  {
+   "sku": "GRA-636",
+   "id": 636,
+   "name": "Opulent Bloom Red by Grandeur Elite 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/opulent-bloom-red-by-grandeur-elite-100-ml-for-women-636.html"
   },
   {
    "sku": "ARM-637",
@@ -6866,9 +7032,33 @@
    "name": "Hunter Intense Armaf 100ml EDP Perfume for Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/hunter-intense-armaf-100ml-edp-perfume-for-men-637.html"
+  },
+  {
+   "sku": "ARD-638",
+   "id": 638,
+   "name": "Zahoor Francee by Ard Al Zaafaran 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/zahoor-francee-by-ard-al-zaafaran-100ml-edp-638.html"
+  },
+  {
+   "sku": "MAI-639",
+   "id": 639,
+   "name": "Luxe Chic by Maison Alhambra – 100 ml Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/luxe-chic-by-maison-alhambra-100-ml-women-639.html"
   },
   {
    "sku": "MAI-644",
