@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T16:12:16.311Z",
+ "updatedAt": "2026-12-08T05:25:29.639Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 152,
-  "warn": 962,
+  "ok": 134,
+  "warn": 980,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-07T16:11:25.169Z",
+  "at": "2026-12-08T05:24:41.011Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.8755,
+    "rate": 12.9574,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 12.8755,
+  "rate": 12.9574,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2995,
+   "median": 2965,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 51173
+  "durationMs": 48651
  },
  "items": [
   {
@@ -7351,14 +7351,68 @@
    "page": "p/musk-white-perfume-musk-original-edp-100ml-665.html"
   },
   {
+   "sku": "MAI-666",
+   "id": 666,
+   "name": "Infini Rose by Maison Alhambra 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/infini-rose-by-maison-alhambra-100ml-edp-unisex-666.html"
+  },
+  {
    "sku": "ARM-667",
    "id": 667,
    "name": "Club De Nuit Sillage by Armaf 10ml EDP Pen Spray Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/club-de-nuit-sillage-by-armaf-10ml-edp-pen-spray-unisex-667.html"
+  },
+  {
+   "sku": "ARD-668",
+   "id": 668,
+   "name": "Hooria by Ard Al Zaafaran for Her 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hooria-by-ard-al-zaafaran-for-her-100ml-668.html"
+  },
+  {
+   "sku": "RUE-669",
+   "id": 669,
+   "name": "Luminus Pour Homme by Rue Broca 100ml Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/luminus-pour-homme-by-rue-broca-100ml-men-669.html"
+  },
+  {
+   "sku": "ZIM-670",
+   "id": 670,
+   "name": "Yaa Umree by Zimaya EDP 100 ml Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/yaa-umree-by-zimaya-edp-100-ml-women-670.html"
+  },
+  {
+   "sku": "VOL-671",
+   "id": 671,
+   "name": "Reload Silver by Volare – Man 100 ml for Him",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/reload-silver-by-volare-man-100-ml-for-him-671.html"
   },
   {
    "sku": "MAI-672",
@@ -7377,9 +7431,66 @@
    "name": "My Party Maison Alhambra 100ml EDP Woman",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/my-party-maison-alhambra-100ml-edp-woman-673.html"
+  },
+  {
+   "sku": "MAI-674",
+   "id": 674,
+   "name": "Luxe Journey by Maison Alhambra – 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/luxe-journey-by-maison-alhambra-100-ml-unisex-674.html"
+  },
+  {
+   "sku": "RUE-675",
+   "id": 675,
+   "name": "Exotic Heritage by Rue Broca 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/exotic-heritage-by-rue-broca-100ml-edp-men-675.html"
+  },
+  {
+   "sku": "ZIM-676",
+   "id": 676,
+   "name": "Mazaaj Infused by Zimaya 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mazaaj-infused-by-zimaya-100ml-edp-men-676.html"
+  },
+  {
+   "sku": "ARM-677",
+   "id": 677,
+   "name": "Dubai Nights Midnight by Armaf 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/dubai-nights-midnight-by-armaf-100ml-edp-men-677.html"
+  },
+  {
+   "sku": "MAI-678",
+   "id": 678,
+   "name": "Smoky by Maison Alhambra 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/smoky-by-maison-alhambra-100ml-edp-unisex-678.html"
   },
   {
    "sku": "MAI-679",
@@ -7387,9 +7498,34 @@
    "name": "Narissa Poudree 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/narissa-poudree-100ml-by-maison-alhambra-679.html"
+  },
+  {
+   "sku": "RUE-680",
+   "id": 680,
+   "name": "Carino Black Pour Femme Rue Broca 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/carino-black-pour-femme-rue-broca-100ml-edp-680.html"
+  },
+  {
+   "sku": "GRA-681",
+   "id": 681,
+   "name": "Beach Coral by Grandeur 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/beach-coral-by-grandeur-100-ml-for-women-681.html"
   },
   {
    "sku": "ZIM-682",
@@ -7397,9 +7533,22 @@
    "name": "Sharaf Blend by Zimaya 100ml Extrait de Parfum",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/sharaf-blend-by-zimaya-100ml-extrait-de-parfum-682.html"
+  },
+  {
+   "sku": "MAI-683",
+   "id": 683,
+   "name": "Your Touch Women by Maison Alhambra – 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/your-touch-women-by-maison-alhambra-100-ml-683.html"
   },
   {
    "sku": "MAI-684",
@@ -7407,9 +7556,65 @@
    "name": "Candid by Maison Alhambra 100 ml for Women",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/candid-by-maison-alhambra-100-ml-for-women-684.html"
+  },
+  {
+   "sku": "VOL-685",
+   "id": 685,
+   "name": "Vanilla Irish by Volare – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/vanilla-irish-by-volare-100-ml-for-women-685.html"
+  },
+  {
+   "sku": "MAI-686",
+   "id": 686,
+   "name": "Summer Forever by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/summer-forever-by-maison-alhambra-100ml-edp-686.html"
+  },
+  {
+   "sku": "LAT-687",
+   "id": 687,
+   "name": "Qaaed Al Shabaab by Lattafa 100ml for Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/qaaed-al-shabaab-by-lattafa-100ml-for-men-687.html"
+  },
+  {
+   "sku": "GRA-688",
+   "id": 688,
+   "name": "Destiny by Grandeur Elite 100 ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/destiny-by-grandeur-elite-100-ml-edp-women-688.html"
+  },
+  {
+   "sku": "LAT-689",
+   "id": 689,
+   "name": "Badee Al Oud Amethyst by Lattafa 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/badee-al-oud-amethyst-by-lattafa-100ml-edp-unisex-689.html"
   },
   {
    "sku": "MAI-692",
