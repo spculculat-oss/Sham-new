@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T18:15:48.491Z",
+ "updatedAt": "2026-12-09T18:57:06.884Z",
  "authors": [
   "s.p.culculat@gmail.com"
  ],
@@ -8,10 +8,36 @@
   "test": "success",
   "build": "success",
   "pages": "failure",
-  "at": "2026-11-29T18:15:48.491Z",
-  "sha": "fb8abb63ce4375a6debc21cc8a2c93a3288c1280"
+  "at": "2026-12-09T18:57:06.884Z",
+  "sha": "e2d540a5b293edf300516a44deb9881ead3d848d"
  },
  "commits": [
+  {
+   "sha": "e2d540a5b293edf300516a44deb9881ead3d848d",
+   "date": "2026-12-09T20:55:06+02:00",
+   "title": "feat(community): upgrade schema to v4 and add live stream modes and salon discussions",
+   "summary": "",
+   "files": 37,
+   "additions": 7427,
+   "deletions": 837,
+   "added": [
+    "src/components/CosmeticSimulatorsLab.tsx",
+    "src/components/CosmeticSuppliesCatalog.tsx",
+    "src/utils/cosmeticLabSimulators.ts",
+    "src/utils/cosmeticLabSupplies.ts",
+    "src/utils/iso22716Standards.ts"
+   ],
+   "deleted": [],
+   "modified": 32,
+   "flags": [
+    {
+     "level": "info",
+     "kind": "tests",
+     "text": "ضاف/حدّث 2 ملف اختبارات"
+    }
+   ],
+   "verdict": "received"
+  },
   {
    "sha": "fb8abb63ce4375a6debc21cc8a2c93a3288c1280",
    "date": "2026-11-29T20:13:39+02:00",
@@ -1614,6 +1640,7 @@
   }
  ],
  "reviewed": [
+  "e2d540a5b293edf300516a44deb9881ead3d848d",
   "fb8abb63ce4375a6debc21cc8a2c93a3288c1280",
   "beafdf734f03640c31012001bb34a5e815b673c9",
   "4ae8ed050f25d84531d2bf6019e987df13de7dd7",
@@ -1632,5 +1659,5 @@
   "5e3b1f2d2b244e8b3078bedea92d8f09398bd0af",
   "6271a804f4d5242ab1a01cfed2cbd7cb5b300638"
  ],
- "head": "fb8abb63ce4375a6debc21cc8a2c93a3288c1280"
+ "head": "e2d540a5b293edf300516a44deb9881ead3d848d"
 }
