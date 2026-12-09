@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T05:01:27.919Z",
+ "updatedAt": "2026-12-09T21:40:18.801Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 96,
-  "warn": 1018,
+  "ok": 85,
+  "warn": 1029,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-09T05:00:31.962Z",
+  "at": "2026-12-09T21:39:48.079Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2920,
+   "median": 2900,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 55984
+  "durationMs": 30814
  },
  "items": [
   {
@@ -699,11 +699,22 @@
    "page": "p/legacy-mukhallat-box-51.html"
   },
   {
+   "sku": "LAT-052",
+   "id": 52,
+   "name": "Oud Mood 30ml by Lattafa EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-mood-30ml-by-lattafa-edp-unisex-52.html"
+  },
+  {
    "sku": "RAS-053",
    "id": 53,
    "name": "Hawas Ice by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-ice-by-rasasi-100ml-edp-53.html"
@@ -714,6 +725,7 @@
    "name": "Hawas Malibu by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-malibu-by-rasasi-100ml-edp-54.html"
@@ -724,6 +736,7 @@
    "name": "Hawas Verde by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-verde-by-rasasi-100ml-edp-55.html"
@@ -734,6 +747,7 @@
    "name": "Hawas Majestic by Rasasi 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hawas-majestic-by-rasasi-100ml-edp-56.html"
@@ -8170,11 +8184,33 @@
    "page": "p/narissa-ruby-rouge-maison-alhambra-100ml-739.html"
   },
   {
+   "sku": "GUL-740",
+   "id": 740,
+   "name": "Sunset Kiss Gulf Orchid 100ml EDP Woman",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sunset-kiss-gulf-orchid-100ml-edp-woman-740.html"
+  },
+  {
+   "sku": "ZIM-741",
+   "id": 741,
+   "name": "Al Embratur Elixir by Zimaya 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-embratur-elixir-by-zimaya-100ml-edp-741.html"
+  },
+  {
    "sku": "MAI-742",
    "id": 742,
    "name": "Pink Shimmer Secret 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
@@ -8186,6 +8222,8 @@
    "name": "Your Touch Oud by Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/your-touch-oud-by-maison-alhambra-100ml-edp-743.html"
@@ -8196,10 +8234,22 @@
    "name": "Jazzab Gold by Ard Al Zaafaran Eau De Parfum 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/jazzab-gold-by-ard-al-zaafaran-eau-de-parfum-100ml-744.html"
+  },
+  {
+   "sku": "MAI-745",
+   "id": 745,
+   "name": "Night In Paris by Maison Asrar 90ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/night-in-paris-by-maison-asrar-90ml-edp-unisex-745.html"
   },
   {
    "sku": "MAI-746",
@@ -8207,6 +8257,8 @@
    "name": "Expose Blanc by Maison Alhambra 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/expose-blanc-by-maison-alhambra-100ml-edp-men-746.html"
@@ -8217,6 +8269,7 @@
    "name": "Tubbees Chocolate Fudge by Grandeur 50ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/tubbees-chocolate-fudge-by-grandeur-50ml-edp-747.html"
@@ -8227,9 +8280,43 @@
    "name": "Jean Lowe Azure by Maison Alhambra EDP 100 ml",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/jean-lowe-azure-by-maison-alhambra-edp-100-ml-748.html"
+  },
+  {
+   "sku": "MAI-749",
+   "id": 749,
+   "name": "Chateau Ottoman by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/chateau-ottoman-by-maison-alhambra-100ml-edp-749.html"
+  },
+  {
+   "sku": "MAI-750",
+   "id": 750,
+   "name": "Montaigne Vanille by Maison Alhambra 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/montaigne-vanille-by-maison-alhambra-100ml-750.html"
+  },
+  {
+   "sku": "ARD-751",
+   "id": 751,
+   "name": "Oud Romancea Fakhama Ard Al Zaafaran 100ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-romancea-fakhama-ard-al-zaafaran-100ml-unisex-751.html"
   },
   {
    "sku": "ARM-752",
@@ -8237,6 +8324,8 @@
    "name": "Armaf King Checkmate 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/armaf-king-checkmate-100ml-edp-752.html"
@@ -8254,6 +8343,17 @@
    "page": "p/armaf-beach-party-eau-de-parfum-100ml-753.html"
   },
   {
+   "sku": "MAI-754",
+   "id": 754,
+   "name": "Monarch by Maison Asrar 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/monarch-by-maison-asrar-100ml-edp-unisex-754.html"
+  },
+  {
    "sku": "MAI-755",
    "id": 755,
    "name": "Precious Gold 80ml by Maison Alhambra",
@@ -8265,14 +8365,47 @@
    "page": "p/precious-gold-80ml-by-maison-alhambra-755.html"
   },
   {
+   "sku": "RUE-756",
+   "id": 756,
+   "name": "Theoreme Matrix by Rue Broca – 90 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/theoreme-matrix-by-rue-broca-90-ml-for-men-756.html"
+  },
+  {
    "sku": "GRA-757",
    "id": 757,
    "name": "Gallant Perfume Man EDP 100ml For Him Grandeur Aromatic",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/gallant-perfume-man-edp-100ml-for-him-grandeur-aromatic-757.html"
+  },
+  {
+   "sku": "GRA-758",
+   "id": 758,
+   "name": "Berry Blast by Grandeur Tubbees 50ml Woman",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/berry-blast-by-grandeur-tubbees-50ml-woman-758.html"
+  },
+  {
+   "sku": "MAI-759",
+   "id": 759,
+   "name": "Vanilla Voyage by Maison Asrar 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/vanilla-voyage-by-maison-asrar-100ml-edp-unisex-759.html"
   },
   {
    "sku": "MAI-762",
