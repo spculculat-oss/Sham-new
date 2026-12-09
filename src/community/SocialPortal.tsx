@@ -78,6 +78,7 @@ import { pulseNow, type SessionState } from './session';
 import { Avatar, Btn, Card, Empty, Sheet, Spinner, errorText, inputClass, timeAgo, tx, useLoad, type Lang } from './ui';
 import { StoriesBar } from './StoriesBar';
 import { GeneralNewsPeriodic } from './GeneralNewsPeriodic';
+import { ConcentrationInspector } from './ConcentrationInspector';
 import { ImageCropperModal } from './ImageCropperModal';
 import { CURATED_LOCATIONS, POST_BG_STYLES, resolveSceneSrc } from './scenes';
 
@@ -165,7 +166,7 @@ function smartPostScore(p: Post): number {
 
 export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props) {
   const t = tx(lang);
-  const [scope, setScope] = useState<'all' | 'smart' | 'friends' | 'recipes' | 'polls' | 'trending' | 'bookmarks' | 'memories' | 'media' | 'general-news'>('all');
+  const [scope, setScope] = useState<'all' | 'smart' | 'recipes' | 'concentrations' | 'polls' | 'friends' | 'media' | 'memories' | 'bookmarks' | 'trending' | 'general-news'>('all');
   const [circle, setCircle] = useState<'all' | 'oud' | 'floral' | 'lab' | 'niche'>('all');
   const [posts, setPosts] = useState<Post[]>([]);
   const [loading, setLoading] = useState(true);
@@ -176,6 +177,10 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
 
   const load = async (before?: string) => {
     if (scope === 'general-news') return;
+    if (scope === 'concentrations' && posts.length > 0 && !before) {
+      setLoading(false);
+      return;
+    }
     setLoading(true);
     try {
       const queryScope =
@@ -241,7 +246,7 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
   const remove = (id: string) => setPosts((list) => list.filter((x) => x.id !== id));
 
   return (
-    <div className="grid grid-cols-1 gap-5 xl:grid-cols-[260px_minmax(0,1fr)_320px] lg:grid-cols-[minmax(0,1fr)_320px]">
+    <div className="community-feed grid grid-cols-1 gap-5 xl:grid-cols-[260px_minmax(0,1fr)_320px] lg:grid-cols-[minmax(0,1fr)_320px]">
       {/* Left Column (Atelier Profile, Navigation & Olfactory Circles) */}
       <aside className="hidden xl:block space-y-4">
         {me && (
@@ -499,6 +504,7 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
             { id: 'all', label: t('كل المجتمع', 'Everyone') },
             { id: 'smart', label: t('الذكية لك ✨', 'For You ✨') },
             { id: 'recipes', label: t('تركيبات المعمل', 'Formulas') },
+            { id: 'concentrations', label: t('التراكيز الكيميائية', 'Concentrations') },
             { id: 'polls', label: t('استطلاعات الرأي', 'Polls') },
             { id: 'friends', label: t('الأصدقاء', 'Friends') },
             { id: 'media', label: t('الصور', 'Photos') },
@@ -523,7 +529,7 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
         </div>
 
         {/* Active Circle Indicator on mobile/desktop */}
-        {circle !== 'all' && scope !== 'general-news' && (
+        {circle !== 'all' && scope !== 'general-news' && scope !== 'concentrations' && (
           <div className="flex items-center justify-between rounded-xl border border-amber-200 bg-amber-50/70 px-3.5 py-2 text-xs">
             <span className="font-bold text-amber-950">
               {t('تصفية حسب الدائرة:', 'Filtered by circle:')}{' '}
@@ -543,9 +549,15 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
 
         {error && <p className="rounded-xl bg-rose-50 p-3 text-sm text-rose-700">{error}</p>}
 
-        {/* Posts Stream or General News View */}
+        {/* Posts Stream, Chemical Concentration Inspector, or General News View */}
         {scope === 'general-news' ? (
           <GeneralNewsPeriodic lang={lang} go={go} toast={toast} />
+        ) : scope === 'concentrations' ? (
+          <ConcentrationInspector
+            lang={lang}
+            posts={posts}
+            onOpenLabCalculator={() => go('../concentration')}
+          />
         ) : (
           <div className="space-y-4">
             {visiblePosts.map((p) => (
@@ -564,9 +576,9 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
           </div>
         )}
 
-        {loading && scope !== 'general-news' && <Spinner />}
+        {loading && scope !== 'general-news' && scope !== 'concentrations' && <Spinner />}
 
-        {!loading && scope !== 'general-news' && !visiblePosts.length && !error && (
+        {!loading && scope !== 'general-news' && scope !== 'concentrations' && !visiblePosts.length && !error && (
           <Card>
             <Empty
               icon={<Users className="h-10 w-10 text-stone-300" />}
@@ -584,7 +596,7 @@ export function SocialFeed({ lang, session, go, toast, onOpenMessenger }: Props)
           </Card>
         )}
 
-        {!loading && more && posts.length > 0 && scope !== 'general-news' && (
+        {!loading && more && posts.length > 0 && scope !== 'general-news' && scope !== 'concentrations' && (
           <Btn
             variant="soft"
             className="w-full py-3 font-bold"
