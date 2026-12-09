@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T04:17:00.882Z",
- "nextUpdateAt": "2026-12-08T16:17:00.882Z",
+ "updatedAt": "2026-12-09T01:17:03.219Z",
+ "nextUpdateAt": "2026-12-09T13:17:03.219Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,12 +10,80 @@
  },
  "sources": [
   {
-   "name": "Cosmetics Business",
-   "count": 3
+   "name": "CaFleureBon",
+   "count": 2
+  },
+  {
+   "name": "Now Smell This",
+   "count": 2
+  },
+  {
+   "name": "شبكة تواصل الإخبارية",
+   "count": 2
   },
   {
    "name": "بوابة الأهرام",
    "count": 2
+  },
+  {
+   "name": "The Des Moines Register",
+   "count": 1
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 1
+  },
+  {
+   "name": "عكاظ",
+   "count": 1
+  },
+  {
+   "name": "BeautyNewsDaily",
+   "count": 1
+  },
+  {
+   "name": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+   "count": 1
+  },
+  {
+   "name": "صحيفة الحقيقة الإلكترونية",
+   "count": 1
+  },
+  {
+   "name": "وكالة الأنباء السعودية",
+   "count": 1
+  },
+  {
+   "name": "مجلة سيدتي",
+   "count": 1
+  },
+  {
+   "name": "برلمانى",
+   "count": 1
+  },
+  {
+   "name": "Ouest-France",
+   "count": 1
+  },
+  {
+   "name": "https://alsaudi.news/",
+   "count": 1
+  },
+  {
+   "name": "MillenniumPost",
+   "count": 1
+  },
+  {
+   "name": "alyaum",
+   "count": 1
+  },
+  {
+   "name": "Brand Communicator",
+   "count": 1
+  },
+  {
+   "name": "البيان",
+   "count": 1
   },
   {
    "name": "SugerMint",
@@ -38,87 +106,375 @@
    "count": 1
   },
   {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
    "name": "MarcoPolis",
    "count": 1
   },
   {
    "name": "Europe 1",
    "count": 1
-  },
-  {
-   "name": "PR Newswire",
-   "count": 1
-  },
-  {
-   "name": "Grazia",
-   "count": 1
-  },
-  {
-   "name": "thejewishnews.com",
-   "count": 1
-  },
-  {
-   "name": "When In Manila",
-   "count": 1
-  },
-  {
-   "name": "Business News Nigeria",
-   "count": 1
-  },
-  {
-   "name": "Challenges",
-   "count": 1
-  },
-  {
-   "name": "Indiatimes",
-   "count": 1
-  },
-  {
-   "name": "Vietnam.vn",
-   "count": 1
-  },
-  {
-   "name": "Yahoo! Finance Canada",
-   "count": 1
-  },
-  {
-   "name": "Actu.fr",
-   "count": 1
-  },
-  {
-   "name": "Who What Wear",
-   "count": 1
-  },
-  {
-   "name": "مباشر بلس",
-   "count": 1
-  },
-  {
-   "name": "جريدة القدس",
-   "count": 1
-  },
-  {
-   "name": "Sharjah24",
-   "count": 1
-  },
-  {
-   "name": "كل العرب",
-   "count": 1
-  },
-  {
-   "name": "BusinessToday Malaysia",
-   "count": 1
-  },
-  {
-   "name": "Auparfum",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nm5gdxi",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZnNJR3dqOV83cFBNMW5qcnluWFZTX3ItRTBOcG8zdVFDM29zekROZC1hNU5ibGJhZjdEVV94SlF1ZzdlSVVXTkJTQS1yZ3JUbGgtZUxYckJfaHduNV9Nb283c2lYMWtadmxWalRGbWxaSTZGYkVrVEpyeXMyNWpNUGZ4eEJ6UmZqa01VVzRGZEwxTWZzQWN2S29Rd3JWZS1ZQl8zaGFoVjdpQnlsNkFwY21CWUFIZjJqbC1SVDQ4blZFT0NqNWpWWkpyNDZHWk9DdkF2bmVYZw?oc=5",
+   "source": "The Des Moines Register",
+   "publishedAt": "2026-12-09T01:02:26.000Z",
+   "original": "JIVAGO Celebrates the Launch of GOLDEN EGG Fragrance at Gravitas Beverly Hills",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "JIVAGO Celebrates the Launch of GOLDEN EGG Fragrance at Gravitas Beverly Hills",
+    "en": "JIVAGO Celebrates the Launch of GOLDEN EGG Fragrance at Gravitas Beverly Hills"
+   },
+   "summary": {
+    "ar": "JIVAGO Celebrates the Launch of GOLDEN EGG Fragrance at Gravitas Beverly Hills",
+    "en": "JIVAGO Celebrates the Launch of GOLDEN EGG Fragrance at Gravitas Beverly Hills"
+   }
+  },
+  {
+   "id": "n1vxxrnb",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ0tCZGdWcGp2QTlVYjFNZkcwcGdFVnlKc0N3MkVPWUdMNC1sT2hSTk5TMVNTNU0zV0pJeDE1Zms3aVBnekRxS3ZMQWJvZTU3T1JmZFQwcW4tWGs4akU3MUZEQ3ZwLWpleUI0ME91R2VPQlAwMWFNbmV4TGFCMXVaVHdaUE00UV9QdndyMnI4VElWcEtt?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-09T00:43:45.000Z",
+   "original": "أسعار الأرز اليوم، 9 ديسمبر 2026: الأرز العطري (5% أرز مكسور) معروض بسعر 520-535 دولار أمريكي/طن.",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "أسعار الأرز اليوم، 9 ديسمبر 2026: الأرز العطري (5% أرز مكسور) معروض بسعر 520-535 دولار أمريكي/طن.",
+    "en": "أسعار الأرز اليوم، 9 ديسمبر 2026: الأرز العطري (5% أرز مكسور) معروض بسعر 520-535 دولار أمريكي/طن."
+   },
+   "summary": {
+    "ar": "أسعار الأرز اليوم، 9 ديسمبر 2026: الأرز العطري (5% أرز مكسور) معروض بسعر 520-535 دولار أمريكي/طن.",
+    "en": "أسعار الأرز اليوم، 9 ديسمبر 2026: الأرز العطري (5% أرز مكسور) معروض بسعر 520-535 دولار أمريكي/طن."
+   }
+  },
+  {
+   "id": "n1q9521a",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtcG9tazBNWGt2RjFwaFdENTREWHlzV1hOMzB3Rnc2ZS1tR210M0M0b25DTFFYaHdOZk53SEFObkhXVEJVazh6Y1VUTVdrMndWRUHSAVRBVV95cUxPalRCRDVqVVR0a09BNGZVNUFXcFZYM21aUTBGTktfc05tSEVSLTh1b0Y4bjlaMWx6M21EMjMzNk40LTd5ZVoxQXBiWG9PeU9KLUh3Nlg?oc=5",
+   "source": "عكاظ",
+   "publishedAt": "2026-12-08T22:18:00.000Z",
+   "original": "رماد عمره أكثر من 6,700 عام.. يكشف في حائل أقدم دليل على استخدام البخور عالمياً",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "رماد عمره أكثر من 6,700 عام.. يكشف في حائل أقدم دليل على استخدام البخور عالمياً",
+    "en": "رماد عمره أكثر من 6,700 عام.. يكشف في حائل أقدم دليل على استخدام البخور عالمياً"
+   },
+   "summary": {
+    "ar": "رماد عمره أكثر من 6,700 عام.. يكشف في حائل أقدم دليل على استخدام البخور عالمياً",
+    "en": "رماد عمره أكثر من 6,700 عام.. يكشف في حائل أقدم دليل على استخدام البخور عالمياً"
+   }
+  },
+  {
+   "id": "n41qwh5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2S3ppTkxOOXhSbUx1QjVrVUtWYkdXNEtuZFJGRnFzUGM1eGMxZWxaUmthV2FtRUFKMmhEc25NcnBmd0Vva29vTHVldGZSS2JLYWgxZGwwRTNjZTZYZkJxLUtVUjdrWUtWZmU3ZjFYWGdiQW9UaWZ1YnpqV3FyYUE?oc=5",
+   "source": "BeautyNewsDaily",
+   "publishedAt": "2026-12-08T22:03:05.000Z",
+   "original": "Beauty Updates: Ouai Launches Morocco Fragrance Mist & More",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Beauty Updates: Ouai Launches Morocco Fragrance Mist & More",
+    "en": "Beauty Updates: Ouai Launches Morocco Fragrance Mist & More"
+   },
+   "summary": {
+    "ar": "Beauty Updates: Ouai Launches Morocco Fragrance Mist & More",
+    "en": "Beauty Updates: Ouai Launches Morocco Fragrance Mist & More"
+   }
+  },
+  {
+   "id": "nwo2yh5",
+   "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPcDVxZ0NUR1RqcnJNLTJjZlUxSkNZYWt2TThvSWVZN3llek1DYUFBYU9kTXA1MjNLNGR5TVJyY0ZydENYaEplQ0g5dlI5bGV3eFVMOXYxUlRrUUUwSUZqZTFoM0JGZ3BkODdnV0VKQl9ZOHc2WlRwenBISnpxLVd6Smh4ckRFNmMzYXQtZDFGTDZaaHQwQ1FxXzdjS1RoWGlkc3FWbkdrcklSMV9rRGRZQlp4RWliSG0zTjJIT3F4b0tfVEx3QzVNSERoZjFXWUJ6U3IteTNNWWdodWR1UVMxa3ZVVUFMbUJBTDVlblo2TElDY1NaN0t6WkxoMjF4ZzNsTVY3TU4yczBQSFBCQ1ZQVURfMmZjUzBtRDRyajNsX3BCMWNKUVlGQTVNTUJPaUtHWXJnR2JNOUd4ZllnZXRiWjliSHJ3Q2FBWVZLUjZGblRRQ3FORXBuZjFpeWRWbjdCbHowWmVhZGZTMWk3YW5FbDFnM0I4YUluT21yQUZMQUkzcnZtTTdCcm95cDRpVWJnblVvWjc4LUNjV3RiM3ZOWEg1T3lKWVRqV3prQzhtWXpISDVXRlFUYw?oc=5",
+   "source": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+   "publishedAt": "2026-12-08T21:35:25.000Z",
+   "original": "محمد رمضان يدخل سوق العطور بعلامته الخاصة من ميلانو",
+   "lang": "ar",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "محمد رمضان يدخل سوق العطور بعلامته الخاصة من ميلانو",
+    "en": "محمد رمضان يدخل سوق العطور بعلامته الخاصة من ميلانو"
+   },
+   "summary": {
+    "ar": "محمد رمضان يدخل سوق العطور بعلامته الخاصة من ميلانو",
+    "en": "محمد رمضان يدخل سوق العطور بعلامته الخاصة من ميلانو"
+   }
+  },
+  {
+   "id": "ngt7u5w",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51a0p4QUhKbzNSWExTS2RkMVBEVFFDcjB0V0hBbEVYVXRmbzRKakZtNkFFV1otQWRoUXpqaUxSWmRqQk1EeUE?oc=5",
+   "source": "صحيفة الحقيقة الإلكترونية",
+   "publishedAt": "2026-12-08T21:00:00.000Z",
+   "original": "هيئة التراث تعلن اكتشاف أقدم دليل على استخدام البخور في الجزيرة العربية قبل 6700 عام",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "هيئة التراث تعلن اكتشاف أقدم دليل على استخدام البخور في الجزيرة العربية قبل 6700 عام",
+    "en": "هيئة التراث تعلن اكتشاف أقدم دليل على استخدام البخور في الجزيرة العربية قبل 6700 عام"
+   },
+   "summary": {
+    "ar": "هيئة التراث تعلن اكتشاف أقدم دليل على استخدام البخور في الجزيرة العربية قبل 6700 عام",
+    "en": "هيئة التراث تعلن اكتشاف أقدم دليل على استخدام البخور في الجزيرة العربية قبل 6700 عام"
+   }
+  },
+  {
+   "id": "nowf648",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lVEpDYjA5Yl92dllVMUR4THJ4c1hVVXpDTmZOcnRnamhGaHRBZXVqTGE1U2VmeEZjTHJDYVFSOXpDMmw5aUE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "publishedAt": "2026-12-08T20:44:24.000Z",
+   "original": "ثقافي / دراسة علمية أثرية تكشف عن أقدم دليل لاستخدام البخور في العالم بموقع جبل ضحية بمنطقة حائل شمال المملكة قبل نحو 6700 سنة",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "ثقافي / دراسة علمية أثرية تكشف عن أقدم دليل لاستخدام البخور في العالم بموقع جبل ضحية بمنطقة حائل شمال المملكة قبل نحو 6700 سنة",
+    "en": "ثقافي / دراسة علمية أثرية تكشف عن أقدم دليل لاستخدام البخور في العالم بموقع جبل ضحية بمنطقة حائل شمال المملكة قبل نحو 6700 سنة"
+   },
+   "summary": {
+    "ar": "ثقافي / دراسة علمية أثرية تكشف عن أقدم دليل لاستخدام البخور في العالم بموقع جبل ضحية بمنطقة حائل شمال المملكة قبل نحو 6700 سنة",
+    "en": "ثقافي / دراسة علمية أثرية تكشف عن أقدم دليل لاستخدام البخور في العالم بموقع جبل ضحية بمنطقة حائل شمال المملكة قبل نحو 6700 سنة"
+   }
+  },
+  {
+   "id": "n1b5qoz",
+   "url": "https://cafleurebon.com/francesca-bianchi-perfumes-insomnia-francesca-bianchi-2026-plus-narcotic-flowers-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=francesca-bianchi-perfumes-insomnia-francesca-bianchi-2026-plus-narcotic-flowers-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-08T20:20:20.000Z",
+   "original": "Francesca Bianchi Perfumes Insomnia (Francesca Bianchi) 2026 + Narcotic Flowers Giveaway",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Francesca Bianchi Perfumes Insomnia (Francesca Bianchi) 2026 + Narcotic Flowers Giveaway",
+    "en": "Francesca Bianchi Perfumes Insomnia (Francesca Bianchi) 2026 + Narcotic Flowers Giveaway"
+   },
+   "summary": {
+    "ar": "Francesca Bianchi Perfumes Insomnia is a narcotic floral where ylang-ylang and jasmine take center stage, staying with you all night long. The post Francesca Bianchi Perfumes Insomnia (Francesca Bianchi) 2026 + Narcotic Flowers Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Francesca Bianchi Perfumes Insomnia is a narcotic floral where ylang-ylang and jasmine take center stage, staying with you all night long. The post Francesca Bianchi Perfumes Insomnia (Francesca Bianchi) 2026 + Narcotic Flowers Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n657anz",
+   "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOUHNkaE50d2NmYnlGRENVb3VvZXJ5VVlGYkxhak9oeF8tbC1mRVB0Z3pVeElYZ21zZ0RST3YtUnVSdG1faFgzWTVzdXRzQ1FkOERod3lORExBbGZnSEpuWnBhRmNoSi1CQ1I1Z3hsT0t3eEdNZjJ1YU4wQzFyWDR1aHhmc000bm9WRElENzhLdHpWTlRJLWdhVG54Mk9RYXlVWmVLVWllVjVfX1Rab3FBMUVnOG9tV3BJa3JGYmRZN2hlZVRmM3R5LUw4bm43QnRVTndWeE9TNUU2cjVLanZGOGJWQzlybEtYTTE2MTRDNXpwNW5mV0M5SmtTVkdmY3FZLVNlczBCOFEzTnlaVFJaSGNiVWpZWFN0UUo0eTdweF9oRHIyZ0dUclo4aXBOSHByb0NMak56azNmdFdKZC01bUljZ2RVcWQ3TDdZN255WnlEYVkwTGtNQ1BCcE5ZVEp0R2lULWZpN2haREJrVVFETERhQTBfUWlSTGJwSFVqTmltMTN2MTJhY3pQNXJOcGFGOTlFWHdtc3VwTWFvR19DY2MyR0tmS05yLW83b2tlT3oxbDFoMFN4VlJIUnNCMnI4cmxjWEVfQURVMnhidWwta3NKbUUzcjMxa3g0N1lpWFN3RzZQeHdDYWxIWlRWQU51UEJvS3dNZVhTMy1TdzZfbHdzQldvejhuNE4teTB5SXVraUZWUjRDaVVxZXRsb2lMdk55S0xCMA?oc=5",
+   "source": "مجلة سيدتي",
+   "publishedAt": "2026-12-08T19:18:03.000Z",
+   "original": "قبل أكثر من 6700 سنة.. هيئة التراث السعودية تكشف عن أقدم دليل لاستخدام البخور في العالم",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قبل أكثر من 6700 سنة.. هيئة التراث السعودية تكشف عن أقدم دليل لاستخدام البخور في العالم",
+    "en": "قبل أكثر من 6700 سنة.. هيئة التراث السعودية تكشف عن أقدم دليل لاستخدام البخور في العالم"
+   },
+   "summary": {
+    "ar": "قبل أكثر من 6700 سنة.. هيئة التراث السعودية تكشف عن أقدم دليل لاستخدام البخور في العالم",
+    "en": "قبل أكثر من 6700 سنة.. هيئة التراث السعودية تكشف عن أقدم دليل لاستخدام البخور في العالم"
+   }
+  },
+  {
+   "id": "ny7pn05",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPbGZCejVaLVN0OTdsMWhEZjRxSXRRVlRSMDZyUjlPR0l0SXJVZnN1SjlmamRZdWpFTVEwMXQzY1JQZXlQRmpCOXVpOXFRWkZtYTAxcDF1ZU1LdUR5bnlZNjFPWE4tZHFsR05iZlhPSHQzT05vLWQ0LXBucnBNaGEya3djZlg5WTZjdFVZR05zT2NBZnpOUGx2NFA2OVpzRUFBZTZIb2R4TDRJTXpCQmg3V2RwOGlYczU5TDNwcTJwbDJEek9NeVVtVUhxUXA2VUlwUjV1Rm5fbmpBVXJkdnpYVzdOMWxzRV9GLVZWQ3MtLTlrREs5NTJEZ1hOQXVjZFFkNjdDR2U1QnU3SFdENTFIMEJHenBHZDZaQUREeUN4ak1XdWlKZ2hCUVZYeTU5UDNVVnpaSEw2UWJtMlJMM2lmRVhaQkEyM2ZKbEJBMWdpR0ZrandQd1Y5cU1kR3dqdXpVbVF2OGxNbjVvVzBEbTRLMndsOGwxeGFYckNpVHAzaE5BX1BldDA4bWhjclM3S2lWNHVFSW42ZWV4U3phY0V4cG1ERU5zLU9uRlRfNlRvZXZ0b2wzTEp6aHhQdndKMXZJZDJWc2lsbTBiOER1RFRLMTB3Q2VzRkk?oc=5",
+   "source": "برلمانى",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "original": "اليونسكو تضيف 56 عنصرًا لقوائم التراث غير المادى فى دورتها الـ21 لعام 2026.. مصر حاضرة بتسجيل العود والسعفيات.. وفلسطين تحتفى بإدراج كعك القدس.. والمطبخ الصينى والرقصات والفنون الشعبية تتصدر الإضافات الجديدة",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "اليونسكو تضيف 56 عنصرًا لقوائم التراث غير المادى فى دورتها الـ21 لعام 2026.. مصر حاضرة بتسجيل العود والسعفيات.. وفلسطين تحتفى بإدراج كعك القدس.. والمطبخ الصينى والرقصات والفنون الشعبية تتصدر الإضافات الجديدة",
+    "en": "اليونسكو تضيف 56 عنصرًا لقوائم التراث غير المادى فى دورتها الـ21 لعام 2026.. مصر حاضرة بتسجيل العود والسعفيات.. وفلسطين تحتفى بإدراج كعك القدس.. والمطبخ الصينى والرقصات والفنون الشعبية تتصدر الإضافات الجديدة"
+   },
+   "summary": {
+    "ar": "اليونسكو تضيف 56 عنصرًا لقوائم التراث غير المادى فى دورتها الـ21 لعام 2026.. مصر حاضرة بتسجيل العود والسعفيات.. وفلسطين تحتفى بإدراج كعك القدس.. والمطبخ الصينى والرقصات والفنون الشعبية تتصدر الإضافات الجديدة",
+    "en": "اليونسكو تضيف 56 عنصرًا لقوائم التراث غير المادى فى دورتها الـ21 لعام 2026.. مصر حاضرة بتسجيل العود والسعفيات.. وفلسطين تحتفى بإدراج كعك القدس.. والمطبخ الصينى والرقصات والفنون الشعبية تتصدر الإضافات الجديدة"
+   }
+  },
+  {
+   "id": "ncbi0n",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWGdGZWhQVEgzOUtnS3lrZTdQSmdwa1RIVFFIUUNDQzFKQVZEajRWWmVadWV3SkJrY0gyWE1sWGFpOUptMkd0TS1yLURnTHRKMHNlRHhwYlozNU5mSmMwWFdzYnRHUkJ4YXhCYjE2YUZlUFZ0UTExVjhDVGN4RTZ4X28xUktic1g0UUtXcGVFQVhJaEZjTlhNN2NSczBDWE5QMG14SHVlcm56RVVNWXVpbjNUS1RhZGwxdlhFbS04NnJIT01XQmJ1UUdvcUJjUEdrOFQyR1NNMmYxUzFIbmx2NnprRVRuNWotdkhoWldlb21FN0I4WFBYbkhn?oc=5",
+   "source": "Ouest-France",
+   "publishedAt": "2026-12-08T18:57:18.000Z",
+   "original": "Près de Concarneau, Hélène Bizien lance des ateliers pour créer son propre parfum",
+   "lang": "fr",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Près de Concarneau, Hélène Bizien lance des ateliers pour créer son propre parfum",
+    "en": "Près de Concarneau, Hélène Bizien lance des ateliers pour créer son propre parfum"
+   },
+   "summary": {
+    "ar": "Près de Concarneau, Hélène Bizien lance des ateliers pour créer son propre parfum",
+    "en": "Près de Concarneau, Hélène Bizien lance des ateliers pour créer son propre parfum"
+   }
+  },
+  {
+   "id": "n1hkpb17",
+   "url": "https://nstperfume.com/2026/12/08/the-daily-lemming-1979/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-08T18:46:20.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "From Ranger Station, Buckin' Santa Car Cologne: \"Smells buckin' great! For the most wonderful time of the year, we wanted to create something that would bring all the nostalgic scents of the holidays together like family. Heavy amber and montana juniper give classic frankincense a Ranger edge, and we round it out with just a […]",
+    "en": "From Ranger Station, Buckin' Santa Car Cologne: \"Smells buckin' great! For the most wonderful time of the year, we wanted to create something that would bring all the nostalgic scents of the holidays together like family. Heavy amber and montana juniper give classic frankincense a Ranger edge, and we round it out with just a […]"
+   }
+  },
+  {
+   "id": "n5i5wkw",
+   "url": "https://nstperfume.com/2026/12/08/by-rosie-jane-rosie-noir-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-08T18:41:54.000Z",
+   "original": "By Rosie Jane Rosie Noir ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "By Rosie Jane Rosie Noir ~ new fragrance",
+    "en": "By Rosie Jane Rosie Noir ~ new fragrance"
+   },
+   "summary": {
+    "ar": "By Rosie Jane has launched Rosie Noir, a new flanker to 2016's Rosie ...",
+    "en": "By Rosie Jane has launched Rosie Noir, a new flanker to 2016's Rosie ..."
+   }
+  },
+  {
+   "id": "nlmcltl",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90OXdqdVJjaG1WeE5WMnhhMmpncjRrUlBzVkkwaTlUX1NzOVYtc3kta2xNVE1lbFdyRlB2TlFiMWNIRzVOWEFvUEJRSHo4NkI4V0pr?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-08T18:26:09.000Z",
+   "original": "قطر تشارك في إدراج العود والسعفيات على قائمة اليونسكو",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قطر تشارك في إدراج العود والسعفيات على قائمة اليونسكو",
+    "en": "قطر تشارك في إدراج العود والسعفيات على قائمة اليونسكو"
+   },
+   "summary": {
+    "ar": "قطر تشارك في إدراج العود والسعفيات على قائمة اليونسكو",
+    "en": "قطر تشارك في إدراج العود والسعفيات على قائمة اليونسكو"
+   }
+  },
+  {
+   "id": "n1klnkrp",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Lb3R3M2ZRU0NaSDB1Snhhc3hDM2huVDdzaXhGY3VPdEpZc29Pa3NvOGUtN1NCTGV5TlFhbnFacFNPc1l3aTNHUV9XdHRObElm?oc=5",
+   "source": "https://alsaudi.news/",
+   "publishedAt": "2026-12-08T18:16:06.000Z",
+   "original": "هيئة التراث تكشف عن أقدم أثر لاستخدام البخور في العالم بجبل ضحية بحائل",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "هيئة التراث تكشف عن أقدم أثر لاستخدام البخور في العالم بجبل ضحية بحائل",
+    "en": "هيئة التراث تكشف عن أقدم أثر لاستخدام البخور في العالم بجبل ضحية بحائل"
+   },
+   "summary": {
+    "ar": "هيئة التراث تكشف عن أقدم أثر لاستخدام البخور في العالم بجبل ضحية بحائل",
+    "en": "هيئة التراث تكشف عن أقدم أثر لاستخدام البخور في العالم بجبل ضحية بحائل"
+   }
+  },
+  {
+   "id": "n179e3ve",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ud3ZIOXZiVnl4YTQ2Z1VkVWstMUpJbnQtVTN0cU9DOU9zZVRhNFpyUFlIRWt4ejBLYVI0c2t0ckVWT3pDc1hDS05XX3BiYkJBbEww?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-08T18:04:39.000Z",
+   "original": "How Layering Scents Can Alter Your Favorite Perfume's Smell, According to an Expert",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "How Layering Scents Can Alter Your Favorite Perfume's Smell, According to an Expert",
+    "en": "How Layering Scents Can Alter Your Favorite Perfume's Smell, According to an Expert"
+   },
+   "summary": {
+    "ar": "How Layering Scents Can Alter Your Favorite Perfume's Smell, According to an Expert",
+    "en": "How Layering Scents Can Alter Your Favorite Perfume's Smell, According to an Expert"
+   }
+  },
+  {
+   "id": "nqz35xd",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNU2FuMlF6eHJqM2lJQzY5YXV5N0FiSTFCbU9WTUV2SzlRaUxCWnNrdklpM0M2djh3QmtEN2tWZ1ZIc0JrWkhxQVBFT3E4X25SNjhsY0FYNkFXRGZCT3FqcDZ2ZVdZcVFncnk1LWxjYlFxT2haY19xSEN3eDk3QWtFem1mcGFfOXBMNGIzMEFMQ2pKQ1hWN2hhU0diZXNicVIwLXI1M0U3azQyUi0tcWUtc0NVUXhOWnhfemJicDVmSzNpYVNCSlRTWlhwb2ZUeXFSd2dDSXVQaWtGZmZTeTgzSXdkbDJqUdIB5gFBVV95cUxNU2FuMlF6eHJqM2lJQzY5YXV5N0FiSTFCbU9WTUV2SzlRaUxCWnNrdklpM0M2djh3QmtEN2tWZ1ZIc0JrWkhxQVBFT3E4X25SNjhsY0FYNkFXRGZCT3FqcDZ2ZVdZcVFncnk1LWxjYlFxT2haY19xSEN3eDk3QWtFem1mcGFfOXBMNGIzMEFMQ2pKQ1hWN2hhU0diZXNicVIwLXI1M0U3azQyUi0tcWUtc0NVUXhOWnhfemJicDVmSzNpYVNCSlRTWlhwb2ZUeXFSd2dDSXVQaWtGZmZTeTgzSXdkbDJqUQ?oc=5",
+   "source": "MillenniumPost",
+   "publishedAt": "2026-12-08T17:46:12.000Z",
+   "original": "Nearly 2 lakh agarwood farmers in Northeast to get global access through international cosmetics pact",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Nearly 2 lakh agarwood farmers in Northeast to get global access through international cosmetics pact",
+    "en": "Nearly 2 lakh agarwood farmers in Northeast to get global access through international cosmetics pact"
+   },
+   "summary": {
+    "ar": "Nearly 2 lakh agarwood farmers in Northeast to get global access through international cosmetics pact",
+    "en": "Nearly 2 lakh agarwood farmers in Northeast to get global access through international cosmetics pact"
+   }
+  },
+  {
+   "id": "n12clj3l",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAycGFGaURJZzd6bGY2dzUwaW9rS001dWJiMGlLZzdfS0xqalIyS1p2TzF4UmpDVmhJdFVZb0FvV1lCY3BWTGhkOVVLeFNwVlRkTGo00gFTQVVfeXFMUDJwYUZpRElnN3psZjZ3NTBpb2tLTTV1YmIwaUtnN19LTGpqUjJLWnZPMXhSakNWaEl0VVlvQW9XWUJjcFZMaGQ5VUt4U3BWVGRMajQ?oc=5",
+   "source": "alyaum",
+   "publishedAt": "2026-12-08T17:30:00.000Z",
+   "original": "قبل 6,700 سنة.. اكتشاف أقدم استخدام للبخور بالعالم في حائل",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قبل 6,700 سنة.. اكتشاف أقدم استخدام للبخور بالعالم في حائل",
+    "en": "قبل 6,700 سنة.. اكتشاف أقدم استخدام للبخور بالعالم في حائل"
+   },
+   "summary": {
+    "ar": "قبل 6,700 سنة.. اكتشاف أقدم استخدام للبخور بالعالم في حائل",
+    "en": "قبل 6,700 سنة.. اكتشاف أقدم استخدام للبخور بالعالم في حائل"
+   }
+  },
+  {
+   "id": "nblgp5x",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODRGUmVlVlcxT0RrbWNVbjd0Y3VSb0xqUzNoQzFTMlQydDY0MkxfeF9WN2lJT19hUFB5MGZaUXhSbjJuU21vSWprWUlMaUMtTU02THRCYThVdmYwZTdRYlR5N1p5WjlmZmVfSnM2N2xfM3pJWjdUbjRPYU9UQ0Z0Qkd6NXhFYzN1N3gwd1psZ0Zfdw?oc=5",
+   "source": "Brand Communicator",
+   "publishedAt": "2026-12-08T17:21:18.000Z",
+   "original": "Aspira Unveils Perfume Boost to Elevate Fabric Fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Aspira Unveils Perfume Boost to Elevate Fabric Fragrance",
+    "en": "Aspira Unveils Perfume Boost to Elevate Fabric Fragrance"
+   },
+   "summary": {
+    "ar": "Aspira Unveils Perfume Boost to Elevate Fabric Fragrance",
+    "en": "Aspira Unveils Perfume Boost to Elevate Fabric Fragrance"
+   }
+  },
+  {
+   "id": "ny1qk04",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWG54Tzd1VlVQdXBhNlgwOFlteUF1RURlazlSMmVVT2hDbFo4RFdVYUI2SE5wUXVJbGpJWTI4MTg4dmJtWnBBMTlaZThWMmJ1UWF5VU5jd1RCLWU2TFJJZmdBcjFFVnc?oc=5",
+   "source": "البيان",
+   "publishedAt": "2026-12-08T16:57:00.000Z",
+   "original": "سرّ أخفته الحجارة 7 آلاف عام.. اكتشاف أقدم بخور في التاريخ",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "سرّ أخفته الحجارة 7 آلاف عام.. اكتشاف أقدم بخور في التاريخ",
+    "en": "سرّ أخفته الحجارة 7 آلاف عام.. اكتشاف أقدم بخور في التاريخ"
+   },
+   "summary": {
+    "ar": "سرّ أخفته الحجارة 7 آلاف عام.. اكتشاف أقدم بخور في التاريخ",
+    "en": "سرّ أخفته الحجارة 7 آلاف عام.. اكتشاف أقدم بخور في التاريخ"
+   }
+  },
   {
    "id": "n16ainr4",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94dXhxVmZOUEd5anVadXUzd2dtREtGTnVLd1ZxY0pUckNvUWhINUt5UElubWEyN29tVmVvVzIweWFLSXJmeXhtRjlSbDVDQ0dvNnRJRGVBYldLOXRFNEt2R3pMRDhYZjg?oc=5",
@@ -297,366 +653,6 @@
    "summary": {
     "ar": "«Un rapport à soi, au plaisir» : comment le parfum est devenu un objet de luxe",
     "en": "«Un rapport à soi, au plaisir» : comment le parfum est devenu un objet de luxe"
-   }
-  },
-  {
-   "id": "nwbz321",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQlhSSXN5Q3FaY1J6UXprZFQ2TVRLU3FIWG00N1FyUHdkV1NNYWp5M1RmeFh3R3RyY1dVTW9wMExscHRNUktLOWpkckVXSEVoMnZwd0NwekJyNk1kcEdMWjV5bXdrWHZIdGRoM29RYko2N05wOERUbmFQZUpQLW1kTlQwa2J1NlJUYkhYWlZDZXFkVlpKRkU1YTk1SDB5SW93MUJxLTZZSE9PaTF0VDJLYW4yaHU3ZWdiOUs3dExWSG9SVHRIRTd1a2RoUmwyWFVuSEFNUmoyZzR4MzVqUjNMdlpubnhZbkE?oc=5",
-   "source": "PR Newswire",
-   "publishedAt": "2026-12-07T20:04:00.000Z",
-   "original": "California-Born Daniel's Truth, Korea's Beloved Fragrance Brand, Joins Cosmoprof Asia Hong Kong 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "California-Born Daniel's Truth, Korea's Beloved Fragrance Brand, Joins Cosmoprof Asia Hong Kong 2026",
-    "en": "California-Born Daniel's Truth, Korea's Beloved Fragrance Brand, Joins Cosmoprof Asia Hong Kong 2026"
-   },
-   "summary": {
-    "ar": "California-Born Daniel's Truth, Korea's Beloved Fragrance Brand, Joins Cosmoprof Asia Hong Kong 2026",
-    "en": "California-Born Daniel's Truth, Korea's Beloved Fragrance Brand, Joins Cosmoprof Asia Hong Kong 2026"
-   }
-  },
-  {
-   "id": "njr1eib",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlPQlZZYjhKVmoteHZlbm5zNnRiWjFfZGNEV3doV2liSVFTRmVoUGpXTmtDTzRuWkVKMDBvaVUzc05sRURtdElfTTUyRHRsRjdYVEtIMkpDTGZsVDlxaG52MDFYa2JLMXltSlZtS2MxWGlMZTBnUnNNVzlrSERYN0QyZGRyb3lmZVh2dTZ2THNmVDEyaTNtU0VCcFc4MmdtM3JvcXc4UmJxdXdQR1VMZWFpeVZKaEI3NENSNzBWLUo3QW5KS1h5MjRuV1k?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-07T20:00:34.000Z",
-   "original": "Noël 2026 : voici 30 parfums iconiques que les femmes adorent retrouver sous le sapin",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Noël 2026 : voici 30 parfums iconiques que les femmes adorent retrouver sous le sapin",
-    "en": "Noël 2026 : voici 30 parfums iconiques que les femmes adorent retrouver sous le sapin"
-   },
-   "summary": {
-    "ar": "Noël 2026 : voici 30 parfums iconiques que les femmes adorent retrouver sous le sapin",
-    "en": "Noël 2026 : voici 30 parfums iconiques que les femmes adorent retrouver sous le sapin"
-   }
-  },
-  {
-   "id": "n1a2t6mr",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjAtMWd2czRmSnk5QkJJb1RLVE10NkxlOUc0ZWEzUE1NY2xlNWF3TUQzR2s2VklHbnh2VDZZR1d2SnF2YTF6QjY4azRSZkx6a05qRVctaVlOY0RZNHFxdl9aaU9MT1NGN055VXBfTmx4M1hObW1GR0tUSVVDdnJibmUxN1lna2kwVDhWemxHQVliTTNXOEMwQ09MeUlYai0xR0RZLVVPMDJQeFVMTm44SWtsQmNjblR2WXh4Z3piWUpZeXpQNzFmUHpKY2IyNjBLRW1sbFg0VjVUaVBuNmhtcVhOcWU0NUVV?oc=5",
-   "source": "thejewishnews.com",
-   "publishedAt": "2026-12-07T18:30:00.000Z",
-   "original": "Detroit Wick Brings AI-Powered Fragrance Experience to Metro Detroit",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Detroit Wick Brings AI-Powered Fragrance Experience to Metro Detroit",
-    "en": "Detroit Wick Brings AI-Powered Fragrance Experience to Metro Detroit"
-   },
-   "summary": {
-    "ar": "Detroit Wick Brings AI-Powered Fragrance Experience to Metro Detroit",
-    "en": "Detroit Wick Brings AI-Powered Fragrance Experience to Metro Detroit"
-   }
-  },
-  {
-   "id": "n1rmhtp6",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VTXUxeDNQaWk2MlYwSlAxSnZWVU92eDM4WXpJZFRrZ3l5MWNJRlpiQjVyTWFJRTB6Rm8yTHFHa0NhU25Rb1lBcTZWdHlHRWVXWDFWVVR6b29QUTVrT29scmREYURtZ1pBcjRiVllyMElVTGJoNHdha053?oc=5",
-   "source": "When In Manila",
-   "publishedAt": "2026-12-07T18:20:05.000Z",
-   "original": "This Home Fragrance Gift Set Is a Thoughtful Christmas Present for the Homebody in Your Life",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "This Home Fragrance Gift Set Is a Thoughtful Christmas Present for the Homebody in Your Life",
-    "en": "This Home Fragrance Gift Set Is a Thoughtful Christmas Present for the Homebody in Your Life"
-   },
-   "summary": {
-    "ar": "This Home Fragrance Gift Set Is a Thoughtful Christmas Present for the Homebody in Your Life",
-    "en": "This Home Fragrance Gift Set Is a Thoughtful Christmas Present for the Homebody in Your Life"
-   }
-  },
-  {
-   "id": "n13orb97",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdnhzMHRfVGZKeElpVEZCdTQ1bFVMRmRBNkF5SmFTdTVmdTVGTmR6Q2Z1UEpWZ09RUUphS29rTWFtcGF3OGNwSFJwWUxtTGhUUC15SXZNdUF1NWNWV3VfSkV0M1I2OHRjU3Y0cDJqWWFHdXhtS01mandwWkRzZzVrRVpBQ0pUTDRxZDh6TmlQWTJtT3ktbkNFU05kWjdFUQ?oc=5",
-   "source": "Business News Nigeria",
-   "publishedAt": "2026-12-07T18:00:20.000Z",
-   "original": "AUROE DIFFUSERS OPENS A NEW HOME FOR FRAGRANCE IN IKOYI",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "AUROE DIFFUSERS OPENS A NEW HOME FOR FRAGRANCE IN IKOYI",
-    "en": "AUROE DIFFUSERS OPENS A NEW HOME FOR FRAGRANCE IN IKOYI"
-   },
-   "summary": {
-    "ar": "AUROE DIFFUSERS OPENS A NEW HOME FOR FRAGRANCE IN IKOYI",
-    "en": "AUROE DIFFUSERS OPENS A NEW HOME FOR FRAGRANCE IN IKOYI"
-   }
-  },
-  {
-   "id": "n10qqdfn",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdHVxQVhHbzF5ZHVqRTBhbDBRNFplM09NOXRHNGFRNmFZUi1kdHhYYlQtd3FGUmlQRE9jTngxbGM3NVIxN3AxQlBvY045MEJMOXZmcDFLbHh0T0w3TUt6cVVPZ1p4NkV3M1hzQ3VzRDZsM1Z0VmhGUzRGbmlkSEdNVTZRTG1ubTgyQndyc3NpMDJVMzVVdXhhVHBxV0N6Y0YxSmtDN2VYSHBIRWUxeXc0STFtLS1CaTdjTkdZVG1pVGN1SXZWcWU5MXhxbWVVLXlQNkE?oc=5",
-   "source": "Challenges",
-   "publishedAt": "2026-12-07T18:00:00.000Z",
-   "original": "Maison Psyché : quand le savoir-faire du cognac inspire une nouvelle approche de la haute parfumerie",
-   "lang": "fr",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Maison Psyché : quand le savoir-faire du cognac inspire une nouvelle approche de la haute parfumerie",
-    "en": "Maison Psyché : quand le savoir-faire du cognac inspire une nouvelle approche de la haute parfumerie"
-   },
-   "summary": {
-    "ar": "Maison Psyché : quand le savoir-faire du cognac inspire une nouvelle approche de la haute parfumerie",
-    "en": "Maison Psyché : quand le savoir-faire du cognac inspire une nouvelle approche de la haute parfumerie"
-   }
-  },
-  {
-   "id": "n1fcvuwt",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQZ2NuX3k2Mm5NRXVUWWphSVk0TzhVYTNjcVhRclBxcG10LXlaUFktNFZJQ19FcW9YUXhFZ0VTS3Q1eV80UDJnamQyWG8xZlhwX29QWU95RWxKMVlWMXhGRU00bWM1dm1fdGtfRDZmR2YxVk1RMTlyVEh6NmJZYkFOMVVsSVpKVFF1RkpJQkNoV1VTVEJkSGRJTHJfVm5JTVV0V1AxRmo0TE1GMWFJUFAwVlFDVVExV3Z6aUM0T19wYl9MVTZ2OXBSYm1Tc0ViZFpqRFBmTlZuNGsxTWl4UXlVYmNPR3BOVDZFcU15LXl5SmFUTDd4c0FNOFNVNUlrbmJ3NWMzeHI1NE9fci1CZ2EzcTZObEgyRkVnYzlyZHJOd1BONUJTcnRhT2h0c2lzYW5XaHRGUWczNENZaU5iMjlYUi1uS1J2UjJOenfSAc8CQVVfeXFMUEV4NlI2enJ3SlRjVVowamFJZWo1cnQ5NG5LY1pQODdseWJ4V3VnZDU2elNhcERhblV6Q21ZQkFHRE51WEZyWE1CdDd1SENmSGxXellWQnZSX1g2M21NQ1FKUWllTzJQaVFSa3o4V2V6VDgydDZxdkFsV011eVp5am5Fbnh3dW8tMFFuOXByT2lHUTV4dS1PWUpha1dBM1d2RW5YbG81Sm52SEF2aDF2RDlVN25FN3ZZaVViUGlJM2RkY1I2SUg2OWxkVTFXMUwyRG1lcXVWNHVVTzZ1VHZtT080Y2dEYUVBWV9LSFdWdjhIeXM1QUE4MVpqR1ljLVloaDhVMGpTM2NSQVVLTnNKRjdsRWZMcnF5T2RSQU9lYUN6cTNiY01UaVZocUpyLXJzZ3JFM0hUOENPdE1QaTdIVEQxcWx0cmpDaGJld25OaE0?oc=5",
-   "source": "Indiatimes",
-   "publishedAt": "2026-12-07T17:57:19.000Z",
-   "original": "Who is Steven Gavrielatos? Fragrance influencer Redolessence faces backlash after teaching licence revoked over sexual abuse allegations involving 16-yr-old student",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Who is Steven Gavrielatos? Fragrance influencer Redolessence faces backlash after teaching licence revoked over sexual abuse allegations involving 16-yr-old student",
-    "en": "Who is Steven Gavrielatos? Fragrance influencer Redolessence faces backlash after teaching licence revoked over sexual abuse allegations involving 16-yr-old student"
-   },
-   "summary": {
-    "ar": "Who is Steven Gavrielatos? Fragrance influencer Redolessence faces backlash after teaching licence revoked over sexual abuse allegations involving 16-yr-old student",
-    "en": "Who is Steven Gavrielatos? Fragrance influencer Redolessence faces backlash after teaching licence revoked over sexual abuse allegations involving 16-yr-old student"
-   }
-  },
-  {
-   "id": "n8ofb2y",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaXU5bE5Ic3lMd3JoYnN0TEVNMXNFS00ySTBpdnZTc1hFQ1pNOG0wM2llMlY1clY3VmRTc0xJaXJZNTJNYk1qaUpweVZFOTNHTXRBTnlHeDE4MFZ1Sjd3Y3JFZG4yR2VmcHRmanNLV011Z0g4TU50V2MwZTNhaVJxTXYwZkJvRHBJT3c?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-07T17:52:31.000Z",
-   "original": "تونغ لينه أوبلس: صوت عود القمر يفتح آفاقاً جديدة من المشاعر.",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "تونغ لينه أوبلس: صوت عود القمر يفتح آفاقاً جديدة من المشاعر.",
-    "en": "تونغ لينه أوبلس: صوت عود القمر يفتح آفاقاً جديدة من المشاعر."
-   },
-   "summary": {
-    "ar": "تونغ لينه أوبلس: صوت عود القمر يفتح آفاقاً جديدة من المشاعر.",
-    "en": "تونغ لينه أوبلس: صوت عود القمر يفتح آفاقاً جديدة من المشاعر."
-   }
-  },
-  {
-   "id": "n1g3tq9u",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtWlNVcUtoNDJpMmFhR1ZhY0ROaTB5NWNXajJodnRVZ2trV05OcmRSRDB6X0VQQ0FKYWNuNWw5ckdwcWFKM3VjVU0zaXB6Q201UGc?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "publishedAt": "2026-12-07T17:34:36.000Z",
-   "original": "Interparfums, Inc. (IPAR) Stock Price, News, Quote & History",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Interparfums, Inc. (IPAR) Stock Price, News, Quote & History",
-    "en": "Interparfums, Inc. (IPAR) Stock Price, News, Quote & History"
-   },
-   "summary": {
-    "ar": "Interparfums, Inc. (IPAR) Stock Price, News, Quote & History",
-    "en": "Interparfums, Inc. (IPAR) Stock Price, News, Quote & History"
-   }
-  },
-  {
-   "id": "nt9ukk3",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTmprUGNVb29tN0t3M0dJYlFQeUtWZDY4Y25VUmhlbllzLWUyMUNPM0VxQ1hsMmQ4YVhvLVhtaExlU3Exa283MGt3TDhtd19TTEE3UkQ1WS1YT2xLUjVpNWJwa21IVTFabHpOalNDaURpYkRicExiSlRweTJPdmJjMVpzZlNXTEhWQ1Q4cElKSDNSQm1lSVFING5iaERzcEY3b1FNZXQ0bHRXYnF6RDRXOE1RV1dtejVTUldZelEwX0g1VDFRRnVINndNTXg3ZXp0U3B3SnJoanY0NFU?oc=5",
-   "source": "Actu.fr",
-   "publishedAt": "2026-12-07T17:02:01.000Z",
-   "original": "Compiègne. Le voleur de parfums stoppé en pleine tournée chez Marionnaud et Nocibé",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Compiègne. Le voleur de parfums stoppé en pleine tournée chez Marionnaud et Nocibé",
-    "en": "Compiègne. Le voleur de parfums stoppé en pleine tournée chez Marionnaud et Nocibé"
-   },
-   "summary": {
-    "ar": "Compiègne. Le voleur de parfums stoppé en pleine tournée chez Marionnaud et Nocibé",
-    "en": "Compiègne. Le voleur de parfums stoppé en pleine tournée chez Marionnaud et Nocibé"
-   }
-  },
-  {
-   "id": "n10topc",
-   "url": "https://cosmeticsbusiness.com/joonbyrd-founder-dr-alexis-granite-opens-no-j",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-07T12:26:00.000Z",
-   "original": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J",
-    "en": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J"
-   },
-   "summary": {
-    "ar": "No. J, the new clinic from Joonbyrd founder Dr Alexis Granite, has opened in London, UK, offering dermatology, aesthetics and wellness under one roof alongside a retail home from her growing body and fragrance brand",
-    "en": "No. J, the new clinic from Joonbyrd founder Dr Alexis Granite, has opened in London, UK, offering dermatology, aesthetics and wellness under one roof alongside a retail home from her growing body and fragrance brand"
-   }
-  },
-  {
-   "id": "n1f2hksq",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWJnMGpfcnRxeldnaTZjZXRVZHhMdVhyUEtLQTMtM3NHSlZDSGtWVlFBbm1uRzN1UXJmOGFYOWcxWDU2bHdLX3A2ZDZKWl9XSU5XWGF5a3BmaDduQmpjdmtyQy1tUWVXOTJFRUl1bUJlMFMwZTlzaWQxQTEyQmpyMXBNOXg2NkhSV3hlczI2UVVPLWc?oc=5",
-   "source": "Who What Wear",
-   "publishedAt": "2026-12-07T12:00:00.000Z",
-   "original": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month",
-    "en": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month"
-   },
-   "summary": {
-    "ar": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month",
-    "en": "This Italian Fragrance Translates to \"Kiss Me Again,\" so I Wore It on Every Date Night for a Month"
-   }
-  },
-  {
-   "id": "nsi13xj",
-   "url": "https://cosmeticsbusiness.com/estee-lauder-companies-strategy-for-accelerating-luxury-fragrance-innovation",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-07T11:23:00.000Z",
-   "original": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation",
-    "en": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation"
-   },
-   "summary": {
-    "ar": "Estée Lauder Companies is investing heavily in its end-to-end luxury fragrance journey to deliver more world-class scent innovation. Its L'Atelier innovation hub in Paris is turning the traditional luxury fragrance creation model on its head, with the aim of delivering up to 50% faster fragrance development. Here’s how…",
-    "en": "Estée Lauder Companies is investing heavily in its end-to-end luxury fragrance journey to deliver more world-class scent innovation. Its L'Atelier innovation hub in Paris is turning the traditional luxury fragrance creation model on its head, with the aim of delivering up to 50% faster fragrance development. Here’s how…"
-   }
-  },
-  {
-   "id": "nx1tmzm",
-   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxOUUhfUnBGMndENlg5QXFGUEg5NFFiM283alNvb1JkU3M2U0xLRE8ydDV6S2hqSnprNXVfaFdqTFZUTjI1RG1xMnVaV3ExOFZIclR5RGF0aGc3NmJBZTFDNmR2WU1PcGp2VWhaVFlCUENWcTZfWlVLQ09KRmYwQWYxd2pKR29OUXU5d0s2UEZmUW5VUTgxdVk1UGxWbmR1N3Q4Nm5FeVRseGZGcnptZmIyOVdVNkxGMUpvU3ZyM0hSVG4yeFd0aHNBV3VyaWtGYVJOQzMxNWw5OUE0MnFPbEU5SFpxdGFtTEpGRjZCZ2hKbjdha3FrRnI0VjBRbVJlT3VMdU9JbjhvaGxoMXBEMXVNeVFKQk9tdWdjV0RiTFBMMXNnaldYd3ZFazZjaGZhVk1BR19KaXNUWlJnM2JrNDBPeG1jR3R0Z3RmUXl3UnRRX3czLUhQY1g4VVlNVl9YWTQ5NVNhVGNZOUZRc19kVjJLbjdpODhlem5OYWVDeHpWVVR3M1pHQk44eEpxQWl5d1IteGd2VkhNU0JsbHZwT0RIZGFETklqdXBlRjRFUkxMckhHRVJTd0lfV0JUTERzMXQ1XzZPQzMyN3lfSEhlUVI3dTNOaDlUeHNHcVo2aUxGb3FTSVd6YXlKcS1QcEpVdlhmcDlYbHY0bWxIOG9MZkpSTA?oc=5",
-   "source": "مباشر بلس",
-   "publishedAt": "2026-12-07T11:20:16.000Z",
-   "original": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية",
-   "lang": "ar",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية",
-    "en": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية"
-   },
-   "summary": {
-    "ar": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية",
-    "en": "قفزة قياسية.. مليار وردة تقود سوق العطور السعودية نحو العالمية"
-   }
-  },
-  {
-   "id": "n1tu33uh",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXRiRDNzcTNCRVZZRFB0dWw0Zi1MNWZ6ODgteTBYRElRbWh6TnlvbjA1VVd5dnQ0OXA0ODJ5czVzUXl2VHhHR0NUdlVtT0U2LVVYQnhKdnRXS0ZpSEVlT0ktMkx4WUxLcDdlNzl1bVp6WTFsRUsyQnBhX3VMSExlYw?oc=5",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-07T11:15:58.000Z",
-   "original": "The New Darkness: fragrance takes centre stage",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The New Darkness: fragrance takes centre stage",
-    "en": "The New Darkness: fragrance takes centre stage"
-   },
-   "summary": {
-    "ar": "The New Darkness: fragrance takes centre stage",
-    "en": "The New Darkness: fragrance takes centre stage"
-   }
-  },
-  {
-   "id": "npjl2zn",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GZXFReG84R2dsOW0wZlJ3QlRnbUUxWjVPTWlSN2EwQ0hvLW5FWVVlWFJLcDFtUGJNRU4wUjFMVDVocnVsNVVoV0VFWF9lYWpSeHZINmhZcDIzdVZGQUtNcGdRV2NBVXBMeVFQeDhvNjBEcUM0WVAzTnNlTQ?oc=5",
-   "source": "جريدة القدس",
-   "publishedAt": "2026-12-07T09:58:05.000Z",
-   "original": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة",
-    "en": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة"
-   },
-   "summary": {
-    "ar": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة",
-    "en": "لماذا تختلف رائحة العطر الواحد من شخص لآخر؟ العلم يوضح سر كيمياء البشرة"
-   }
-  },
-  {
-   "id": "nhokg09",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZVZGUXY1RkFzU1ZPejhhemxmbkcyNktlNUxUZFhONml4dXBNMklycms2aE4tcndIOVE0T25SVTE0NEMyTFBsQWluazF6TmV1d1VwT1M5bHN5NTE4?oc=5",
-   "source": "Sharjah24",
-   "publishedAt": "2026-12-07T09:21:16.000Z",
-   "original": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر",
-   "lang": "ar",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر",
-    "en": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر"
-   },
-   "summary": {
-    "ar": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر",
-    "en": "\"إكسبو الشارقة\" يعزز حضوره الإقليمي بتنظيم معرض للعطور في قطر"
-   }
-  },
-  {
-   "id": "ntmd91s",
-   "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQN1ZiOF9QNk81VkZKZktCTURMelowZENHS0k4YzJsVklQQkdnUmJmdzRPcEt3VVJzSG5qaG1FNWpYdW1QRnVoYmJ3bjFRelN6Wk51VWd2bWRlakJmaHREaV9yZFNDVy1rZ3JQRHBlQUJtcXJBb0lRTldGRnBxdk01UXVqN3lmdlk3Z3lfcW5lY1RxQkNvWFVadUNiektlLVprb2MtaUhEMGJaLVVYbmdsRkdqYTFVeW9lV2V3UG51MHlQWWEyU3hDeU1yWnNSQUZUTXVhd0dROHJRVmtQSWUwMFFRckV2RWhXcm53UHpnZ2JqYXlKSXZDaVJDMDJ6UW5EM1VZdlBWSDl3cFJDSWhwb2luOWtkT2JNWV93d2RQUUhkT0JDZ19helZtNzBTZUZJbElYc1J5N2tBY2psa0libFlULUJsSjF6S2dpNGZFdTZ3NXZJNW9uYnMtM2prMGUwOE5WenVfeGlvZkhTeXVHNGZ3bFd6N3RfRzVkcjl1SThSLWlYNnRiS1M3ZGI2VEpGUDc2NDRDQWNrbWd1ZHl2eVpFLWlSbHZHQjRmTFBiWkNaOVlnOFptcDdtVTdjbnhBRi0ybnA4Y2h1YzZUT2x6T2d0OVVxTUpXR21FVTMyNGt3SUhhQld1OVF1aFdlVjZ5M3FKeW1FS2hUMFA4OFQ1c0lRM0pvNG84SS0wRkg0Sy1XMGxXQ2tyVUlRVnU1TkpEX1lkLXh1aEgtRHZlbkpTX2tYQThJbHZVN2oyYkh0ZXVqc01nRWpneXBRd1hPczhBSzRZaVNIZUlvbk80WWFib21faEU1MTRFQXNmNDRPcVlZZTNVU2l0eVcyOUE1eG9zbkkwMmZ1VHFLM0pVaTUwS1QxTG1vY2Zfa0HSAU9BVV95cUxQVkZ4QTFKRE50RndvM0o0RWM4X1NvdF9fNVMxYjJ0R3AyWkR5cHd4V2ctRTkxc2dpS2x4eUlTaEZicDlqTEhjUHozR3dkTk8w?oc=5",
-   "source": "كل العرب",
-   "publishedAt": "2026-12-07T09:04:17.000Z",
-   "original": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\"",
-   "lang": "ar",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\"",
-    "en": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\""
-   },
-   "summary": {
-    "ar": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\"",
-    "en": "Dolce and Gabbana- احتفال بالعطور والأناقة في ديوتي فري \"جيمس ريتشاردسون\""
-   }
-  },
-  {
-   "id": "n8bc47a",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkt1YTlpeHNSSGJQWUFWTjM4UVlKdWVTTDd2cThfQmhvSVhYaXRUcXpPaTdtandpa1gtWjZBLVJDMzY4d1JRMzhualZiNzVRLVNjWXlFWUtFMGNpNTlKTFMxUXBOa3k0YjN3Vlh2XzdEdEFxV0FDVHdIUklKRTJqQzFwbDVPZU83bm40UUVxYjFFNVhWRnpsUTdB?oc=5",
-   "source": "BusinessToday Malaysia",
-   "publishedAt": "2026-12-07T08:32:04.000Z",
-   "original": "The Art of Scent Discovery for the Holiday Season",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Art of Scent Discovery for the Holiday Season",
-    "en": "The Art of Scent Discovery for the Holiday Season"
-   },
-   "summary": {
-    "ar": "The Art of Scent Discovery for the Holiday Season",
-    "en": "The Art of Scent Discovery for the Holiday Season"
-   }
-  },
-  {
-   "id": "now22ul",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUllQYnFsTmpjMk5Md3NhLV9pdWpPenh2VzRKLUVXYjdodnlWRDFvT09GSUJ5TGNaSXRiSVRaZ3EwRV8zQjJHR2NseHpEVFoyWjR6a05GNEVnb2VBNElKR0xTVW0zSWZuUmlIdnVLdUtsSVRhVmRQLWdCdXc4dzlJb2hxQll5WlU?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-07T08:16:59.000Z",
-   "original": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis",
-    "en": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis"
-   },
-   "summary": {
-    "ar": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis",
-    "en": "En Passant d’Éditions de parfums Frédéric Malle : critique et avis"
    }
   }
  ]
