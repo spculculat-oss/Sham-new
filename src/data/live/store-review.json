@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T19:01:19.934Z",
+ "updatedAt": "2026-12-09T05:01:27.919Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 114,
-  "warn": 1000,
+  "ok": 96,
+  "warn": 1018,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-08T19:00:22.989Z",
+  "at": "2026-12-09T05:00:31.962Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9574,
+    "rate": 13.0268,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 12.9574,
+  "rate": 13.0268,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2930,
+   "median": 2920,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 56970
+  "durationMs": 55984
  },
  "items": [
   {
@@ -7898,14 +7898,122 @@
    "page": "p/tribal-blue-man-by-grandeur-100ml-edp-men-714.html"
   },
   {
+   "sku": "MAI-715",
+   "id": 715,
+   "name": "Glacier Pour Homme by Maison Alhambra 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/glacier-pour-homme-by-maison-alhambra-100ml-715.html"
+  },
+  {
+   "sku": "GRA-716",
+   "id": 716,
+   "name": "Pink Sugar by Tubbees Grandeur – 50 ml for Her",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/pink-sugar-by-tubbees-grandeur-50-ml-for-her-716.html"
+  },
+  {
    "sku": "ARD-717",
    "id": 717,
    "name": "Hareem Al Sultan EDP 50ml by Ard Al Zaafaran",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hareem-al-sultan-edp-50ml-by-ard-al-zaafaran-717.html"
+  },
+  {
+   "sku": "ZIM-718",
+   "id": 718,
+   "name": "Hawwa Pink by Zimaya Women 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/hawwa-pink-by-zimaya-women-100ml-edp-718.html"
+  },
+  {
+   "sku": "ZIM-719",
+   "id": 719,
+   "name": "Reserved Oud by Zimaya EDP 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/reserved-oud-by-zimaya-edp-100-ml-unisex-719.html"
+  },
+  {
+   "sku": "MAI-720",
+   "id": 720,
+   "name": "Your Touch Santal by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/your-touch-santal-by-maison-alhambra-100ml-edp-720.html"
+  },
+  {
+   "sku": "MAI-721",
+   "id": 721,
+   "name": "Regent by Maison Asrar 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/regent-by-maison-asrar-100ml-edp-unisex-721.html"
+  },
+  {
+   "sku": "VOL-722",
+   "id": 722,
+   "name": "Reload Blue by Volare Man – 100 ml for Him",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/reload-blue-by-volare-man-100-ml-for-him-722.html"
+  },
+  {
+   "sku": "MAI-723",
+   "id": 723,
+   "name": "Legacy by Maison Asrar 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/legacy-by-maison-asrar-100ml-edp-unisex-723.html"
+  },
+  {
+   "sku": "GUL-724",
+   "id": 724,
+   "name": "Honeymoon by Gulf Orchid Unisex 100ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/honeymoon-by-gulf-orchid-unisex-100ml-724.html"
+  },
+  {
+   "sku": "ARD-725",
+   "id": 725,
+   "name": "Oud Mood by Ard Al Zaafaran 50ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/oud-mood-by-ard-al-zaafaran-50ml-edp-unisex-725.html"
   },
   {
    "sku": "ARM-726",
@@ -7913,9 +8021,32 @@
    "name": "Armaf La Rosa Eau De Parfum 10ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/armaf-la-rosa-eau-de-parfum-10ml-726.html"
+  },
+  {
+   "sku": "MAI-727",
+   "id": 727,
+   "name": "Your Touch Leather by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/your-touch-leather-by-maison-alhambra-100ml-edp-727.html"
+  },
+  {
+   "sku": "ARM-728",
+   "id": 728,
+   "name": "Connoisseur Man by Armaf 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/connoisseur-man-by-armaf-100ml-edp-men-728.html"
   },
   {
    "sku": "MAI-729",
@@ -7923,10 +8054,32 @@
    "name": "Jorge Di Profumo Aqua Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/jorge-di-profumo-aqua-maison-alhambra-100ml-729.html"
+  },
+  {
+   "sku": "ZIM-730",
+   "id": 730,
+   "name": "Abadi Opulent by Zimaya EDP 100ml Men",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/abadi-opulent-by-zimaya-edp-100ml-men-730.html"
+  },
+  {
+   "sku": "ARD-731",
+   "id": 731,
+   "name": "Al Dirgham by Ard Al Zaafaran EDP 100ml Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-dirgham-by-ard-al-zaafaran-edp-100ml-men-731.html"
   },
   {
    "sku": "ARD-732",
@@ -7935,9 +8088,21 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/oud-al-turas-100ml-by-ard-al-zaafaran-732.html"
+  },
+  {
+   "sku": "MAI-733",
+   "id": 733,
+   "name": "Philos Opus Noir by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/philos-opus-noir-by-maison-alhambra-100ml-edp-733.html"
   },
   {
    "sku": "GRA-734",
@@ -7945,9 +8110,21 @@
    "name": "Soaked Sun Exclusif by Grandeur Elite EDP 100 ml",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/soaked-sun-exclusif-by-grandeur-elite-edp-100-ml-734.html"
+  },
+  {
+   "sku": "MAI-735",
+   "id": 735,
+   "name": "In Perfect Harmony by Maison Alhambra 60ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/in-perfect-harmony-by-maison-alhambra-60ml-edp-735.html"
   },
   {
    "sku": "GRA-736",
@@ -7955,9 +8132,31 @@
    "name": "Grandeur Statement Man Eau De Parfum 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/grandeur-statement-man-eau-de-parfum-100ml-736.html"
+  },
+  {
+   "sku": "VOL-737",
+   "id": 737,
+   "name": "Parfum Gladiator Twilight 100ml by Volare Man",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/parfum-gladiator-twilight-100ml-by-volare-man-737.html"
+  },
+  {
+   "sku": "MAI-738",
+   "id": 738,
+   "name": "Kismet For Men by Maison Alhambra 100ml Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kismet-for-men-by-maison-alhambra-100ml-man-738.html"
   },
   {
    "sku": "MAI-739",
@@ -7965,8 +8164,8 @@
    "name": "Narissa Ruby (Rouge) Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/narissa-ruby-rouge-maison-alhambra-100ml-739.html"
   },
