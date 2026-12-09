@@ -13,6 +13,7 @@ import type { SessionState } from './session';
 import { tx, type Lang } from './ui';
 
 export type CallMode = 'audio' | 'video';
+export type LiveBroadcastMode = 'video' | 'audio' | 'chat';
 export type VideoQualityPreset = 'hd' | 'balanced' | 'saver';
 
 export interface CallPeerInfo {
@@ -90,6 +91,7 @@ export interface LiveStreamSummary {
   streamId: string;
   title: string;
   category: string;
+  mode?: LiveBroadcastMode;
   conversationId: string | null;
   host: CallPeerInfo;
   startedAt: string;
@@ -116,6 +118,7 @@ export interface ActiveLiveState {
   streamId: string;
   title: string;
   category: string;
+  mode: LiveBroadcastMode;
   conversationId: string | null;
   role: 'host' | 'viewer' | 'cohost';
   host: CallPeerInfo;
@@ -141,9 +144,11 @@ export type MessengerWsEvent =
   | { type: 'chat:message-edited'; conversationId: string; messageId: string; text: string; editedAt: string }
   | { type: 'chat:message-deleted'; conversationId: string; messageId: string }
   | { type: 'chat:reaction'; conversationId: string; messageId: string; reactions: Record<string, number>; myReaction: string | null }
+  | { type: 'chat:pinned'; conversationId: string; pinnedMessage: Message | null }
   | { type: 'chat:read'; conversationId: string; userId: string; lastReadAt: string }
   | { type: 'chat:typing'; conversationId: string; userId: string; name?: string; active: boolean }
-  | { type: 'chat:pulse'; conversationId?: string };
+  | { type: 'chat:pulse'; conversationId?: string }
+  | { type: 'presence:user'; userId: string; online: boolean };
 
 const ICE_SERVERS: RTCIceServer[] = [
   { urls: 'stun:stun.l.google.com:19302' },
@@ -216,6 +221,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
   const [incomingCall, setIncomingCall] = useState<IncomingCallOffer | null>(null);
   const [activeCall, setActiveCall] = useState<ActiveCallState | null>(null);
   const [liveRooms, setLiveRooms] = useState<LiveStreamSummary[]>([]);
+  const [onlineUserIds, setOnlineUserIds] = useState<string[]>([]);
   const [activeLive, setActiveLive] = useState<ActiveLiveState | null>(null);
   const [videoQuality, setVideoQualityState] = useState<VideoQualityPreset>('balanced');
   const [connStats, setConnStats] = useState<ConnectionStatsSnapshot>({
@@ -701,6 +707,26 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
           if (Array.isArray(msg.liveStreams)) {
             setLiveRooms(msg.liveStreams as LiveStreamSummary[]);
           }
+          if (Array.isArray(msg.onlineUserIds)) {
+            setOnlineUserIds(msg.onlineUserIds.map(String));
+          }
+          return;
+        }
+
+        if (type === 'presence:user') {
+          const uid = String(msg.userId || '');
+          const isOnline = Boolean(msg.online);
+          if (uid) {
+            setOnlineUserIds((prev) =>
+              isOnline ? (prev.includes(uid) ? prev : [...prev, uid]) : prev.filter((id) => id !== uid),
+            );
+            const ev = { type: 'presence:user', userId: uid, online: isOnline } as MessengerWsEvent;
+            for (const listener of chatListenersRef.current) {
+              try {
+                listener(ev);
+              } catch {}
+            }
+          }
           return;
         }
 
@@ -963,6 +989,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
                   streamId: stream.streamId,
                   title: stream.title,
                   category: stream.category,
+                  mode: stream.mode || prev.mode,
                   startedAt: stream.startedAt,
                   host: stream.host,
                   pinnedFormula: stream.pinnedFormula,
@@ -981,6 +1008,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
                   streamId: stream.streamId,
                   title: stream.title,
                   category: stream.category,
+                  mode: stream.mode || prev.mode || 'video',
                   host: stream.host,
                   startedAt: stream.startedAt,
                   viewerCount: stream.viewerCount,
@@ -1008,7 +1036,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
                 }
               : prev,
           );
-          if (cur.role === 'host' || cur.role === 'cohost') {
+          if ((cur.role === 'host' || cur.role === 'cohost') && cur.localStream) {
             try {
               const pc = createLivePeerConnection(cur.streamId, viewer.id, cur.role);
               const offer = await pc.createOffer();
@@ -1555,6 +1583,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
     async (opts: {
       title: string;
       category?: string;
+      mode?: LiveBroadcastMode;
       conversationId?: string | null;
       pinnedFormula?: LivePinnedFormula | null;
     }) => {
@@ -1566,49 +1595,61 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
         toast(t('جاري الاتصال بخادم البث المباشر، حاول بعد لحظة', 'Connecting to live server, try again in a moment'));
         return;
       }
-      try {
-        const { stream, videoEnabled } = await acquireLocalStream('video');
-        const me = session.me;
-        const selfHost: CallPeerInfo = {
-          id: me?.id || 'me',
-          name: me?.name || t('مذيع البث', 'Host'),
-          handle: me?.handle || 'host',
-          avatar: me?.avatar || null,
-        };
-        setActiveLive({
-          streamId: `pending_live_${Date.now()}`,
-          title: opts.title,
-          category: opts.category || 'atelier',
-          conversationId: opts.conversationId || null,
-          role: 'host',
-          host: selfHost,
-          startedAt: new Date().toISOString(),
-          viewerCount: 0,
-          viewers: [],
-          coHostIds: [],
-          raisedHands: [],
-          handRaisedByMe: false,
-          pinnedFormula: opts.pinnedFormula || null,
-          localStream: stream,
-          hostStream: null,
-          guestStreams: {},
-          audioMuted: false,
-          videoOff: !videoEnabled,
-          screenSharing: false,
-          comments: [],
-          reactions: [],
-        });
+      let mode: LiveBroadcastMode = opts.mode || 'chat';
+      let stream: MediaStream | null = null;
+      let videoEnabled = false;
 
-        sendWs({
-          type: 'live:start',
-          title: opts.title,
-          category: opts.category || 'atelier',
-          conversationId: opts.conversationId || null,
-          pinnedFormula: opts.pinnedFormula || null,
-        });
-      } catch {
-        toast(t('يرجى السماح بالوصول للميكروفون والكاميرا لبدء البث الحي', 'Allow microphone and camera access to start a live broadcast'));
+      if (mode !== 'chat') {
+        try {
+          const acquired = await acquireLocalStream(mode);
+          stream = acquired.stream;
+          videoEnabled = acquired.videoEnabled;
+        } catch {
+          mode = 'chat';
+          toast(t('تعذر الوصول للمايك أو الكاميرا — تم فتح غرفة لايف شات تفاعلية', 'Mic/Camera unavailable — started interactive Live Chat room'));
+        }
       }
+
+      const me = session.me;
+      const selfHost: CallPeerInfo = {
+        id: me?.id || 'me',
+        name: me?.name || t('مذيع البث', 'Host'),
+        handle: me?.handle || 'host',
+        avatar: me?.avatar || null,
+      };
+      setActiveLive({
+        streamId: `pending_live_${Date.now()}`,
+        title: opts.title,
+        category: opts.category || 'atelier',
+        mode,
+        conversationId: opts.conversationId || null,
+        role: 'host',
+        host: selfHost,
+        startedAt: new Date().toISOString(),
+        viewerCount: 0,
+        viewers: [],
+        coHostIds: [],
+        raisedHands: [],
+        handRaisedByMe: false,
+        pinnedFormula: opts.pinnedFormula || null,
+        localStream: stream,
+        hostStream: null,
+        guestStreams: {},
+        audioMuted: !stream,
+        videoOff: !videoEnabled,
+        screenSharing: false,
+        comments: [],
+        reactions: [],
+      });
+
+      sendWs({
+        type: 'live:start',
+        title: opts.title,
+        category: opts.category || 'atelier',
+        mode,
+        conversationId: opts.conversationId || null,
+        pinnedFormula: opts.pinnedFormula || null,
+      });
     },
     [acquireLocalStream, sendWs, session.me, t, toast],
   );
@@ -1627,6 +1668,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
         streamId: streamSummary.streamId,
         title: streamSummary.title,
         category: streamSummary.category,
+        mode: streamSummary.mode || 'video',
         conversationId: streamSummary.conversationId,
         role: amHost ? 'host' : 'viewer',
         host: streamSummary.host,
@@ -1770,6 +1812,7 @@ export function useMessengerCall(session: SessionState, lang: Lang, toast: (msg:
 
   return {
     wsReady,
+    onlineUserIds,
     subscribeChatEvent,
     sendTypingWs,
     incomingCall,

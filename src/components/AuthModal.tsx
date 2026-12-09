@@ -245,9 +245,9 @@ const S = {
     fa: 'تأیید ایجاد حساب',
   },
   demo_login: {
-    ar: 'دخول تجريبي سريع بحساب الخبير معتز (Demo)',
-    en: 'Quick Demo Login with Expert Moataz (Demo)',
-    fr: 'Connexion démo avec l’expert Moataz',
+    ar: 'دخول تجريبي سريع بحساب الخبير أحمد شاهين (Demo)',
+    en: 'Quick Demo Login with Expert Ahmed Shaheen (Demo)',
+    fr: 'Connexion démo avec l’expert Ahmed Shaheen',
     es: 'Acceso demo con el experto Moataz',
     it: 'Accesso demo con l’esperto Moataz',
     de: 'Schneller Demo-Login mit Experte Moataz',
@@ -400,12 +400,15 @@ export const AuthModal: React.FC<AuthModalProps> = ({
   };
 
   const handleDemoLogin = async () => {
+    setErrorMsg(null);
     setIsLoading(true);
     try {
-      const res = await loginUser('perfumer@sham.com', 'sham123456');
+      const res = await loginUser('ahmed@dar-sham.perfume', 'Sham123456');
       if (res.success && res.user) {
         onSuccess(res.user);
         onClose();
+      } else {
+        setErrorMsg(res.error ? (S[res.error as keyof typeof S] ? L(res.error as keyof typeof S) : res.error) : L('err_login_failed'));
       }
     } finally {
       setIsLoading(false);

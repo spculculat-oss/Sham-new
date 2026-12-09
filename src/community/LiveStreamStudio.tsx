@@ -30,6 +30,7 @@ import { Avatar, Btn, Sheet, tx, type Lang } from './ui';
 import type {
   ActiveLiveState,
   ConnectionStatsSnapshot,
+  LiveBroadcastMode,
   LivePinnedFormula,
   VideoQualityPreset,
 } from './useMessengerCall';
@@ -88,16 +89,19 @@ export function GoLiveLauncherModal({
   lang,
   conversationId,
   conversationTitle,
+  defaultMode = 'chat',
   onClose,
   onStart,
 }: {
   lang: Lang;
   conversationId?: string | null;
   conversationTitle?: string;
+  defaultMode?: LiveBroadcastMode;
   onClose: () => void;
   onStart: (opts: {
     title: string;
     category: string;
+    mode?: LiveBroadcastMode;
     conversationId?: string | null;
     pinnedFormula?: LivePinnedFormula | null;
   }) => Promise<void> | void;
@@ -105,13 +109,35 @@ export function GoLiveLauncherModal({
   const t = tx(lang);
   const [title, setTitle] = useState(
     conversationTitle
-      ? t(`بث حي في ${conversationTitle}`, `Live in ${conversationTitle}`)
-      : t('جلسة تركيب عطور مباشرة من المعمل', 'Live Atelier Blending Session'),
+      ? t(`لايف شات: ${conversationTitle}`, `Live Chat: ${conversationTitle}`)
+      : t('جلسة لايف شات مباشرة من المعمل', 'Live Atelier Chat & Blending Session'),
   );
   const [category, setCategory] = useState('blending');
+  const [mode, setMode] = useState<LiveBroadcastMode>(defaultMode);
   const [pinnedFormula, setPinnedFormula] = useState<LivePinnedFormula | null>(null);
   const [pickRecipe, setPickRecipe] = useState(false);
   const [busy, setBusy] = useState(false);
+
+  const modes: { id: LiveBroadcastMode; icon: typeof MessageSquare; label: string; desc: string }[] = [
+    {
+      id: 'chat',
+      icon: MessageSquare,
+      label: t('لايف شات فوري', 'Live Chat'),
+      desc: t('شات نصي وتثبيت تركيبات دون كاميرا', 'Real-time chat & pinned formulas (no camera)'),
+    },
+    {
+      id: 'audio',
+      icon: Mic,
+      label: t('صوت + لايف شات', 'Audio + Chat'),
+      desc: t('بث صوتي مباشر مع مداخلات الجمهور', 'Voice stage with live audience chat'),
+    },
+    {
+      id: 'video',
+      icon: Video,
+      label: t('فيديو + لايف شات', 'Video + Chat'),
+      desc: t('كاميرا ومشاركة شاشة كاملة', 'Full camera & screen-share broadcast'),
+    },
+  ];
 
   const categories = [
     { id: 'blending', label: t('تركيب ومزج حي', 'Live Blending') },
@@ -127,6 +153,7 @@ export function GoLiveLauncherModal({
       await onStart({
         title: title.trim(),
         category,
+        mode,
         conversationId: conversationId || null,
         pinnedFormula,
       });
@@ -137,31 +164,59 @@ export function GoLiveLauncherModal({
   };
 
   return (
-    <Sheet title={t('بدء بث حي تفاعلي «اللايف الحي»', 'Start Interactive Live Broadcast')} onClose={onClose}>
+    <Sheet title={t('فتح لايف شات أو بث حي مباشر', 'Open Live Chat or Broadcast')} onClose={onClose}>
       <div className="space-y-4">
         {conversationId && conversationTitle && (
           <div className="flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50/70 px-3 py-2 text-xs text-amber-950">
             <Radio className="h-4 w-4 text-rose-600 shrink-0" />
             <span className="truncate font-semibold">
-              {t(`سيتم إشعار أعضاء «${conversationTitle}» وإرسال رابط البث في الدردشة`, `Members of "${conversationTitle}" will be notified`)}
+              {t(`سيتم إشعار أعضاء «${conversationTitle}» وإرسال رابط اللايف في الدردشة`, `Members of "${conversationTitle}" will be notified in chat`)}
             </span>
           </div>
         )}
 
+        <div className="space-y-1.5">
+          <span className="text-xs font-bold text-stone-700">{t('نمط الجلسة المباشرة', 'Session Mode')}</span>
+          <div className="grid gap-2 sm:grid-cols-3">
+            {modes.map((m) => {
+              const Icon = m.icon;
+              const active = mode === m.id;
+              return (
+                <button
+                  key={m.id}
+                  type="button"
+                  onClick={() => setMode(m.id)}
+                  className={`flex flex-col items-start gap-1 rounded-xl border p-2.5 text-start transition cursor-pointer ${
+                    active
+                      ? 'border-rose-600 bg-rose-50 text-rose-950 ring-1 ring-rose-500/40'
+                      : 'border-stone-200 bg-white text-stone-700 hover:bg-stone-50'
+                  }`}
+                >
+                  <span className="flex items-center gap-1.5 text-xs font-black">
+                    <Icon className={`h-3.5 w-3.5 ${active ? 'text-rose-600' : 'text-stone-500'}`} />
+                    {m.label}
+                  </span>
+                  <span className="text-[10px] leading-snug text-stone-500">{m.desc}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         <label className="block space-y-1.5">
-          <span className="text-xs font-bold text-stone-700">{t('عنوان البث المباشر', 'Broadcast Title')}</span>
+          <span className="text-xs font-bold text-stone-700">{t('عنوان اللايف شات / البث', 'Live Room Title')}</span>
           <input
             type="text"
             value={title}
             maxLength={120}
             onChange={(e) => setTitle(e.target.value)}
-            placeholder={t('اكتب عنواناً جذاباً للبث…', 'Enter a descriptive live title…')}
+            placeholder={t('اكتب عنواناً جذاباً…', 'Enter a descriptive title…')}
             className="w-full rounded-xl border border-stone-200 bg-stone-50 px-3.5 py-2.5 text-sm text-stone-900 outline-none transition focus:border-amber-600 focus:bg-white focus:ring-2 focus:ring-amber-200"
           />
         </label>
 
         <div className="space-y-1.5">
-          <span className="text-xs font-bold text-stone-700">{t('تصنيف البث', 'Broadcast Category')}</span>
+          <span className="text-xs font-bold text-stone-700">{t('تصنيف الغرفة', 'Room Category')}</span>
           <div className="grid grid-cols-2 gap-2">
             {categories.map((cat) => (
               <button
@@ -181,7 +236,7 @@ export function GoLiveLauncherModal({
         </div>
 
         <div className="space-y-1.5">
-          <span className="text-xs font-bold text-stone-700">{t('تركيبة مثبتة على الشاشة (اختياري)', 'Pinned Fragrance Formula (Optional)')}</span>
+          <span className="text-xs font-bold text-stone-700">{t('تركيبة مثبتة للنقاش (اختياري)', 'Pinned Formula (Optional)')}</span>
           {pinnedFormula ? (
             <div className="flex items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/70 px-3 py-2 text-xs">
               <div className="flex min-w-0 items-center gap-2">
@@ -204,7 +259,7 @@ export function GoLiveLauncherModal({
               className="flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-stone-300 bg-stone-50/70 px-3 py-2.5 text-xs font-bold text-stone-700 hover:border-amber-500 hover:bg-amber-50/40 transition cursor-pointer"
             >
               <FlaskConical className="h-4 w-4 text-amber-700" />
-              <span>{t('اختر تركيبة لعرضها للمشاهدين أثناء البث', 'Pin a saved formula for live viewers')}</span>
+              <span>{t('اختر تركيبة لعرضها للمشاهدين أثناء اللايف', 'Pin a saved formula for live viewers')}</span>
             </button>
           )}
         </div>
@@ -220,7 +275,7 @@ export function GoLiveLauncherModal({
             className="bg-rose-600 hover:bg-rose-700 text-white"
           >
             <Radio className="h-4 w-4" />
-            <span>{t('بدء البث المباشر الآن', 'Go Live Now')}</span>
+            <span>{mode === 'chat' ? t('فتح اللايف شات الآن', 'Open Live Chat Now') : t('بدء البث المباشر الآن', 'Go Live Now')}</span>
           </Btn>
         </div>
       </div>
@@ -558,18 +613,24 @@ export function LiveStreamStudio({
                   <div className="relative">
                     <span
                       className={`absolute -inset-3 rounded-full border-2 transition ${
-                        localAudioLevel > 15 ? 'border-amber-400 scale-105' : 'border-amber-500/25'
+                        live.mode === 'chat'
+                          ? 'border-rose-500/40 animate-pulse'
+                          : localAudioLevel > 15
+                          ? 'border-amber-400 scale-105'
+                          : 'border-amber-500/25'
                       }`}
                     />
                     <Avatar user={live.host} size={96} ring />
                   </div>
                   <p className="text-base font-black text-white">{live.host.name}</p>
-                  <p className="text-xs text-stone-400">
-                    {isHost
+                  <p className="max-w-xs text-xs text-stone-300 leading-relaxed">
+                    {live.mode === 'chat'
+                      ? t('غرفة لايف شات تفاعلية نشطة — تبادل الرسائل الفورية والتركيبات مع الحضور الآن', 'Interactive Live Chat room — exchange messages & pinned formulas in real time')
+                      : isHost
                       ? t('الكاميرا مغلقة — البث الصوتي مستمر', 'Camera off — live audio stream active')
                       : mainStream
                       ? t('البث الصوتي مباشر الآن', 'Live audio broadcast')
-                      : t('جاري الاتصال بالبث المباشر…', 'Connecting to live video stream…')}
+                      : t('جاري الاتصال بالبث المباشر…', 'Connecting to live stream…')}
                   </p>
                 </div>
               )}

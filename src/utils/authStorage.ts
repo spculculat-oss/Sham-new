@@ -17,9 +17,41 @@ export function saveCurrentUserProfile(user: UserProfile): UserProfile {
 
 export function profileFromMember(me: Me): UserProfile {
   return {
-    id: me.id, name: me.name, email: me.email, craftLevel: (me.craftLevel as CraftLevel) || 'hobbyist', createdAt: me.createdAt,
-    countryCode: me.country || undefined, avatar: me.avatar || undefined, language: me.lang as UserProfile['language'],
+    id: me.id,
+    name: me.name,
+    email: me.email,
+    handle: me.handle || undefined,
+    bio: me.bio || undefined,
+    craftLevel: (me.craftLevel as CraftLevel) || 'hobbyist',
+    createdAt: me.createdAt,
+    countryCode: me.country || undefined,
+    regionId: me.country || undefined,
+    avatar: me.avatar || undefined,
+    cover: me.cover || undefined,
+    language: me.lang as UserProfile['language'],
   };
+}
+
+export function updateLocalUserProfile(patch: Partial<UserProfile>): UserProfile | null {
+  const { user } = getCurrentUserSession();
+  if (!user) return null;
+  const updated: UserProfile = { ...user, ...patch };
+  saveCurrentUserProfile(updated);
+  try {
+    const rawUsers = localStorage.getItem(REGISTERED_USERS_KEY);
+    if (rawUsers) {
+      const users: Array<UserProfile & { password?: string }> = JSON.parse(rawUsers);
+      const nextUsers = users.map((u) =>
+        u.id === updated.id || u.email.toLowerCase() === updated.email.toLowerCase()
+          ? { ...u, ...patch }
+          : u
+      );
+      localStorage.setItem(REGISTERED_USERS_KEY, JSON.stringify(nextUsers));
+    }
+  } catch {
+    /* ignore storage errors */
+  }
+  return updated;
 }
 
 const SERVER_ERRORS: Record<string, string> = {

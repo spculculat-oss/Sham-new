@@ -79,11 +79,16 @@ export const Header: React.FC<HeaderProps> = ({
   onOpenProfilePage,
 }) => {
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
+  const [avatarFailed, setAvatarFailed] = useState(false);
   const [showAdminModal, setShowAdminModal] = useState(false);
   const [openDropdownId, setOpenDropdownId] = useState<string | null>(null);
   const userMenuRef = useRef<HTMLDivElement>(null);
   const appHeaderRef = useRef<HTMLElement>(null);
   const L = makeT(currentLang, S);
+
+  useEffect(() => {
+    setAvatarFailed(false);
+  }, [currentUser?.avatar]);
 
   useEffect(() => {
     const header = appHeaderRef.current;
@@ -426,9 +431,18 @@ export const Header: React.FC<HeaderProps> = ({
                 onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-stone-900 text-white text-xs font-semibold hover:bg-stone-800 transition-all shadow-sm cursor-pointer"
               >
-                <div className="w-5 h-5 rounded-full bg-amber-500 text-stone-950 flex items-center justify-center font-bold text-[10px]">
-                  {currentUser.name.slice(0, 1)}
-                </div>
+                {currentUser.avatar && !avatarFailed ? (
+                  <img
+                    src={currentUser.avatar}
+                    alt=""
+                    onError={() => setAvatarFailed(true)}
+                    className="w-5 h-5 rounded-full object-cover border border-amber-400/60"
+                  />
+                ) : (
+                  <div className="w-5 h-5 rounded-full bg-amber-500 text-stone-950 flex items-center justify-center font-bold text-[10px]">
+                    {currentUser.name.slice(0, 1)}
+                  </div>
+                )}
                 <span className="hidden sm:inline truncate max-w-[90px]">{currentUser.name}</span>
                 <ChevronDown className="w-3 h-3 text-stone-400" />
               </button>
@@ -436,21 +450,37 @@ export const Header: React.FC<HeaderProps> = ({
               {isUserMenuOpen && (
                 <div className="absolute top-full mt-2 left-0 sm:right-0 sm:left-auto z-50 w-64 rounded-2xl bg-white border border-stone-200 shadow-xl overflow-hidden py-2 text-xs text-stone-800 animate-in fade-in zoom-in-95">
                   <div className="px-4 py-3 border-b border-stone-100 bg-stone-50">
-                    <div className="font-bold text-stone-900 text-sm">{currentUser.name}</div>
-                    <div className="text-[11px] text-stone-500 font-mono">{currentUser.email}</div>
-                    <div className="mt-1.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 text-[10px] font-bold">
-                      <Sparkles className="w-3 h-3 text-amber-700" />
-                      <span>{currentUser.craftLevelLabelAr}</span>
+                    <div className="font-bold text-stone-900 text-sm truncate">{currentUser.name}</div>
+                    <div className="text-[11px] text-stone-500 font-mono truncate">
+                      {currentUser.handle ? `@${currentUser.handle}` : currentUser.email}
                     </div>
+                    {currentUser.craftLevelLabelAr && (
+                      <div className="mt-1.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 text-[10px] font-bold">
+                        <Sparkles className="w-3 h-3 text-amber-700" />
+                        <span>{currentUser.craftLevelLabelAr}</span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="py-1">
                     <button
                       onClick={() => {
                         setIsUserMenuOpen(false);
+                        onOpenProfilePage();
+                      }}
+                      className="w-full px-4 py-2 text-start hover:bg-stone-50 flex items-center justify-between cursor-pointer"
+                    >
+                      <span className="flex items-center gap-2">
+                        <User className="w-4 h-4 text-amber-600" />
+                        <span>{L('profile_btn')}</span>
+                      </span>
+                    </button>
+                    <button
+                      onClick={() => {
+                        setIsUserMenuOpen(false);
                         onOpenPrivacyModal();
                       }}
-                      className="w-full px-4 py-2 text-right hover:bg-stone-50 flex items-center justify-between cursor-pointer"
+                      className="w-full px-4 py-2 text-start hover:bg-stone-50 flex items-center justify-between cursor-pointer"
                     >
                       <span className="flex items-center gap-2">
                         <ShieldCheck className="w-4 h-4 text-emerald-600" />
@@ -462,7 +492,7 @@ export const Header: React.FC<HeaderProps> = ({
                         setIsUserMenuOpen(false);
                         onOpenEnvironmentModal();
                       }}
-                      className="w-full px-4 py-2 text-right hover:bg-stone-50 flex items-center justify-between cursor-pointer"
+                      className="w-full px-4 py-2 text-start hover:bg-stone-50 flex items-center justify-between cursor-pointer"
                     >
                       <span className="flex items-center gap-2">
                         <MapPin className="w-4 h-4 text-amber-700" />

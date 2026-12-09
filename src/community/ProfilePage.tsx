@@ -17,18 +17,22 @@ import {
   ShieldCheck,
   Star,
   Camera,
+  Crop,
+  RotateCcw,
 } from 'lucide-react';
 import {
   cx,
   resizeImage,
   type AiProfileInsight,
+  type Me,
   type Post,
   type PublicUser,
 } from './api';
 import { Avatar, Btn, Card, Empty, Sheet, Spinner, errorText, timeAgo, tx, useLoad, type Lang } from './ui';
 import { PostCard, RecipeCard } from './SocialPortal';
-import { pulseNow, refreshSession } from './session';
+import { pulseNow, refreshSession, setMe } from './session';
 import { SCENE_CATALOG, resolveSceneSrc } from './scenes';
+import { ImageCropperModal } from './ImageCropperModal';
 
 import heroLuxuryImg from '../assets/images/hero_luxury_perfume_1791692409081.jpg';
 import grasseRoseImg from '../assets/images/grasse_rose_harvest_1791696039244.jpg';
@@ -55,15 +59,15 @@ interface Props {
   onOpenMessenger?: (userId: string) => void;
 }
 
-const PRESET_COVERS: Record<string, string> = {
-  u_dar_sham: heroLuxuryImg,
-  u_ahmed_shaheen: nicheRevealImg,
-  u_nourhan: grasseRoseImg,
-  u_tariq_oud: botanicalHarvestImg,
-  u_layla_scents: exhibitionImg,
+const PRESET_COVER_KEYS: Record<string, string> = {
+  u_dar_sham: 'scene:flacon',
+  u_ahmed_shaheen: 'scene:niche',
+  u_nourhan: 'scene:rose',
+  u_tariq_oud: 'scene:harvest',
+  u_layla_scents: 'scene:exhibition',
 };
 
-const DEFAULT_COVER = labCompoundingImg;
+const DEFAULT_COVER_SCENE = 'scene:compounding';
 
 export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props) {
   const t = tx(lang);
@@ -77,8 +81,12 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
   );
   const [activeTab, setActiveTab] = useState<'timeline' | 'about' | 'recipes' | 'friends' | 'photos'>('timeline');
   const [showCoverModal, setShowCoverModal] = useState(false);
-  const [coverDraft, setCoverDraft] = useState('');
+  const [coverDraft, setCoverDraft] = useState<string>(DEFAULT_COVER_SCENE);
+  const [coverCropSrc, setCoverCropSrc] = useState<string | null>(null);
+  const [avatarCropSrc, setAvatarCropSrc] = useState<string | null>(null);
   const [savingCover, setSavingCover] = useState(false);
+  const [savingAvatar, setSavingAvatar] = useState(false);
+  const [uploadingImage, setUploadingImage] = useState(false);
   const [pokeBusy, setPokeBusy] = useState(false);
 
   if (loading) return <Spinner />;
@@ -86,7 +94,7 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
 
   const u = data.user;
   const isMe = data.relation === 'self';
-  const coverUrl = u.cover ? resolveSceneSrc(u.cover) : PRESET_COVERS[u.id] || DEFAULT_COVER;
+  const coverUrl = resolveSceneSrc(u.cover || PRESET_COVER_KEYS[u.id] || DEFAULT_COVER_SCENE);
   const friendsList = data.friendsList || [];
   const postPhotos = data.posts.filter((p) => Boolean(p.image)).map((p) => p.image!);
 
@@ -101,19 +109,40 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
     }
   };
 
-  const saveCover = async () => {
-    if (!coverDraft) return;
+  const saveCover = async (nextCover: string | null = coverDraft) => {
     setSavingCover(true);
     try {
-      await cx('/community/me', { method: 'PATCH', body: { cover: coverDraft } });
+      const updated = await cx<Me>('/community/me', { method: 'PATCH', body: { cover: nextCover } });
+      setMe(updated);
+      setData((prev) => (prev ? { ...prev, user: { ...prev.user, cover: updated.cover ?? null } } : prev));
       setShowCoverModal(false);
       await reload(true);
       void refreshSession();
-      toast(t('تم تحديث صورة الغلاف بنجاح ✨', 'Profile cover updated ✨'));
+      toast(
+        nextCover === null
+          ? t('تمت استعادة الغلاف الافتراضي', 'Default cover restored')
+          : t('تم تحديث صورة الغلاف بنجاح ✨', 'Profile cover updated ✨')
+      );
     } catch (e) {
       toast(errorText(e, lang));
     } finally {
       setSavingCover(false);
+    }
+  };
+
+  const saveAvatar = async (nextAvatar: string | null) => {
+    setSavingAvatar(true);
+    try {
+      const updated = await cx<Me>('/community/me', { method: 'PATCH', body: { avatar: nextAvatar } });
+      setMe(updated);
+      setData((prev) => (prev ? { ...prev, user: { ...prev.user, avatar: updated.avatar ?? null } } : prev));
+      await reload(true);
+      void refreshSession();
+      toast(t('تم تحديث الصورة الشخصية بنجاح ✨', 'Profile photo updated ✨'));
+    } catch (e) {
+      toast(errorText(e, lang));
+    } finally {
+      setSavingAvatar(false);
     }
   };
 
@@ -153,16 +182,23 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
       {/* Facebook Grand Cover Banner */}
       <Card className="overflow-hidden border-stone-200 shadow-md">
         <div className="relative h-44 w-full bg-stone-900 sm:h-64 md:h-72">
-          <img src={coverUrl} alt="" className="h-full w-full object-cover brightness-90" />
+          <img
+            src={coverUrl}
+            alt=""
+            onError={(e) => {
+              (e.currentTarget as HTMLImageElement).src = labCompoundingImg;
+            }}
+            className="h-full w-full object-cover brightness-90"
+          />
           <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-black/30" />
           {isMe && (
             <button
               type="button"
               onClick={() => {
-                setCoverDraft(u.cover || SCENE_CATALOG[0].key);
+                setCoverDraft(u.cover || PRESET_COVER_KEYS[u.id] || DEFAULT_COVER_SCENE);
                 setShowCoverModal(true);
               }}
-              className="absolute end-4 bottom-4 flex items-center gap-1.5 rounded-xl bg-white/85 px-3 py-1.5 text-xs font-bold text-stone-900 backdrop-blur shadow hover:bg-white cursor-pointer"
+              className="absolute end-4 bottom-4 flex items-center gap-1.5 rounded-xl bg-white/90 px-3 py-1.5 text-xs font-bold text-stone-900 backdrop-blur shadow hover:bg-white cursor-pointer"
             >
               <Camera className="h-3.5 w-3.5" />
               {t('تعديل صورة الغلاف', 'Edit cover')}
@@ -178,8 +214,34 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
               <span className="inline-block rounded-full border-4 border-white shadow-xl ring-2 ring-amber-400">
                 <Avatar user={u} size={112} />
               </span>
-              {u.online && (
+              {u.online && !isMe && (
                 <span className="absolute bottom-2 end-2 h-4 w-4 rounded-full border-2 border-white bg-emerald-500" />
+              )}
+              {isMe && (
+                <label
+                  title={t('تغيير الصورة الشخصية', 'Update profile photo')}
+                  className={`absolute bottom-1 end-1 flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-stone-900 text-white shadow-md hover:bg-amber-700 cursor-pointer transition ${
+                    savingAvatar ? 'opacity-60 pointer-events-none' : ''
+                  }`}
+                >
+                  <Camera className="h-3.5 w-3.5" />
+                  <input
+                    type="file"
+                    accept="image/*"
+                    hidden
+                    onChange={async (e) => {
+                      const f = e.target.files?.[0];
+                      e.target.value = '';
+                      if (!f) return;
+                      try {
+                        const raw = await resizeImage(f, 800, 0.9, 420);
+                        setAvatarCropSrc(raw);
+                      } catch (err) {
+                        toast(errorText(err, lang));
+                      }
+                    }}
+                  />
+                </label>
               )}
             </div>
 
@@ -283,9 +345,25 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
               )}
               <button
                 type="button"
-                onClick={() => {
-                  navigator.clipboard?.writeText(window.location.href);
-                  toast(t('تم نسخ رابط الصفحة الشخصية بنجاح 📋', 'Profile link copied! 📋'));
+                onClick={async () => {
+                  const url = window.location.href;
+                  try {
+                    if (navigator.clipboard?.writeText) {
+                      await navigator.clipboard.writeText(url);
+                    } else {
+                      const ta = document.createElement('textarea');
+                      ta.value = url;
+                      ta.style.position = 'fixed';
+                      ta.style.opacity = '0';
+                      document.body.appendChild(ta);
+                      ta.select();
+                      document.execCommand('copy');
+                      document.body.removeChild(ta);
+                    }
+                    toast(t('تم نسخ رابط الصفحة الشخصية بنجاح 📋', 'Profile link copied! 📋'));
+                  } catch {
+                    toast(t('تعذّر نسخ الرابط، يمكنك نسخه من شريط المتصفح', 'Could not copy automatically'));
+                  }
                 }}
                 className="flex items-center gap-1.5 rounded-xl border border-stone-200 bg-white px-3 py-2 text-xs font-bold text-stone-700 hover:bg-stone-50 cursor-pointer"
               >
@@ -304,7 +382,7 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
         </div>
 
         {/* Facebook-style Profile Navigation Tabs */}
-        <div className="flex border-t border-stone-100 bg-stone-50/50 px-2 text-xs font-bold sm:px-6">
+        <div className="flex overflow-x-auto no-scrollbar border-t border-stone-100 bg-stone-50/50 px-2 text-xs font-bold sm:px-6">
           {[
             { id: 'timeline', label: t('اليوميات والمنشورات', 'Timeline'), icon: BookOpen, count: data.counts.posts },
             { id: 'about', label: t('حول صانع العطور', 'About'), icon: Sparkles },
@@ -319,7 +397,7 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
                 key={tab.id}
                 type="button"
                 onClick={() => setActiveTab(tab.id as any)}
-                className={`flex items-center gap-1.5 border-b-2 px-3 py-3.5 transition cursor-pointer sm:px-4 ${
+                className={`flex shrink-0 whitespace-nowrap items-center gap-1.5 border-b-2 px-3 py-3.5 transition cursor-pointer sm:px-4 ${
                   isActive
                     ? 'border-amber-600 text-amber-900 bg-white'
                     : 'border-transparent text-stone-500 hover:text-stone-900'
@@ -356,7 +434,15 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
                 </p>
                 <p className="flex items-center gap-2">
                   <Calendar className="h-4 w-4 text-sky-500" />
-                  <span>{t('انضم إلى مجتمع شام في', 'Joined Sham in')} 2026</span>
+                  <span>
+                    {t('انضم إلى مجتمع شام في', 'Joined Sham in')}{' '}
+                    {u.createdAt
+                      ? new Date(u.createdAt).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', {
+                          month: 'long',
+                          year: 'numeric',
+                        })
+                      : '2026'}
+                  </span>
                 </p>
               </div>
             </Card>
@@ -529,8 +615,13 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
                     <button
                       type="button"
                       onClick={() => {
+                        window.dispatchEvent(
+                          new CustomEvent('sham-import-recipe', {
+                            detail: { title: r.title, data: r.data },
+                          })
+                        );
+                        window.location.hash = 'concentration';
                         toast(t('تم فتح التركيبة في حاسبة المعمل بنجاح ✨', 'Loaded into Lab Calculator! ✨'));
-                        go('concentration');
                       }}
                       className="flex items-center gap-1.5 rounded-xl bg-amber-700 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-amber-800 cursor-pointer"
                     >
@@ -628,8 +719,23 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
       {showCoverModal && (
         <Sheet title={t('تغيير صورة الغلاف الشخصي', 'Update Profile Cover')} onClose={() => setShowCoverModal(false)}>
           <div className="space-y-4">
-            <div className="h-36 overflow-hidden rounded-2xl bg-stone-900">
-              <img src={resolveSceneSrc(coverDraft)} alt="" className="h-full w-full object-cover" />
+            <div className="relative h-40 overflow-hidden rounded-2xl bg-stone-900">
+              <img
+                src={resolveSceneSrc(coverDraft)}
+                alt=""
+                onError={(e) => {
+                  (e.currentTarget as HTMLImageElement).src = labCompoundingImg;
+                }}
+                className="h-full w-full object-cover"
+              />
+              <button
+                type="button"
+                onClick={() => setCoverCropSrc(resolveSceneSrc(coverDraft))}
+                className="absolute bottom-2.5 end-2.5 inline-flex items-center gap-1 rounded-xl bg-stone-950/80 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-stone-950 cursor-pointer backdrop-blur"
+              >
+                <Crop className="h-3.5 w-3.5 text-amber-400" />
+                {t('قص وضبط الأبعاد (16:9)', 'Crop & adjust (16:9)')}
+              </button>
             </div>
 
             <div className="grid grid-cols-3 gap-2">
@@ -650,30 +756,92 @@ export function ProfilePage({ handle, lang, go, toast, onOpenMessenger }: Props)
               ))}
             </div>
 
-            <label className="inline-flex items-center gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-bold text-stone-800 cursor-pointer hover:bg-amber-50">
-              <Camera className="h-4 w-4 text-amber-700" />
-              {t('أو اختر صورة غلاف من جهازك', 'Or upload a custom image')}
-              <input
-                type="file"
-                accept="image/*"
-                hidden
-                onChange={async (e) => {
-                  const f = e.target.files?.[0];
-                  if (f) setCoverDraft(await resizeImage(f, 1280));
-                }}
-              />
-            </label>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <label
+                className={`inline-flex items-center gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-bold text-stone-800 cursor-pointer hover:bg-amber-50 ${
+                  uploadingImage ? 'opacity-60 pointer-events-none' : ''
+                }`}
+              >
+                <Camera className="h-4 w-4 text-amber-700" />
+                {uploadingImage
+                  ? t('جاري معالجة الصورة…', 'Processing image…')
+                  : t('اختر صورة غلاف من جهازك', 'Upload custom cover')}
+                <input
+                  type="file"
+                  accept="image/*"
+                  hidden
+                  onChange={async (e) => {
+                    const f = e.target.files?.[0];
+                    e.target.value = '';
+                    if (!f) return;
+                    setUploadingImage(true);
+                    try {
+                      const img = await resizeImage(f, 1280, 0.85, 420);
+                      setCoverDraft(img);
+                    } catch (err) {
+                      toast(errorText(err, lang));
+                    } finally {
+                      setUploadingImage(false);
+                    }
+                  }}
+                />
+              </label>
+
+              {u.cover && (
+                <button
+                  type="button"
+                  disabled={savingCover}
+                  onClick={() => void saveCover(null)}
+                  className="inline-flex items-center gap-1 rounded-xl border border-stone-200 px-3 py-2 text-xs font-bold text-stone-600 hover:bg-stone-100 cursor-pointer"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                  {t('استعادة الافتراضي', 'Reset default')}
+                </button>
+              )}
+            </div>
 
             <div className="flex justify-end gap-2 pt-2">
               <Btn variant="ghost" onClick={() => setShowCoverModal(false)}>
                 {t('إلغاء', 'Cancel')}
               </Btn>
-              <Btn busy={savingCover} onClick={() => void saveCover()}>
+              <Btn busy={savingCover} disabled={uploadingImage} onClick={() => void saveCover(coverDraft)}>
                 {t('حفظ الغلاف', 'Save Cover')}
               </Btn>
             </div>
           </div>
         </Sheet>
+      )}
+
+      {coverCropSrc && (
+        <ImageCropperModal
+          isOpen
+          imageUrl={coverCropSrc}
+          lang={lang}
+          initialAspectRatio="16:9"
+          maxOutputDim={1280}
+          maxKb={420}
+          onClose={() => setCoverCropSrc(null)}
+          onApply={(cropped) => {
+            setCoverDraft(cropped);
+            setCoverCropSrc(null);
+          }}
+        />
+      )}
+
+      {avatarCropSrc && (
+        <ImageCropperModal
+          isOpen
+          imageUrl={avatarCropSrc}
+          lang={lang}
+          initialAspectRatio="1:1"
+          maxOutputDim={400}
+          maxKb={220}
+          onClose={() => setAvatarCropSrc(null)}
+          onApply={(cropped) => {
+            setAvatarCropSrc(null);
+            void saveAvatar(cropped);
+          }}
+        />
       )}
     </div>
   );

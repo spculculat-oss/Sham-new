@@ -597,3 +597,165 @@ test('Facebook features: stories, groups (public/closed privacy), events RSVP, s
   });
 });
 
+test('profile editing: saves fields, merges partial private data, uploads/resets banner & avatar, rejects oversized images, exposes createdAt', async () => {
+  const userA = await newMember('ProfileA', { phone: '01099887766', city: 'Cairo' });
+  const userB = await newMember('ProfileB');
+
+  // Seed address and city
+  const withPrivate = await svc.updateProfile(ctx, userA.id, {
+    name: 'أحمد العطار',
+    bio: 'مطور عطور شرقية ونيش',
+    craftLevel: 'perfumer',
+    country: 'SA',
+    private: { phone: '01099887766', city: 'Riyadh', address: 'Al Olaya 15' },
+  });
+  assert.equal(withPrivate.name, 'أحمد العطار');
+  assert.equal(withPrivate.country, 'SA');
+  assert.deepEqual(withPrivate.private, { phone: '01099887766', city: 'Riyadh', address: 'Al Olaya 15' });
+
+  // Partial private update preserves city & address
+  const partialPrivate = await svc.updateProfile(ctx, userA.id, {
+    private: { phone: '0551122334' },
+  });
+  assert.deepEqual(partialPrivate.private, { phone: '0551122334', city: 'Riyadh', address: 'Al Olaya 15' });
+
+  // Cover preset scene & valid data-URL banner + avatar upload
+  const tinyJpeg = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP///w==';
+  const sceneUpdated = await svc.updateProfile(ctx, userA.id, { cover: 'scene:rose' });
+  assert.equal(sceneUpdated.cover, 'scene:rose');
+
+  const bannerUpdated = await svc.updateProfile(ctx, userA.id, { cover: tinyJpeg, avatar: tinyJpeg });
+  assert.equal(bannerUpdated.cover, tinyJpeg);
+  assert.equal(bannerUpdated.avatar, tinyJpeg);
+
+  // Reset banner & avatar to null
+  const cleared = await svc.updateProfile(ctx, userA.id, { cover: null, avatar: null });
+  assert.equal(cleared.cover, null);
+  assert.equal(cleared.avatar, null);
+
+  // Reject invalid handles, duplicate handles, and oversized images
+  await assert.rejects(svc.updateProfile(ctx, userA.id, { handle: 'ab' }), { code: 'INVALID_HANDLE' });
+  await assert.rejects(svc.updateProfile(ctx, userA.id, { handle: userB.handle }), { code: 'HANDLE_TAKEN' });
+
+  const hugeCover = `data:image/jpeg;base64,${'A'.repeat(451 * 1370)}`;
+  await assert.rejects(svc.updateProfile(ctx, userA.id, { cover: hugeCover }), { code: 'INVALID_IMAGE' });
+
+  const hugeAvatar = `data:image/jpeg;base64,${'A'.repeat(251 * 1370)}`;
+  await assert.rejects(svc.updateProfile(ctx, userA.id, { avatar: hugeAvatar }), { code: 'INVALID_IMAGE' });
+
+  // Public profile exposes createdAt
+  const publicView = await social.profile(ctx, userB.id, withPrivate.handle);
+  assert.ok(publicView.user.createdAt, 'public user includes createdAt timestamp');
+});
+
+test('messenger live chat: open lounges, join/create, history visibility, pinned messages, group & event live chat', async () => {
+  const amal = await newMember('AmalLive');
+  const tarek = await newMember('TarekLive');
+  const outsider = await newMember('OutsiderLive');
+
+  // 1. Create open Live Chat lounge
+  const loungeId = await chat.createLiveChat(ctx, amal.id, {
+    title: 'سهرة العود الملكي',
+    topic: 'موازنة العنبر والعود',
+    isOpenLounge: true,
+  });
+  const loungesForTarek = await chat.liveLounges(ctx, tarek.id);
+  const foundLounge = loungesForTarek.find((l) => l.id === loungeId);
+  assert.ok(foundLounge, 'open lounge is discoverable');
+  assert.equal(foundLounge.joined, false);
+  assert.equal(foundLounge.topic, 'موازنة العنبر والعود');
+
+  // Non-member cannot send before joining
+  await assert.rejects(chat.send(ctx, tarek.id, loungeId, { text: 'مرحباً' }), { code: 'NOT_FOUND' });
+
+  // Send message before Tarek joins, then Tarek joins and sees room history
+  const firstMsg = await chat.send(ctx, amal.id, loungeId, { text: 'أهلاً بالجميع في غرفة اللايف شات ✨' });
+  await chat.joinLiveChat(ctx, tarek.id, loungeId);
+
+  const tarekView = await chat.messages(ctx, tarek.id, loungeId);
+  assert.equal(tarekView.conversation.kind, 'live');
+  assert.ok(tarekView.messages.some((m) => m.id === firstMsg.id), 'new live chat member sees room history');
+
+  // Pin & unpin message
+  const pinnedRes = await chat.pinMessage(ctx, amal.id, loungeId, firstMsg.id);
+  assert.equal(pinnedRes.pinnedMessage?.id, firstMsg.id);
+  assert.equal((await chat.messages(ctx, tarek.id, loungeId)).conversation.pinnedMessage?.id, firstMsg.id);
+  await chat.pinMessage(ctx, amal.id, loungeId, null);
+  assert.equal((await chat.messages(ctx, tarek.id, loungeId)).conversation.pinnedMessage, null);
+
+  // 2. Group Live Chat access control
+  const grp = await social.createGroup(ctx, amal.id, {
+    name: 'مختبر النيش الخاص',
+    description: 'جلسات التقييم المباشرة',
+    category: 'niche',
+    privacy: 'closed',
+  });
+  await assert.rejects(chat.openGroupChat(ctx, outsider.id, grp.id), { code: 'NOT_GROUP_MEMBER' });
+  const groupChatId = await chat.openGroupChat(ctx, amal.id, grp.id);
+  await social.joinGroup(ctx, outsider.id, grp.id);
+  assert.equal(await chat.openGroupChat(ctx, outsider.id, grp.id), groupChatId);
+
+  // 3. Event Live Chat
+  const evt = await social.createEvent(ctx, amal.id, {
+    title: 'لقاء العطارين المباشر',
+    description: 'حوار مفتوح',
+    isOnline: true,
+    startsAt: new Date(Date.now() + 86_400_000).toISOString(),
+  });
+  const evtChatA = await chat.openEventChat(ctx, amal.id, evt.id);
+  const evtChatB = await chat.openEventChat(ctx, tarek.id, evt.id);
+  assert.equal(evtChatA, evtChatB);
+});
+
+test('salon discussions & event deletion: persistent threads, replies, votes, accept solution, delete permissions', async () => {
+  const writer = await newMember('SalonWriter');
+  const helper = await newMember('SalonHelper');
+
+  const created = await social.createDiscussion(ctx, writer.id, {
+    category: 'maceration',
+    title: 'اختبار التعتيق البارد للعطور الشرقية',
+    content: 'هل 45 يوم على 15 درجة كافية؟',
+    tags: ['تعتيق', '#عود'],
+  });
+  assert.equal(created.upvotes, 1);
+  assert.deepEqual(created.tags, ['تعتيق', 'عود']);
+
+  const listed = await social.listDiscussions(ctx, helper.id, { category: 'maceration' });
+  assert.ok(listed.some((d) => d.id === created.id));
+
+  // Voting toggles cleanly
+  const voted = await social.voteDiscussion(ctx, helper.id, 'discussion', created.id);
+  assert.equal(voted.upvotes, 2);
+  assert.equal(voted.userVoted, true);
+
+  // Helper replies and notifies writer
+  const afterReply = await social.addDiscussionReply(ctx, helper.id, created.id, 'نعم، مع زجاج عسلي معتم النتائج ممتازة');
+  assert.equal(afterReply.repliesCount, 1);
+  assert.equal(afterReply.replies.length, 1);
+  const replyId = afterReply.replies[0].id;
+  const writerNotifs = await social.notifications(ctx, writer.id);
+  assert.ok(writerNotifs.some((n) => n.kind === 'discussion_reply'));
+
+  // Upvote reply
+  const replyVote = await social.voteDiscussion(ctx, writer.id, 'reply', replyId);
+  assert.equal(replyVote.upvotes, 1);
+  assert.equal(replyVote.userVoted, true);
+
+  // Only thread owner can accept a solution
+  await assert.rejects(social.acceptDiscussionReply(ctx, helper.id, created.id, replyId), { code: 'FORBIDDEN' });
+  const accepted = await social.acceptDiscussionReply(ctx, writer.id, created.id, replyId);
+  assert.equal(accepted.solved, true);
+  assert.equal(accepted.replies[0].isAccepted, true);
+
+  // Only author can delete discussion or event
+  await assert.rejects(social.deleteDiscussion(ctx, helper.id, created.id), { code: 'NOT_FOUND' });
+  await social.deleteDiscussion(ctx, writer.id, created.id);
+  assert.ok(!(await social.listDiscussions(ctx, writer.id, { category: 'maceration' })).some((d) => d.id === created.id));
+
+  const evt = await social.createEvent(ctx, writer.id, { title: 'فعالية مؤقتة', isOnline: true });
+  await assert.rejects(social.deleteEvent(ctx, helper.id, evt.id), { code: 'NOT_FOUND' });
+  await social.deleteEvent(ctx, writer.id, evt.id);
+  assert.ok(!(await social.listEvents(ctx, writer.id)).some((e) => e.id === evt.id));
+});
+
+

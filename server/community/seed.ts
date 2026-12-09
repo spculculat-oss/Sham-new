@@ -452,6 +452,160 @@ export async function seedCommunity(sql: Sql, vault: Vault): Promise<void> {
       }
       await sql.query(`INSERT INTO event_rsvps (event_id, user_id, status) VALUES ('evt_live_pyramid','u_ahmed_shaheen','going'),('evt_live_pyramid','u_nourhan','going'),('evt_live_pyramid','u_layla_scents','interested') ON CONFLICT DO NOTHING`);
     }
+
+    // 10. Seed Open Messenger Live Chat Lounges (if none exist)
+    const [liveLoungeCount] = await sql.query(`SELECT count(*)::int AS count FROM conversations WHERE kind = 'live' AND is_open_lounge = true`);
+    if (!liveLoungeCount || liveLoungeCount.count === 0) {
+      const lounges = [
+        {
+          id: 'cv_live_atelier',
+          title: 'لايف شات معمل العطور العام',
+          topic: 'استشارات فورية حول موازنة النوتات، التعتيق، وحساب التركيز ومذيبات الفوحان.',
+          creator_id: 'u_dar_sham',
+          members: ['u_dar_sham', 'u_ahmed_shaheen', 'u_nourhan', 'u_layla_scents'],
+          welcome: 'أهلاً بكم في غرفة اللايف شات المفتوحة لمعمل دار شام! شاركوا تجاربكم وأسئلتكم المباشرة حول الخلطات العطرية ✨🧪',
+        },
+        {
+          id: 'cv_live_oud',
+          title: 'صالون العود والبخور والراتنجات المباشر',
+          topic: 'جلسة حوار حية لمقارنة أدهان العود الكمبودي والهندي وتثبيت البخور.',
+          creator_id: 'u_tariq_oud',
+          members: ['u_tariq_oud', 'u_dar_sham', 'u_ahmed_shaheen'],
+          welcome: 'حياكم الله في البث الكتابي الصوتي لخبراء العود والراتنجات! اسأل عن أي دهن أو خلطة عود شتوية 🪵🔥',
+        },
+      ];
+      for (const l of lounges) {
+        await sql.query(
+          `INSERT INTO conversations (id, kind, title, topic, is_open_lounge, created_by, last_at)
+           VALUES ($1, 'live', $2, $3, true, $4, now())
+           ON CONFLICT (id) DO NOTHING`,
+          [l.id, l.title, l.topic, l.creator_id]
+        );
+        for (const uid of l.members) {
+          await sql.query(
+            `INSERT INTO members (conversation_id, user_id, role)
+             VALUES ($1, $2, $3) ON CONFLICT (conversation_id, user_id) DO NOTHING`,
+            [l.id, uid, uid === l.creator_id ? 'owner' : 'member']
+          );
+        }
+        await sql.query(
+          `INSERT INTO messages (id, conversation_id, sender_id, kind, body_enc, created_at, touched_at)
+           VALUES ($1, $2, $3, 'text', $4, now() - interval '15 minutes', now() - interval '15 minutes')
+           ON CONFLICT (id) DO NOTHING`,
+          [`msg_seed_${l.id}`, l.id, l.creator_id, vault.seal(l.welcome)]
+        );
+      }
+    }
+
+    // 11. Seed Salon Discussions (if empty)
+    const [discCount] = await sql.query(`SELECT count(*)::int AS count FROM discussions`);
+    if (!discCount || discCount.count === 0) {
+      const seedDiscussions = [
+        {
+          id: 'disc_1',
+          author_id: 'u_dar_sham',
+          category: 'maceration',
+          title: 'أفضل طريقة لتسريع تعتيق العطور الشرقية بدون فقدان الفوحان (الموجات الصوتية vs التعتيق البارد)؟',
+          content: 'أجريت تجارب متعددة مؤخراً على خلطات العود الكمبودي والعنبر بنسبة 28%. لاحظت أن التعتيق البارد لمدة 21 يوماً عند 15 مئوية يعطي اندماجاً أعمق للقاعدة، بينما حمام الموجات الصوتية (Ultrasonic) يقلل حدة الكحول خلال 48 ساعة.\n\nما هي تجاربكم الشخصية في هذا الموضوع؟ وهل يؤثر الفلترة الفائقة بالبرد على ثبات الباتشولي الطبيعي؟',
+          tags: ['تعتيق', 'موجات_صوتية', 'عود_كمبودي', 'ثبات'],
+          pinned: true,
+          solved: true,
+          hours: 5,
+        },
+        {
+          id: 'disc_2',
+          author_id: 'u_ahmed_shaheen',
+          category: 'review',
+          title: 'تحليل هرم خلطة صيفية: برغموت كالابريا + هيديون + أمبروكسان — هل ينقصها لمسة خشبية؟',
+          content: 'النسب التي اعتمدتها حالياً:\n- 20% برغموت طبيعي خالي من الفوروكومارين\n- 25% Hedione عالي النقاء\n- 15% Iso E Super\n- 12% Ambroxan 10%\n- 8% يوسفي ومندرين أخضر\n\nالانتشار أول ساعتين ممتاز، لكن في الساعة الرابعة أشعر أن القاعدة ناعمة أكثر من اللازم. هل تقترحون إضافة 4% فيتيفر هايتي أم أرز الأطلس؟',
+          tags: ['نقد_تركيبة', 'صيفية', 'هيديون', 'أمبروكسان'],
+          pinned: false,
+          solved: false,
+          hours: 14,
+        },
+        {
+          id: 'disc_3',
+          author_id: 'u_nourhan',
+          category: 'materials',
+          title: 'دليل الفروقات الدقيقة بين الورد الدمشقي المقطر بالبخار والـ Absolute في الصياغة الحديثة',
+          content: 'كثير من المبتدئين يخلطون بين Rosa Damascena Otto والـ Rose Absolute. الزيت المقطر (Otto) يمتاز بنضارة عشبية حامضية مناسبة لعطور النيش المشرقة، بينما الـ Absolute أغنى وأعمق وأقرب للعسل والتوابل.\n\nشاركونا أفضل التوليفات التي استخدمتم فيها خلاصة الورد الدمشقي مؤخراً!',
+          tags: ['ورد_دمشقي', 'مواد_خام', 'تقطير', 'نوادر'],
+          pinned: false,
+          solved: false,
+          hours: 24,
+        },
+        {
+          id: 'disc_4',
+          author_id: 'u_tariq_oud',
+          category: 'sourcing',
+          title: 'تجاربكم مع الزجاجات الداكنة vs الزجاج الكريستالي الشفاف لحفظ الزيوت التركيبية الحساسة',
+          content: 'نلاحظ فرقاً واضحاً في تأكسد الحمضيات بعد 4 أشهر عند تعرضها للضوء المباشر في الزجاجات الشفافة. أين تجدون موردين معتمدين لزجاجات الكوبالت أو الكهرمان السميكة بسعات 50 مل و 100 مل مع بخاخات Crimped احترافية؟',
+          tags: ['زجاجات', 'توريد', 'حفظ_الزيوت'],
+          pinned: false,
+          solved: false,
+          hours: 48,
+        },
+      ];
+      for (const d of seedDiscussions) {
+        await sql.query(
+          `INSERT INTO discussions (id, author_id, category, title, content, tags, pinned, solved, status, created_at)
+           VALUES ($1,$2,$3,$4,$5,$6,$7,$8,'visible', now() - interval '${d.hours} hours')
+           ON CONFLICT (id) DO NOTHING`,
+          [d.id, d.author_id, d.category, d.title, d.content, JSON.stringify(d.tags), d.pinned, d.solved]
+        );
+        await sql.query(
+          `INSERT INTO discussion_votes (target_kind, target_id, user_id) VALUES ('discussion', $1, $2) ON CONFLICT DO NOTHING`,
+          [d.id, d.author_id]
+        );
+      }
+      const seedReplies = [
+        {
+          id: 'rep_seed_1',
+          discussion_id: 'disc_1',
+          author_id: 'u_nourhan',
+          content: 'عن تجربة معملية: التعتيق البارد يظل الأفضل للعطور الزهرية والراتنجية؛ لأن الموجات الصوتية إذا زادت عن 30 دقيقة قد تفكك بعض جزيئات الإسترات الدقيقة.',
+          is_accepted: false,
+          hours: 4,
+        },
+        {
+          id: 'rep_seed_2',
+          discussion_id: 'disc_1',
+          author_id: 'u_tariq_oud',
+          content: 'أتفق تماماً! مع أدهان العود المعتقة التعتيق الهادئ في زجاج داكن لمدة 30 يوماً لا يعوضه أي تسريع. النتيجة في النهاية تكون أكثر سلاسة ونضجاً بمراحل.',
+          is_accepted: true,
+          hours: 3,
+        },
+        {
+          id: 'rep_seed_3',
+          discussion_id: 'disc_2',
+          author_id: 'u_layla_scents',
+          content: 'جرب إضافة 3.5% فيتيفر هايتي مع 1% خشب الأرز الفيرجيني! سيعطي عموداً فقرياً خشبياً مذهلاً بدون طغيان على الهيديون.',
+          is_accepted: false,
+          hours: 10,
+        },
+      ];
+      for (const rep of seedReplies) {
+        await sql.query(
+          `INSERT INTO discussion_replies (id, discussion_id, author_id, content, is_accepted, status, created_at)
+           VALUES ($1,$2,$3,$4,$5,'visible', now() - interval '${rep.hours} hours')
+           ON CONFLICT (id) DO NOTHING`,
+          [rep.id, rep.discussion_id, rep.author_id, rep.content, rep.is_accepted]
+        );
+      }
+      await sql.query(
+        `INSERT INTO discussion_votes (target_kind, target_id, user_id)
+         VALUES
+           ('discussion','disc_1','u_ahmed_shaheen'),
+           ('discussion','disc_1','u_nourhan'),
+           ('discussion','disc_1','u_tariq_oud'),
+           ('discussion','disc_2','u_dar_sham'),
+           ('discussion','disc_3','u_ahmed_shaheen'),
+           ('reply','rep_seed_1','u_dar_sham'),
+           ('reply','rep_seed_2','u_dar_sham'),
+           ('reply','rep_seed_2','u_ahmed_shaheen')
+         ON CONFLICT DO NOTHING`
+      );
+    }
   } catch (error) {
     console.error('[community] Seed error:', error);
   }

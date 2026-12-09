@@ -24,6 +24,8 @@ import {
   PanelRightOpen,
   Pencil,
   Phone,
+  Pin,
+  PinOff,
   Plus,
   Radio,
   Reply,
@@ -47,6 +49,7 @@ import {
   type AiReplyAssistResult,
   type ChatSummary,
   type ChatView,
+  type LiveLounge,
   type Message,
   type PublicUser,
 } from './api';
@@ -114,14 +117,23 @@ export default function Messenger({
 }: Props) {
   const t = tx(lang);
   const [chats, setChats] = useState<ChatSummary[] | null>(null);
+  const [lounges, setLounges] = useState<LiveLounge[]>([]);
+  const [joiningId, setJoiningId] = useState<string | null>(null);
   const [filter, setFilter] = useState('');
-  const [tab, setTab] = useState<'all' | 'unread' | 'groups'>('all');
+  const [tab, setTab] = useState<'all' | 'live' | 'unread' | 'groups'>('all');
   const [newGroup, setNewGroup] = useState(false);
   const [newChat, setNewChat] = useState(false);
+  const [newLiveChat, setNewLiveChat] = useState(false);
+  const sidebarTypingTimersRef = useRef<Map<string, ReturnType<typeof setTimeout>>>(new Map());
 
   const loadChats = useCallback(async () => {
     try {
-      setChats(await cx<ChatSummary[]>('/community/chats'));
+      const [chatsRes, loungesRes] = await Promise.all([
+        cx<ChatSummary[]>('/community/chats'),
+        cx<LiveLounge[]>('/community/chats/live').catch(() => [] as LiveLounge[]),
+      ]);
+      setChats(chatsRes);
+      setLounges(loungesRes);
     } catch {
       setChats((c) => c || []);
     }
@@ -141,20 +153,59 @@ export default function Messenger({
     void loadChats();
   }, [lastAt, chatId, loadChats]);
 
-  // Real-time WebSocket refresh for chat sidebar previews, typing & unread counts
+  useEffect(() => {
+    const timers = sidebarTypingTimersRef.current;
+    return () => {
+      for (const tm of timers.values()) clearTimeout(tm);
+      timers.clear();
+    };
+  }, []);
+
+  // Real-time WebSocket refresh for chat sidebar previews, typing, presence & unread counts
   useEffect(() => {
     if (!subscribeChatEvent) return;
     return subscribeChatEvent((ev) => {
       if (ev.type === 'chat:typing') {
+        const displayName = ev.name || ev.userId;
+        const key = `${ev.conversationId}:${ev.userId}`;
+        const existingTimer = sidebarTypingTimersRef.current.get(key);
+        if (existingTimer) clearTimeout(existingTimer);
+
         setChats((prev) =>
           prev
             ? prev.map((c) => {
                 if (c.id !== ev.conversationId) return c;
                 const next = ev.active
-                  ? Array.from(new Set([...c.typing, ev.userId]))
-                  : c.typing.filter((uid) => uid !== ev.userId);
+                  ? Array.from(new Set([...c.typing, displayName]))
+                  : c.typing.filter((n) => n !== displayName && n !== ev.userId);
                 return { ...c, typing: next };
               })
+            : prev,
+        );
+
+        if (ev.active) {
+          const timer = setTimeout(() => {
+            setChats((prev) =>
+              prev
+                ? prev.map((c) =>
+                    c.id === ev.conversationId
+                      ? { ...c, typing: c.typing.filter((n) => n !== displayName && n !== ev.userId) }
+                      : c,
+                  )
+                : prev,
+            );
+          }, 3800);
+          sidebarTypingTimersRef.current.set(key, timer);
+        }
+        return;
+      }
+      if (ev.type === 'presence:user') {
+        setChats((prev) =>
+          prev
+            ? prev.map((c) => ({
+                ...c,
+                members: c.members.map((m) => (m.id === ev.userId ? { ...m, online: ev.online } : m)),
+              }))
             : prev,
         );
         return;
@@ -186,19 +237,45 @@ export default function Messenger({
     [chats],
   );
 
+  const liveChatsCount = useMemo(
+    () =>
+      (chats || []).filter((c) => c.kind === 'live').length +
+      lounges.filter((l) => !l.joined).length,
+    [chats, lounges],
+  );
+
   const shown = useMemo(() => {
     const q = filter.trim().toLowerCase();
     return (chats || []).filter((c) => {
       if (tab === 'unread' && !(c.unread > 0 && !c.muted)) return false;
       if (tab === 'groups' && c.kind !== 'group') return false;
-      if (q && !c.title.toLowerCase().includes(q)) return false;
+      if (tab === 'live' && c.kind !== 'live') return false;
+      if (q && !`${c.title} ${c.topic || ''}`.toLowerCase().includes(q)) return false;
       return true;
     });
   }, [chats, filter, tab]);
 
+  const openLoungesToJoin = useMemo(() => {
+    const q = filter.trim().toLowerCase();
+    return lounges.filter((l) => !l.joined && (!q || `${l.title} ${l.topic}`.toLowerCase().includes(q)));
+  }, [lounges, filter]);
+
+  const joinLounge = async (loungeId: string) => {
+    setJoiningId(loungeId);
+    try {
+      await cx(`/community/chats/${loungeId}/join`, { body: {} });
+      await loadChats();
+      go(`messenger/${loungeId}`);
+    } catch (e) {
+      toast(errorText(e, lang));
+    } finally {
+      setJoiningId(null);
+    }
+  };
+
   return (
     <MotionConfig reducedMotion="user">
-      <Card className="grid grid-cols-[minmax(0,1fr)] h-[calc(100vh-175px)] min-h-[560px] overflow-hidden border border-stone-200/90 md:grid-cols-[330px_minmax(0,1fr)]">
+      <Card className="grid grid-cols-[minmax(0,1fr)] h-[calc(100vh-175px)] min-h-[560px] overflow-hidden border border-stone-200/90 md:grid-cols-[345px_minmax(0,1fr)]">
       {/* Left Chats & Live Broadcasts Rail */}
       <aside className={`flex min-h-0 flex-col border-e border-stone-200/80 bg-white ${chatId ? 'hidden md:flex' : 'flex'}`}>
         <div className="space-y-3 border-b border-stone-100 p-3.5">
@@ -208,21 +285,19 @@ export default function Messenger({
                 {t('ماسنجر شام', 'Sham Messenger')}
               </h2>
               <p className="text-[11px] text-stone-500">
-                {wsReady ? t('مراسلة فورية مشفّرة', 'Real-time encrypted chat') : t('جاري مزامنة الرسائل…', 'Syncing workspace…')}
+                {wsReady ? t('مراسلة ولايف شات فوري', 'Real-time chat & live rooms') : t('جاري مزامنة الرسائل…', 'Syncing workspace…')}
               </p>
             </div>
             <div className="flex items-center gap-1 shrink-0">
-              {onOpenGoLive && (
-                <button
-                  type="button"
-                  title={t('بدء بث حي «اللايف الحي»', 'Start Live Broadcast')}
-                  onClick={() => onOpenGoLive()}
-                  className="inline-flex h-9 items-center gap-1 rounded-xl bg-rose-600 px-2.5 text-xs font-bold text-white hover:bg-rose-700 transition cursor-pointer whitespace-nowrap"
-                >
-                  <Radio className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">{t('لايف', 'Go Live')}</span>
-                </button>
-              )}
+              <button
+                type="button"
+                title={t('فتح لايف شات جديد', 'Open a Live Chat Room')}
+                onClick={() => setNewLiveChat(true)}
+                className="inline-flex h-9 items-center gap-1 rounded-xl bg-rose-600 px-2.5 text-xs font-bold text-white hover:bg-rose-700 transition cursor-pointer whitespace-nowrap"
+              >
+                <Radio className="h-3.5 w-3.5" />
+                <span>{t('لايف شات', 'Live Chat')}</span>
+              </button>
               <button
                 type="button"
                 title={t('محادثة جديدة', 'New chat')}
@@ -249,15 +324,16 @@ export default function Messenger({
               className="w-full rounded-xl border border-stone-200 bg-stone-50/90 py-2 ps-9 pe-3 text-xs text-stone-900 outline-none transition focus:border-amber-600 focus:bg-white focus:ring-2 focus:ring-amber-200"
               value={filter}
               onChange={(e) => setFilter(e.target.value)}
-              placeholder={t('بحث في المحادثات…', 'Search conversations…')}
+              placeholder={t('بحث في المحادثات وغرف اللايف…', 'Search chats & live rooms…')}
             />
           </div>
 
           {/* Clean Segmented Tabs */}
-          <div className="grid grid-cols-3 gap-1 rounded-xl bg-stone-100 p-1 text-xs font-bold">
+          <div className="grid grid-cols-4 gap-1 rounded-xl bg-stone-100 p-1 text-[11px] font-bold">
             {(
               [
                 { id: 'all', label: t('الكل', 'All') },
+                { id: 'live', label: t('لايف شات', 'Live'), count: liveChatsCount },
                 { id: 'unread', label: t('غير مقروء', 'Unread'), count: unreadChatsCount },
                 { id: 'groups', label: t('مجموعات', 'Groups') },
               ] as const
@@ -272,7 +348,7 @@ export default function Messenger({
               >
                 <span>{item.label}</span>
                 {'count' in item && item.count ? (
-                  <span className="rounded-full bg-rose-600 px-1.5 text-[10px] tabular-nums text-white">
+                  <span className={`rounded-full px-1.5 text-[10px] tabular-nums text-white ${item.id === 'live' ? 'bg-emerald-600' : 'bg-rose-600'}`}>
                     {item.count}
                   </span>
                 ) : null}
@@ -293,7 +369,7 @@ export default function Messenger({
             >
             <p className="flex items-center gap-1.5 text-[11px] font-black text-rose-800">
               <span className="h-2 w-2 animate-pulse rounded-full bg-rose-600" />
-              <span>{t('بثوث حيّة جارية الآن', 'Live Now')}</span>
+              <span>{t('بثوث حيّة جارية الآن', 'Live Broadcasts Now')}</span>
               <span className="ms-auto font-mono text-[10px] tabular-nums text-rose-700">{liveRooms.length}</span>
             </p>
             <div className="space-y-1.5">
@@ -324,86 +400,159 @@ export default function Messenger({
           )}
         </AnimatePresence>
 
-        {/* Chat Thread List */}
+        {/* Chat Thread & Live Lounges List */}
         <div className="min-h-0 flex-1 overflow-y-auto divide-y divide-stone-100/70">
           {!chats ? (
             <Spinner />
-          ) : !shown.length ? (
-            <Empty
-              icon={<Send className="h-9 w-9 text-amber-700" />}
-              title={
-                tab === 'unread'
-                  ? t('لا توجد رسائل غير مقروءة', 'All caught up')
-                  : t('ابدأ أول محادثة', 'Start your first chat')
-              }
-              body={
-                tab === 'all'
-                  ? t('راسل صانعي العطور مباشرة أو أنشئ مجموعة عمل خاصة.', 'Message fragrance artisans or create a private studio group.')
-                  : undefined
-              }
-              action={
-                tab === 'all' ? (
-                  <Btn small onClick={() => setNewChat(true)}>
-                    {t('محادثة جديدة', 'New chat')}
-                  </Btn>
-                ) : undefined
-              }
-            />
           ) : (
-            shown.map((c) => {
-              const other = c.kind === 'direct' ? c.members[0] : undefined;
-              const isSelected = chatId === c.id;
-              return (
-                <button
-                  key={c.id}
-                  type="button"
-                  onClick={() => go(`messenger/${c.id}`)}
-                  className={`relative flex w-full items-center gap-3 px-3.5 py-3 text-start transition-colors cursor-pointer ${
-                    isSelected ? 'bg-amber-50/90' : 'hover:bg-stone-50/90'
-                  }`}
-                >
-                  {isSelected && (
-                    <motion.span
-                      layoutId="messenger-active-rail"
-                      transition={{ type: 'spring', stiffness: 460, damping: 36 }}
-                      className="absolute inset-y-1.5 start-0 w-1 rounded-e-full bg-amber-700"
-                    />
-                  )}
-                  {other ? <Avatar user={other} size={46} /> : <GroupAvatar members={c.members} />}
-                  <span className="min-w-0 flex-1">
-                    <span className="flex items-center gap-2">
-                      <span
-                        className={`truncate text-sm ${
-                          c.unread ? 'font-black text-stone-900' : 'font-semibold text-stone-800'
-                        }`}
-                      >
-                        {c.title || t('محادثة', 'Chat')}
+            <>
+              {shown.length === 0 && (tab !== 'live' || openLoungesToJoin.length === 0) ? (
+                <Empty
+                  icon={<Send className="h-9 w-9 text-amber-700" />}
+                  title={
+                    tab === 'live'
+                      ? t('لا توجد غرف لايف شات مفتوحة', 'No live chat rooms yet')
+                      : tab === 'unread'
+                      ? t('لا توجد رسائل غير مقروءة', 'All caught up')
+                      : t('ابدأ أول محادثة', 'Start your first chat')
+                  }
+                  body={
+                    tab === 'live'
+                      ? t('افتح غرفة لايف شات فورية ليتمكن أعضاء مجتمع شام من الانضمام والتحدث معك مباشرة.', 'Open an instant Live Chat lounge so community members can join right away.')
+                      : tab === 'all'
+                      ? t('راسل صانعي العطور مباشرة أو افتح غرفة لايف شات مفتوحة.', 'Message fragrance artisans directly or open a Live Chat room.')
+                      : undefined
+                  }
+                  action={
+                    tab === 'live' ? (
+                      <Btn small onClick={() => setNewLiveChat(true)}>
+                        <Radio className="h-3.5 w-3.5" />
+                        {t('فتح لايف شات', 'Open Live Chat')}
+                      </Btn>
+                    ) : tab === 'all' ? (
+                      <Btn small onClick={() => setNewChat(true)}>
+                        {t('محادثة جديدة', 'New chat')}
+                      </Btn>
+                    ) : undefined
+                  }
+                />
+              ) : (
+                shown.map((c) => {
+                  const other = c.kind === 'direct' ? c.members[0] : undefined;
+                  const isLive = c.kind === 'live';
+                  const isSelected = chatId === c.id;
+                  return (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => go(`messenger/${c.id}`)}
+                      className={`relative flex w-full items-center gap-3 px-3.5 py-3 text-start transition-colors cursor-pointer ${
+                        isSelected ? 'bg-amber-50/90' : 'hover:bg-stone-50/90'
+                      }`}
+                    >
+                      {isSelected && (
+                        <motion.span
+                          layoutId="messenger-active-rail"
+                          transition={{ type: 'spring', stiffness: 460, damping: 36 }}
+                          className="absolute inset-y-1.5 start-0 w-1 rounded-e-full bg-amber-700"
+                        />
+                      )}
+                      {other ? (
+                        <Avatar user={other} size={46} />
+                      ) : isLive ? (
+                        <LiveChatAvatar />
+                      ) : (
+                        <GroupAvatar members={c.members} />
+                      )}
+                      <span className="min-w-0 flex-1">
+                        <span className="flex items-center gap-1.5">
+                          <span
+                            className={`truncate text-sm ${
+                              c.unread ? 'font-black text-stone-900' : 'font-semibold text-stone-800'
+                            }`}
+                          >
+                            {c.title || t('محادثة', 'Chat')}
+                          </span>
+                          {isLive && (
+                            <span className="rounded-md bg-emerald-100 px-1.5 py-0.5 text-[9px] font-black text-emerald-800 shrink-0">
+                              {t('لايف', 'LIVE')}
+                            </span>
+                          )}
+                          <span className="ms-auto shrink-0 text-[10px] tabular-nums text-stone-400">
+                            {c.last ? timeAgo(c.last.at, lang) : ''}
+                          </span>
+                        </span>
+                        <span className="mt-0.5 flex items-center gap-2">
+                          <span
+                            className={`truncate text-xs ${
+                              c.typing.length
+                                ? 'font-semibold text-emerald-700'
+                                : c.unread
+                                ? 'font-semibold text-stone-900'
+                                : 'text-stone-500'
+                            }`}
+                          >
+                            {c.typing.length
+                              ? `${c.typing[0]} ${t('يكتب…', 'typing…')}`
+                              : lastPreview(c, lang)}
+                          </span>
+                          <span className="ms-auto flex shrink-0 items-center gap-1">
+                            {c.muted && <BellOff className="h-3 w-3 text-stone-400" />}
+                            <Badge n={c.muted ? 0 : c.unread} />
+                          </span>
+                        </span>
                       </span>
-                      <span className="ms-auto shrink-0 text-[10px] tabular-nums text-stone-400">
-                        {c.last ? timeAgo(c.last.at, lang) : ''}
-                      </span>
+                    </button>
+                  );
+                })
+              )}
+
+              {/* Discover Open Live Chat Lounges */}
+              {openLoungesToJoin.length > 0 && (tab === 'live' || tab === 'all') && (
+                <div className="bg-emerald-50/40 p-3 space-y-2 border-t border-emerald-200/70">
+                  <div className="flex items-center justify-between text-[11px] font-black text-emerald-950">
+                    <span className="flex items-center gap-1.5">
+                      <span className="h-2 w-2 rounded-full bg-emerald-600 animate-pulse" />
+                      {t('غرف لايف شات مفتوحة للانضمام', 'Open Live Chat Lounges')}
                     </span>
-                    <span className="mt-0.5 flex items-center gap-2">
-                      <span
-                        className={`truncate text-xs ${
-                          c.typing.length
-                            ? 'font-semibold text-emerald-700'
-                            : c.unread
-                            ? 'font-semibold text-stone-900'
-                            : 'text-stone-500'
-                        }`}
+                    <button
+                      type="button"
+                      onClick={() => setNewLiveChat(true)}
+                      className="text-[10px] font-bold text-emerald-800 hover:underline cursor-pointer"
+                    >
+                      + {t('افتح غرفة', 'Open Room')}
+                    </button>
+                  </div>
+                  <div className="space-y-1.5">
+                    {openLoungesToJoin.map((l) => (
+                      <div
+                        key={l.id}
+                        className="flex items-center gap-2.5 rounded-xl border border-emerald-200/80 bg-white p-2.5 shadow-2xs"
                       >
-                        {c.typing.length ? t('يكتب الآن…', 'typing…') : lastPreview(c, lang)}
-                      </span>
-                      <span className="ms-auto flex shrink-0 items-center gap-1">
-                        {c.muted && <BellOff className="h-3 w-3 text-stone-400" />}
-                        <Badge n={c.muted ? 0 : c.unread} />
-                      </span>
-                    </span>
-                  </span>
-                </button>
-              );
-            })
+                        <LiveChatAvatar small />
+                        <div className="min-w-0 flex-1">
+                          <p className="truncate text-xs font-bold text-stone-900">{l.title}</p>
+                          <p className="truncate text-[10px] text-stone-500">
+                            {l.topic || l.host?.name || t('غرفة عامة', 'Public lounge')} ·{' '}
+                            <span className="font-mono tabular-nums text-emerald-700">
+                              {l.memberCount} {t('عضو', 'members')}
+                            </span>
+                          </p>
+                        </div>
+                        <Btn
+                          small
+                          busy={joiningId === l.id}
+                          onClick={() => void joinLounge(l.id)}
+                          className="shrink-0"
+                        >
+                          {t('دخول', 'Join')}
+                        </Btn>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </>
           )}
         </div>
       </aside>
@@ -447,24 +596,58 @@ export default function Messenger({
             >
               <Empty
                 icon={<Sparkles className="h-12 w-12 text-amber-700" />}
-                title={t('اختر محادثة أو ابدأ بثاً حياً', 'Select a conversation or go live')}
+                title={t('اختر محادثة أو افتح لايف شات', 'Select a conversation or open Live Chat')}
                 body={t(
-                  'استمتع بمراسلة فورية مشفّرة، ومكالمات فيديو عالية الدقة، وغرف بث مباشر تفاعلية لتركيب العطور.',
-                  'Instant encrypted chat, HD calls, and interactive Live Broadcast rooms for fragrance makers.',
+                  'استمتع بمراسلة فورية مشفّرة، وغرف لايف شات مفتوحة مع المجتمع، ومكالمات صوتية ومرئية، واستوديو بث مباشر.',
+                  'Enjoy encrypted chat, open Live Chat rooms with the community, HD calls, and Live Broadcast studio.',
                 )}
                 action={
-                  onOpenGoLive ? (
-                    <Btn small onClick={() => onOpenGoLive()} className="bg-rose-600 hover:bg-rose-700 text-white">
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    <Btn small onClick={() => setNewLiveChat(true)}>
                       <Radio className="h-4 w-4" />
-                      <span>{t('ابدأ البث الحي الآن', 'Start Live Broadcast')}</span>
+                      <span>{t('فتح غرفة لايف شات', 'Open Live Chat Room')}</span>
                     </Btn>
-                  ) : undefined
+                    {onOpenGoLive && (
+                      <Btn small variant="soft" onClick={() => onOpenGoLive()} className="border border-rose-200 text-rose-700 hover:bg-rose-50">
+                        <Video className="h-4 w-4" />
+                        <span>{t('استوديو البث الحي', 'Live Studio')}</span>
+                      </Btn>
+                    )}
+                  </div>
                 }
               />
             </motion.div>
           )}
         </AnimatePresence>
       </section>
+
+      {newLiveChat && (
+        <OpenLiveChatModal
+          lang={lang}
+          onClose={() => setNewLiveChat(false)}
+          onOpenStudio={
+            onOpenGoLive
+              ? () => {
+                  setNewLiveChat(false);
+                  onOpenGoLive();
+                }
+              : undefined
+          }
+          onCreated={async (title, topic) => {
+            try {
+              const { id } = await cx<{ id: string }>('/community/chats/live', {
+                body: { title, topic, isOpenLounge: true },
+              });
+              setNewLiveChat(false);
+              await loadChats();
+              toast(t('تم فتح غرفة اللايف شات 🎉', 'Live Chat room opened 🎉'));
+              go(`messenger/${id}`);
+            } catch (e) {
+              toast(errorText(e, lang));
+            }
+          }}
+        />
+      )}
 
       {newChat && (
         <PeoplePicker
@@ -511,7 +694,7 @@ export default function Messenger({
 
 function lastPreview(c: ChatSummary, lang: Lang) {
   const t = tx(lang);
-  if (!c.last) return t('محادثة جديدة', 'New chat');
+  if (!c.last) return c.topic || t('محادثة جديدة', 'New chat');
   if (c.last.deleted) return t('🚫 تم حذف الرسالة', '🚫 Message deleted');
   const prefix = c.last.mine && c.last.kind !== 'system' ? t('أنت: ', 'You: ') : '';
   const body =
@@ -525,6 +708,106 @@ function lastPreview(c: ChatSummary, lang: Lang) {
       ? systemText(c.last.text, [], lang)
       : c.last.text;
   return prefix + body;
+}
+
+function LiveChatAvatar({ small }: { small?: boolean }) {
+  return (
+    <span
+      className={`relative flex shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-700 via-teal-800 to-stone-900 text-amber-300 shadow-xs ${
+        small ? 'h-9 w-9' : 'h-12 w-12'
+      }`}
+    >
+      <Radio className={small ? 'h-4 w-4' : 'h-5 w-5'} />
+      <span className="absolute -bottom-0.5 -end-0.5 h-3 w-3 rounded-full border-2 border-white bg-emerald-500 animate-pulse" />
+    </span>
+  );
+}
+
+function OpenLiveChatModal({
+  lang,
+  onClose,
+  onCreated,
+  onOpenStudio,
+}: {
+  lang: Lang;
+  onClose: () => void;
+  onCreated: (title: string, topic: string) => Promise<void>;
+  onOpenStudio?: () => void;
+}) {
+  const t = tx(lang);
+  const [title, setTitle] = useState('');
+  const [topic, setTopic] = useState('');
+  const [busy, setBusy] = useState(false);
+
+  return (
+    <Sheet title={t('فتح غرفة لايف شات في الماسنجر', 'Open a Live Chat Room')} onClose={onClose}>
+      <div className="space-y-4">
+        <p className="text-xs leading-relaxed text-stone-600">
+          {t(
+            'أنشئ غرفة لايف شات مفتوحة لتبادل الرسائل الفورية والتركيبات والصوتيات مع أعضاء مجتمع شام.',
+            'Launch an open Live Chat room to exchange real-time messages, fragrance formulas, and audio with Sham Community members.',
+          )}
+        </p>
+
+        <label className="block space-y-1.5">
+          <span className="text-xs font-bold text-stone-700">{t('عنوان غرفة اللايف شات', 'Room Title')}</span>
+          <input
+            type="text"
+            value={title}
+            maxLength={80}
+            onChange={(e) => setTitle(e.target.value)}
+            placeholder={t('مثال: جلسة موازنة نوتات العود والورد', 'e.g. Live Oud & Rose Formula Balancing')}
+            className={inputClass}
+          />
+        </label>
+
+        <label className="block space-y-1.5">
+          <span className="text-xs font-bold text-stone-700">{t('موضوع النقاش (اختياري)', 'Topic (Optional)')}</span>
+          <input
+            type="text"
+            value={topic}
+            maxLength={160}
+            onChange={(e) => setTopic(e.target.value)}
+            placeholder={t('اشرح باختصار محور النقاش…', 'Briefly describe the session focus…')}
+            className={inputClass}
+          />
+        </label>
+
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-2">
+          {onOpenStudio && (
+            <button
+              type="button"
+              onClick={onOpenStudio}
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-700 hover:underline cursor-pointer"
+            >
+              <Video className="h-3.5 w-3.5" />
+              <span>{t('أو ابدأ بث فيديو/صوت تفاعلي', 'Or start Audio/Video Live Studio')}</span>
+            </button>
+          )}
+          <div className="ms-auto flex items-center gap-2">
+            <Btn variant="ghost" onClick={onClose}>
+              {t('إلغاء', 'Cancel')}
+            </Btn>
+            <Btn
+              busy={busy}
+              disabled={title.trim().length < 2}
+              onClick={async () => {
+                setBusy(true);
+                try {
+                  await onCreated(title.trim(), topic.trim());
+                } finally {
+                  setBusy(false);
+                }
+              }}
+            >
+              <Radio className="h-4 w-4" />
+              <span>{t('فتح اللايف شات الآن', 'Open Live Chat')}</span>
+            </Btn>
+          </div>
+        </div>
+      </div>
+    </Sheet>
+  );
 }
 
 function GroupAvatar({ members }: { members: PublicUser[] }) {
@@ -553,8 +836,10 @@ function systemText(text: string, members: PublicUser[], lang: Lang) {
   const t = tx(lang);
   const name = (id: string) => members.find((m) => m.id === id)?.name || t('عضو', 'a member');
   if (text === 'group_created') return t('أنشأ المجموعة', 'created the group');
-  if (text === 'left') return t('غادر المجموعة', 'left the group');
-  if (text.startsWith('renamed:')) return t(`غيّر اسم المجموعة إلى «${text.slice(8)}»`, `renamed the group to “${text.slice(8)}”`);
+  if (text === 'live_chat_opened') return t('🟢 افتتح غرفة اللايف شات المباشرة', '🟢 opened this Live Chat room');
+  if (text === 'joined_live') return t('👋 انضم إلى اللايف شات', '👋 joined the Live Chat');
+  if (text === 'left') return t('غادر المحادثة', 'left the chat');
+  if (text.startsWith('renamed:')) return t(`غيّر اسم المحادثة إلى «${text.slice(8)}»`, `renamed chat to “${text.slice(8)}”`);
   if (text.startsWith('added:')) return t(`أضاف ${name(text.slice(6))}`, `added ${name(text.slice(6))}`);
   if (text === 'call_started:audio') return t('📞 بدأ مكالمة صوتية مباشرة', '📞 Started a live voice call');
   if (text === 'call_started:video') return t('📹 بدأ مكالمة فيديو مباشرة', '📹 Started a live video call');
@@ -772,6 +1057,25 @@ function ChatPane({
         return;
       }
 
+      if (ev.type === 'chat:pinned' && ev.conversationId === id) {
+        setView((v) =>
+          v ? { ...v, conversation: { ...v.conversation, pinnedMessage: ev.pinnedMessage } } : v,
+        );
+        return;
+      }
+
+      if (ev.type === 'presence:user') {
+        setView((v) =>
+          v
+            ? {
+                ...v,
+                members: v.members.map((m) => (m.id === ev.userId ? { ...m, online: ev.online } : m)),
+              }
+            : v,
+        );
+        return;
+      }
+
       if (ev.type === 'chat:read' && ev.conversationId === id) {
         setView((v) =>
           v
@@ -929,6 +1233,21 @@ function ChatPane({
     }
   };
 
+  const pinMsg = async (messageId: string | null) => {
+    setMenuFor(null);
+    try {
+      const res = await cx<{ pinnedMessage: Message | null }>(`/community/chats/${id}/pin`, {
+        body: { messageId },
+      });
+      setView((v) =>
+        v ? { ...v, conversation: { ...v.conversation, pinnedMessage: res.pinnedMessage } } : v,
+      );
+      toast(messageId ? t('تم تثبيت الرسالة 📌', 'Message pinned 📌') : t('تم إلغاء التثبيت', 'Unpinned'));
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
+  };
+
   const updateGroup = async (body: Record<string, unknown>, done?: string) => {
     try {
       await cx(`/community/chats/${id}`, { method: 'PATCH', body });
@@ -1003,6 +1322,7 @@ function ChatPane({
 
   const others = view.members.filter((m) => m.id !== meId);
   const direct = view.conversation.kind === 'direct';
+  const isLiveChat = view.conversation.kind === 'live';
   const other = direct ? others[0] : undefined;
   const typing = others.filter((m) => m.typing);
   const status = typing.length
@@ -1015,11 +1335,14 @@ function ChatPane({
       : other
       ? `${t('آخر ظهور', 'last seen')} ${timeAgo(other.lastSeen, lang)}`
       : ''
+    : isLiveChat
+    ? `${view.members.length} ${t('في اللايف شات', 'in Live Chat')}${view.conversation.topic ? ` · ${view.conversation.topic}` : ''}`
     : `${view.members.length} ${t('أعضاء', 'members')}`;
 
   const readBy = (m: Message) => others.length > 0 && others.every((o) => o.lastReadAt && o.lastReadAt >= m.createdAt);
   const nameOf = (sid: string) => view.members.find((m) => m.id === sid)?.name || '';
   const activeConversationLive = liveRooms.find((r) => r.conversationId === id);
+  const pinnedMessage = view.conversation.pinnedMessage || null;
 
   let lastDay = '';
 
@@ -1055,10 +1378,17 @@ function ChatPane({
               onClick={() => (other ? go(`u/${other.handle}`) : setShowDetails((v) => !v))}
               className="flex min-w-0 flex-1 items-center gap-3 text-start cursor-pointer"
             >
-              {other ? <Avatar user={other} size={42} /> : <GroupAvatar members={others} />}
+              {other ? <Avatar user={other} size={42} /> : isLiveChat ? <LiveChatAvatar /> : <GroupAvatar members={others} />}
               <span className="min-w-0">
-                <span className="block truncate font-bold text-stone-900">
-                  {direct ? other?.name : view.conversation.title}
+                <span className="flex items-center gap-1.5">
+                  <span className="truncate font-bold text-stone-900">
+                    {direct ? other?.name : view.conversation.title}
+                  </span>
+                  {isLiveChat && (
+                    <span className="rounded-md bg-emerald-100 px-1.5 py-0.5 text-[10px] font-black text-emerald-800 shrink-0">
+                      {t('لايف شات', 'Live Chat')}
+                    </span>
+                  )}
                 </span>
                 <span className={`block truncate text-xs ${typing.length ? 'font-semibold text-emerald-700' : 'text-stone-500'}`}>
                   {status}
@@ -1165,7 +1495,7 @@ function ChatPane({
                   {!direct && (
                     <MenuItem
                       icon={<Pencil className="h-4 w-4" />}
-                      label={t('تغيير اسم المجموعة', 'Rename group')}
+                      label={isLiveChat ? t('تغيير اسم غرفة اللايف', 'Rename Live Chat') : t('تغيير اسم المجموعة', 'Rename group')}
                       onClick={() => {
                         setHeaderMenu(false);
                         setRenameDraft(view.conversation.title);
@@ -1187,7 +1517,13 @@ function ChatPane({
                   <MenuItem
                     icon={<LogOut className="h-4 w-4" />}
                     danger
-                    label={direct ? t('إخفاء المحادثة', 'Hide chat') : t('مغادرة المجموعة', 'Leave group')}
+                    label={
+                      direct
+                        ? t('إخفاء المحادثة', 'Hide chat')
+                        : isLiveChat
+                        ? t('مغادرة اللايف شات', 'Leave Live Chat')
+                        : t('مغادرة المجموعة', 'Leave group')
+                    }
                     onClick={() => {
                       setHeaderMenu(false);
                       setConfirmAction('leave');
@@ -1238,6 +1574,32 @@ function ChatPane({
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* Pinned Message Banner */}
+        {pinnedMessage && (
+          <div className="flex items-center justify-between gap-2 border-b border-amber-200 bg-amber-50/90 px-4 py-2 text-xs">
+            <div className="flex min-w-0 items-center gap-2">
+              <Pin className="h-3.5 w-3.5 text-amber-800 shrink-0" />
+              <span className="font-bold text-amber-950 shrink-0">{t('رسالة مثبتة:', 'Pinned:')}</span>
+              <span className="truncate text-stone-700">
+                {pinnedMessage.text ||
+                  (pinnedMessage.kind === 'recipe'
+                    ? t('🧪 تركيبة عطرية', '🧪 Fragrance formula')
+                    : pinnedMessage.kind === 'image'
+                    ? t('📷 صورة', '📷 Photo')
+                    : t('📎 مرفق', '📎 Attachment'))}
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick={() => void pinMsg(null)}
+              title={t('إلغاء تثبيت الرسالة', 'Unpin message')}
+              className="rounded-lg p-1 text-amber-800 hover:bg-amber-200/60 cursor-pointer shrink-0"
+            >
+              <PinOff className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
 
         {/* Active Room Live Banner inside Chat */}
         {activeConversationLive && onJoinLive && (
@@ -1342,6 +1704,7 @@ function ChatPane({
                       name={nameOf(m.senderId)}
                       sender={view.members.find((x) => x.id === m.senderId)}
                       read={m.mine && readBy(m)}
+                      pinned={pinnedMessage?.id === m.id}
                       replyName={
                         m.replyTo ? (m.replyTo.senderId === meId ? t('أنت', 'You') : nameOf(m.replyTo.senderId)) : ''
                       }
@@ -1351,6 +1714,7 @@ function ChatPane({
                         setReply(m);
                         setMenuFor(null);
                       }}
+                      onPin={() => void pinMsg(pinnedMessage?.id === m.id ? null : m.id)}
                       onReact={(e) => void react(m, e)}
                       onEdit={() => {
                         setEditing(m);
@@ -1567,6 +1931,8 @@ function ChatPane({
               ? t('حظر هذا الحساب؟', 'Block this account?')
               : direct
               ? t('إخفاء المحادثة؟', 'Hide conversation?')
+              : isLiveChat
+              ? t('مغادرة اللايف شات؟', 'Leave Live Chat?')
               : t('مغادرة المجموعة؟', 'Leave group?')
           }
           onClose={() => setConfirmAction(null)}
@@ -1577,6 +1943,8 @@ function ChatPane({
                 ? t('لن يتمكن هذا المستخدم من مراسلتك أو الاتصال بك.', 'This user will no longer be able to message or call you.')
                 : direct
                 ? t('ستختفي المحادثة من القائمة وتعود إذا استقبلت رسالة جديدة.', 'This thread will hide from your list until a new message arrives.')
+                : isLiveChat
+                ? t('يمكنك العودة والانضمام مجدداً إلى غرف اللايف المفتوحة في أي وقت.', 'You can always rejoin open Live Chat lounges anytime.')
                 : t('لن تستقبل رسائل جديدة من هذه المجموعة.', 'You will stop receiving new messages from this group.')}
             </p>
             <div className="flex justify-end gap-2">
@@ -1639,10 +2007,12 @@ function Bubble({
   name,
   sender,
   read,
+  pinned,
   replyName,
   menuOpen,
   onMenu,
   onReply,
+  onPin,
   onReact,
   onEdit,
   onDelete,
@@ -1655,10 +2025,12 @@ function Bubble({
   name: string;
   sender?: PublicUser;
   read: boolean;
+  pinned?: boolean;
   replyName: string;
   menuOpen: boolean;
   onMenu: (open: boolean) => void;
   onReply: () => void;
+  onPin?: () => void;
   onReact: (emoji: string) => void;
   onEdit: () => void;
   onDelete: () => void;
@@ -1809,6 +2181,13 @@ function Bubble({
                 ))}
               </div>
               <MenuItem icon={<Reply className="h-4 w-4" />} label={t('رد', 'Reply')} onClick={onReply} />
+              {onPin && (
+                <MenuItem
+                  icon={pinned ? <PinOff className="h-4 w-4" /> : <Pin className="h-4 w-4" />}
+                  label={pinned ? t('إلغاء تثبيت الرسالة', 'Unpin message') : t('تثبيت الرسالة', 'Pin message')}
+                  onClick={onPin}
+                />
+              )}
               {m.text && <MenuItem icon={<Copy className="h-4 w-4" />} label={t('نسخ', 'Copy')} onClick={onCopy} />}
               {canEdit && <MenuItem icon={<Pencil className="h-4 w-4" />} label={t('تعديل', 'Edit')} onClick={onEdit} />}
               {m.mine && (

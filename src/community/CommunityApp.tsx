@@ -72,6 +72,7 @@ export default function CommunityApp({
   const [searchQuery, setSearchQuery] = useState('');
   const [searchResults, setSearchResults] = useState<AiSearchResult | null>(null);
   const [isSearching, setIsSearching] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
 
   // Floating Messenger Dock state
   const [dockChatId, setDockChatId] = useState<string | null>(null);
@@ -157,6 +158,7 @@ export default function CommunityApp({
       label: t('الماسنجر', 'Messenger'),
       icon: <MessageCircle className="h-[18px] w-[18px]" />,
       badge: pulse?.messages,
+      dot: call.liveRooms.length > 0,
     },
     {
       id: 'friends',
@@ -219,7 +221,7 @@ export default function CommunityApp({
   } else if (page === 'general-news' || page === 'news') {
     body = <GeneralNewsPeriodic lang={lang} go={go} toast={setToast} />;
   } else if (page === 'discussions') {
-    body = <DiscussionsPage lang={lang} go={go} toast={setToast} onOpenMessenger={openDockChat} />;
+    body = <DiscussionsPage lang={lang} session={session} go={go} toast={setToast} onOpenMessenger={openDockChat} />;
   } else if (page === 'u' && a) {
     body = <ProfilePage handle={a} lang={lang} go={go} toast={setToast} onOpenMessenger={openDockChat} />;
   } else if (page === 'login' || page === 'join') {
@@ -443,6 +445,9 @@ export default function CommunityApp({
                 >
                   {tab.icon}
                   <span className="hidden 2xl:inline">{tab.label}</span>
+                  {tab.dot && !tab.badge && (
+                    <span className="h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-white" />
+                  )}
                   {Boolean(tab.badge) && (
                     <span className="flex h-4 min-w-[16px] items-center justify-center rounded-full bg-rose-600 px-1 text-[9px] font-bold text-white">
                       {tab.badge}
@@ -453,8 +458,19 @@ export default function CommunityApp({
             })}
           </nav>
 
-          {/* Zone 3: AI Copilot, Notifications, Profile */}
+          {/* Zone 3: Mobile Search Toggle, AI Copilot, Notifications, Profile */}
           <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => setMobileSearchOpen((v) => !v)}
+              title={t('بحث ذكي في المجتمع', 'Smart search')}
+              className={`md:hidden flex h-9 w-9 items-center justify-center rounded-xl transition cursor-pointer ${
+                mobileSearchOpen ? 'bg-stone-900 text-white' : 'text-stone-600 hover:bg-stone-100'
+              }`}
+            >
+              <Search className="h-4 w-4" />
+            </button>
+
             <button
               type="button"
               onClick={() => setShowAiConcierge(true)}
@@ -516,6 +532,92 @@ export default function CommunityApp({
             )}
           </div>
         </div>
+
+        {/* Collapsible Mobile Smart Omnibar Search */}
+        {mobileSearchOpen && (
+          <div className="md:hidden border-t border-stone-200/80 bg-white px-3 py-2">
+            <div className="relative">
+              <Search className="pointer-events-none absolute inset-y-0 start-3 my-auto h-4 w-4 text-stone-400" />
+              <input
+                type="text"
+                autoFocus
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={t('ابحث في العطور، التركيبات، أو اسأل الذكاء…', 'Search community or ask AI…')}
+                className="w-full rounded-xl border border-stone-200 bg-stone-50 py-2 ps-9 pe-8 text-xs text-stone-900 outline-none focus:border-amber-600 focus:bg-white"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearchQuery('');
+                    setSearchResults(null);
+                  }}
+                  className="absolute inset-y-0 end-2.5 my-auto text-stone-400 hover:text-stone-700 cursor-pointer"
+                >
+                  {isSearching ? <Loader2 className="h-3.5 w-3.5 animate-spin text-amber-700" /> : <X className="h-3.5 w-3.5" />}
+                </button>
+              )}
+              {searchQuery.trim().length >= 2 && (isSearching || searchResults) && (
+                <div className="mt-1.5 max-h-[340px] overflow-y-auto divide-y divide-stone-100 rounded-2xl border border-stone-200 bg-white shadow-xl">
+                  {isSearching && !searchResults ? (
+                    <div className="flex items-center justify-center gap-2 p-4 text-xs text-stone-500">
+                      <Loader2 className="h-4 w-4 animate-spin text-amber-700" />
+                      <span>{t('جاري البحث والتحليل الذكي…', 'Searching community knowledge…')}</span>
+                    </div>
+                  ) : searchResults ? (
+                    <>
+                      {searchResults.answer && (
+                        <div className="bg-amber-50/60 p-3 space-y-1">
+                          <div className="flex items-center gap-1.5 text-[11px] font-black text-amber-900">
+                            <Sparkles className="h-3.5 w-3.5 text-amber-700" />
+                            <span>{t('خلاصة شاهين الذكية', 'Sham Smart Summary')}</span>
+                          </div>
+                          <p className="text-xs leading-relaxed text-stone-800">{searchResults.answer}</p>
+                        </div>
+                      )}
+                      {searchResults.people.map((u) => (
+                        <button
+                          key={u.id}
+                          type="button"
+                          onClick={() => {
+                            go(`u/${u.handle}`);
+                            setSearchQuery('');
+                            setSearchResults(null);
+                            setMobileSearchOpen(false);
+                          }}
+                          className="flex w-full items-center gap-2.5 p-2.5 text-start hover:bg-stone-50 cursor-pointer"
+                        >
+                          <Avatar user={u} size={30} />
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate text-xs font-bold text-stone-900">{u.name}</span>
+                            <span className="block truncate text-[10px] text-stone-400">@{u.handle}</span>
+                          </span>
+                        </button>
+                      ))}
+                      {searchResults.posts.slice(0, 3).map((p) => (
+                        <button
+                          key={p.id}
+                          type="button"
+                          onClick={() => {
+                            go(`u/${p.author.handle}`);
+                            setSearchQuery('');
+                            setSearchResults(null);
+                            setMobileSearchOpen(false);
+                          }}
+                          className="block w-full p-2.5 text-start hover:bg-stone-50 cursor-pointer"
+                        >
+                          <p className="text-[11px] font-bold text-stone-900">{p.author.name}</p>
+                          <p className="line-clamp-2 text-[11px] text-stone-600">{p.body}</p>
+                        </button>
+                      ))}
+                    </>
+                  ) : null}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
       </header>
 
       {/* Main Container */}

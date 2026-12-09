@@ -266,6 +266,17 @@ export function createCommunityRouter(
   router.get('/community/events', optional((ctx, viewerId, req) => social.listEvents(ctx, viewerId, { filter: req.query.filter })));
   router.post('/community/events', member((ctx, u, req) => social.createEvent(ctx, u.id, req.body || {})));
   router.post('/community/events/:id/rsvp', member((ctx, u, req) => social.rsvpEvent(ctx, u.id, p(req, 'id'), req.body?.status ?? null)));
+  router.delete('/community/events/:id', member(async (ctx, u, req) => { await social.deleteEvent(ctx, u.id, p(req, 'id')); }));
+
+  /* -------------------------------------------- salon discussions ------------------------------------------- */
+  router.get('/community/discussions', optional((ctx, viewerId, req) => social.listDiscussions(ctx, viewerId, { category: req.query.category, q: req.query.q })));
+  router.post('/community/discussions', member((ctx, u, req) => social.createDiscussion(ctx, u.id, req.body || {})));
+  router.get('/community/discussions/:id', optional((ctx, viewerId, req) => social.getDiscussion(ctx, viewerId, p(req, 'id'))));
+  router.delete('/community/discussions/:id', member(async (ctx, u, req) => { await social.deleteDiscussion(ctx, u.id, p(req, 'id')); }));
+  router.post('/community/discussions/:id/vote', member((ctx, u, req) => social.voteDiscussion(ctx, u.id, 'discussion', p(req, 'id'))));
+  router.post('/community/discussions/:id/replies', member((ctx, u, req) => social.addDiscussionReply(ctx, u.id, p(req, 'id'), req.body?.content)));
+  router.post('/community/discussion-replies/:id/vote', member((ctx, u, req) => social.voteDiscussion(ctx, u.id, 'reply', p(req, 'id'))));
+  router.post('/community/discussions/:id/replies/:replyId/accept', member((ctx, u, req) => social.acceptDiscussionReply(ctx, u.id, p(req, 'id'), p(req, 'replyId'))));
 
   /* ---------------------------------------------- community ai --------------------------------------------- */
   router.post('/community/ai/compose', optional(async (_ctx, _v, req) => communityAi.aiCompose(req.body || {}, aiOpts)));
@@ -292,8 +303,14 @@ export function createCommunityRouter(
   /* ------------------------------------------------ messenger ------------------------------------------------ */
   router.get('/community/pulse', member((ctx, u) => chat.pulse(ctx, u.id)));
   router.get('/community/chats', member((ctx, u) => chat.conversations(ctx, u.id)));
+  router.get('/community/chats/live', optional((ctx, viewerId) => chat.liveLounges(ctx, viewerId)));
+  router.post('/community/chats/live', member(async (ctx, u, req) => ({ id: await chat.createLiveChat(ctx, u.id, req.body || {}) })));
   router.post('/community/chats/direct', member(async (ctx, u, req) => ({ id: await chat.openDirect(ctx, u.id, String(req.body?.userId || '')) })));
   router.post('/community/chats/group', member(async (ctx, u, req) => ({ id: await chat.createGroup(ctx, u.id, req.body || {}) })));
+  router.post('/community/groups/:id/chat', member(async (ctx, u, req) => ({ id: await chat.openGroupChat(ctx, u.id, p(req, 'id')) })));
+  router.post('/community/events/:id/chat', member(async (ctx, u, req) => ({ id: await chat.openEventChat(ctx, u.id, p(req, 'id')) })));
+  router.post('/community/chats/:id/join', member(async (ctx, u, req) => ({ id: await chat.joinLiveChat(ctx, u.id, p(req, 'id')) })));
+  router.post('/community/chats/:id/pin', member((ctx, u, req) => chat.pinMessage(ctx, u.id, p(req, 'id'), req.body?.messageId ? String(req.body.messageId) : null)));
   router.patch('/community/chats/:id', member(async (ctx, u, req) => { await chat.updateGroup(ctx, u.id, p(req, 'id'), req.body || {}); }));
   router.get('/community/chats/:id/messages', member((ctx, u, req) => chat.messages(ctx, u.id, p(req, 'id'), { before: req.query.before, since: req.query.since })));
   router.post('/community/chats/:id/messages', member((ctx, u, req) => chat.send(ctx, u.id, p(req, 'id'), req.body || {})));

@@ -14,6 +14,9 @@ export interface UserProfile {
   craftLevelLabelAr?: string;
   savedFormulasCount?: number;
   avatar?: string;
+  cover?: string;
+  handle?: string;
+  bio?: string;
   isAdmin?: boolean;
   language?: SupportedLanguage;
 }

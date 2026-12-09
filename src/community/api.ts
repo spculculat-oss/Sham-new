@@ -52,7 +52,7 @@ export async function cx<T>(path: string, init: { method?: string; body?: Body; 
 
 export interface PublicUser {
   id: string; handle: string; name: string; avatar: string | null; cover?: string | null; bio: string; country: string; craftLevel: string; role: string;
-  merchant?: { slug: string; storeName: string } | null; online: boolean; lastSeen: string; mutual?: number;
+  merchant?: { slug: string; storeName: string } | null; online: boolean; lastSeen: string; createdAt?: string | null; mutual?: number;
 }
 export interface Me {
   id: string; handle: string; name: string; email: string; role: 'user' | 'merchant'; status: string; country: string; lang: string;
@@ -200,8 +200,21 @@ export interface Order {
 }
 export interface Pulse { messages: number; notifications: number; requests: number; lastAt: string | null; serverTime: string }
 export interface ChatSummary {
-  id: string; kind: 'direct' | 'group'; title: string; muted: boolean; unread: number; lastAt: string; members: PublicUser[]; typing: string[];
+  id: string; kind: 'direct' | 'group' | 'live'; title: string; topic?: string; isOpenLounge?: boolean;
+  linkedGroupId?: string | null; linkedEventId?: string | null; memberCount?: number;
+  muted: boolean; unread: number; lastAt: string; members: PublicUser[]; typing: string[];
   last: { kind: string; text: string; mine: boolean; deleted: boolean; at: string } | null;
+}
+export interface LiveLounge {
+  id: string;
+  title: string;
+  topic: string;
+  joined: boolean;
+  memberCount: number;
+  activeOnline: number;
+  lastAt: string | null;
+  host: PublicUser | null;
+  last: { kind: string; text: string; deleted: boolean; at: string } | null;
 }
 export interface Message {
   id: string; kind: 'text' | 'image' | 'voice' | 'recipe' | 'system'; senderId: string; mine: boolean; createdAt: string; editedAt: string | null; deleted: boolean;
@@ -209,9 +222,39 @@ export interface Message {
   reactions: Record<string, number>; myReaction: string | null;
 }
 export interface ChatView {
-  conversation: { id: string; kind: 'direct' | 'group'; title: string; muted: boolean };
+  conversation: {
+    id: string; kind: 'direct' | 'group' | 'live'; title: string; topic?: string; isOpenLounge?: boolean;
+    linkedGroupId?: string | null; linkedEventId?: string | null; pinnedMessage?: Message | null; muted: boolean;
+  };
   members: (PublicUser & { role: string; lastReadAt: string; typing: boolean })[];
   messages: Message[]; serverTime: string;
+}
+export interface DiscussionReply {
+  id: string;
+  author: PublicUser;
+  mine: boolean;
+  content: string;
+  upvotes: number;
+  userVoted: boolean;
+  isAccepted: boolean;
+  createdAt: string;
+}
+export interface DiscussionThread {
+  id: string;
+  author: PublicUser;
+  mine: boolean;
+  category: string;
+  categoryName: { ar: string; en: string };
+  title: string;
+  content: string;
+  tags: string[];
+  upvotes: number;
+  userVoted: boolean;
+  repliesCount: number;
+  solved: boolean;
+  pinned: boolean;
+  createdAt: string;
+  replies: DiscussionReply[];
 }
 export interface MerchantFile {
   slug: string; storeName: string; about: string; logo: string | null; country: string; currency: string; status: string; note: string;
@@ -229,24 +272,69 @@ export interface AuthResult { token: string; expiresAt: string; me: Me }
 
 /* -------------------------------------------- helpers -------------------------------------------- */
 
-/** Resizes a picture in the browser before upload (JPEG, longest side `max`), so posts and chats stay light. */
-export function resizeImage(file: File, max = 1280, quality = 0.82): Promise<string> {
+/** Compresses a canvas to a JPEG data URL guaranteed to stay within `maxKb` (server limits: 250 KB avatar, 450 KB cover/post). */
+export function compressCanvasToLimit(sourceCanvas: HTMLCanvasElement, maxKb = 420, initialQuality = 0.84): string {
+  const maxChars = Math.max(20, maxKb) * 1350;
+  let canvas = sourceCanvas;
+  const qualities = [initialQuality, 0.74, 0.64, 0.52, 0.4];
+
+  for (let pass = 0; pass < 4; pass++) {
+    for (const q of qualities) {
+      const out = canvas.toDataURL('image/jpeg', q);
+      if (out.length <= maxChars) return out;
+    }
+    const nextW = Math.max(160, Math.round(canvas.width * 0.76));
+    const nextH = Math.max(120, Math.round(canvas.height * 0.76));
+    if (nextW === canvas.width && nextH === canvas.height) break;
+    const scaled = document.createElement('canvas');
+    scaled.width = nextW;
+    scaled.height = nextH;
+    const ctx = scaled.getContext('2d');
+    if (!ctx) break;
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(0, 0, nextW, nextH);
+    ctx.drawImage(canvas, 0, 0, nextW, nextH);
+    canvas = scaled;
+  }
+  return canvas.toDataURL('image/jpeg', 0.35);
+}
+
+/** Resizes a picture in the browser before upload (JPEG, longest side `max`), fitting inside `maxKb` so uploads never hit 400/413 limits. */
+export function resizeImage(file: File, max = 1280, quality = 0.82, maxKb = 420): Promise<string> {
   return new Promise((resolve, reject) => {
-    if (!file.type.startsWith('image/')) { reject(new Error('not an image')); return; }
+    if (!file || !file.type.startsWith('image/')) {
+      reject(new CommunityApiError(400, 'INVALID_IMAGE'));
+      return;
+    }
+    if (file.size > 30 * 1024 * 1024) {
+      reject(new CommunityApiError(413, 'TOO_LARGE'));
+      return;
+    }
     const reader = new FileReader();
-    reader.onerror = () => reject(reader.error);
+    reader.onerror = () => reject(new CommunityApiError(400, 'INVALID_IMAGE'));
     reader.onload = () => {
       const img = new Image();
-      img.onerror = () => reject(new Error('bad image'));
+      img.onerror = () => reject(new CommunityApiError(400, 'INVALID_IMAGE'));
       img.onload = () => {
-        const scale = Math.min(1, max / Math.max(img.width, img.height));
+        const w = img.naturalWidth || img.width;
+        const h = img.naturalHeight || img.height;
+        if (!w || !h) {
+          reject(new CommunityApiError(400, 'INVALID_IMAGE'));
+          return;
+        }
+        const scale = Math.min(1, max / Math.max(w, h));
         const canvas = document.createElement('canvas');
-        canvas.width = Math.round(img.width * scale); canvas.height = Math.round(img.height * scale);
+        canvas.width = Math.max(1, Math.round(w * scale));
+        canvas.height = Math.max(1, Math.round(h * scale));
         const c2d = canvas.getContext('2d');
-        if (!c2d) { reject(new Error('no canvas')); return; }
-        c2d.fillStyle = '#fff'; c2d.fillRect(0, 0, canvas.width, canvas.height);
+        if (!c2d) {
+          reject(new CommunityApiError(400, 'INVALID_IMAGE'));
+          return;
+        }
+        c2d.fillStyle = '#fff';
+        c2d.fillRect(0, 0, canvas.width, canvas.height);
         c2d.drawImage(img, 0, 0, canvas.width, canvas.height);
-        resolve(canvas.toDataURL('image/jpeg', quality));
+        resolve(compressCanvasToLimit(canvas, maxKb, quality));
       };
       img.src = String(reader.result);
     };

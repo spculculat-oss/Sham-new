@@ -9,6 +9,9 @@ import {
   Users,
   X,
   ArrowRight,
+  ArrowLeft,
+  MessageCircle,
+  Trash2,
 } from 'lucide-react';
 import {
   cx,
@@ -56,6 +59,37 @@ export function EventsPage({
   const [category, setCategory] = useState('workshop');
   const [cover, setCover] = useState('scene:exhibition');
   const [busy, setBusy] = useState(false);
+  const [busyChatId, setBusyChatId] = useState<string | null>(null);
+  const [confirmDeleteEvt, setConfirmDeleteEvt] = useState<CommunityEvent | null>(null);
+  const BackIcon = lang === 'ar' ? ArrowRight : ArrowLeft;
+
+  const openEventChat = async (evt: CommunityEvent) => {
+    if (!session.me) {
+      toast(t('سجّل دخولك أولاً لدخول لايف شات الفعالية', 'Sign in first to join event Live Chat'));
+      go('login');
+      return;
+    }
+    setBusyChatId(evt.id);
+    try {
+      const { id } = await cx<{ id: string }>(`/community/events/${evt.id}/chat`, { body: {} });
+      go(`messenger/${id}`);
+    } catch (e) {
+      toast(errorText(e, lang));
+    } finally {
+      setBusyChatId(null);
+    }
+  };
+
+  const handleDeleteEvent = async (evt: CommunityEvent) => {
+    try {
+      await cx(`/community/events/${evt.id}`, { method: 'DELETE' });
+      setConfirmDeleteEvt(null);
+      setData((data || []).filter((item) => item.id !== evt.id));
+      toast(t('تم حذف الفعالية', 'Event deleted'));
+    } catch (e) {
+      toast(errorText(e, lang));
+    }
+  };
 
   const handleRsvp = async (evt: CommunityEvent, nextStatus: 'going' | 'interested') => {
     if (!session.me) {
@@ -140,7 +174,7 @@ export function EventsPage({
                 className="rounded-lg p-1 text-stone-500 hover:bg-stone-100 cursor-pointer"
                 title={t('العودة للموجز', 'Back to feed')}
               >
-                <ArrowRight className="h-4 w-4" />
+                <BackIcon className="h-4 w-4" />
               </button>
               <h1 className="text-xl font-black text-stone-900 flex items-center gap-2">
                 <Calendar className="h-5 w-5 text-amber-700" />
@@ -297,6 +331,28 @@ export function EventsPage({
                         {evt.myRsvp === 'going' ? t('سأحضر ✓', 'Going ✓') : t('تأكيد الحضور', 'Going')}
                       </button>
                     </div>
+
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        disabled={busyChatId === evt.id}
+                        onClick={() => void openEventChat(evt)}
+                        className="flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 py-2 text-xs font-bold text-emerald-900 hover:bg-emerald-100 transition cursor-pointer disabled:opacity-50"
+                      >
+                        <MessageCircle className="h-3.5 w-3.5" />
+                        {t('لايف شات الفعالية', 'Event Live Chat')}
+                      </button>
+                      {evt.mine && (
+                        <button
+                          type="button"
+                          onClick={() => setConfirmDeleteEvt(evt)}
+                          title={t('حذف الفعالية', 'Delete event')}
+                          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 cursor-pointer"
+                        >
+                          <Trash2 className="h-3.5 w-3.5" />
+                        </button>
+                      )}
+                    </div>
                   </div>
                 </div>
               </Card>
@@ -403,6 +459,28 @@ export function EventsPage({
               </Btn>
               <Btn variant="ghost" onClick={() => setShowCreate(false)}>
                 {t('إلغاء', 'Cancel')}
+              </Btn>
+            </div>
+          </div>
+        </Sheet>
+      )}
+
+      {/* Delete Event Confirm Sheet */}
+      {confirmDeleteEvt && (
+        <Sheet
+          title={t('حذف هذه الفعالية؟', 'Delete this event?')}
+          onClose={() => setConfirmDeleteEvt(null)}
+        >
+          <div className="space-y-4">
+            <p className="text-sm text-stone-600">
+              {t('سيتم إلغاء وحذف الفعالية وقائمة الحضور نهائياً.', 'This event and its RSVPs will be permanently removed.')}
+            </p>
+            <div className="flex justify-end gap-2">
+              <Btn variant="ghost" onClick={() => setConfirmDeleteEvt(null)}>
+                {t('إلغاء', 'Cancel')}
+              </Btn>
+              <Btn variant="danger" onClick={() => void handleDeleteEvent(confirmDeleteEvt)}>
+                {t('حذف نهائياً', 'Delete')}
               </Btn>
             </div>
           </div>

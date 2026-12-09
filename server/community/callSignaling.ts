@@ -17,11 +17,13 @@ import {
   broadcastToUsers,
   countUserSockets,
   getLiveStreamsMap,
+  getOnlineUserIds,
   listLiveStreamSummaries,
   registerUserSocket,
   sendWs,
   summarizeLiveStream,
   unregisterUserSocket,
+  type LiveBroadcastMode,
   type LiveComment,
   type LivePinnedFormula,
   type LiveStreamRoom,
@@ -203,14 +205,20 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
           avatar: null,
         };
 
+    const wasOffline = countUserSockets(selfInfo.id) === 0;
     socketToUser.set(ws, selfInfo);
     registerUserSocket(selfInfo.id, ws);
 
     sendWs(ws, {
       type: 'ready',
       userId: selfInfo.id,
+      onlineUserIds: getOnlineUserIds(),
       liveStreams: listLiveStreamSummaries(),
     });
+
+    if (wasOffline) {
+      broadcastToAllOnline({ type: 'presence:user', userId: selfInfo.id, online: true }, selfInfo.id);
+    }
 
     // If any active ringing call is waiting for this user, surface it right away
     for (const call of activeCalls.values()) {
@@ -519,6 +527,7 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
       if (type === 'live:start') {
         const title = clean(msg.title, 120) || `${selfInfo.name} · Live`;
         const category = clean(msg.category, 40) || 'atelier';
+        const mode: LiveBroadcastMode = msg.mode === 'audio' ? 'audio' : msg.mode === 'chat' ? 'chat' : 'video';
         const conversationId = typeof msg.conversationId === 'string' && msg.conversationId.trim()
           ? msg.conversationId.trim()
           : null;
@@ -560,6 +569,7 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
           streamId,
           title,
           category,
+          mode,
           conversationId,
           host: selfInfo,
           startedAt: new Date().toISOString(),
@@ -796,6 +806,7 @@ export function attachMessengerCallServer(server: HttpServer, community: Communi
       if (!info) return;
       const remaining = unregisterUserSocket(info.id, ws);
       if (remaining === 0) {
+        broadcastToAllOnline({ type: 'presence:user', userId: info.id, online: false }, info.id);
         // Clean up any active call where this user was caller or sole connected peer
         for (const call of activeCalls.values()) {
           if (!call.participants.has(info.id)) continue;

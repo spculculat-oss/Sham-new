@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence, MotionConfig } from 'motion/react';
 import {
   Sparkles,
@@ -22,6 +22,12 @@ import {
   Beaker,
   CheckCircle2,
   X,
+  ClipboardCheck,
+  FileCheck2,
+  Award,
+  RotateCcw,
+  Gauge,
+  Wrench,
 } from 'lucide-react';
 import cosmeticSerumImg from '../assets/images/cosmetic_serum_studio_1795967644871.jpg';
 import cosmeticCreamImg from '../assets/images/cosmetic_cream_jar_1795967643525.jpg';
@@ -42,6 +48,21 @@ import {
   normalizeLinesTo100,
   buildCosmeticSpecText,
 } from '../utils/cosmeticFormulation';
+import {
+  ISO_22716_DOMAINS,
+  ISO_22716_CHECKLIST,
+  GLOBAL_REGULATORY_LIMITS,
+  evaluateIso22716Batch,
+  buildIso22716AuditDossierText,
+  type AuditItemState,
+  type IsoDomainId,
+} from '../utils/iso22716Standards';
+import {
+  COSMETIC_LAB_SUPPLIES,
+  calculateLabEquipmentAndPackagingBudget,
+} from '../utils/cosmeticLabSupplies';
+import { CosmeticSimulatorsLab } from './CosmeticSimulatorsLab';
+import { CosmeticSuppliesCatalog } from './CosmeticSuppliesCatalog';
 import { ConcentrationType } from '../types/perfume';
 
 interface CosmeticsStudioProps {
@@ -154,7 +175,48 @@ const S = {
   audit_unavailable: { ar: 'يتطلب فحص التدقيق الذكي تفعيل مفتاح الخادم في البيئة؛ تم الاعتماد على الفحص الفيزيائي المباشر أعلاه.', en: 'Automated advisory requires a configured server key; direct physical stability diagnostics above remain active.', fr: 'L’audit avancé nécessite une clé serveur configurée ; les diagnostics directs ci-dessus restent actifs.', es: 'La auditoría avanzada requiere clave de servidor; el diagnóstico directo sigue activo.', it: 'L’audit richiede una chiave server configurata; la diagnostica diretta rimane attiva.', de: 'Die Laborprüfung erfordert einen konfigurierten Serverschlüssel; die direkte Stabilitätsprüfung bleibt aktiv.', ru: 'Для углублённого аудита нужен ключ сервера; прямая диагностика выше активна.', zh: '智能配方审计需要配置服务端密钥；上方物理稳定性校验持续可用。', tr: 'Gelişmiş denetim sunucu anahtarı gerektirir; yukarıdaki doğrudan kontroller aktiftir.', fa: 'تحلیل پیشرفته نیازمند کلید پیکربندی‌شده سرور است؛ سنجش مستقیم فوق فعال است.' },
   temp_cold: { ar: 'تحضير على البارد', en: 'Cold Process', fr: 'À froid', es: 'En frío', it: 'A freddo', de: 'Kaltverarbeitung', ru: 'Холодный процесс', zh: '冷配工艺', tr: 'Soğuk İşlem', fa: 'فرآیند سرد' },
   temp_hot: { ar: 'استحلاب ساخن', en: 'Hot Process', fr: 'À chaud', es: 'En caliente', it: 'A caldo', de: 'Heißemulsion', ru: 'Горячий процесс', zh: '热乳化工艺', tr: 'Sıcak Emülsiyon', fa: 'امولسیون گرم' },
+  tab_iso: { ar: 'معايير ISO 22716 والسلامة', en: 'ISO 22716 Quality & Safety', fr: 'Normes ISO 22716 & BPF', es: 'Normas ISO 22716 y GMP', it: 'Standard ISO 22716 & GMP', de: 'ISO 22716 Qualität & GMP', ru: 'Стандарты ISO 22716', zh: 'ISO 22716 质量与安全规范', tr: 'ISO 22716 Kalite ve Güvenlik', fa: 'استاندارد ISO 22716 و ایمنی' },
+  iso_section_title: { ar: 'منظومة الجودة والسلامة العالمية ISO 22716:2007 لمستحضرات التجميل والعطور', en: 'ISO 22716:2007 Cosmetics & Perfumery Global GMP Compliance', fr: 'Conformité Mondiale BPF ISO 22716:2007 Cosmétiques & Parfums', es: 'Cumplimiento Global GMP ISO 22716:2007 Cosmética y Perfumería', it: 'Conformità Globale GMP ISO 22716:2007 Cosmetici e Profumi', de: 'Globale ISO 22716:2007 GMP-Konformität für Kosmetik & Parfüm', ru: 'Международный стандарт GMP ISO 22716:2007', zh: 'ISO 22716:2007 全球化妆品与香水 GMP 规范', tr: 'Küresel ISO 22716:2007 Kozmetik ve Parfüm GMP Uyumu', fa: 'انطباق جهانی GMP ISO 22716:2007 آرایشی و عطرسازی' },
+  iso_section_sub: { ar: 'تقييم فوري للتركيبة النشطة وفق معايير ISO 17516 و ISO 11930 و ISO 16128 و IFRA 51، مع قائمة تدقيق تفاعلية لبنود التصنيع الجيد (§3–§17) وإصدار سجل التشغيلة.', en: 'Live formula compliance across ISO 17516, ISO 11930 PET, ISO 16128 & IFRA 51st, paired with an interactive ISO 22716 (§3–§17) GMP audit and Batch Release Dossier.', fr: 'Évaluation en direct selon ISO 17516, ISO 11930, ISO 16128 et IFRA 51e, avec audit BPF (§3–§17) et dossier de libération de lot.', es: 'Evaluación en vivo según ISO 17516, ISO 11930, ISO 16128 e IFRA 51, con auditoría GMP (§3–§17) y registro de lote.', it: 'Valutazione live secondo ISO 17516, ISO 11930, ISO 16128 e IFRA 51, con audit GMP (§3–§17) e dossier di rilascio lotto.', de: 'Live-Prüfung nach ISO 17516, ISO 11930, ISO 16128 & IFRA 51 sowie interaktives GMP-Audit (§3–§17) und Chargendossier.', ru: 'Живая проверка формулы по ISO 17516, ISO 11930, ISO 16128 и IFRA 51 с интерактивным аудитом GMP (§3–§17).', zh: '结合 ISO 17516、ISO 11930、ISO 16128 与 IFRA 第51修正案的实时配方合规检验与 §3–§17 GMP 审核。', tr: 'ISO 17516, ISO 11930, ISO 16128 ve IFRA 51 canlı formül uygunluğu ve etkileşimli GMP (§3–§17) denetimi.', fa: 'ارزیابی زنده فرمول بر اساس ISO 17516، ISO 11930، ISO 16128 و IFRA 51 همراه با چک‌لیست تعاملی GMP.' },
+  iso_readiness_lbl: { ar: 'جاهزية تدقيق ISO 22716', en: 'ISO 22716 GMP Readiness', fr: 'Maturité BPF ISO 22716', es: 'Preparación GMP ISO 22716', it: 'Prontezza GMP ISO 22716', de: 'ISO 22716 GMP-Reifegrad', ru: 'Готовность ISO 22716', zh: 'ISO 22716 GMP 就绪率', tr: 'ISO 22716 GMP Hazırlık', fa: 'آمادگی ممیزی ISO 22716' },
+  iso_natural_idx_lbl: { ar: 'مؤشر الأصل الطبيعي ISO 16128', en: 'ISO 16128 Natural Origin', fr: 'Origine naturelle ISO 16128', es: 'Origen natural ISO 16128', it: 'Origine naturale ISO 16128', de: 'ISO 16128 Naturanteil', ru: 'Натуральность ISO 16128', zh: 'ISO 16128 天然来源指数', tr: 'ISO 16128 Doğal Köken', fa: 'شاخص منشا طبیعی ISO 16128' },
+  iso_ifra_cat_lbl: { ar: 'التصنيف العطري والجلدي', en: 'IFRA Dermal Category', fr: 'Catégorie dermique IFRA', es: 'Categoría dérmica IFRA', it: 'Categoria dermica IFRA', de: 'IFRA-Hautkategorie', ru: 'Категория IFRA', zh: 'IFRA 皮肤接触分类', tr: 'IFRA Dermal Kategori', fa: 'رده‌بندی پوستی IFRA' },
+  iso_micro_cat_lbl: { ar: 'تصنيف المخاطرة الميكروبية', en: 'Microbial Risk Class', fr: 'Risque microbiologique', es: 'Riesgo microbiológico', it: 'Rischio microbiologico', de: 'Mikrobiologisches Risiko', ru: 'Микробиологический класс', zh: '微生物风险等级', tr: 'Mikrobiyal Risk Sınıfı', fa: 'کلاس ریسک میکروبی' },
+  iso_micro_exempt: { ar: 'ISO 29621 (معفى — لامائي/كحولي)', en: 'ISO 29621 (Low-Risk Anhydrous)', fr: 'ISO 29621 (Faible risque anhydre)', es: 'ISO 29621 (Bajo riesgo anhidro)', it: 'ISO 29621 (Basso rischio anidro)', de: 'ISO 29621 (Geringes Risiko)', ru: 'ISO 29621 (Низкий риск)', zh: 'ISO 29621（无水低风险豁免）', tr: 'ISO 29621 (Düşük Riskli Susuz)', fa: 'ISO 29621 (کم‌ریسک بدون آب)' },
+  iso_micro_cat2: { ar: 'ISO 17516 الفئة 2 (≤ 1000 CFU/g)', en: 'ISO 17516 Cat. 2 (≤ 1000 CFU/g)', fr: 'ISO 17516 Cat. 2 (≤ 1000 UFC/g)', es: 'ISO 17516 Cat. 2 (≤ 1000 UFC/g)', it: 'ISO 17516 Cat. 2 (≤ 1000 UFC/g)', de: 'ISO 17516 Kat. 2 (≤ 1000 KBE/g)', ru: 'ISO 17516 Кат. 2 (≤ 1000 КОЕ/г)', zh: 'ISO 17516 第2类 (≤ 1000 CFU/g)', tr: 'ISO 17516 Kat. 2 (≤ 1000 CFU/g)', fa: 'ISO 17516 رده ۲ (≤ ۱۰۰۰ CFU/g)' },
+  iso_critical_open_lbl: { ar: 'بنود حرجة قيد الاستيفاء', en: 'Open Critical Clauses', fr: 'Clauses critiques ouvertes', es: 'Cláusulas críticas abiertas', it: 'Clausole critiche aperte', de: 'Offene kritische Punkte', ru: 'Открытые критичные пункты', zh: '未关闭关键条款', tr: 'Açık Kritik Maddeler', fa: 'بندهای بحرانی باز' },
+  iso_batch_checks_lbl: { ar: 'الفحص المعياري الفوري للتركيبة النشطة', en: 'Live Formula ISO & IFRA Compliance Matrix', fr: 'Conformité en direct de la formule active', es: 'Cumplimiento en vivo de la fórmula activa', it: 'Conformità live della formula attiva', de: 'Live-Prüfung der aktiven Rezeptur', ru: 'Проверка активной рецептуры', zh: '当前配方实时合规校验', tr: 'Aktif Formül Canlı Uygunluk Kontrolü', fa: 'بررسی استاندارد زنده فرمول فعال' },
+  iso_fix_in_workbench: { ar: 'تعديل التركيبة في المعمل', en: 'Adjust Formula in Workbench', fr: 'Ajuster dans l’atelier', es: 'Ajustar en el taller', it: 'Modifica in laboratorio', de: 'In Werkbank anpassen', ru: 'Изменить в лаборатории', zh: '在工作台调整配方', tr: 'Tezgâhta Düzenle', fa: 'اصلاح در آزمایشگاه' },
+  iso_domains_title: { ar: 'محاور مواصفة ISO 22716 الخمسة', en: '5 Core ISO 22716 GMP Pillars', fr: 'Les 5 piliers BPF ISO 22716', es: '5 Pilares GMP ISO 22716', it: '5 Pilastri GMP ISO 22716', de: '5 Kernbereiche ISO 22716', ru: '5 разделов ISO 22716', zh: 'ISO 22716 五大核心支柱', tr: '5 Temel ISO 22716 Alanı', fa: '۵ محور اصلی ISO 22716' },
+  iso_checklist_lbl: { ar: 'قائمة التدقيق التفاعلية للتصنيع الجيد (§3–§17)', en: 'Interactive GMP Audit Checklist (§3–§17)', fr: 'Liste d’audit BPF interactive (§3–§17)', es: 'Lista de verificación GMP (§3–§17)', it: 'Checklist Audit GMP (§3–§17)', de: 'Interaktive GMP-Checkliste (§3–§17)', ru: 'Интерактивный чек-лист GMP (§3–§17)', zh: '交互式 GMP 审核清单 (§3–§17)', tr: 'Etkileşimli GMP Denetim Listesi (§3–§17)', fa: 'چک‌لیست تعاملی ممیزی GMP (§3–§17)' },
+  iso_filter_all: { ar: 'جميع البنود', en: 'All Clauses', fr: 'Toutes les clauses', es: 'Todas las cláusulas', it: 'Tutte le clausole', de: 'Alle Punkte', ru: 'Все пункты', zh: '全部条款', tr: 'Tüm Maddeler', fa: 'همه بندها' },
+  iso_filter_perfume: { ar: 'نطاق العطور والزيوت فقط', en: 'Perfumery Scope Only', fr: 'Périmètre parfums seul', es: 'Solo perfumería', it: 'Solo profumeria', de: 'Nur Parfümerie', ru: 'Только парфюмерия', zh: '仅限香水范围', tr: 'Yalnızca Parfümeri', fa: 'فقط عطر و اسانس' },
+  iso_mark_all_btn: { ar: 'اعتماد البنود الظاهرة', en: 'Mark Visible Passed', fr: 'Valider la sélection', es: 'Aprobar visibles', it: 'Approva visibili', de: 'Sichtbare bestätigen', ru: 'Отметить выполненным', zh: '全部标记通过', tr: 'Görünürleri Onayla', fa: 'تایید موارد نمایش‌داده‌شده' },
+  iso_reset_audit_btn: { ar: 'إعادة تعيين التدقيق', en: 'Reset Audit', fr: 'Réinitialiser', es: 'Reiniciar auditoría', it: 'Ripristina audit', de: 'Zurücksetzen', ru: 'Сбросить аудит', zh: '重置审核', tr: 'Denetimi Sıfırla', fa: 'بازنشانی ممیزی' },
+  iso_status_passed: { ar: 'مستوفى', en: 'Passed', fr: 'Conforme', es: 'Aprobado', it: 'Conforme', de: 'Erfüllt', ru: 'Выполнено', zh: '已通过', tr: 'Uygun', fa: 'تایید شده' },
+  iso_status_pending: { ar: 'قيد المراجعة', en: 'Pending', fr: 'En attente', es: 'Pendiente', it: 'In attesa', de: 'Ausstehend', ru: 'Ожидает', zh: '待审核', tr: 'Beklemede', fa: 'در انتظار' },
+  iso_status_action: { ar: 'يتطلب إجراء CAPA', en: 'Action / CAPA', fr: 'Action CAPA', es: 'Acción CAPA', it: 'Azione CAPA', de: 'CAPA nötig', ru: 'Требует CAPA', zh: '需整改 CAPA', tr: 'CAPA Gerekli', fa: 'نیازمند CAPA' },
+  iso_severity_critical: { ar: 'حرج', en: 'Critical', fr: 'Critique', es: 'Crítico', it: 'Critico', de: 'Kritisch', ru: 'Критичный', zh: '关键项', tr: 'Kritik', fa: 'بحرانی' },
+  iso_severity_major: { ar: 'رئيسي', en: 'Major', fr: 'Majeur', es: 'Mayor', it: 'Maggiore', de: 'Wichtig', ru: 'Основной', zh: '主要项', tr: 'Önemli', fa: 'اصلی' },
+  iso_limits_title: { ar: 'جدول الحدود القياسية العالمية (ISO & IFRA)', en: 'Global Microbiological, Stability & IFRA Thresholds', fr: 'Seuils mondiaux ISO microbiologie, stabilité & IFRA', es: 'Límites globales ISO de microbiología, estabilidad e IFRA', it: 'Limiti globali ISO microbiologia, stabilità e IFRA', de: 'Globale ISO- & IFRA-Grenzwerte', ru: 'Глобальные нормы ISO и IFRA', zh: '全球 ISO 微生物、稳定性与 IFRA 限值表', tr: 'Küresel ISO ve IFRA Sınır Değerleri', fa: 'جدول حدود استاندارد جهانی ISO و IFRA' },
+  iso_limits_sub: { ar: 'المرجع المخبري المعتمد للإفراج عن تشغيلات التجميل والعطور', en: 'Accredited QA release acceptance limits per cosmetic batch', fr: 'Critères d’acceptation CQ par lot cosmétique', es: 'Criterios de aceptación CC por lote cosmético', it: 'Criteri di accettazione CQ per lotto cosmetico', de: 'Freigabekriterien für jede Kosmetikcharge', ru: 'Критерии приёмки ОТК для каждой партии', zh: '每批次放行检验参考限值', tr: 'Her parti için onaylı kalite kontrol sınırları', fa: 'معیارهای پذیرش کنترل کیفیت برای هر بچ' },
+  iso_bmr_title: { ar: 'بطاقة الإفراج وسجل التشغيلة (BMR / COA)', en: 'Batch Release & Quality Dossier (BMR / COA)', fr: 'Dossier de libération de lot (BMR / COA)', es: 'Registro de liberación de lote (BMR / COA)', it: 'Dossier di rilascio lotto (BMR / COA)', de: 'Chargenfreigabe-Dossier (BMR / COA)', ru: 'Паспорт партии и выпуска (BMR / COA)', zh: '批次放行记录与质量档案 (BMR / COA)', tr: 'Parti Serbest Bırakma Dosyası (BMR / COA)', fa: 'سند ترخیص دسته و گزارش کیفیت (BMR / COA)' },
+  iso_lot_lbl: { ar: 'رقم التشغيلة (Batch Lot)', en: 'Batch Lot Code', fr: 'Numéro de lot', es: 'Código de lote', it: 'Codice lotto', de: 'Chargennummer', ru: 'Номер партии', zh: '生产批号', tr: 'Parti Kodu', fa: 'کد دسته (Lot)' },
+  iso_qa_lbl: { ar: 'اسم مسؤول الجودة / المصمّم', en: 'QA Reviewer / Formulator', fr: 'Responsable CQ / Formulateur', es: 'Revisor de calidad', it: 'Responsabile CQ', de: 'QS-Prüfer / Formulierer', ru: 'Инженер ОТК', zh: '质量审核人 / 配方师', tr: 'Kalite Sorumlusu', fa: 'مسئول کیفیت / فرمولاتور' },
+  iso_pao_lbl: { ar: 'فترة الصلاحية بعد الفتح (PAO)', en: 'Period After Opening (PAO)', fr: 'Période après ouverture (PAO)', es: 'Período tras apertura (PAO)', it: 'PAO (dopo apertura)', de: 'Verwendungsdauer (PAO)', ru: 'Срок после вскрытия (PAO)', zh: '开封后保质期 (PAO)', tr: 'Açıldıktan Sonraki Ömür (PAO)', fa: 'دوره مصرف پس از باز شدن (PAO)' },
+  iso_copy_dossier_btn: { ar: 'نسخ ملف مطابقة ISO 22716 و BMR', en: 'Copy ISO 22716 Release Dossier', fr: 'Copier le dossier ISO 22716', es: 'Copiar expediente ISO 22716', it: 'Copia dossier ISO 22716', de: 'ISO 22716 Dossier kopieren', ru: 'Копировать отчёт ISO 22716', zh: '复制 ISO 22716 放行报告', tr: 'ISO 22716 Raporunu Kopyala', fa: 'کپی پرونده انطباق ISO 22716' },
+  iso_copied_dossier_btn: { ar: 'تم نسخ ملف ISO 22716 للحافظة', en: 'ISO 22716 Dossier Copied', fr: 'Dossier ISO copié', es: 'Expediente ISO copiado', it: 'Dossier ISO copiato', de: 'ISO-Dossier kopiert', ru: 'Отчёт ISO скопирован', zh: '已复制 ISO 22716 报告', tr: 'ISO Dosyası Kopyalandı', fa: 'پرونده ISO کپی شد' },
+  iso_workbench_shortcut: { ar: 'مراجعة معايير ISO 22716 للتركيبة', en: 'Inspect ISO 22716 Compliance', fr: 'Vérifier conformité ISO 22716', es: 'Revisar cumplimiento ISO 22716', it: 'Verifica conformità ISO 22716', de: 'ISO 22716 Konformität prüfen', ru: 'Проверить ISO 22716', zh: '查看 ISO 22716 合规报告', tr: 'ISO 22716 Uygunluğunu İncele', fa: 'بررسی استاندارد ISO 22716' },
+  iso_passed_toast: { ar: 'تم اعتماد جميع بنود ISO 22716 الظاهرة في السجل', en: 'Marked visible ISO 22716 clauses as passed', fr: 'Clauses ISO 22716 validées', es: 'Cláusulas ISO 22716 aprobadas', it: 'Clausole ISO 22716 approvate', de: 'Sichtbare ISO-Punkte bestätigt', ru: 'Пункты ISO 22716 подтверждены', zh: '已确认当前可见的 ISO 22716 条款', tr: 'Görünür ISO 22716 maddeleri onaylandı', fa: 'تمام بندهای نمایش‌داده‌شده تایید شدند' },
+  iso_reset_toast: { ar: 'تمت إعادة تعيين قائمة تدقيق ISO 22716', en: 'ISO 22716 audit checklist reset', fr: 'Audit ISO 22716 réinitialisé', es: 'Auditoría ISO 22716 reiniciada', it: 'Checklist ISO 22716 ripristinata', de: 'ISO-Checkliste zurückgesetzt', ru: 'Чек-лист ISO 22716 сброшен', zh: '已重置 ISO 22716 审核清单', tr: 'ISO 22716 denetim listesi sıfırlandı', fa: 'چک‌لیست ISO 22716 بازنشانی شد' },
+  tab_simulators: { ar: 'محاكيات المختبر التفاعلية', en: 'Lab Simulators', fr: 'Simulateurs labo', es: 'Simuladores lab', it: 'Simulatori lab', de: 'Laborsimulatoren', ru: 'Симуляторы', zh: '研发实验室模拟', tr: 'Lab Simülatörleri', fa: 'شبیه‌سازهای آزمایشگاه' },
+  tab_supplies: { ar: 'المعدات، الأدوات والعبوات', en: 'Lab Gear & Packaging', fr: 'Équipements & Flacons', es: 'Equipos y Envases', it: 'Attrezzature & Flaconi', de: 'Laborgeräte & Gebinde', ru: 'Оборудование и тара', zh: '仪器耗材与包材', tr: 'Ekipman ve Ambalaj', fa: 'تجهیزات، ابزار و بسته‌بندی' },
+  sim_workbench_shortcut: { ar: 'اختبار الخلطة في المحاكيات (HLB / pH / 45°C)', en: 'Run HLB, pH & 45°C Simulators', fr: 'Tester en simulateurs HLB / pH', es: 'Probar en simuladores HLB / pH', it: 'Testa in simulatori HLB / pH', de: 'HLB-, pH- & 45°C-Simulatoren', ru: 'Запустить симуляторы', zh: '进入 HLB / pH / 稳定性实验室', tr: 'HLB, pH ve Kabin Simülatörleri', fa: 'آزمایش در شبیه‌سازهای HLB / pH' },
+  pack_cost_summary: { ar: 'تكلفة الوحدة مع العبوة المختارة', en: 'Finished COGS (Formula + Vessel)', fr: 'Coût fini (Formule + Flacon)', es: 'Coste acabado (+ Envase)', it: 'Costo finito (+ Flacone)', de: 'Stückkosten (+ Gebinde)', ru: 'Итоговая себестоимость', zh: '成品单瓶总成本（含包材）', tr: 'Birim Maliyet (+ Ambalaj)', fa: 'بهای تمام‌شده با ظرف' },
 } satisfies Record<string, LText>;
+
+const ISO_AUDIT_STORAGE_KEY = 'sham_cosmetics_iso22716_audit_v1';
+const LAB_GEAR_STORAGE_KEY = 'sham_cosmetics_lab_gear_v1';
 
 const LUXURY_EASE = [0.22, 1, 0.36, 1] as const;
 const SPRING_SOFT = { type: 'spring' as const, stiffness: 360, damping: 28, mass: 0.8 };
@@ -169,7 +231,7 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
   const L = makeT(currentLang, S);
   const isRtl = isRTL(currentLang);
 
-  const [subView, setSubView] = useState<'workbench' | 'ingredients' | 'recipes'>('workbench');
+  const [subView, setSubView] = useState<'workbench' | 'simulators' | 'supplies' | 'ingredients' | 'recipes' | 'iso22716'>('workbench');
   const [selectedCategory, setSelectedCategory] = useState<CosmeticCategory>('hydrating_cream');
   const [targetSkin, setTargetSkin] = useState<SkinProfile>('dry');
   const [formulaTitle, setFormulaTitle] = useState<string>(
@@ -191,6 +253,73 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
   const [auditError, setAuditError] = useState<string | null>(null);
   const [auditResult, setAuditResult] = useState<CosmeticAdviseResult | null>(null);
 
+  // ISO 22716 GMP audit state & BMR dossier fields
+  const [isoStates, setIsoStates] = useState<Record<string, AuditItemState>>(() => {
+    const defaults: Record<string, AuditItemState> = {};
+    for (const item of ISO_22716_CHECKLIST) {
+      defaults[item.id] = 'pending';
+    }
+    try {
+      const saved = typeof window !== 'undefined' ? window.localStorage.getItem(ISO_AUDIT_STORAGE_KEY) : null;
+      if (saved) {
+        const parsed = JSON.parse(saved) as Record<string, unknown>;
+        for (const item of ISO_22716_CHECKLIST) {
+          const val = parsed[item.id];
+          if (val === 'passed' || val === 'pending' || val === 'action_needed') {
+            defaults[item.id] = val;
+          }
+        }
+      }
+    } catch {
+      // Ignore malformed storage
+    }
+    return defaults;
+  });
+  const [isoDomainFilter, setIsoDomainFilter] = useState<'all' | IsoDomainId>('all');
+  const [isoPerfumeOnly, setIsoPerfumeOnly] = useState<boolean>(false);
+  const [batchLotCode, setBatchLotCode] = useState<string>('SHAM-ISO-2601');
+  const [qaReviewer, setQaReviewer] = useState<string>('');
+  const [paoMonths, setPaoMonths] = useState<6 | 12 | 24>(12);
+  const [copiedDossier, setCopiedDossier] = useState<boolean>(false);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(ISO_AUDIT_STORAGE_KEY, JSON.stringify(isoStates));
+    } catch {
+      // Ignore storage quota issues
+    }
+  }, [isoStates]);
+
+  // Integrated lab equipment kit & active vessel selection
+  const [selectedEquipmentIds, setSelectedEquipmentIds] = useState<string[]>(() => {
+    const fallback = [
+      'precision_balance_001g',
+      'digital_ph_meter_kit',
+      'borosilicate_beaker_set',
+      'ipa_70_sanitizer',
+      'nitrile_gloves_box',
+    ];
+    try {
+      const saved = typeof window !== 'undefined' ? window.localStorage.getItem(LAB_GEAR_STORAGE_KEY) : null;
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) return parsed.filter((x): x is string => typeof x === 'string');
+      }
+    } catch {
+      // Ignore malformed storage
+    }
+    return fallback;
+  });
+  const [selectedPackagingId, setSelectedPackagingId] = useState<string>('pack_frosted_jar_50g');
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(LAB_GEAR_STORAGE_KEY, JSON.stringify(selectedEquipmentIds));
+    } catch {
+      // Ignore storage quota issues
+    }
+  }, [selectedEquipmentIds]);
+
   const result = useMemo(
     () =>
       calculateCosmeticBatch({
@@ -201,6 +330,43 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
         lines,
       }),
     [selectedCategory, targetSkin, unitWeightG, unitCount, lines],
+  );
+
+  const labBudget = useMemo(
+    () =>
+      calculateLabEquipmentAndPackagingBudget({
+        selectedEquipmentIds,
+        selectedPackagingId,
+        unitCount,
+      }),
+    [selectedEquipmentIds, selectedPackagingId, unitCount],
+  );
+
+  const isoEval = useMemo(
+    () =>
+      evaluateIso22716Batch({
+        category: selectedCategory,
+        targetSkin,
+        result,
+        checklistStates: isoStates,
+      }),
+    [selectedCategory, targetSkin, result, isoStates],
+  );
+
+  const handleToggleEquipment = (id: string) => {
+    setSelectedEquipmentIds((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
+    );
+  };
+
+  const filteredIsoChecklist = useMemo(
+    () =>
+      ISO_22716_CHECKLIST.filter((item) => {
+        if (isoDomainFilter !== 'all' && item.domain !== isoDomainFilter) return false;
+        if (isoPerfumeOnly && !item.appliesToPerfume) return false;
+        return true;
+      }),
+    [isoDomainFilter, isoPerfumeOnly],
   );
 
   const handleLoadPreset = (preset: CosmeticPreset) => {
@@ -279,6 +445,50 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
       setTimeout(() => setCopiedSpec(false), 2400);
     } catch {
       setCopiedSpec(false);
+    }
+  };
+
+  const handleSetIsoItemState = (itemId: string, nextState: AuditItemState) => {
+    setIsoStates((prev) => ({ ...prev, [itemId]: nextState }));
+  };
+
+  const handleMarkVisibleIsoPassed = () => {
+    setIsoStates((prev) => {
+      const next = { ...prev };
+      for (const item of filteredIsoChecklist) {
+        next[item.id] = 'passed';
+      }
+      return next;
+    });
+    onShowToast?.(L('iso_passed_toast'));
+  };
+
+  const handleResetIsoAudit = () => {
+    const clean: Record<string, AuditItemState> = {};
+    for (const item of ISO_22716_CHECKLIST) {
+      clean[item.id] = 'pending';
+    }
+    setIsoStates(clean);
+    onShowToast?.(L('iso_reset_toast'));
+  };
+
+  const handleCopyIsoDossier = async () => {
+    const txt = buildIso22716AuditDossierText({
+      formulaTitle,
+      batchLot: batchLotCode,
+      qaReviewer,
+      paoMonths,
+      result,
+      evaluation: isoEval,
+      lang: isRtl ? 'ar' : 'en',
+    });
+    try {
+      await navigator.clipboard.writeText(txt);
+      setCopiedDossier(true);
+      onShowToast?.(L('iso_copied_dossier_btn'));
+      setTimeout(() => setCopiedDossier(false), 2400);
+    } catch {
+      setCopiedDossier(false);
     }
   };
 
@@ -438,8 +648,11 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
                 {(
                   [
                     { id: 'workbench' as const, icon: FlaskConical, label: L('tab_workbench'), count: null },
+                    { id: 'simulators' as const, icon: Gauge, label: L('tab_simulators'), count: 4 },
+                    { id: 'supplies' as const, icon: Wrench, label: L('tab_supplies'), count: COSMETIC_LAB_SUPPLIES.length },
                     { id: 'ingredients' as const, icon: BookOpen, label: L('tab_ingredients'), count: COSMETIC_INGREDIENTS.length },
                     { id: 'recipes' as const, icon: Layers, label: L('tab_recipes'), count: COSMETIC_PRESETS.length },
+                    { id: 'iso22716' as const, icon: ClipboardCheck, label: L('tab_iso'), count: ISO_22716_CHECKLIST.length },
                   ] as const
                 ).map((tab) => {
                   const Icon = tab.icon;
@@ -450,7 +663,7 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
                       type="button"
                       onClick={() => setSubView(tab.id)}
                       whileTap={{ scale: 0.97 }}
-                      className={`relative px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 border cursor-pointer transition-colors ${
+                      className={`relative px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 border cursor-pointer transition-colors whitespace-nowrap ${
                         active
                           ? 'text-amber-200 border-stone-900'
                           : 'bg-white text-stone-700 border-stone-200 hover:border-amber-400'
@@ -464,7 +677,7 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
                         />
                       )}
                       <span className="relative z-10 flex items-center gap-2">
-                        <Icon className="w-4 h-4" />
+                        <Icon className="w-4 h-4 shrink-0" />
                         <span>{tab.label}</span>
                         {tab.count !== null && (
                           <span className="font-mono text-[10px] opacity-75">({tab.count})</span>
@@ -893,25 +1106,37 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
                 </div>
 
                 {/* Economic Snapshot */}
-                <div className="pt-3 border-t border-stone-100 grid grid-cols-3 gap-3 text-center bg-stone-50 rounded-xl p-3">
-                  <div>
-                    <div className="text-[10px] text-stone-500">{L('cost_unit_lbl')}</div>
-                    <div className="text-sm font-mono tabular-nums font-bold text-stone-900 mt-0.5">
-                      {result.unitCostSar.toFixed(2)} {currencyCode}
+                <div className="pt-3 border-t border-stone-100 space-y-2.5">
+                  <div className="grid grid-cols-3 gap-3 text-center bg-stone-50 rounded-xl p-3">
+                    <div>
+                      <div className="text-[10px] text-stone-500">{L('cost_unit_lbl')}</div>
+                      <div className="text-sm font-mono tabular-nums font-bold text-stone-900 mt-0.5">
+                        {result.unitCostSar.toFixed(2)} {currencyCode}
+                      </div>
+                    </div>
+                    <div>
+                      <div className="text-[10px] text-stone-500">{L('cost_batch_lbl')}</div>
+                      <div className="text-sm font-mono tabular-nums font-bold text-stone-900 mt-0.5">
+                        {result.totalCostSar.toFixed(2)} {currencyCode}
+                      </div>
+                    </div>
+                    <div>
+                      <div className="text-[10px] text-stone-500">{L('retail_suggest_lbl')}</div>
+                      <div className="text-sm font-mono tabular-nums font-bold text-emerald-800 mt-0.5">
+                        {result.suggestedRetailSar} {currencyCode}
+                      </div>
                     </div>
                   </div>
-                  <div>
-                    <div className="text-[10px] text-stone-500">{L('cost_batch_lbl')}</div>
-                    <div className="text-sm font-mono tabular-nums font-bold text-stone-900 mt-0.5">
-                      {result.totalCostSar.toFixed(2)} {currencyCode}
-                    </div>
-                  </div>
-                  <div>
-                    <div className="text-[10px] text-stone-500">{L('retail_suggest_lbl')}</div>
-                    <div className="text-sm font-mono tabular-nums font-bold text-emerald-800 mt-0.5">
-                      {result.suggestedRetailSar} {currencyCode}
-                    </div>
-                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setSubView('supplies')}
+                    className="w-full px-3 py-2 rounded-xl bg-amber-50/70 hover:bg-amber-100/70 border border-amber-200/80 flex items-center justify-between text-[11px] cursor-pointer transition-colors"
+                  >
+                    <span className="font-semibold text-stone-700 truncate">{L('pack_cost_summary')}</span>
+                    <span className="font-mono tabular-nums font-bold text-amber-900 shrink-0">
+                      {(result.unitCostSar + labBudget.packagingUnitSar).toFixed(2)} {currencyCode}
+                    </span>
+                  </button>
                 </div>
               </div>
 
@@ -980,6 +1205,36 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
                   >
                     <Sparkles className="w-4 h-4" />
                     <span>{auditLoading ? L('auditing_btn') : L('audit_btn')}</span>
+                  </motion.button>
+
+                  <motion.button
+                    type="button"
+                    onClick={() => setSubView('simulators')}
+                    whileHover={{ scale: 1.01 }}
+                    whileTap={{ scale: 0.985 }}
+                    className="w-full py-2.5 px-4 rounded-xl bg-stone-100 hover:bg-amber-50/80 text-stone-950 border border-stone-200 hover:border-amber-400 font-bold text-xs flex items-center justify-between gap-2 cursor-pointer transition-colors"
+                  >
+                    <span className="flex items-center gap-2">
+                      <Gauge className="w-4 h-4 text-amber-700 shrink-0" />
+                      <span>{L('sim_workbench_shortcut')}</span>
+                    </span>
+                    <span className="font-mono tabular-nums text-[11px] text-amber-800">4 Labs</span>
+                  </motion.button>
+
+                  <motion.button
+                    type="button"
+                    onClick={() => setSubView('iso22716')}
+                    whileHover={{ scale: 1.01 }}
+                    whileTap={{ scale: 0.985 }}
+                    className="w-full py-2.5 px-4 rounded-xl bg-stone-50 hover:bg-amber-50/70 text-stone-900 border border-stone-200 hover:border-amber-400 font-bold text-xs flex items-center justify-between gap-2 cursor-pointer transition-colors"
+                  >
+                    <span className="flex items-center gap-2">
+                      <ClipboardCheck className="w-4 h-4 text-emerald-700 shrink-0" />
+                      <span>{L('iso_workbench_shortcut')}</span>
+                    </span>
+                    <span className="font-mono tabular-nums text-[11px] text-amber-800">
+                      ISO 22716 · {isoEval.auditSummary.readinessPct}%
+                    </span>
                   </motion.button>
 
                   {onTransferFragranceToCalculator && (
@@ -1246,6 +1501,517 @@ export const CosmeticsStudio: React.FC<CosmeticsStudioProps> = ({
                   </motion.article>
                 );
               })}
+            </motion.section>
+          )}
+          {/* ===================== VIEW 4: ISO 22716 QUALITY & SAFETY STANDARDS ===================== */}
+          {subView === 'iso22716' && (
+            <motion.section
+              key="iso22716"
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.28, ease: LUXURY_EASE }}
+              className="space-y-6"
+            >
+              {/* ISO 22716 Clinical Header & Unboxed Telemetry Strip */}
+              <div className="bg-white rounded-3xl border border-stone-200 p-6 shadow-2xs space-y-5">
+                <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                  <div className="space-y-1.5 max-w-3xl">
+                    <div className="flex items-center gap-2 text-xs font-mono font-bold text-amber-800">
+                      <Award className="w-4 h-4 text-amber-700 shrink-0" />
+                      <span>ISO 22716:2007 · ISO 17516 · ISO 11930 · ISO 16128 · IFRA 51st</span>
+                    </div>
+                    <h2 className="text-xl sm:text-2xl font-extrabold font-serif-luxury text-stone-950">
+                      {L('iso_section_title')}
+                    </h2>
+                    <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                      {L('iso_section_sub')}
+                    </p>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => setSubView('workbench')}
+                    className="self-start lg:self-auto px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-900 text-xs font-bold flex items-center gap-2 border border-stone-200 cursor-pointer transition-colors whitespace-nowrap shrink-0"
+                  >
+                    <FlaskConical className="w-4 h-4 text-amber-700" />
+                    <span>{L('iso_fix_in_workbench')}</span>
+                  </button>
+                </div>
+
+                <div className="pt-4 border-t border-stone-100 grid grid-cols-2 lg:grid-cols-4 gap-5">
+                  <div>
+                    <div className="text-[11px] font-semibold text-stone-500">{L('iso_readiness_lbl')}</div>
+                    <div
+                      className={`text-xl font-mono tabular-nums font-extrabold mt-0.5 ${
+                        isoEval.auditSummary.readinessPct >= 80
+                          ? 'text-emerald-800'
+                          : isoEval.auditSummary.readinessPct >= 40
+                          ? 'text-amber-700'
+                          : 'text-stone-900'
+                      }`}
+                    >
+                      {isoEval.auditSummary.readinessPct}%{' '}
+                      <span className="text-xs font-normal text-stone-500">
+                        ({isoEval.auditSummary.passedCount}/{isoEval.auditSummary.totalCount})
+                      </span>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div className="text-[11px] font-semibold text-stone-500">{L('iso_critical_open_lbl')}</div>
+                    <div
+                      className={`text-xl font-mono tabular-nums font-extrabold mt-0.5 ${
+                        isoEval.auditSummary.criticalBlockers === 0 ? 'text-emerald-800' : 'text-rose-700'
+                      }`}
+                    >
+                      {isoEval.auditSummary.criticalBlockers}
+                    </div>
+                  </div>
+
+                  <div>
+                    <div className="text-[11px] font-semibold text-stone-500">{L('iso_natural_idx_lbl')}</div>
+                    <div className="text-xl font-mono tabular-nums font-extrabold text-stone-950 mt-0.5">
+                      {isoEval.naturalOriginIndexPct.toFixed(1)}%
+                    </div>
+                  </div>
+
+                  <div>
+                    <div className="text-[11px] font-semibold text-stone-500">{L('iso_micro_cat_lbl')}</div>
+                    <div className="text-xs font-mono font-bold text-stone-900 mt-1">
+                      {isoEval.microbialCategory === 'anhydrous_low_risk'
+                        ? L('iso_micro_exempt')
+                        : L('iso_micro_cat2')}
+                    </div>
+                    <div className="text-[11px] font-mono text-stone-500 mt-0.5 truncate">
+                      {isoEval.ifraCategory}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                {/* LEFT COLUMN: Live Formula Compliance + 5 Domains + Interactive GMP Audit */}
+                <div className="lg:col-span-7 space-y-5">
+                  {/* Live Active Formula Compliance Matrix */}
+                  <div className="bg-white rounded-2xl border border-stone-200 p-5 shadow-2xs space-y-4">
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+                      <h3 className="text-sm font-bold text-stone-950 flex items-center gap-2">
+                        <ShieldCheck className="w-4 h-4 text-emerald-700 shrink-0" />
+                        <span>{L('iso_batch_checks_lbl')}</span>
+                      </h3>
+                      <span className="text-[11px] font-mono text-stone-500 truncate max-w-xs">
+                        {formulaTitle}
+                      </span>
+                    </div>
+
+                    <div className="space-y-2.5">
+                      {isoEval.checks.map((chk) => {
+                        const tone =
+                          chk.status === 'compliant'
+                            ? 'bg-emerald-50/70 border-emerald-200 text-emerald-950'
+                            : chk.status === 'attention'
+                            ? 'bg-amber-50/80 border-amber-300 text-amber-950'
+                            : 'bg-rose-50 border-rose-300 text-rose-950';
+                        const Icon =
+                          chk.status === 'compliant'
+                            ? CheckCircle2
+                            : chk.status === 'attention'
+                            ? AlertTriangle
+                            : ShieldAlert;
+                        return (
+                          <div
+                            key={chk.id}
+                            className={`p-3.5 rounded-xl border text-xs flex items-start gap-3 ${tone}`}
+                          >
+                            <Icon className="w-4 h-4 shrink-0 mt-0.5" />
+                            <div className="space-y-1 min-w-0">
+                              <div className="text-[11px] font-mono font-bold opacity-80">
+                                {chk.standardCode}
+                              </div>
+                              <div className="font-bold text-xs">
+                                {pickArEn(currentLang, chk.titleAr, chk.titleEn)}
+                              </div>
+                              <p className="text-[11px] opacity-90 leading-relaxed">
+                                {pickArEn(currentLang, chk.detailAr, chk.detailEn)}
+                              </p>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* 5 ISO 22716 Pillars SVG Progress Strip */}
+                  <div className="bg-white rounded-2xl border border-stone-200 p-5 shadow-2xs space-y-4">
+                    <h3 className="text-sm font-bold text-stone-950 flex items-center gap-2 border-b border-stone-100 pb-3">
+                      <Layers className="w-4 h-4 text-amber-700 shrink-0" />
+                      <span>{L('iso_domains_title')}</span>
+                    </h3>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                      {isoEval.auditSummary.domains.map((dom) => {
+                        const selected = isoDomainFilter === dom.id;
+                        return (
+                          <button
+                            key={dom.id}
+                            type="button"
+                            onClick={() =>
+                              setIsoDomainFilter((prev) => (prev === dom.id ? 'all' : dom.id))
+                            }
+                            className={`text-start p-3 rounded-xl border cursor-pointer transition-colors space-y-2 ${
+                              selected
+                                ? 'bg-amber-50/90 border-amber-500'
+                                : 'bg-stone-50/60 border-stone-200 hover:border-amber-300'
+                            }`}
+                          >
+                            <div className="flex items-center justify-between gap-2 text-[11px] font-mono tabular-nums">
+                              <span className="font-bold text-amber-800">{dom.clauseRange}</span>
+                              <span className="font-bold text-stone-800">
+                                {dom.passed}/{dom.total} · {dom.percent}%
+                              </span>
+                            </div>
+                            <div className="text-xs font-bold text-stone-900 leading-snug">
+                              {pickArEn(currentLang, dom.titleAr, dom.titleEn)}
+                            </div>
+                            <svg
+                              viewBox="0 0 100 4"
+                              preserveAspectRatio="none"
+                              className="w-full h-1.5 rounded-full overflow-hidden bg-stone-200"
+                              aria-hidden="true"
+                            >
+                              <rect
+                                x={0}
+                                y={0}
+                                width={Math.max(0, Math.min(100, dom.percent))}
+                                height={4}
+                                fill={dom.percent === 100 ? '#047857' : '#b45309'}
+                              />
+                            </svg>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Interactive ISO 22716 Audit Checklist */}
+                  <div className="bg-white rounded-2xl border border-stone-200 p-5 shadow-2xs space-y-4">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-stone-100 pb-3">
+                      <h3 className="text-sm font-bold text-stone-950 flex items-center gap-2">
+                        <ClipboardCheck className="w-4 h-4 text-amber-700 shrink-0" />
+                        <span>{L('iso_checklist_lbl')}</span>
+                      </h3>
+
+                      <div className="flex flex-wrap items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={handleMarkVisibleIsoPassed}
+                          className="px-3 py-1.5 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-[11px] font-bold flex items-center gap-1.5 cursor-pointer transition-colors whitespace-nowrap"
+                        >
+                          <Check className="w-3.5 h-3.5" />
+                          <span>{L('iso_mark_all_btn')}</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={handleResetIsoAudit}
+                          className="px-3 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 text-[11px] font-bold flex items-center gap-1.5 border border-stone-200 cursor-pointer transition-colors whitespace-nowrap"
+                        >
+                          <RotateCcw className="w-3.5 h-3.5" />
+                          <span>{L('iso_reset_audit_btn')}</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Domain & Perfume Scope Filters */}
+                    <div className="flex flex-wrap items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setIsoDomainFilter('all')}
+                        className={`px-3 py-1.5 rounded-lg text-[11px] font-bold border cursor-pointer transition-colors whitespace-nowrap ${
+                          isoDomainFilter === 'all'
+                            ? 'bg-stone-900 text-amber-200 border-stone-900'
+                            : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+                        }`}
+                      >
+                        {L('iso_filter_all')} ({ISO_22716_CHECKLIST.length})
+                      </button>
+                      {ISO_22716_DOMAINS.map((dom) => (
+                        <button
+                          key={dom.id}
+                          type="button"
+                          onClick={() => setIsoDomainFilter(dom.id)}
+                          className={`px-3 py-1.5 rounded-lg text-[11px] font-mono font-bold border cursor-pointer transition-colors whitespace-nowrap ${
+                            isoDomainFilter === dom.id
+                              ? 'bg-stone-900 text-amber-200 border-stone-900'
+                              : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+                          }`}
+                        >
+                          {dom.clauseRange}
+                        </button>
+                      ))}
+                      <button
+                        type="button"
+                        onClick={() => setIsoPerfumeOnly((v) => !v)}
+                        className={`px-3 py-1.5 rounded-lg text-[11px] font-bold border cursor-pointer transition-colors whitespace-nowrap ${
+                          isoPerfumeOnly
+                            ? 'bg-amber-800 text-white border-amber-800'
+                            : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+                        }`}
+                      >
+                        {L('iso_filter_perfume')}
+                      </button>
+                    </div>
+
+                    {/* Checklist Rows */}
+                    <div className="space-y-3">
+                      {filteredIsoChecklist.map((item) => {
+                        const state = isoStates[item.id] ?? 'pending';
+                        const rowBorder =
+                          state === 'passed'
+                            ? 'border-emerald-200 bg-emerald-50/35'
+                            : state === 'action_needed'
+                            ? 'border-rose-200 bg-rose-50/40'
+                            : 'border-stone-200 bg-stone-50/60';
+                        return (
+                          <div
+                            key={item.id}
+                            className={`p-4 rounded-xl border transition-colors space-y-2.5 ${rowBorder}`}
+                          >
+                            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                              <div className="space-y-1 min-w-0">
+                                <div className="text-[11px] font-mono text-stone-500">
+                                  <span className="font-bold text-amber-800">{item.clause}</span>
+                                  <span> · </span>
+                                  <span
+                                    className={
+                                      item.severity === 'critical'
+                                        ? 'font-bold text-rose-700'
+                                        : 'font-semibold text-stone-700'
+                                    }
+                                  >
+                                    {item.severity === 'critical'
+                                      ? L('iso_severity_critical')
+                                      : L('iso_severity_major')}
+                                  </span>
+                                </div>
+                                <h4 className="text-xs sm:text-sm font-bold text-stone-950 leading-snug">
+                                  {pickArEn(currentLang, item.titleAr, item.titleEn)}
+                                </h4>
+                                <p className="text-[11px] text-stone-600 leading-relaxed">
+                                  {pickArEn(currentLang, item.criterionAr, item.criterionEn)}
+                                </p>
+                              </div>
+
+                              <div className="flex items-center gap-1.5 shrink-0">
+                                {(
+                                  [
+                                    { id: 'passed' as const, label: L('iso_status_passed') },
+                                    { id: 'pending' as const, label: L('iso_status_pending') },
+                                    { id: 'action_needed' as const, label: L('iso_status_action') },
+                                  ] as const
+                                ).map((opt) => {
+                                  const active = state === opt.id;
+                                  const btnStyle = active
+                                    ? opt.id === 'passed'
+                                      ? 'bg-emerald-800 text-white border-emerald-800'
+                                      : opt.id === 'action_needed'
+                                      ? 'bg-rose-700 text-white border-rose-700'
+                                      : 'bg-stone-900 text-amber-200 border-stone-900'
+                                    : 'bg-white text-stone-600 border-stone-200 hover:border-stone-400';
+                                  return (
+                                    <button
+                                      key={opt.id}
+                                      type="button"
+                                      onClick={() => handleSetIsoItemState(item.id, opt.id)}
+                                      className={`px-2.5 py-1.5 rounded-lg text-[11px] font-bold border cursor-pointer transition-colors whitespace-nowrap ${btnStyle}`}
+                                    >
+                                      {opt.label}
+                                    </button>
+                                  );
+                                })}
+                              </div>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </div>
+
+                {/* RIGHT COLUMN: Batch Release Dossier (BMR / COA) + Global Limits Table */}
+                <div className="lg:col-span-5 space-y-5">
+                  {/* BMR / COA Release Card */}
+                  <div className="bg-white rounded-2xl border border-stone-200 p-5 shadow-2xs space-y-4">
+                    <h3 className="text-sm font-bold text-stone-950 flex items-center gap-2 border-b border-stone-100 pb-3">
+                      <FileCheck2 className="w-4 h-4 text-amber-700 shrink-0" />
+                      <span>{L('iso_bmr_title')}</span>
+                    </h3>
+
+                    <div className="space-y-3">
+                      <div>
+                        <label className="block text-xs font-semibold text-stone-700 mb-1">
+                          {L('iso_lot_lbl')}
+                        </label>
+                        <input
+                          type="text"
+                          value={batchLotCode}
+                          onChange={(e) => setBatchLotCode(e.target.value)}
+                          className="w-full px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 text-xs font-mono font-bold text-stone-900 focus:outline-none focus:border-amber-700"
+                        />
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-semibold text-stone-700 mb-1">
+                          {L('iso_qa_lbl')}
+                        </label>
+                        <input
+                          type="text"
+                          value={qaReviewer}
+                          onChange={(e) => setQaReviewer(e.target.value)}
+                          placeholder={isRtl ? 'مثال: د. ريم القحطاني — QC' : 'e.g. QA Formulator'}
+                          className="w-full px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 text-xs font-semibold text-stone-900 focus:outline-none focus:border-amber-700"
+                        />
+                      </div>
+
+                      <div>
+                        <div className="text-xs font-semibold text-stone-700 mb-1.5">
+                          {L('iso_pao_lbl')}
+                        </div>
+                        <div className="grid grid-cols-3 gap-2">
+                          {([6, 12, 24] as const).map((m) => (
+                            <button
+                              key={m}
+                              type="button"
+                              onClick={() => setPaoMonths(m)}
+                              className={`py-2 rounded-xl text-xs font-mono font-bold border cursor-pointer transition-colors ${
+                                paoMonths === m
+                                  ? 'bg-stone-900 text-amber-200 border-stone-900'
+                                  : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+                              }`}
+                            >
+                              {m}M
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="p-3.5 rounded-xl bg-stone-50 border border-stone-200 space-y-2 text-[11px]">
+                      <div className="flex items-center justify-between font-mono tabular-nums text-stone-700">
+                        <span>{L('total_yield_lbl')}:</span>
+                        <strong className="text-stone-950">{result.totalBatchGrams.toFixed(1)} g</strong>
+                      </div>
+                      <div className="flex items-center justify-between font-mono tabular-nums text-stone-700">
+                        <span>{L('ph_target_lbl')}:</span>
+                        <strong className="text-stone-950">
+                          {result.estimatedPhMin}–{result.estimatedPhMax}
+                        </strong>
+                      </div>
+                      <div className="pt-2 border-t border-stone-200">
+                        <div className="font-bold text-stone-700 mb-1">{L('inci_lbl')}</div>
+                        <div className="font-mono text-stone-600 leading-relaxed">
+                          {result.inciListDescending.join(', ') || '—'}
+                        </div>
+                      </div>
+                    </div>
+
+                    <motion.button
+                      type="button"
+                      onClick={handleCopyIsoDossier}
+                      whileHover={{ scale: 1.01 }}
+                      whileTap={{ scale: 0.985 }}
+                      className="w-full py-2.5 px-4 rounded-xl bg-stone-950 hover:bg-stone-800 text-amber-300 font-bold text-xs flex items-center justify-center gap-2 cursor-pointer transition-colors"
+                    >
+                      {copiedDossier ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
+                      <span>
+                        {copiedDossier ? L('iso_copied_dossier_btn') : L('iso_copy_dossier_btn')}
+                      </span>
+                    </motion.button>
+                  </div>
+
+                  {/* Global Regulatory & Microbiological Thresholds Matrix */}
+                  <div className="bg-white rounded-2xl border border-stone-200 p-5 shadow-2xs space-y-3">
+                    <div className="border-b border-stone-100 pb-3 space-y-0.5">
+                      <h3 className="text-sm font-bold text-stone-950 flex items-center gap-2">
+                        <Scale className="w-4 h-4 text-amber-700 shrink-0" />
+                        <span>{L('iso_limits_title')}</span>
+                      </h3>
+                      <p className="text-[11px] text-stone-500">{L('iso_limits_sub')}</p>
+                    </div>
+
+                    <div className="divide-y divide-stone-100">
+                      {GLOBAL_REGULATORY_LIMITS.map((spec) => (
+                        <div key={spec.id} className="py-3 first:pt-1 last:pb-1 space-y-1">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[11px] font-mono font-bold text-amber-800">
+                              {spec.standardCode}
+                            </span>
+                            <span className="text-[11px] font-mono tabular-nums font-bold text-stone-950">
+                              {spec.thresholdValue}
+                            </span>
+                          </div>
+                          <div className="text-xs font-bold text-stone-900">
+                            {pickArEn(currentLang, spec.parameterAr, spec.parameterEn)}
+                          </div>
+                          <div className="text-[11px] text-stone-600 leading-relaxed">
+                            {pickArEn(currentLang, spec.scopeAr, spec.scopeEn)}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </motion.section>
+          )}
+          {/* ===================== VIEW 5: INTEGRATED R&D LAB SIMULATORS ===================== */}
+          {subView === 'simulators' && (
+            <motion.section
+              key="simulators"
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.28, ease: LUXURY_EASE }}
+            >
+              <CosmeticSimulatorsLab
+                currentLang={currentLang}
+                formulaTitle={formulaTitle}
+                category={selectedCategory}
+                targetSkin={targetSkin}
+                result={result}
+                onApplyRecommendedPao={(pao) => {
+                  setPaoMonths(pao);
+                  setSubView('iso22716');
+                }}
+                onBackToWorkbench={() => setSubView('workbench')}
+              />
+            </motion.section>
+          )}
+
+          {/* ===================== VIEW 6: LAB EQUIPMENT, TOOLS & PACKAGING HUB ===================== */}
+          {subView === 'supplies' && (
+            <motion.section
+              key="supplies"
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.28, ease: LUXURY_EASE }}
+            >
+              <CosmeticSuppliesCatalog
+                currentLang={currentLang}
+                currencyCode={currencyCode}
+                unitCount={unitCount}
+                selectedEquipmentIds={selectedEquipmentIds}
+                selectedPackagingId={selectedPackagingId}
+                onToggleEquipment={handleToggleEquipment}
+                onSelectPackaging={(id) => {
+                  setSelectedPackagingId(id);
+                  const found = COSMETIC_LAB_SUPPLIES.find((i) => i.id === id);
+                  if (found) {
+                    onShowToast?.(pickArEn(currentLang, found.nameAr, found.nameEn));
+                  }
+                }}
+              />
             </motion.section>
           )}
         </AnimatePresence>

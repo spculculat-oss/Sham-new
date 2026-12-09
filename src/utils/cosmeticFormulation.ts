@@ -291,6 +291,74 @@ export const COSMETIC_INGREDIENTS: CosmeticIngredient[] = [
     skinSuitability: ['all', 'dry', 'sensitive', 'hair'],
     costPer100gSar: 12.0,
   },
+  {
+    id: 'aloe_vera_juice',
+    nameAr: 'عصير الألوفيرا العضوي النقي',
+    nameEn: 'Organic Aloe Barbadensis Leaf Juice',
+    inci: 'Aloe Barbadensis Leaf Juice',
+    phase: 'A',
+    solubility: 'water',
+    roleAr: 'جل نباتي مبرد ومهدئ غني بالسكريات المتعددة لتخفيف الاحمرار',
+    roleEn: 'Polysaccharide-rich botanical hydrator calming redness and heat',
+    recommendedMin: 2,
+    recommendedMax: 45,
+    defaultPct: 12,
+    optimalPhMin: 4.2,
+    optimalPhMax: 5.8,
+    skinSuitability: ['all', 'sensitive', 'oily', 'combination', 'hair'],
+    costPer100gSar: 4.8,
+  },
+  {
+    id: 'alpha_arbutin',
+    nameAr: 'ألفا أربوتين النقي للتفتيح المخبري',
+    nameEn: 'Pure Alpha-Arbutin (Brightening Active)',
+    inci: 'Alpha-Arbutin',
+    phase: 'A',
+    solubility: 'water',
+    roleAr: 'يثبط التصبغات والبقع الداكنة بأمان ضمن نطاق pH متعادل (5.0–6.5)',
+    roleEn: 'Clinical tyrosinase inhibitor brightening hyperpigmentation gently at pH 5.0–6.5',
+    recommendedMin: 0.5,
+    recommendedMax: 2.0,
+    defaultPct: 1.5,
+    optimalPhMin: 5.0,
+    optimalPhMax: 6.5,
+    skinSuitability: ['all', 'combination', 'oily', 'dry'],
+    costPer100gSar: 68.0,
+  },
+  {
+    id: 'colloidal_oat',
+    nameAr: 'مستخلص الشوفان الغروي وبيتا جلوكان',
+    nameEn: 'Colloidal Oat Beta-Glucan Extract',
+    inci: 'Avena Sativa Kernel Flour',
+    phase: 'A',
+    solubility: 'water',
+    roleAr: 'يرمم الحاجز الجلدي المتهيج ويخفف الجفاف والحكة فوراً',
+    roleEn: 'Calms compromised barriers and relieves dryness via active beta-glucans',
+    recommendedMin: 0.5,
+    recommendedMax: 3.0,
+    defaultPct: 1.5,
+    optimalPhMin: 4.5,
+    optimalPhMax: 6.5,
+    skinSuitability: ['all', 'sensitive', 'dry'],
+    costPer100gSar: 19.0,
+  },
+  {
+    id: 'xanthan_gum',
+    nameAr: 'صمغ الزانثان الشفاف (معدّل قوام)',
+    nameEn: 'Clear-Grade Xanthan Gum',
+    inci: 'Xanthan Gum',
+    phase: 'A',
+    solubility: 'water',
+    roleAr: 'يرفع اللزوجة ويثبت الطور المائي في السيروم والمستحلبات لمنع الانفصال',
+    roleEn: 'Bio-fermented rheology modifier stabilizing emulsions and clear serum viscosity',
+    recommendedMin: 0.1,
+    recommendedMax: 0.8,
+    defaultPct: 0.3,
+    optimalPhMin: 3.5,
+    optimalPhMax: 8.5,
+    skinSuitability: ['all', 'dry', 'oily', 'sensitive', 'combination', 'hair'],
+    costPer100gSar: 11.0,
+  },
 
   // Phase B: Oils, Butters & Emulsifiers
   {
@@ -429,6 +497,40 @@ export const COSMETIC_INGREDIENTS: CosmeticIngredient[] = [
     skinSuitability: ['all', 'oily', 'hair'],
     costPer100gSar: 6.0,
   },
+  {
+    id: 'caprylic_mct',
+    nameAr: 'ثلاثي جليسريد الكابريليك/كابريك (زيت خفيف)',
+    nameEn: 'Caprylic/Capric Triglyceride (Fractionated)',
+    inci: 'Caprylic/Capric Triglyceride',
+    phase: 'B',
+    solubility: 'oil',
+    roleAr: 'مطري سريع الامتصاص خالٍ من الملمس الدهني ومثالي للزيوت الجافة واللوشن',
+    roleEn: 'Featherlight non-comedogenic ester delivering dry-touch glide and high stability',
+    recommendedMin: 2,
+    recommendedMax: 40,
+    defaultPct: 6,
+    optimalPhMin: 4.0,
+    optimalPhMax: 8.0,
+    skinSuitability: ['all', 'oily', 'combination', 'sensitive', 'hair'],
+    costPer100gSar: 7.5,
+  },
+  {
+    id: 'cetyl_alcohol',
+    nameAr: 'كحول سيتيل النباتي (مثبت ومسمّك مستحلب)',
+    nameEn: 'Plant-Derived Cetyl Alcohol (Co-Emulsifier)',
+    inci: 'Cetyl Alcohol',
+    phase: 'B',
+    solubility: 'emulsifier',
+    roleAr: 'كحول دهني مطري يعزز قوام الكريم ويمنح نعومة مخملية دون تزييت',
+    roleEn: 'Fatty alcohol viscosity builder enhancing O/W emulsion structure and velvety drag',
+    recommendedMin: 1.0,
+    recommendedMax: 4.5,
+    defaultPct: 2.0,
+    optimalPhMin: 4.0,
+    optimalPhMax: 8.0,
+    skinSuitability: ['all', 'dry', 'combination', 'hair'],
+    costPer100gSar: 6.5,
+  },
 
   // Phase C: Cool-down (< 40°C), Actives, Preservative & Fragrance
   {
@@ -498,6 +600,74 @@ export const COSMETIC_INGREDIENTS: CosmeticIngredient[] = [
     optimalPhMax: 7.5,
     skinSuitability: ['all', 'dry', 'oily', 'combination', 'hair'],
     costPer100gSar: 65.0,
+  },
+  {
+    id: 'ceramide_complex',
+    nameAr: 'مركب السيراميد الحيوي (NP / AP / EOP)',
+    nameEn: 'Biomimetic Ceramide Barrier Complex',
+    inci: 'Ceramide NP, Ceramide AP, Phytosphingosine',
+    phase: 'C',
+    solubility: 'cooldown',
+    roleAr: 'يعيد بناء الحاجز الدهني للبشرة ويقلل فقدان الماء عبر البشرة (TEWL)',
+    roleEn: 'Multi-lamellar lipid matrix repairing skin barrier integrity and locking moisture',
+    recommendedMin: 1.0,
+    recommendedMax: 5.0,
+    defaultPct: 2.5,
+    optimalPhMin: 4.8,
+    optimalPhMax: 6.8,
+    skinSuitability: ['all', 'dry', 'sensitive', 'combination'],
+    costPer100gSar: 54.0,
+  },
+  {
+    id: 'vitamin_c_sap',
+    nameAr: 'فيتامين C المستقر (فوسفات أسكوربيل الصوديوم)',
+    nameEn: 'Stable Vitamin C (Sodium Ascorbyl Phosphate)',
+    inci: 'Sodium Ascorbyl Phosphate',
+    phase: 'C',
+    solubility: 'cooldown',
+    roleAr: 'مشتق فيتامين C المقاوم للأكسدة لتعزيز الكولاجين وتصفية البشرة',
+    roleEn: 'Oxidation-resistant Vitamin C derivative boosting radiance at pH 6.0–6.8',
+    recommendedMin: 1.0,
+    recommendedMax: 5.0,
+    defaultPct: 3.0,
+    optimalPhMin: 5.8,
+    optimalPhMax: 6.8,
+    skinSuitability: ['all', 'oily', 'combination', 'dry'],
+    costPer100gSar: 42.0,
+  },
+  {
+    id: 'salicylic_bha',
+    nameAr: 'حمض الساليسيليك المذاب BHA (للبشرة الدهنية)',
+    nameEn: 'Solubilized Salicylic Acid BHA (2% Grade)',
+    inci: 'Salicylic Acid',
+    phase: 'C',
+    solubility: 'cooldown',
+    roleAr: 'يقشر المسام بعمق ويقلل الرؤوس السوداء وإفراز الدهون الزائدة',
+    roleEn: 'Oil-soluble beta-hydroxy exfoliant decongesting pores cleanly at pH 3.8–4.5',
+    recommendedMin: 0.5,
+    recommendedMax: 2.0,
+    defaultPct: 1.5,
+    optimalPhMin: 3.8,
+    optimalPhMax: 4.8,
+    skinSuitability: ['oily', 'combination'],
+    costPer100gSar: 24.0,
+  },
+  {
+    id: 'citric_acid_sol',
+    nameAr: 'محلول حمض الستريك 50% (موازن الحموضة pH)',
+    nameEn: 'Citric Acid 50% Solution (pH Buffer)',
+    inci: 'Citric Acid',
+    phase: 'C',
+    solubility: 'cooldown',
+    roleAr: 'يُضاف بالقطرة في نهاية التحضير لضبط درجة الحموضة عند النطاق الحيوي للبشرة (5.0–5.5)',
+    roleEn: 'Dropwise lab acidifier calibrating final formulation pH to skin-acid mantle (5.0–5.5)',
+    recommendedMin: 0.05,
+    recommendedMax: 0.6,
+    defaultPct: 0.2,
+    optimalPhMin: 3.5,
+    optimalPhMax: 5.5,
+    skinSuitability: ['all', 'dry', 'oily', 'sensitive', 'combination', 'hair'],
+    costPer100gSar: 3.0,
   },
 ];
 
@@ -741,6 +911,90 @@ export const COSMETIC_PRESETS: CosmeticPreset[] = [
       { ingredientId: 'fragrance_blend', percent: 1.5 },
     ],
   },
+  {
+    id: 'ceramide_barrier_cream',
+    category: 'hydrating_cream',
+    nameAr: 'كريم ترميم الحاجز بالسيراميد والشوفان',
+    nameEn: 'Ceramide & Colloidal Oat Barrier Cream',
+    subtitleAr: 'مستحلب علاجي متطور بالسيراميد الثلاثي والكحول السيتيلي للبشرة الجافة والحساسة',
+    subtitleEn: 'Clinical barrier emulsion uniting Ceramide NP/AP complex, Colloidal Oat & Olivem 1000',
+    targetSkin: 'sensitive',
+    unitWeightG: 50,
+    targetPhMin: 5.0,
+    targetPhMax: 5.6,
+    mixingTempC: 75,
+    coolDownTempC: 36,
+    fragranceNoteAr: 'خالٍ من العطر المضاف — يعتمد على هيدروسول الورد الطبيعي فقط (0%)',
+    fragranceNoteEn: 'Zero added parfum (0%); gentle botanical scent solely from Damask hydrosol',
+    protocolAr: [
+      'امزج الزانثان مع الجلسرين في وعاء جاف ثم أضف الماء المقطر والألوفيرا والشوفان وسخن إلى 75° مئوية.',
+      'أذب أوليفم 1000 وكحول سيتيل مع السكوالين وكابريليك MCT عند 75° مئوية.',
+      'استحلب الطورين بالخلاط السريع 4000 RPM لمدة 3 دقائق حتى لمعان المستحلب.',
+      'بعد التبريد دون 36° مئوية أضف مركب السيراميد وفيتامين E والمادة الحافظة واضبط الـ pH عند 5.2.',
+    ],
+    protocolEn: [
+      'Disperse Xanthan Gum into Glycerin, add Deionized Water, Aloe Juice & Oat Extract, and heat to 75°C.',
+      'Melt Olivem 1000, Cetyl Alcohol, Squalane & Caprylic MCT smoothly at 75°C.',
+      'Homogenize at 4000 RPM for 3 minutes until glossy lamellar phase forms.',
+      'Cool below 36°C, fold in Ceramide Complex, Vitamin E, Preservative & adjust pH to 5.2.',
+    ],
+    lines: [
+      { ingredientId: 'distilled_water', percent: 51.0 },
+      { ingredientId: 'aloe_vera_juice', percent: 18.0 },
+      { ingredientId: 'damask_hydrosol', percent: 10.0 },
+      { ingredientId: 'glycerin', percent: 3.5 },
+      { ingredientId: 'colloidal_oat', percent: 1.5 },
+      { ingredientId: 'xanthan_gum', percent: 0.3 },
+      { ingredientId: 'olivem_1000', percent: 4.5 },
+      { ingredientId: 'cetyl_alcohol', percent: 1.5 },
+      { ingredientId: 'squalane', percent: 3.7 },
+      { ingredientId: 'caprylic_mct', percent: 2.0 },
+      { ingredientId: 'ceramide_complex', percent: 2.5 },
+      { ingredientId: 'vitamin_e', percent: 0.5 },
+      { ingredientId: 'preservative_geogard', percent: 1.0 },
+    ],
+  },
+  {
+    id: 'clarifying_bha_serum',
+    category: 'facial_serum',
+    nameAr: 'سيروم تنقية المسام بالنياسيناميد و BHA',
+    nameEn: 'Pore-Refining Niacinamide & 2% BHA Clarifying Serum',
+    subtitleAr: 'جل سيروم مائي خفيف بالألوفيرا والنياسيناميد والبانثينول لتوازن البشرة المختلطة والدهنية',
+    subtitleEn: 'Oil-free botanical gel-serum balancing sebum clarity with Aloe, B3 & Panthenol',
+    targetSkin: 'oily',
+    unitWeightG: 30,
+    targetPhMin: 4.8,
+    targetPhMax: 5.4,
+    mixingTempC: 25,
+    coolDownTempC: 25,
+    fragranceNoteAr: 'نيرولي خفيف مذاب بالبوليسوربات بنسبة 0.3% لطيفة للبشرة المختلطة',
+    fragranceNoteEn: 'Solubilized crisp neroli note at featherlight 0.3% oily-skin safe dose',
+    protocolAr: [
+      'وزّع صمغ الزانثان داخل الجلسرين حتى يتكون معجون ناعم ثم أضف الماء المقطر والألوفيرا.',
+      'أذب النياسيناميد والبانثينول في الطور المائي البارد مع التحريك الهادئ.',
+      'أذب الزيت العطري مع البوليسوربات 20 وأضفه مع BHA والمادة الحافظة.',
+      'اضبط الحموضة بمحلول الستريك إلى 4.9 ثم عبئ في زجاجة قطارة معتمة.',
+    ],
+    protocolEn: [
+      'Slurry Xanthan Gum in Glycerin, then hydrate slowly into Water and Aloe Barbadensis Juice.',
+      'Dissolve Niacinamide and D-Panthenol cleanly at ambient temperature.',
+      'Pre-solubilize fragrance in Polysorbate 20 and fold in Salicylic Acid BHA + Preservative.',
+      'Titrate pH to 4.9 with Citric Acid 50% and package in UV-shielded amber dropper vials.',
+    ],
+    lines: [
+      { ingredientId: 'distilled_water', percent: 67.2 },
+      { ingredientId: 'aloe_vera_juice', percent: 18.0 },
+      { ingredientId: 'glycerin', percent: 3.0 },
+      { ingredientId: 'niacinamide', percent: 4.0 },
+      { ingredientId: 'panthenol_b5', percent: 1.5 },
+      { ingredientId: 'xanthan_gum', percent: 0.3 },
+      { ingredientId: 'polysorbate_20', percent: 1.5 },
+      { ingredientId: 'salicylic_bha', percent: 3.0 },
+      { ingredientId: 'citric_acid_sol', percent: 0.2 },
+      { ingredientId: 'preservative_geogard', percent: 1.0 },
+      { ingredientId: 'fragrance_blend', percent: 0.3 },
+    ],
+  },
 ];
 
 // Normalize 'normal' fallback for preset targetSkin typing safety
@@ -835,7 +1089,11 @@ export function calculateCosmeticBatch(input: CosmeticBatchInput): CosmeticCalcu
     else if (ing.phase === 'B') phaseBPercent += pct;
     else phaseCPercent += pct;
 
-    if (ing.id === 'distilled_water' || ing.id === 'damask_hydrosol') {
+    if (
+      ing.id === 'distilled_water' ||
+      ing.id === 'damask_hydrosol' ||
+      ing.id === 'aloe_vera_juice'
+    ) {
       waterPercent += pct;
     }
     if (ing.solubility === 'oil') oilPercent += pct;
@@ -847,12 +1105,17 @@ export function calculateCosmeticBatch(input: CosmeticBatchInput): CosmeticCalcu
       ing.id === 'niacinamide' ||
       ing.id === 'panthenol_b5' ||
       ing.id === 'vitamin_e' ||
-      ing.id === 'silk_amino'
+      ing.id === 'silk_amino' ||
+      ing.id === 'alpha_arbutin' ||
+      ing.id === 'colloidal_oat' ||
+      ing.id === 'ceramide_complex' ||
+      ing.id === 'vitamin_c_sap' ||
+      ing.id === 'salicylic_bha'
     ) {
       activePercent += pct;
     }
 
-    if (ing.phase === 'A' || ing.id === 'preservative_geogard') {
+    if (ing.phase === 'A' || ing.id === 'preservative_geogard' || ing.id === 'citric_acid_sol' || ing.id === 'salicylic_bha') {
       phMinWeighted += ing.optimalPhMin * pct;
       phMaxWeighted += ing.optimalPhMax * pct;
       phWeightTotal += pct;

@@ -14,6 +14,7 @@ import {
   Flame,
 } from 'lucide-react';
 import { tx, Btn, type Lang } from './ui';
+import { compressCanvasToLimit } from './api';
 
 export type ColorFilterId = 'normal' | 'grayscale' | 'warm' | 'bright' | 'vintage' | 'vibrant';
 
@@ -74,6 +75,9 @@ export interface ImageCropperModalProps {
   isOpen: boolean;
   imageUrl: string;
   lang: Lang;
+  initialAspectRatio?: AspectRatio;
+  maxOutputDim?: number;
+  maxKb?: number;
   onClose: () => void;
   onApply: (croppedDataUrl: string) => void;
 }
@@ -91,6 +95,9 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
   isOpen,
   imageUrl,
   lang,
+  initialAspectRatio = 'free',
+  maxOutputDim = 1280,
+  maxKb = 420,
   onClose,
   onApply,
 }) => {
@@ -99,8 +106,9 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
   const [flipH, setFlipH] = useState<boolean>(false);
   const [flipV, setFlipV] = useState<boolean>(false);
   const [activeFilter, setActiveFilter] = useState<ColorFilterId>('normal');
-  const [aspectRatio, setAspectRatio] = useState<AspectRatio>('free');
+  const [aspectRatio, setAspectRatio] = useState<AspectRatio>(initialAspectRatio);
   const [crop, setCrop] = useState<CropBox>({ x: 5, y: 5, width: 90, height: 90 });
+  const [cropError, setCropError] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState<string | null>(null);
   const [dragStart, setDragStart] = useState<{ mouseX: number; mouseY: number; initialCrop: CropBox }>({
     mouseX: 0,
@@ -118,10 +126,11 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
       setFlipH(false);
       setFlipV(false);
       setActiveFilter('normal');
-      setAspectRatio('free');
+      setAspectRatio(initialAspectRatio);
       setCrop({ x: 5, y: 5, width: 90, height: 90 });
+      setCropError(null);
     }
-  }, [isOpen, imageUrl]);
+  }, [isOpen, imageUrl, initialAspectRatio]);
 
   // Handle aspect ratio preset changes
   const applyAspectRatio = useCallback(
@@ -170,8 +179,8 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
     []
   );
 
-  // Mouse Drag handlers for resizing or moving crop box
-  const handleMouseDown = (action: string, e: React.MouseEvent) => {
+  // Drag handlers (pointer events work on mouse + touch) with inverse rotation/flip transform
+  const handlePointerDown = (action: string, e: React.PointerEvent) => {
     e.preventDefault();
     e.stopPropagation();
     setIsDragging(action);
@@ -182,15 +191,25 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
     });
   };
 
-  const handleMouseMove = useCallback(
-    (e: MouseEvent) => {
+  const handlePointerMove = useCallback(
+    (e: PointerEvent) => {
       if (!isDragging || !containerRef.current) return;
-      const rect = containerRef.current.getBoundingClientRect();
-      const deltaX = ((e.clientX - dragStart.mouseX) / rect.width) * 100;
-      const deltaY = ((e.clientY - dragStart.mouseY) / rect.height) * 100;
+      const w = Math.max(1, containerRef.current.offsetWidth);
+      const h = Math.max(1, containerRef.current.offsetHeight);
+      const dxScreen = e.clientX - dragStart.mouseX;
+      const dyScreen = e.clientY - dragStart.mouseY;
+      const rad = (-rotation * Math.PI) / 180;
+      const cos = Math.cos(rad);
+      const sin = Math.sin(rad);
+      let dxLocal = dxScreen * cos - dyScreen * sin;
+      let dyLocal = dxScreen * sin + dyScreen * cos;
+      if (flipH) dxLocal = -dxLocal;
+      if (flipV) dyLocal = -dyLocal;
+      const deltaX = (dxLocal / w) * 100;
+      const deltaY = (dyLocal / h) * 100;
       const init = dragStart.initialCrop;
 
-      let next = { ...init };
+      const next = { ...init };
 
       if (isDragging === 'move') {
         next.x = Math.max(0, Math.min(100 - init.width, init.x + deltaX));
@@ -219,85 +238,101 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
 
       setCrop(next);
     },
-    [isDragging, dragStart]
+    [isDragging, dragStart, rotation, flipH, flipV]
   );
 
-  const handleMouseUp = useCallback(() => {
+  const handlePointerUp = useCallback(() => {
     setIsDragging(null);
   }, []);
 
   useEffect(() => {
     if (isDragging) {
-      window.addEventListener('mousemove', handleMouseMove);
-      window.addEventListener('mouseup', handleMouseUp);
+      window.addEventListener('pointermove', handlePointerMove);
+      window.addEventListener('pointerup', handlePointerUp);
+      window.addEventListener('pointercancel', handlePointerUp);
       return () => {
-        window.removeEventListener('mousemove', handleMouseMove);
-        window.removeEventListener('mouseup', handleMouseUp);
+        window.removeEventListener('pointermove', handlePointerMove);
+        window.removeEventListener('pointerup', handlePointerUp);
+        window.removeEventListener('pointercancel', handlePointerUp);
       };
     }
-  }, [isDragging, handleMouseMove, handleMouseUp]);
+  }, [isDragging, handlePointerMove, handlePointerUp]);
 
   // Execute Canvas Filter, Rotation, Flip & Crop
   const handleApplyCrop = () => {
+    setCropError(null);
     const img = new Image();
     img.crossOrigin = 'anonymous';
+    img.onerror = () => {
+      setCropError(t('تعذّر تحميل هذه الصورة للقص — جرّب رفع صورة من جهازك', 'Could not load this image for cropping — try uploading a local image'));
+    };
     img.onload = () => {
-      // Step 1: Render oriented image onto first canvas with applied rotation, flips, and color filter
-      const orientedCanvas = document.createElement('canvas');
-      const oCtx = orientedCanvas.getContext('2d');
-      if (!oCtx) return;
+      try {
+        const orientedCanvas = document.createElement('canvas');
+        const oCtx = orientedCanvas.getContext('2d');
+        if (!oCtx) return;
 
-      const isRotated90 = rotation % 180 !== 0;
-      const naturalW = img.naturalWidth || img.width;
-      const naturalH = img.naturalHeight || img.height;
-
-      orientedCanvas.width = isRotated90 ? naturalH : naturalW;
-      orientedCanvas.height = isRotated90 ? naturalW : naturalH;
-
-      oCtx.save();
-      // Apply color filter to canvas
-      const currentFilter = COLOR_FILTERS.find((f) => f.id === activeFilter);
-      if (currentFilter && currentFilter.css !== 'none') {
-        try {
-          oCtx.filter = currentFilter.css;
-        } catch {
-          // Fallback if browser doesn't support ctx.filter
+        const isRotated90 = rotation % 180 !== 0;
+        const naturalW = img.naturalWidth || img.width;
+        const naturalH = img.naturalHeight || img.height;
+        if (!naturalW || !naturalH) {
+          setCropError(t('الصورة غير صالحة للقص', 'Invalid image dimensions'));
+          return;
         }
+
+        orientedCanvas.width = isRotated90 ? naturalH : naturalW;
+        orientedCanvas.height = isRotated90 ? naturalW : naturalH;
+
+        oCtx.save();
+        oCtx.fillStyle = '#fff';
+        oCtx.fillRect(0, 0, orientedCanvas.width, orientedCanvas.height);
+        const currentFilter = COLOR_FILTERS.find((f) => f.id === activeFilter);
+        if (currentFilter && currentFilter.css !== 'none') {
+          try {
+            oCtx.filter = currentFilter.css;
+          } catch {
+            // Fallback if browser doesn't support ctx.filter
+          }
+        }
+
+        oCtx.translate(orientedCanvas.width / 2, orientedCanvas.height / 2);
+        oCtx.rotate((rotation * Math.PI) / 180);
+        oCtx.scale(flipH ? -1 : 1, flipV ? -1 : 1);
+        oCtx.drawImage(img, -naturalW / 2, -naturalH / 2);
+        oCtx.restore();
+
+        const cropPxX = Math.round((crop.x / 100) * orientedCanvas.width);
+        const cropPxY = Math.round((crop.y / 100) * orientedCanvas.height);
+        const cropPxW = Math.max(1, Math.round((crop.width / 100) * orientedCanvas.width));
+        const cropPxH = Math.max(1, Math.round((crop.height / 100) * orientedCanvas.height));
+
+        const scale = Math.min(1, maxOutputDim / Math.max(cropPxW, cropPxH));
+        const croppedCanvas = document.createElement('canvas');
+        croppedCanvas.width = Math.max(1, Math.round(cropPxW * scale));
+        croppedCanvas.height = Math.max(1, Math.round(cropPxH * scale));
+        const cCtx = croppedCanvas.getContext('2d');
+        if (!cCtx) return;
+
+        cCtx.fillStyle = '#fff';
+        cCtx.fillRect(0, 0, croppedCanvas.width, croppedCanvas.height);
+        cCtx.drawImage(
+          orientedCanvas,
+          cropPxX,
+          cropPxY,
+          cropPxW,
+          cropPxH,
+          0,
+          0,
+          croppedCanvas.width,
+          croppedCanvas.height
+        );
+
+        const resultDataUrl = compressCanvasToLimit(croppedCanvas, maxKb, 0.88);
+        onApply(resultDataUrl);
+        onClose();
+      } catch {
+        setCropError(t('المتصفح منع قص الصورة من رابط خارجي — ارفع الصورة من جهازك', 'Browser blocked cropping external image — upload from your device'));
       }
-
-      oCtx.translate(orientedCanvas.width / 2, orientedCanvas.height / 2);
-      oCtx.rotate((rotation * Math.PI) / 180);
-      oCtx.scale(flipH ? -1 : 1, flipV ? -1 : 1);
-      oCtx.drawImage(img, -naturalW / 2, -naturalH / 2);
-      oCtx.restore();
-
-      // Step 2: Crop from orientedCanvas
-      const cropPxX = Math.round((crop.x / 100) * orientedCanvas.width);
-      const cropPxY = Math.round((crop.y / 100) * orientedCanvas.height);
-      const cropPxW = Math.round((crop.width / 100) * orientedCanvas.width);
-      const cropPxH = Math.round((crop.height / 100) * orientedCanvas.height);
-
-      const croppedCanvas = document.createElement('canvas');
-      croppedCanvas.width = Math.max(1, cropPxW);
-      croppedCanvas.height = Math.max(1, cropPxH);
-      const cCtx = croppedCanvas.getContext('2d');
-      if (!cCtx) return;
-
-      cCtx.drawImage(
-        orientedCanvas,
-        cropPxX,
-        cropPxY,
-        cropPxW,
-        cropPxH,
-        0,
-        0,
-        cropPxW,
-        cropPxH
-      );
-
-      const resultDataUrl = croppedCanvas.toDataURL('image/jpeg', 0.9);
-      onApply(resultDataUrl);
-      onClose();
     };
     img.src = imageUrl;
   };
@@ -353,6 +388,11 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
               ref={imgRef}
               src={imageUrl}
               alt="Crop workspace"
+              onLoad={() => {
+                if (initialAspectRatio && initialAspectRatio !== 'free') {
+                  applyAspectRatio(initialAspectRatio);
+                }
+              }}
               style={{ filter: activeFilterCss }}
               className="max-h-[48vh] max-w-full object-contain pointer-events-none rounded-lg transition-all"
             />
@@ -377,14 +417,14 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
 
             {/* Interactive Crop Rectangle */}
             <div
-              className="absolute border-2 border-amber-400 shadow-[0_0_0_1px_rgba(0,0,0,0.5)] cursor-move"
+              className="absolute border-2 border-amber-400 shadow-[0_0_0_1px_rgba(0,0,0,0.5)] cursor-move touch-none"
               style={{
                 left: `${crop.x}%`,
                 top: `${crop.y}%`,
                 width: `${crop.width}%`,
                 height: `${crop.height}%`,
               }}
-              onMouseDown={(e) => handleMouseDown('move', e)}
+              onPointerDown={(e) => handlePointerDown('move', e)}
             >
               {/* 3x3 Rule of Thirds Grid */}
               <div className="absolute inset-0 grid grid-cols-3 grid-rows-3 pointer-events-none opacity-40">
@@ -401,20 +441,20 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
 
               {/* Corner Handles */}
               <div
-                onMouseDown={(e) => handleMouseDown('nw', e)}
-                className="absolute -top-2 -left-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nwse-resize shadow-md"
+                onPointerDown={(e) => handlePointerDown('nw', e)}
+                className="absolute -top-2 -left-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nwse-resize shadow-md touch-none"
               />
               <div
-                onMouseDown={(e) => handleMouseDown('ne', e)}
-                className="absolute -top-2 -right-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nesw-resize shadow-md"
+                onPointerDown={(e) => handlePointerDown('ne', e)}
+                className="absolute -top-2 -right-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nesw-resize shadow-md touch-none"
               />
               <div
-                onMouseDown={(e) => handleMouseDown('sw', e)}
-                className="absolute -bottom-2 -left-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nesw-resize shadow-md"
+                onPointerDown={(e) => handlePointerDown('sw', e)}
+                className="absolute -bottom-2 -left-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nesw-resize shadow-md touch-none"
               />
               <div
-                onMouseDown={(e) => handleMouseDown('se', e)}
-                className="absolute -bottom-2 -right-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nwse-resize shadow-md"
+                onPointerDown={(e) => handlePointerDown('se', e)}
+                className="absolute -bottom-2 -right-2 w-4 h-4 bg-amber-400 border border-black rounded-sm cursor-nwse-resize shadow-md touch-none"
               />
             </div>
           </div>
@@ -540,7 +580,12 @@ export const ImageCropperModal: React.FC<ImageCropperModalProps> = ({
             </div>
           </div>
 
-          {/* Row 3: Bottom Action Buttons */}
+          {/* Row 3: Error & Bottom Action Buttons */}
+          {cropError && (
+            <div className="rounded-xl border border-rose-500/40 bg-rose-950/60 px-3 py-2 text-xs text-rose-200">
+              {cropError}
+            </div>
+          )}
           <div className="flex items-center justify-between pt-2 border-t border-stone-800">
             <div className="text-[11px] text-stone-400 hidden sm:block">
               {t(

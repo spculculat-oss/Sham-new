@@ -26,10 +26,13 @@ export interface LivePinnedFormula {
   subtitle?: string;
 }
 
+export type LiveBroadcastMode = 'video' | 'audio' | 'chat';
+
 export interface LiveStreamRoom {
   streamId: string;
   title: string;
   category: string;
+  mode: LiveBroadcastMode;
   conversationId: string | null;
   host: ParticipantInfo;
   startedAt: string;
@@ -44,6 +47,7 @@ export interface LiveStreamSummary {
   streamId: string;
   title: string;
   category: string;
+  mode: LiveBroadcastMode;
   conversationId: string | null;
   host: ParticipantInfo;
   startedAt: string;
@@ -83,6 +87,10 @@ export function unregisterUserSocket(userId: string, ws: WebSocket): number {
 
 export function countUserSockets(userId: string): number {
   return userSockets.get(userId)?.size || 0;
+}
+
+export function getOnlineUserIds(): string[] {
+  return [...userSockets.keys()];
 }
 
 export function broadcastToUser(
@@ -130,6 +138,7 @@ export function summarizeLiveStream(room: LiveStreamRoom): LiveStreamSummary {
     streamId: room.streamId,
     title: room.title,
     category: room.category,
+    mode: room.mode,
     conversationId: room.conversationId,
     host: room.host,
     startedAt: room.startedAt,

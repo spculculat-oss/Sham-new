@@ -105,7 +105,7 @@ export async function connectPglite(dataDir?: string): Promise<Sql> {
   return wrap(db);
 }
 
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 
 export const SCHEMA: string[] = [
   `CREATE TABLE IF NOT EXISTS community_meta (key text PRIMARY KEY, value text NOT NULL)`,
@@ -424,6 +424,44 @@ export const SCHEMA: string[] = [
     status text NOT NULL DEFAULT 'interested',
     updated_at timestamptz NOT NULL DEFAULT now(),
     PRIMARY KEY (event_id, user_id)
+  )`,
+  /* ---- Schema v4 Live Chat rooms in Messenger & Persistent Salon Discussions ---- */
+  `ALTER TABLE conversations ADD COLUMN IF NOT EXISTS topic text NOT NULL DEFAULT ''`,
+  `ALTER TABLE conversations ADD COLUMN IF NOT EXISTS linked_group_id text`,
+  `ALTER TABLE conversations ADD COLUMN IF NOT EXISTS linked_event_id text`,
+  `ALTER TABLE conversations ADD COLUMN IF NOT EXISTS pinned_message_id text`,
+  `ALTER TABLE conversations ADD COLUMN IF NOT EXISTS is_open_lounge boolean NOT NULL DEFAULT false`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS conversations_group_uniq ON conversations (linked_group_id) WHERE linked_group_id IS NOT NULL`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS conversations_event_uniq ON conversations (linked_event_id) WHERE linked_event_id IS NOT NULL`,
+  `CREATE TABLE IF NOT EXISTS discussions (
+    id text PRIMARY KEY,
+    author_id text NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    category text NOT NULL DEFAULT 'maceration',
+    title text NOT NULL,
+    content text NOT NULL,
+    tags jsonb NOT NULL DEFAULT '[]',
+    pinned boolean NOT NULL DEFAULT false,
+    solved boolean NOT NULL DEFAULT false,
+    status text NOT NULL DEFAULT 'visible',
+    created_at timestamptz NOT NULL DEFAULT clock_timestamp()
+  )`,
+  `CREATE INDEX IF NOT EXISTS discussions_created ON discussions (pinned DESC, created_at DESC)`,
+  `CREATE TABLE IF NOT EXISTS discussion_replies (
+    id text PRIMARY KEY,
+    discussion_id text NOT NULL REFERENCES discussions(id) ON DELETE CASCADE,
+    author_id text NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    content text NOT NULL,
+    is_accepted boolean NOT NULL DEFAULT false,
+    status text NOT NULL DEFAULT 'visible',
+    created_at timestamptz NOT NULL DEFAULT clock_timestamp()
+  )`,
+  `CREATE INDEX IF NOT EXISTS discussion_replies_disc ON discussion_replies (discussion_id, created_at ASC)`,
+  `CREATE TABLE IF NOT EXISTS discussion_votes (
+    target_kind text NOT NULL,
+    target_id text NOT NULL,
+    user_id text NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    created_at timestamptz NOT NULL DEFAULT now(),
+    PRIMARY KEY (target_kind, target_id, user_id)
   )`,
 ];
 

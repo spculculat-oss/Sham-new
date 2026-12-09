@@ -68,6 +68,7 @@ import {
   type AiReplyAssistResult,
   type Comment,
   type CommunityEvent,
+  type DiscussionThread,
   type Notification,
   type Post,
   type PublicUser,
@@ -3024,6 +3025,7 @@ export function PeoplePanel({
   );
   const suggestions = useLoad(() => cx<PublicUser[]>('/community/people/suggestions'));
   const upcomingEvents = useLoad(() => cx<CommunityEvent[]>('/community/events'));
+  const trendingTopics = useLoad(() => cx<DiscussionThread[]>('/community/discussions'));
   const matchmaking = useLoad(
     () => cx<AiMatchmakingResult>(`/community/ai/matchmaking?lang=${lang}`),
     [lang]
@@ -3314,23 +3316,31 @@ export function PeoplePanel({
         </div>
 
         <div className="space-y-2 text-xs">
-          {[
-            { tag: 'تعتيق_العود', title: 'المدة المثالية لتعتيق العطور الشرقية الثقيلة', replies: 6 },
-            { tag: 'نقاء_المواد', title: 'طرق كشف العود الطبيعي والمغشوش بالزيوت الخاملة', replies: 4 },
-            { tag: 'موازنة_الهرم', title: 'سر الفوحان الصيفي بين البرغموت والـ Hedione', replies: 8 },
-          ].map((topic, i) => (
-            <div
-              key={i}
-              onClick={() => go('discussions')}
-              className="p-2 rounded-xl hover:bg-stone-50 transition cursor-pointer space-y-0.5"
-            >
-              <p className="font-bold text-stone-900 line-clamp-1">{topic.title}</p>
-              <p className="text-[10px] text-stone-400 flex items-center justify-between tabular-nums">
-                <span>#{topic.tag}</span>
-                <span>{topic.replies} {t('ردود', 'replies')}</span>
-              </p>
-            </div>
-          ))}
+          {trendingTopics.loading ? (
+            <Spinner />
+          ) : !trendingTopics.data?.length ? (
+            <p className="text-[11px] text-stone-400 py-2 text-center">
+              {t('لا توجد مناقشات بعد', 'No salon discussions yet')}
+            </p>
+          ) : (
+            [...trendingTopics.data]
+              .sort((a, b) => (b.upvotes + b.repliesCount * 2) - (a.upvotes + a.repliesCount * 2))
+              .slice(0, 3)
+              .map((topic) => (
+                <button
+                  key={topic.id}
+                  type="button"
+                  onClick={() => go('discussions')}
+                  className="block w-full text-start p-2 rounded-xl hover:bg-stone-50 transition cursor-pointer space-y-0.5"
+                >
+                  <p className="font-bold text-stone-900 line-clamp-1">{topic.title}</p>
+                  <p className="text-[10px] text-stone-400 flex items-center justify-between tabular-nums">
+                    <span>#{topic.tags[0] || topic.category}</span>
+                    <span>{topic.repliesCount} {t('ردود', 'replies')}</span>
+                  </p>
+                </button>
+              ))
+          )}
         </div>
       </Card>
 
@@ -3574,6 +3584,7 @@ export function NotificationsPage({ lang, go }: { lang: Lang; go: Go }) {
       story_reaction: [`تفاعل ${who} مع قصتك العطرية ✨`, `${who} reacted to your story ✨`, ''],
       group_join: [`انضم ${who} إلى مجموعتك في مجتمع شام 👥`, `${who} joined your group 👥`, n.ref ? `groups/${n.ref}` : 'groups'],
       event_rsvp: [`أكد ${who} حضوره لفعاليتك 📅`, `${who} RSVPed to your event 📅`, 'events'],
+      discussion_reply: [`${who} أضاف رداً على موضوعك في الصالون 💬`, `${who} replied to your salon discussion 💬`, 'discussions'],
       order_paid: ['طلب جديد مدفوع في متجرك 🎉', 'A new paid order in your store 🎉', 'merchant/orders'],
       merchant_approved: ['تمت الموافقة على متجرك — مبروك! 🎉', 'Your store was approved 🎉', 'merchant'],
       merchant_rejected: ['الإدارة طلبت تعديلات على ملف متجرك', 'The administration asked for changes', 'merchant'],

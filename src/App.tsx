@@ -65,9 +65,9 @@ import { getCurrentUserSession, logoutUser } from './utils/authStorage';
 import { decodeFormulaPayload } from './utils/formulaShare';
 import { Check, X, BookmarkPlus, Calendar } from 'lucide-react';
 import { syncRecipeToAccount, trackLearning } from './community/sync';
-import { getSessionToken } from './community/api';
-import { profileFromMember, saveCurrentUserProfile } from './utils/authStorage';
-import { useSessionPick } from './community/session';
+import { cx, getSessionToken, type Me } from './community/api';
+import { profileFromMember, saveCurrentUserProfile, updateLocalUserProfile } from './utils/authStorage';
+import { setMe, useSessionPick } from './community/session';
 import { ErrorBoundary, lazyWithReload } from './utils/lazyRetry';
 import { PerfumerDesignerLab } from './components/PerfumerDesignerLab';
 import { CosmeticsStudio } from './components/CosmeticsStudio';
@@ -99,6 +99,7 @@ const S = {
   toast_welcome_tpl: { ar: '👤 مرحباً بك يا {name} في معملك الخاص!', en: '👤 Welcome {name} to your private lab!', fr: '👤 Bienvenue {name} dans votre laboratoire !', es: '👤 ¡Bienvenido {name} a tu laboratorio!', it: '👤 Benvenuto {name} nel tuo laboratorio!', de: '👤 Willkommen {name} in Ihrem Labor!', ru: '👤 Добро пожаловать, {name}, в вашу лабораторию!', zh: '👤 欢迎 {name} 来到您的私人实验室！', tr: '👤 {name}, özel laboratuvarınıza hoş geldiniz!', fa: '👤 {name} عزیز، به آزمایشگاه شخصی‌تان خوش آمدید!' },
   toast_logout: { ar: '👋 تم تسجيل الخروج بنجاح', en: '👋 Logged out successfully', fr: '👋 Déconnecté avec succès', es: '👋 Sesión cerrada con éxito', it: '👋 Disconnesso con successo', de: '👋 Erfolgreich abgemeldet', ru: '👋 Вы вышли из аккаунта', zh: '👋 已成功退出登录', tr: '👋 Başarıyla çıkış yapıldı', fa: '👋 با موفقیت از حساب خارج شدید' },
   toast_wiped: { ar: '🛡️ تم مسح كافة بياناتك وسجلاتك الشخصية نهائياً بنجاح (GDPR Cleared)', en: '🛡️ All your personal data and records permanently wiped (GDPR Cleared)', fr: '🛡️ Toutes vos données ont été effacées (RGPD)', es: '🛡️ Todos tus datos han sido borrados (GDPR)', it: '🛡️ Tutti i tuoi dati sono stati cancellati (GDPR)', de: '🛡️ Alle Ihre Daten wurden endgültig gelöscht (DSGVO)', ru: '🛡️ Все ваши данные окончательно удалены (GDPR)', zh: '🛡️ 您的所有个人数据已彻底清除（GDPR）', tr: '🛡️ Tüm verileriniz kalıcı olarak silindi (GDPR)', fa: '🛡️ همه داده‌های شخصی شما برای همیشه پاک شد (GDPR)' },
+  toast_profile_saved: { ar: '✅ تم حفظ وتحديث بيانات الملف الشخصي والغلاف', en: '✅ Profile and banner updated successfully', fr: '✅ Profil et bannière mis à jour', es: '✅ Perfil y portada actualizados', it: '✅ Profilo e copertina aggiornati', de: '✅ Profil und Banner aktualisiert', ru: '✅ Профиль и обложка обновлены', zh: '✅ 个人资料和横幅已更新', tr: '✅ Profil ve kapak güncellendi', fa: '✅ پروفایل و کاور با موفقیت به‌روزرسانی شد' },
   toast_apply_lab_tpl: { ar: '🧪 تم تطبيق تركيبة «{title}» في حاسبة التركيب والمعمل بنجاح!', en: '🧪 Formula «{title}» applied to the compounding calculator!', fr: '🧪 Formule « {title} » appliquée au calculateur !', es: '🧪 ¡Fórmula «{title}» aplicada a la calculadora!', it: '🧪 Formula «{title}» applicata al calcolatore!', de: '🧪 Formel „{title}“ in den Rechner übernommen!', ru: '🧪 Формула «{title}» применена в калькуляторе!', zh: '🧪 配方「{title}」已成功应用到调配计算器！', tr: '🧪 «{title}» formülü hesaplayıcıya uygulandı!', fa: '🧪 فرمول «{title}» با موفقیت در ماشین‌حساب اعمال شد!' },
   toast_apply_pyramid_tpl: { ar: '🔺 تم نقل نوتات «{title}» إلى حاسبة الهرم العطري بنجاح!', en: '🔺 Notes of «{title}» transferred to the pyramid calculator!', fr: '🔺 Notes de « {title} » transférées au calculateur de pyramide !', es: '🔺 ¡Notas de «{title}» transferidas a la pirámide olfativa!', it: '🔺 Note di «{title}» trasferite al calcolatore della piramide!', de: '🔺 Noten von „{title}“ in den Pyramidenrechner übertragen!', ru: '🔺 Ноты «{title}» перенесены в калькулятор пирамиды!', zh: '🔺 「{title}」的香材已成功转移到金字塔计算器！', tr: '🔺 «{title}» notaları piramit hesaplayıcısına aktarıldı!', fa: '🔺 نت‌های «{title}» به ماشین‌حساب هرم منتقل شد!' },
   toast_saved_lib_tpl: { ar: '📝 تم تدوين وحفظ «{title}» في دفتر الوصفات تلقائياً!', en: '📝 «{title}» recorded into the recipe library automatically!', fr: '📝 « {title} » enregistrée dans le carnet de recettes !', es: '📝 ¡«{title}» guardada en la libreta de recetas!', it: '📝 «{title}» salvata nella libreria delle ricette!', de: '📝 „{title}“ automatisch im Rezeptbuch gespeichert!', ru: '📝 «{title}» автоматически сохранена в книге рецептов!', zh: '📝 「{title}」已自动记入配方库！', tr: '📝 «{title}» tarif defterine kaydedildi!', fa: '📝 «{title}» به‌طور خودکار در دفتر فرمول‌ها ثبت شد!' },
@@ -629,8 +630,27 @@ export default function App() {
 
     handleUrlFormula();
     window.addEventListener('hashchange', handleUrlFormula);
+    const handleImportRecipe = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ title?: string; data?: Record<string, unknown> }>).detail;
+      if (!detail?.data) return;
+      const d = detail.data as {
+        formulation?: FormulationState;
+        pyramidNotes?: PyramidNote[];
+        notes?: string;
+        macerationDays?: number;
+      };
+      if (detail.title) setFormulaTitle(detail.title);
+      if (d.formulation) setFormulation(d.formulation);
+      if (Array.isArray(d.pyramidNotes) && d.pyramidNotes.length > 0) setPyramidNotes(d.pyramidNotes);
+      if (typeof d.notes === 'string') setFormulaNotes(d.notes);
+      if (typeof d.macerationDays === 'number') setMacerationDays(d.macerationDays);
+      setActiveTab('concentration');
+      showToast(fmt(L('toast_shared_loaded'), { title: detail.title || L('default_title') }));
+    };
+    window.addEventListener('sham-import-recipe', handleImportRecipe);
     return () => {
       window.removeEventListener('hashchange', handleUrlFormula);
+      window.removeEventListener('sham-import-recipe', handleImportRecipe);
     };
   }, []);
 
@@ -729,7 +749,24 @@ export default function App() {
   const syncCommunityUser = useCallback(() => {
     const me = communitySession.me;
     if (!me) return;
-    setCurrentUser((prev) => (prev?.id === me.id && prev.name === me.name && prev.avatar === (me.avatar || undefined) ? prev : saveCurrentUserProfile(profileFromMember(me))));
+    setCurrentUser((prev) => {
+      const unchanged =
+        prev?.id === me.id &&
+        prev.name === me.name &&
+        prev.handle === (me.handle || undefined) &&
+        prev.bio === (me.bio || undefined) &&
+        prev.craftLevel === me.craftLevel &&
+        prev.countryCode === (me.country || undefined) &&
+        prev.language === me.lang &&
+        prev.avatar === (me.avatar || undefined) &&
+        prev.cover === (me.cover || undefined);
+      if (unchanged) return prev;
+      return saveCurrentUserProfile(profileFromMember(me));
+    });
+    setProfileUser((prev) => {
+      if (!prev || prev.id !== me.id) return prev;
+      return profileFromMember(me);
+    });
   }, [communitySession.me]);
   useEffect(() => { syncCommunityUser(); }, [syncCommunityUser]);
   useEffect(() => {
@@ -1521,6 +1558,30 @@ export default function App() {
           user={profileUser}
           currentLang={currentLang}
           isAdmin={false}
+          onUpdateUser={async (updated) => {
+            let finalUser = updateLocalUserProfile(updated) || saveCurrentUserProfile(updated);
+            if (getSessionToken() && String(updated.id || '').startsWith('u_')) {
+              try {
+                const synced = await cx<Me>('/community/me', {
+                  method: 'PATCH',
+                  body: {
+                    name: updated.name,
+                    bio: updated.bio || '',
+                    craftLevel: updated.craftLevel,
+                    avatar: updated.avatar || null,
+                    cover: updated.cover || null,
+                  },
+                });
+                setMe(synced);
+                finalUser = saveCurrentUserProfile(profileFromMember(synced));
+              } catch {
+                /* keep local update even if offline */
+              }
+            }
+            setCurrentUser(finalUser);
+            setProfileUser(finalUser);
+            showToast(L('toast_profile_saved'));
+          }}
           onLogout={handleLogout}
           onClose={handleCloseProfilePage}
         />

@@ -12,6 +12,7 @@ import {
   Check,
   LogOut,
   ShieldCheck,
+  MessageCircle,
 } from 'lucide-react';
 import { cx, resizeImage, type CommunityGroup, type GroupDetail } from './api';
 import { type SessionState } from './session';
@@ -393,7 +394,13 @@ function GroupsDirectory({
                   hidden
                   onChange={async (e) => {
                     const f = e.target.files?.[0];
-                    if (f) setCover(await resizeImage(f, 1200));
+                    e.target.value = '';
+                    if (!f) return;
+                    try {
+                      setCover(await resizeImage(f, 1200, 0.82, 420));
+                    } catch (err) {
+                      toast(errorText(err, lang));
+                    }
                   }}
                 />
               </label>
@@ -435,6 +442,7 @@ function SingleGroupView({
     [groupId]
   );
   const [busyJoin, setBusyJoin] = useState(false);
+  const [busyChat, setBusyChat] = useState(false);
 
   if (loading) return <Spinner />;
   if (error || !data) {
@@ -454,6 +462,23 @@ function SingleGroupView({
 
   const { group, locked, members, posts } = data;
   const BackIcon = lang === 'ar' ? ArrowRight : ArrowLeft;
+
+  const openGroupChat = async () => {
+    if (!session.me) {
+      toast(t('سجّل دخولك أولاً للانضمام للايف شات', 'Sign in first to open Live Chat'));
+      go('login');
+      return;
+    }
+    setBusyChat(true);
+    try {
+      const { id } = await cx<{ id: string }>(`/community/groups/${group.id}/chat`, { body: {} });
+      go(`messenger/${id}`);
+    } catch (e) {
+      toast(errorText(e, lang));
+    } finally {
+      setBusyChat(false);
+    }
+  };
 
   const toggleJoin = async () => {
     if (!session.me) {
@@ -509,26 +534,39 @@ function SingleGroupView({
                 <p className="mt-1 max-w-2xl text-xs text-stone-200 line-clamp-2">{group.description}</p>
               )}
             </div>
-            {!(group.mine && group.joined) && (
-              <Btn
-                variant={group.joined ? 'soft' : 'primary'}
-                busy={busyJoin}
-                onClick={() => void toggleJoin()}
-                className="shrink-0"
-              >
-                {group.joined ? (
-                  <>
-                    <LogOut className="h-4 w-4" />
-                    {t('مغادرة المجموعة', 'Leave Group')}
-                  </>
-                ) : (
-                  <>
-                    <Plus className="h-4 w-4" />
-                    {t('انضمام للمجموعة', 'Join Group')}
-                  </>
-                )}
-              </Btn>
-            )}
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {group.joined && (
+                <Btn
+                  variant="primary"
+                  busy={busyChat}
+                  onClick={() => void openGroupChat()}
+                  className="shrink-0 bg-emerald-700 hover:bg-emerald-600"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  {t('لايف شات المجموعة', 'Group Live Chat')}
+                </Btn>
+              )}
+              {!(group.mine && group.joined) && (
+                <Btn
+                  variant={group.joined ? 'soft' : 'primary'}
+                  busy={busyJoin}
+                  onClick={() => void toggleJoin()}
+                  className="shrink-0"
+                >
+                  {group.joined ? (
+                    <>
+                      <LogOut className="h-4 w-4" />
+                      {t('مغادرة المجموعة', 'Leave Group')}
+                    </>
+                  ) : (
+                    <>
+                      <Plus className="h-4 w-4" />
+                      {t('انضمام للمجموعة', 'Join Group')}
+                    </>
+                  )}
+                </Btn>
+              )}
+            </div>
           </div>
         </div>
       </Card>
@@ -626,6 +664,18 @@ function SingleGroupView({
                   <ShieldCheck className="h-3.5 w-3.5 text-amber-700" />
                   <span>{t('المدير:', 'Admin:')} {group.creator.name}</span>
                 </button>
+              )}
+              {group.joined && (
+                <Btn
+                  small
+                  variant="soft"
+                  busy={busyChat}
+                  onClick={() => void openGroupChat()}
+                  className="mt-2 w-full justify-center text-emerald-900 bg-emerald-50 hover:bg-emerald-100"
+                >
+                  <MessageCircle className="h-3.5 w-3.5" />
+                  {t('دخول لايف شات المجموعة', 'Open Group Live Chat')}
+                </Btn>
               )}
             </div>
           </Card>

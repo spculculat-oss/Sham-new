@@ -2,12 +2,14 @@
  * «بوابتي»: the member's own space — profile (public part and private, encrypted part), saved recipes,
  * learning progress, orders, and security & privacy (password, sessions, data export, account deletion).
  */
-import { useRef, useState } from 'react';
-import { BookOpen, Camera, Download, FlaskConical, Globe2, KeyRound, Lock, LogOut, Package, ShieldCheck, Trash2, Upload, User, Users } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { BookOpen, Camera, Crop, Download, ExternalLink, FlaskConical, Globe2, Image as ImageIcon, KeyRound, Lock, LogOut, Package, RotateCcw, ShieldCheck, Trash2, Upload, User, Users } from 'lucide-react';
 import { countryOptions } from '../utils/storeCheckout';
 import { cx, resizeImage, type Learning, type Me, type Order, type Recipe } from './api';
 import { setMe, signOut, type SessionState } from './session';
 import { RecipeCard } from './SocialPortal';
+import { SCENE_CATALOG, resolveSceneSrc } from './scenes';
+import { ImageCropperModal } from './ImageCropperModal';
 import { Avatar, Btn, Card, Empty, Field, Spinner, errorText, inputClass, money, timeAgo, tx, useLoad, type Lang } from './ui';
 
 type Section = 'overview' | 'profile' | 'recipes' | 'learning' | 'orders' | 'security';
@@ -37,7 +39,7 @@ export default function UserPortal({ lang, session, section, go, toast }: Props)
       </Card>
       <div className="min-w-0">
         {current === 'overview' && <Overview lang={lang} me={me} go={go} />}
-        {current === 'profile' && <ProfileForm lang={lang} me={me} toast={toast} />}
+        {current === 'profile' && <ProfileForm lang={lang} me={me} go={go} toast={toast} />}
         {current === 'recipes' && <Recipes lang={lang} toast={toast} />}
         {current === 'learning' && <LearningList lang={lang} />}
         {current === 'orders' && <Orders lang={lang} />}
@@ -184,36 +186,249 @@ export const merchantStatus = (s: string, lang: Lang) => {
   return ({ pending: t('⏳ تحت مراجعة الإدارة', '⏳ Under review'), approved: t('✅ متجر معتمد', '✅ Approved'), rejected: t('✏️ مطلوب تعديلات', '✏️ Changes requested'), suspended: t('⛔ موقوف', '⛔ Suspended') } as Record<string, string>)[s] || s;
 };
 
-function ProfileForm({ lang, me, toast }: { lang: Lang; me: Me; toast: (s: string) => void }) {
+function ProfileForm({ lang, me, go, toast }: { lang: Lang; me: Me; go: (r: string) => void; toast: (s: string) => void }) {
   const t = tx(lang);
-  const [f, setF] = useState({ name: me.name, handle: me.handle, bio: me.bio, country: me.country, craftLevel: me.craftLevel, lang: me.lang, avatar: me.avatar, phone: me.private.phone || '', city: me.private.city || '', address: me.private.address || '' });
+  const [f, setF] = useState({
+    name: me.name,
+    handle: me.handle,
+    bio: me.bio,
+    country: me.country,
+    craftLevel: me.craftLevel,
+    lang: me.lang,
+    avatar: me.avatar,
+    cover: me.cover ?? null as string | null,
+    phone: me.private.phone || '',
+    city: me.private.city || '',
+    address: me.private.address || '',
+  });
   const [busy, setBusy] = useState(false);
+  const [cropTarget, setCropTarget] = useState<{ mode: 'avatar' | 'cover'; src: string } | null>(null);
   const file = useRef<HTMLInputElement>(null);
+  const coverFile = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    setF({
+      name: me.name,
+      handle: me.handle,
+      bio: me.bio,
+      country: me.country,
+      craftLevel: me.craftLevel,
+      lang: me.lang,
+      avatar: me.avatar,
+      cover: me.cover ?? null,
+      phone: me.private.phone || '',
+      city: me.private.city || '',
+      address: me.private.address || '',
+    });
+  }, [
+    me.name,
+    me.handle,
+    me.bio,
+    me.country,
+    me.craftLevel,
+    me.lang,
+    me.avatar,
+    me.cover,
+    me.private.phone,
+    me.private.city,
+    me.private.address,
+  ]);
+
   const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF((v) => ({ ...v, [k]: e.target.value }));
+
   const save = async () => {
+    const cleanName = f.name.trim();
+    const cleanHandle = f.handle.trim().replace(/^@/, '').toLowerCase();
+    if (cleanName.length < 2) {
+      toast(t('الاسم لازم يكون حرفين على الأقل', 'Name must be at least 2 characters'));
+      return;
+    }
+    if (!/^[a-z0-9_]{3,30}$/.test(cleanHandle)) {
+      toast(t('اسم المستخدم يجب أن يكون 3 إلى 30 حرفاً إنجليزياً أو رقماً أو _', 'Username must be 3–30 English letters, numbers, or _'));
+      return;
+    }
     setBusy(true);
     try {
-      const next = await cx<Me>('/community/me', { method: 'PATCH', body: { name: f.name, handle: f.handle, bio: f.bio, country: f.country, craftLevel: f.craftLevel, lang: f.lang, avatar: f.avatar, private: { phone: f.phone, city: f.city, address: f.address } } });
-      setMe(next); toast(t('تم حفظ ملفك ✅', 'Profile saved ✅'));
-    } catch (e) { toast(errorText(e, lang)); } finally { setBusy(false); }
+      const next = await cx<Me>('/community/me', {
+        method: 'PATCH',
+        body: {
+          name: cleanName,
+          handle: cleanHandle,
+          bio: f.bio,
+          country: f.country,
+          craftLevel: f.craftLevel,
+          lang: f.lang,
+          avatar: f.avatar,
+          cover: f.cover,
+          private: { phone: f.phone, city: f.city, address: f.address },
+        },
+      });
+      setMe(next);
+      toast(t('تم حفظ ملفك الشخصي والغلاف بنجاح ✅', 'Profile & cover saved ✅'));
+    } catch (e) {
+      toast(errorText(e, lang));
+    } finally {
+      setBusy(false);
+    }
   };
+
   return (
     <div className="space-y-4">
       <Card className="p-5">
-        <h3 className="mb-4 flex items-center gap-2 font-bold"><Globe2 className="h-4 w-4 text-amber-600" />{t('البيانات العامة — يشوفها المجتمع', 'Public — visible to the community')}</h3>
-        <div className="mb-4 flex items-center gap-4">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <h3 className="flex items-center gap-2 font-bold">
+            <Globe2 className="h-4 w-4 text-amber-600" />
+            {t('البيانات العامة — يشوفها المجتمع', 'Public — visible to the community')}
+          </h3>
+          <button
+            type="button"
+            onClick={() => go(`u/${me.handle}`)}
+            className="inline-flex items-center gap-1 rounded-xl border border-stone-200 px-3 py-1.5 text-xs font-bold text-stone-700 hover:bg-stone-50 cursor-pointer"
+          >
+            <ExternalLink className="h-3.5 w-3.5 text-amber-700" />
+            {t('معاينة صفحتك العامة', 'View public profile')}
+          </button>
+        </div>
+
+        {/* Cover / Banner Upload & Scene Selector */}
+        <div className="mb-5 rounded-2xl border border-stone-200 bg-stone-50/60 p-3">
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+            <span className="flex items-center gap-1.5 text-xs font-bold text-stone-800">
+              <ImageIcon className="h-4 w-4 text-amber-700" />
+              {t('صورة الغلاف (البانر الشخصي)', 'Profile Cover Banner')}
+            </span>
+            <div className="flex flex-wrap gap-1.5">
+              <input
+                ref={coverFile}
+                type="file"
+                accept="image/*"
+                hidden
+                onChange={async (e) => {
+                  const x = e.target.files?.[0];
+                  e.target.value = '';
+                  if (!x) return;
+                  try {
+                    const c = await resizeImage(x, 1280, 0.85, 420);
+                    setF((v) => ({ ...v, cover: c }));
+                  } catch (err) {
+                    toast(errorText(err, lang));
+                  }
+                }}
+              />
+              <Btn small variant="soft" onClick={() => coverFile.current?.click()}>
+                <Camera className="h-3.5 w-3.5" />
+                {t('رفع بانر', 'Upload banner')}
+              </Btn>
+              <Btn
+                small
+                variant="soft"
+                onClick={() => setCropTarget({ mode: 'cover', src: resolveSceneSrc(f.cover || 'scene:compounding') })}
+              >
+                <Crop className="h-3.5 w-3.5" />
+                {t('قص 16:9', 'Crop 16:9')}
+              </Btn>
+              {f.cover && (
+                <Btn small variant="ghost" onClick={() => setF((v) => ({ ...v, cover: null }))}>
+                  <RotateCcw className="h-3.5 w-3.5" />
+                  {t('افتراضي', 'Reset')}
+                </Btn>
+              )}
+            </div>
+          </div>
+          <div className="relative h-32 sm:h-40 overflow-hidden rounded-xl bg-stone-900">
+            <img
+              src={resolveSceneSrc(f.cover || 'scene:compounding')}
+              alt=""
+              onError={(e) => {
+                (e.currentTarget as HTMLImageElement).src = SCENE_CATALOG[0].src;
+              }}
+              className="h-full w-full object-cover"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          </div>
+          <div className="mt-2 flex gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+            {SCENE_CATALOG.map((sc) => (
+              <button
+                key={sc.key}
+                type="button"
+                onClick={() => setF((v) => ({ ...v, cover: sc.key }))}
+                className={`shrink-0 overflow-hidden rounded-lg border-2 cursor-pointer ${
+                  f.cover === sc.key ? 'border-amber-600 ring-1 ring-amber-300' : 'border-transparent opacity-80 hover:opacity-100'
+                }`}
+                title={lang === 'ar' ? sc.ar : sc.en}
+              >
+                <img src={sc.src} alt="" className="h-10 w-16 object-cover" />
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Avatar */}
+        <div className="mb-4 flex flex-wrap items-center gap-4">
           <Avatar user={{ id: me.id, name: f.name || me.name, avatar: f.avatar }} size={84} />
-          <input ref={file} type="file" accept="image/*" hidden onChange={async (e) => { const x = e.target.files?.[0]; e.target.value = ''; if (x) resizeImage(x, 400, 0.85).then((a) => setF((v) => ({ ...v, avatar: a }))).catch(() => toast(t('الصورة دي مش مدعومة', 'Unsupported image'))); }} />
-          <div className="flex gap-2"><Btn small variant="soft" onClick={() => file.current?.click()}><Camera className="h-4 w-4" />{t('تغيير الصورة', 'Change photo')}</Btn>{f.avatar && <Btn small variant="ghost" onClick={() => setF((v) => ({ ...v, avatar: null }))}>{t('إزالة', 'Remove')}</Btn>}</div>
+          <input
+            ref={file}
+            type="file"
+            accept="image/*"
+            hidden
+            onChange={async (e) => {
+              const x = e.target.files?.[0];
+              e.target.value = '';
+              if (!x) return;
+              try {
+                const a = await resizeImage(x, 400, 0.85, 220);
+                setF((v) => ({ ...v, avatar: a }));
+              } catch (err) {
+                toast(errorText(err, lang));
+              }
+            }}
+          />
+          <div className="flex flex-wrap gap-2">
+            <Btn small variant="soft" onClick={() => file.current?.click()}>
+              <Camera className="h-4 w-4" />
+              {t('تغيير الصورة', 'Change photo')}
+            </Btn>
+            {f.avatar && (
+              <>
+                <Btn small variant="soft" onClick={() => setCropTarget({ mode: 'avatar', src: f.avatar! })}>
+                  <Crop className="h-4 w-4" />
+                  {t('قص', 'Crop')}
+                </Btn>
+                <Btn small variant="ghost" onClick={() => setF((v) => ({ ...v, avatar: null }))}>
+                  {t('إزالة', 'Remove')}
+                </Btn>
+              </>
+            )}
+          </div>
         </div>
         <div className="grid gap-3 sm:grid-cols-2">
-          <Field label={t('الاسم', 'Name')}><input className={inputClass} value={f.name} onChange={set('name')} maxLength={60} /></Field>
-          <Field label={t('اسم المستخدم', 'Username')} hint={t('حروف إنجليزية وأرقام و _ فقط', 'Letters, numbers and _ only')}><input className={inputClass} value={f.handle} onChange={set('handle')} maxLength={30} dir="ltr" /></Field>
-          <Field label={t('الدولة', 'Country')}><select className={inputClass} value={f.country} onChange={set('country')}>{countryOptions(lang).map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}</select></Field>
-          <Field label={t('مستواك', 'Level')}><select className={inputClass} value={f.craftLevel} onChange={set('craftLevel')}>
-            <option value="hobbyist">{t('هاوي', 'Hobbyist')}</option><option value="perfumer">{t('صانع عطور', 'Perfumer')}</option><option value="master_lab">{t('معمل / مصنع', 'Lab / factory')}</option></select></Field>
+          <Field label={t('الاسم', 'Name')}>
+            <input className={inputClass} value={f.name} onChange={set('name')} maxLength={60} />
+          </Field>
+          <Field label={t('اسم المستخدم', 'Username')} hint={t('حروف إنجليزية وأرقام و _ فقط', 'Letters, numbers and _ only')}>
+            <input className={inputClass} value={f.handle} onChange={set('handle')} maxLength={30} dir="ltr" />
+          </Field>
+          <Field label={t('الدولة', 'Country')}>
+            <select className={inputClass} value={f.country} onChange={set('country')}>
+              <option value="">{t('اختر الدولة', 'Select country')}</option>
+              {countryOptions(lang).map((c) => (
+                <option key={c.code} value={c.code}>{c.name}</option>
+              ))}
+            </select>
+          </Field>
+          <Field label={t('مستواك', 'Level')}>
+            <select className={inputClass} value={f.craftLevel} onChange={set('craftLevel')}>
+              <option value="hobbyist">{t('هاوي', 'Hobbyist')}</option>
+              <option value="perfumer">{t('صانع عطور', 'Perfumer')}</option>
+              <option value="master_lab">{t('معمل / مصنع', 'Lab / factory')}</option>
+            </select>
+          </Field>
         </div>
-        <div className="mt-3"><Field label={t('نبذة عنك', 'Bio')}><textarea className={inputClass} rows={3} value={f.bio} onChange={set('bio')} maxLength={500} /></Field></div>
+        <div className="mt-3">
+          <Field label={t('نبذة عنك', 'Bio')}>
+            <textarea className={inputClass} rows={3} value={f.bio} onChange={set('bio')} maxLength={500} />
+          </Field>
+        </div>
       </Card>
       <Card className="p-5">
         <h3 className="mb-1 flex items-center gap-2 font-bold"><Lock className="h-4 w-4 text-emerald-600" />{t('بيانات خاصة — مشفّرة', 'Private — encrypted')}</h3>
@@ -225,6 +440,22 @@ function ProfileForm({ lang, me, toast }: { lang: Lang; me: Me; toast: (s: strin
         <div className="mt-3"><Field label={t('العنوان', 'Address')}><textarea className={inputClass} rows={2} value={f.address} onChange={set('address')} /></Field></div>
       </Card>
       <Btn busy={busy} onClick={() => void save()} className="w-full sm:w-auto">{t('حفظ التغييرات', 'Save changes')}</Btn>
+
+      {cropTarget && (
+        <ImageCropperModal
+          isOpen
+          imageUrl={cropTarget.src}
+          lang={lang}
+          initialAspectRatio={cropTarget.mode === 'cover' ? '16:9' : '1:1'}
+          maxOutputDim={cropTarget.mode === 'cover' ? 1280 : 400}
+          maxKb={cropTarget.mode === 'cover' ? 420 : 220}
+          onClose={() => setCropTarget(null)}
+          onApply={(cropped) => {
+            setF((v) => (cropTarget.mode === 'cover' ? { ...v, cover: cropped } : { ...v, avatar: cropped }));
+            setCropTarget(null);
+          }}
+        />
+      )}
     </div>
   );
 }

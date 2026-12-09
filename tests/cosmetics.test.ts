@@ -11,6 +11,25 @@ import {
   calculateCosmeticBatch,
   normalizeLinesTo100,
 } from '../src/utils/cosmeticFormulation';
+import {
+  ISO_22716_CHECKLIST,
+  ISO_22716_DOMAINS,
+  GLOBAL_REGULATORY_LIMITS,
+  evaluateIso22716Batch,
+  buildIso22716AuditDossierText,
+  type AuditItemState,
+} from '../src/utils/iso22716Standards';
+import {
+  simulateHlbEmulsion,
+  simulatePhTitration,
+  simulateStabilityChamber,
+  simulateSensoryProfile,
+} from '../src/utils/cosmeticLabSimulators';
+import {
+  LAB_SUPPLY_CATEGORIES,
+  COSMETIC_LAB_SUPPLIES,
+  calculateLabEquipmentAndPackagingBudget,
+} from '../src/utils/cosmeticLabSupplies';
 
 async function withServer(router: express.Router, run: (baseUrl: string) => Promise<void>) {
   const app = express();
@@ -155,6 +174,8 @@ test('CosmeticsStudio follows hygiene rules, uses motion/react animations, and i
   assert.match(studioSrc, /<MotionConfig\s+reducedMotion="user">/);
   assert.match(studioSrc, /<AnimatePresence\b/);
   assert.match(studioSrc, /layoutId="cosmetics-subtab-pill"/);
+  assert.match(studioSrc, /subView === 'iso22716'/);
+  assert.match(studioSrc, /evaluateIso22716Batch/);
 
   const appSrc = readFileSync(join(process.cwd(), 'src/App.tsx'), 'utf8');
   const headerSrc = readFileSync(join(process.cwd(), 'src/components/Header.tsx'), 'utf8');
@@ -170,4 +191,167 @@ test('CosmeticsStudio follows hygiene rules, uses motion/react animations, and i
   assert.match(footerSrc, /setActiveTab\('cosmetics'\)/);
   assert.match(homeSrc, /onNavigate\('cosmetics'\)/);
   assert.match(arSrc, /case 'cosmetics':/);
+});
+
+test('evaluateIso22716Batch handles anhydrous exemption, aqueous PET non-compliance, ISO 16128 index, and dossier export', () => {
+  assert.equal(ISO_22716_DOMAINS.length, 5);
+  assert.ok(ISO_22716_CHECKLIST.length >= 15);
+  assert.ok(GLOBAL_REGULATORY_LIMITS.length >= 6);
+
+  const states: Record<string, AuditItemState> = {};
+  for (const item of ISO_22716_CHECKLIST) {
+    states[item.id] = 'passed';
+  }
+  states['iso_17_pif'] = 'pending';
+
+  // 1. Anhydrous makhmariya gets ISO 29621 exemption
+  const balmPreset = COSMETIC_PRESETS.find((p) => p.id === 'royal_oud_makhmariya')!;
+  const balmBatch = calculateCosmeticBatch({
+    category: balmPreset.category,
+    targetSkin: balmPreset.targetSkin,
+    unitWeightG: balmPreset.unitWeightG,
+    unitCount: 5,
+    lines: balmPreset.lines,
+  });
+  const balmIso = evaluateIso22716Batch({
+    category: balmPreset.category,
+    targetSkin: balmPreset.targetSkin,
+    result: balmBatch,
+    checklistStates: states,
+  });
+  assert.equal(balmIso.microbialCategory, 'anhydrous_low_risk');
+  assert.equal(balmIso.checks.find((c) => c.id === 'iso_microbial')?.status, 'compliant');
+  assert.ok(balmIso.naturalOriginIndexPct >= 85 && balmIso.naturalOriginIndexPct <= 100);
+  assert.equal(balmIso.auditSummary.criticalBlockers, 1);
+  assert.equal(balmIso.auditSummary.passedCount, ISO_22716_CHECKLIST.length - 1);
+
+  // 2. Unpreserved cream triggers ISO 11930 non_compliant & over-IFRA catches dermal ceiling violation
+  const unsafeCream = calculateCosmeticBatch({
+    category: 'hydrating_cream',
+    targetSkin: 'sensitive',
+    unitWeightG: 50,
+    unitCount: 4,
+    lines: [
+      { ingredientId: 'distilled_water', percent: 75 },
+      { ingredientId: 'shea_butter', percent: 18 },
+      { ingredientId: 'olivem_1000', percent: 4 },
+      { ingredientId: 'fragrance_blend', percent: 3 },
+    ],
+  });
+  const creamIso = evaluateIso22716Batch({
+    category: 'hydrating_cream',
+    targetSkin: 'sensitive',
+    result: unsafeCream,
+    checklistStates: states,
+  });
+  assert.equal(creamIso.microbialCategory, 'category_2_general');
+  assert.equal(creamIso.checks.find((c) => c.id === 'iso_microbial')?.status, 'non_compliant');
+  assert.equal(creamIso.checks.find((c) => c.id === 'iso_ifra')?.status, 'non_compliant');
+
+  // 3. Dossier text formatting in ar & en
+  const dossierAr = buildIso22716AuditDossierText({
+    formulaTitle: 'مخمرية العود',
+    batchLot: 'LOT-22716-A',
+    qaReviewer: 'QA Lead',
+    paoMonths: 12,
+    result: balmBatch,
+    evaluation: balmIso,
+    lang: 'ar',
+  });
+  const dossierEn = buildIso22716AuditDossierText({
+    formulaTitle: 'Oud Balm',
+    batchLot: 'LOT-22716-A',
+    qaReviewer: 'QA Lead',
+    paoMonths: 12,
+    result: balmBatch,
+    evaluation: balmIso,
+    lang: 'en',
+  });
+  assert.match(dossierAr, /ISO 22716:2007/);
+  assert.match(dossierAr, /LOT-22716-A/);
+  assert.match(dossierEn, /IFRA Classification:/);
+  assert.match(dossierEn, /INCI:/);
+});
+
+test('cosmetic lab simulators (HLB shear, pH titration, 45C chamber, sensory radar) and lab supplies catalog work accurately', () => {
+  assert.ok(COSMETIC_INGREDIENTS.length >= 26);
+  assert.ok(COSMETIC_PRESETS.length >= 8);
+  assert.equal(LAB_SUPPLY_CATEGORIES.length, 6);
+  assert.ok(COSMETIC_LAB_SUPPLIES.length >= 20);
+
+  // Hygiene verify new studio simulator & supply views contain zero inline style= or native dialogs
+  for (const fname of ['CosmeticSimulatorsLab.tsx', 'CosmeticSuppliesCatalog.tsx']) {
+    const src = readFileSync(join(process.cwd(), 'src/components', fname), 'utf8');
+    assert.equal(/\bstyle=/.test(src), false, `${fname} must not use inline style=`);
+    assert.equal(/\b(window\.)?(confirm|prompt|alert)\s*\(/.test(src), false, `${fname} must not use native dialogs`);
+  }
+
+  const studioSrc = readFileSync(join(process.cwd(), 'src/components/CosmeticsStudio.tsx'), 'utf8');
+  assert.match(studioSrc, /subView === 'simulators'/);
+  assert.match(studioSrc, /subView === 'supplies'/);
+
+  // 1. HLB Emulsion & Shear Simulator on velvet_shea_cream
+  const creamPreset = COSMETIC_PRESETS.find((p) => p.id === 'velvet_shea_cream')!;
+  const creamBatch = calculateCosmeticBatch({
+    category: creamPreset.category,
+    targetSkin: creamPreset.targetSkin,
+    unitWeightG: creamPreset.unitWeightG,
+    unitCount: 10,
+    lines: creamPreset.lines,
+  });
+  const hlbOptimal = simulateHlbEmulsion({
+    result: creamBatch,
+    category: 'hydrating_cream',
+    homogenizerRpm: 5000,
+    shearMinutes: 5,
+    processTempC: 75,
+    coEmulsifierRatioPct: 5,
+  });
+  assert.equal(hlbOptimal.emulsionType, 'o_w_emulsion');
+  assert.ok(hlbOptimal.dropletSizeUm < 3.5);
+  assert.equal(hlbOptimal.stabilityStatus, 'optimal');
+  assert.ok(hlbOptimal.predictedViscosityCp > 1000);
+
+  // 2. pH Titration shifts upward with baseDrops and downward with acidDrops
+  const basePh = simulatePhTitration({
+    result: creamBatch,
+    acidDrops: 0,
+    baseDrops: 0,
+    targetBufferProfile: 'skin_neutral',
+  });
+  const acidifiedPh = simulatePhTitration({
+    result: creamBatch,
+    acidDrops: 12,
+    baseDrops: 0,
+    targetBufferProfile: 'aha_bha_acid',
+  });
+  assert.ok(acidifiedPh.calibratedPh < basePh.calibratedPh);
+
+  // 3. Accelerated Stability Chamber timeline & failure detection
+  const chamberPass = simulateStabilityChamber({
+    result: creamBatch,
+    category: 'hydrating_cream',
+    tempMode: '45c_accelerated',
+    centrifugeRpm: 3000,
+    packagingType: 'airless_pump',
+    inspectWeek: 12,
+  });
+  assert.equal(chamberPass.timeline.length, 13);
+  assert.equal(chamberPass.verdict, 'passed');
+
+  // 4. Sensory Radar & Absorption
+  const sensory = simulateSensoryProfile(creamBatch, 'hydrating_cream', 'dry');
+  assert.ok(sensory.axes.cushionRichness > 40);
+  assert.equal(sensory.absorptionTimeline.length, 6);
+
+  // 5. Lab Equipment CapEx & Batch Packaging Budget
+  const budget = calculateLabEquipmentAndPackagingBudget({
+    selectedEquipmentIds: ['precision_balance_001g', 'digital_ph_meter_kit'],
+    selectedPackagingId: 'pack_airless_pump_50ml',
+    unitCount: 10,
+  });
+  assert.equal(budget.selectedToolsCount, 2);
+  assert.equal(budget.equipmentCapexSar, 930);
+  assert.equal(budget.packagingUnitSar, 6.5);
+  assert.equal(budget.packagingBatchSar, 65);
 });

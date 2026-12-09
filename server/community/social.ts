@@ -715,6 +715,220 @@ export async function rsvpEvent(ctx: Ctx, userId: string, eventId: string, statu
   };
 }
 
+export async function deleteEvent(ctx: Ctx, userId: string, eventId: string) {
+  const rows = await ctx.sql.query(`DELETE FROM events WHERE id = $1 AND creator_id = $2 RETURNING id`, [eventId, userId]);
+  if (!rows.length) fail(404, 'NOT_FOUND');
+}
+
+/* -------------------------------------------- salon discussions -------------------------------------------- */
+
+export const DISCUSSION_CATEGORIES: Record<string, { ar: string; en: string }> = {
+  maceration: { ar: 'تقنيات المعمل والتعتيق', en: 'Lab & Maceration' },
+  materials: { ar: 'المواد الخام والزيوت النادرة', en: 'Raw Materials & Oils' },
+  cafe: { ar: 'قهوة العطارين واستشارات حرة', en: 'Artisan Cafe' },
+  review: { ar: 'نقد وتحليل التركيبات العطرية', en: 'Formula Reviews' },
+  sourcing: { ar: 'مصادر الشراء والزجاجات والتغليف', en: 'Sourcing & Bottles' },
+};
+
+async function hydrateDiscussions(ctx: Ctx, viewerId: string, rows: Row[]) {
+  if (!rows.length) return [];
+  const ids = rows.map((r) => r.d_id);
+  const replyRows = await ctx.sql.query(
+    `SELECT ${USER_COLUMNS}, r.id AS r_id, r.discussion_id, r.content, r.is_accepted, r.created_at AS r_created, r.author_id,
+       (SELECT count(*) FROM discussion_votes dv WHERE dv.target_kind = 'reply' AND dv.target_id = r.id)::int AS upvotes,
+       EXISTS (SELECT 1 FROM discussion_votes dv WHERE dv.target_kind = 'reply' AND dv.target_id = r.id AND dv.user_id = $1) AS user_voted
+     FROM discussion_replies r
+     JOIN users u ON u.id = r.author_id
+     LEFT JOIN merchants m ON m.user_id = u.id
+     WHERE r.discussion_id = ANY($2) AND r.status = 'visible' AND u.status = 'active'
+       AND NOT EXISTS (SELECT 1 FROM blocks b WHERE (b.blocker = $1 AND b.blocked = r.author_id) OR (b.blocker = r.author_id AND b.blocked = $1))
+     ORDER BY r.is_accepted DESC, r.created_at ASC LIMIT 250`,
+    [viewerId, ids]
+  );
+  const byDisc = new Map<string, any[]>();
+  for (const r of replyRows) {
+    const arr = byDisc.get(r.discussion_id) || [];
+    arr.push({
+      id: r.r_id,
+      author: publicUser(r),
+      mine: r.author_id === viewerId,
+      content: r.content,
+      upvotes: Number(r.upvotes || 0),
+      userVoted: Boolean(r.user_voted),
+      isAccepted: Boolean(r.is_accepted),
+      createdAt: iso(r.r_created),
+    });
+    byDisc.set(r.discussion_id, arr);
+  }
+  return rows.map((r) => {
+    const catMeta = DISCUSSION_CATEGORIES[r.category] || DISCUSSION_CATEGORIES.maceration;
+    const replies = byDisc.get(r.d_id) || [];
+    return {
+      id: r.d_id,
+      author: publicUser(r),
+      mine: r.author_id === viewerId,
+      category: r.category,
+      categoryName: catMeta,
+      title: r.title,
+      content: r.content,
+      tags: Array.isArray(r.tags) ? r.tags : [],
+      upvotes: Number(r.upvotes || 0),
+      userVoted: Boolean(r.user_voted),
+      repliesCount: Number(r.replies_count ?? replies.length),
+      solved: Boolean(r.solved),
+      pinned: Boolean(r.pinned),
+      createdAt: iso(r.d_created),
+      replies,
+    };
+  });
+}
+
+export async function listDiscussions(ctx: Ctx, viewerId: string, options: { category?: unknown; q?: unknown } = {}) {
+  const params: unknown[] = [viewerId];
+  let where = `d.status = 'visible' AND u.status = 'active'
+    AND NOT EXISTS (SELECT 1 FROM blocks b WHERE (b.blocker = $1 AND b.blocked = d.author_id) OR (b.blocker = d.author_id AND b.blocked = $1))`;
+  if (typeof options.category === 'string' && options.category !== 'all' && DISCUSSION_CATEGORIES[options.category]) {
+    params.push(options.category);
+    where += ` AND d.category = $${params.length}`;
+  }
+  if (typeof options.q === 'string' && clean(options.q, 80)) {
+    const q = `%${clean(options.q, 80).toLowerCase().replace(/[%_\\]/g, '')}%`;
+    params.push(q);
+    where += ` AND (lower(d.title) LIKE $${params.length} OR lower(d.content) LIKE $${params.length})`;
+  }
+  const rows = await ctx.sql.query(
+    `SELECT ${USER_COLUMNS}, d.id AS d_id, d.author_id, d.category, d.title, d.content, d.tags, d.pinned, d.solved, d.created_at AS d_created,
+       (SELECT count(*) FROM discussion_votes dv WHERE dv.target_kind = 'discussion' AND dv.target_id = d.id)::int AS upvotes,
+       EXISTS (SELECT 1 FROM discussion_votes dv WHERE dv.target_kind = 'discussion' AND dv.target_id = d.id AND dv.user_id = $1) AS user_voted,
+       (SELECT count(*) FROM discussion_replies r WHERE r.discussion_id = d.id AND r.status = 'visible')::int AS replies_count
+     FROM discussions d
+     JOIN users u ON u.id = d.author_id
+     LEFT JOIN merchants m ON m.user_id = u.id
+     WHERE ${where}
+     ORDER BY d.pinned DESC, d.created_at DESC LIMIT 60`,
+    params
+  );
+  return hydrateDiscussions(ctx, viewerId, rows);
+}
+
+export async function getDiscussion(ctx: Ctx, viewerId: string, discussionId: string) {
+  const rows = await ctx.sql.query(
+    `SELECT ${USER_COLUMNS}, d.id AS d_id, d.author_id, d.category, d.title, d.content, d.tags, d.pinned, d.solved, d.created_at AS d_created,
+       (SELECT count(*) FROM discussion_votes dv WHERE dv.target_kind = 'discussion' AND dv.target_id = d.id)::int AS upvotes,
+       EXISTS (SELECT 1 FROM discussion_votes dv WHERE dv.target_kind = 'discussion' AND dv.target_id = d.id AND dv.user_id = $1) AS user_voted,
+       (SELECT count(*) FROM discussion_replies r WHERE r.discussion_id = d.id AND r.status = 'visible')::int AS replies_count
+     FROM discussions d
+     JOIN users u ON u.id = d.author_id
+     LEFT JOIN merchants m ON m.user_id = u.id
+     WHERE d.id = $2 AND d.status = 'visible' AND u.status = 'active'
+       AND NOT EXISTS (SELECT 1 FROM blocks b WHERE (b.blocker = $1 AND b.blocked = d.author_id) OR (b.blocker = d.author_id AND b.blocked = $1))`,
+    [viewerId, discussionId]
+  );
+  if (!rows.length) fail(404, 'NOT_FOUND');
+  const [hydrated] = await hydrateDiscussions(ctx, viewerId, rows);
+  return hydrated;
+}
+
+export async function createDiscussion(
+  ctx: Ctx,
+  userId: string,
+  input: { title?: unknown; content?: unknown; category?: unknown; tags?: unknown }
+) {
+  const title = required(input.title, 'title', 3, 160);
+  const content = required(input.content, 'content', 3, 5000);
+  const cat = clean(input.category, 24);
+  const category = DISCUSSION_CATEGORIES[cat] ? cat : 'maceration';
+  const tags = Array.isArray(input.tags)
+    ? input.tags.map((x) => clean(String(x || ''), 32).replace(/^#/, '')).filter(Boolean).slice(0, 6)
+    : [];
+  const [{ n }] = await ctx.sql.query(
+    `SELECT count(*)::int AS n FROM discussions WHERE author_id = $1 AND created_at > now() - interval '1 day'`,
+    [userId]
+  );
+  if (n >= 15) fail(429, 'RATE_LIMITED');
+  const id = newId('disc');
+  await ctx.sql.tx(async (t) => {
+    await t.query(
+      `INSERT INTO discussions (id, author_id, category, title, content, tags) VALUES ($1,$2,$3,$4,$5,$6)`,
+      [id, userId, category, title, content, JSON.stringify(tags)]
+    );
+    await t.query(
+      `INSERT INTO discussion_votes (target_kind, target_id, user_id) VALUES ('discussion', $1, $2) ON CONFLICT DO NOTHING`,
+      [id, userId]
+    );
+  });
+  return getDiscussion(ctx, userId, id);
+}
+
+export async function deleteDiscussion(ctx: Ctx, userId: string, discussionId: string) {
+  const rows = await ctx.sql.query(
+    `UPDATE discussions SET status = 'deleted' WHERE id = $1 AND author_id = $2 RETURNING id`,
+    [discussionId, userId]
+  );
+  if (!rows.length) fail(404, 'NOT_FOUND');
+}
+
+export async function voteDiscussion(ctx: Ctx, userId: string, targetKind: 'discussion' | 'reply', targetId: string) {
+  if (targetKind === 'discussion') {
+    await getDiscussion(ctx, userId, targetId);
+  } else {
+    const [rep] = await ctx.sql.query(`SELECT discussion_id FROM discussion_replies WHERE id = $1 AND status = 'visible'`, [targetId]);
+    if (!rep) fail(404, 'NOT_FOUND');
+    await getDiscussion(ctx, userId, rep.discussion_id);
+  }
+  const [exists] = await ctx.sql.query(
+    `SELECT 1 FROM discussion_votes WHERE target_kind = $1 AND target_id = $2 AND user_id = $3`,
+    [targetKind, targetId, userId]
+  );
+  if (exists) {
+    await ctx.sql.query(
+      `DELETE FROM discussion_votes WHERE target_kind = $1 AND target_id = $2 AND user_id = $3`,
+      [targetKind, targetId, userId]
+    );
+  } else {
+    await ctx.sql.query(
+      `INSERT INTO discussion_votes (target_kind, target_id, user_id) VALUES ($1, $2, $3) ON CONFLICT DO NOTHING`,
+      [targetKind, targetId, userId]
+    );
+  }
+  const [{ n }] = await ctx.sql.query(
+    `SELECT count(*)::int AS n FROM discussion_votes WHERE target_kind = $1 AND target_id = $2`,
+    [targetKind, targetId]
+  );
+  return { id: targetId, upvotes: Number(n || 0), userVoted: !exists };
+}
+
+export async function addDiscussionReply(ctx: Ctx, userId: string, discussionId: string, contentInput: unknown) {
+  const disc = await getDiscussion(ctx, userId, discussionId);
+  const content = required(contentInput, 'content', 1, 3000);
+  const id = newId('rep');
+  await ctx.sql.query(
+    `INSERT INTO discussion_replies (id, discussion_id, author_id, content) VALUES ($1,$2,$3,$4)`,
+    [id, discussionId, userId, content]
+  );
+  await notify(ctx, disc.author.id, 'discussion_reply', userId, discussionId);
+  return getDiscussion(ctx, userId, discussionId);
+}
+
+export async function acceptDiscussionReply(ctx: Ctx, userId: string, discussionId: string, replyId: string) {
+  const [disc] = await ctx.sql.query(`SELECT id, author_id FROM discussions WHERE id = $1 AND status = 'visible'`, [discussionId]);
+  if (!disc || disc.author_id !== userId) fail(403, 'FORBIDDEN');
+  const [rep] = await ctx.sql.query(
+    `SELECT id, is_accepted FROM discussion_replies WHERE id = $1 AND discussion_id = $2 AND status = 'visible'`,
+    [replyId, discussionId]
+  );
+  if (!rep) fail(404, 'NOT_FOUND');
+  const nextAccepted = !rep.is_accepted;
+  await ctx.sql.tx(async (t) => {
+    await t.query(`UPDATE discussion_replies SET is_accepted = false WHERE discussion_id = $1`, [discussionId]);
+    if (nextAccepted) {
+      await t.query(`UPDATE discussion_replies SET is_accepted = true WHERE id = $1`, [replyId]);
+    }
+    await t.query(`UPDATE discussions SET solved = $1 WHERE id = $2`, [nextAccepted, discussionId]);
+  });
+  return getDiscussion(ctx, userId, discussionId);
+}
+
 /* -------------------------------------------- people -------------------------------------------- */
 
 const pair = (a: string, b: string) => (a < b ? [a, b] : [b, a]);

@@ -6,6 +6,7 @@
 import { BUNDLED_FX, convert, isCountry, tidy, type FxTable } from '../../src/utils/pricing';
 import type { Row, Sql } from './db';
 import { hashPassword, newId, newToken, tokenHash, verifyPassword, type Vault } from './crypto';
+import { countUserSockets } from './realtimeHub';
 
 export interface Ctx { sql: Sql; vault: Vault; fx?: () => Promise<FxTable>; now?: () => Date }
 
@@ -54,7 +55,7 @@ export function sceneOrImage(value: unknown, maxKb = 450): string | null {
 
 export interface PublicUser {
   id: string; handle: string; name: string; avatar: string | null; cover: string | null; bio: string; country: string;
-  craftLevel: string; role: string; merchant?: { slug: string; storeName: string } | null; online: boolean; lastSeen: string;
+  craftLevel: string; role: string; merchant?: { slug: string; storeName: string } | null; online: boolean; lastSeen: string; createdAt?: string | null;
 }
 const ONLINE_MS = 2 * 60_000;
 export function publicUser(row: Row): PublicUser {
@@ -63,7 +64,8 @@ export function publicUser(row: Row): PublicUser {
     id: row.id, handle: row.handle, name: row.name, avatar: row.avatar || null, cover: row.cover || null, bio: row.bio || '', country: row.country || '',
     craftLevel: row.craft_level || 'hobbyist', role: row.role,
     merchant: row.m_slug && row.m_status === 'approved' ? { slug: row.m_slug, storeName: row.m_store } : null,
-    online: Date.now() - lastSeen.getTime() < ONLINE_MS, lastSeen: lastSeen.toISOString(),
+    online: countUserSockets(row.id) > 0 || Date.now() - lastSeen.getTime() < ONLINE_MS, lastSeen: lastSeen.toISOString(),
+    createdAt: iso(row.created_at),
   };
 }
 /** SELECT list for a user + their approved store (alias u, merchants m). */
@@ -199,7 +201,15 @@ export async function updateProfile(ctx: Ctx, userId: string, input: Record<stri
   }
   if (input.private !== undefined) {
     const p = (input.private || {}) as Record<string, unknown>;
-    set('private_enc', ctx.vault.sealJson({ phone: clean(p.phone, 40), city: clean(p.city, 120), address: clean(p.address, 300) }));
+    const [cur] = await ctx.sql.query(`SELECT private_enc FROM users WHERE id = $1`, [userId]);
+    const existing = ctx.vault.openJson<{ phone?: string; city?: string; address?: string }>(cur?.private_enc, {});
+    const merged: Record<string, string> = {
+      phone: p.phone !== undefined ? clean(p.phone, 40) : clean(existing.phone, 40),
+      city: p.city !== undefined ? clean(p.city, 120) : clean(existing.city, 120),
+    };
+    const addr = p.address !== undefined ? clean(p.address, 300) : clean(existing.address, 300);
+    if (addr || p.address !== undefined) merged.address = addr;
+    set('private_enc', ctx.vault.sealJson(merged));
   }
   if (sets.length) { params.push(userId); await ctx.sql.query(`UPDATE users SET ${sets.join(', ')} WHERE id = $${params.length}`, params); }
   return me(ctx, userId);

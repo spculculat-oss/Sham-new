@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   User,
   ShieldCheck,
@@ -20,25 +20,29 @@ import {
   AlertCircle,
   Trash2,
   CreditCard,
-  Smartphone,
-  Sparkles,
+  Camera,
+  Edit3,
+  Check,
+  X,
+  RotateCcw,
 } from 'lucide-react';
-import { UserProfile } from '../types/auth';
+import { CraftLevel, UserProfile } from '../types/auth';
 import { 
   getUserExperiences, getUserOrders, getUserAnalytics, updateUserAnalytics, saveUserExperience, clearUserSessionData, UserExperience 
 } from '../utils/userExperienceStore';
 import { PaymentEnvironmentModal } from './PaymentEnvironmentModal';
 import { getSavedPaymentMethods, getPaymentTransactions } from '../utils/customerPaymentVault';
 import { SupportedLanguage } from '../types/i18n';
-import { t } from '../لغات/i18n';
-import { LText, makeT, pickArEn, localeDate } from '../لغات/localize';
+import { LText, makeT, localeDate } from '../لغات/localize';
 import { uiLabel } from '../لغات/uiTextL10n';
-import { isRTL } from '../لغات/localizedContent';
+import { resizeImage } from '../community/api';
+import { SCENE_CATALOG, resolveSceneSrc } from '../community/scenes';
 
 interface UserProfilePageProps {
   user: UserProfile;
   currentLang: SupportedLanguage;
   isAdmin: boolean;
+  onUpdateUser?: (updated: UserProfile) => void | Promise<void>;
   onLogout: () => void;
   onClose: () => void;
 }
@@ -81,7 +85,7 @@ const S = {
     fa: 'خوش آمدید،',
   },
   emptyExperience: {
-    ar: 'لا توجد تجارب حتى الآن. ابدأ بحساب أولuego!',
+    ar: 'لا توجد تجارب حتى الآن. ابدأ بأول عملية حساب!',
     en: 'No experiences yet. Start with your first calculation!',
     fr: 'Aucune expérience pour le moment. Commencez avec votre premier calcul!',
     es: 'Aún no hay experiencias. ¡Comienza con tu primer cálculo!',
@@ -105,7 +109,7 @@ const S = {
     fa: 'هیچ سفارش ذخیره‌شده‌ای.',
   },
   experiences_title: {
-    ar: 'تجاربي وانشطتي recent',
+    ar: 'تجاربي وأنشطتي الأخيرة',
     en: 'My Recent Experiences & Activities',
     fr: 'Mes Expériences & Activités Récentes',
     es: 'Mis Experiencias y Actividades Recientes',
@@ -225,7 +229,7 @@ const S = {
     fa: 'فرمول‌های ذخیره‌شده',
   },
   stats_calculations: {
-    ar: 'الحسابات الم完成的',
+    ar: 'الحسابات المكتملة',
     en: 'Completed Calculations',
     fr: 'Calculs Terminés',
     es: 'Cálculos Completados',
@@ -405,8 +409,8 @@ const S = {
     fa: 'پاک کردن همه داده‌ها',
   },
   confirm_clear: {
-    ar: 'are you sure? This will delete all your experiences and orders permanently.',
-    en: 'are you sure? This will delete all your experiences and orders permanently.',
+    ar: 'هل أنت متأكد؟ سيؤدي هذا إلى حذف جميع تجاربك وطلباتك نهائياً.',
+    en: 'Are you sure? This will delete all your experiences and orders permanently.',
     fr: 'Êtes-vous sûr? Cela supprimera définitivement toutes vos expériences et commandes.',
     es: '¿Está seguro? Esto eliminará permanentemente todas sus experiencias y pedidos.',
     it: 'Sei sicuro? Questo eliminerà permanentemente tutte le tue esperienze e ordini.',
@@ -488,6 +492,24 @@ const S = {
     tr: 'Kayıtlı İşlem',
     fa: 'تراکنش‌های ثبت‌شده',
   },
+  gateways_label: { ar: 'الشبكات المعتمدة', en: 'Gateways' },
+  edit_profile: { ar: 'تعديل الملف والغلاف', en: 'Edit Profile & Banner' },
+  save_profile: { ar: 'حفظ التغييرات', en: 'Save Changes' },
+  cancel_edit: { ar: 'إلغاء', en: 'Cancel' },
+  full_name: { ar: 'الاسم', en: 'Full Name' },
+  bio_label: { ar: 'نبذة عنك', en: 'Bio' },
+  bio_placeholder: { ar: 'اكتب نبذة مختصرة عن خبرتك واهتماماتك العطرية…', en: 'Share your fragrance background and interests…' },
+  craft_level: { ar: 'مستوى الخبرة', en: 'Craft Level' },
+  craft_hobbyist: { ar: 'هاوٍ شغوف بالعطور', en: 'Hobbyist' },
+  craft_perfumer: { ar: 'صانع عطور محترف', en: 'Perfumer' },
+  craft_master: { ar: 'صاحب معمل ومصنع عطور', en: 'Master / Lab' },
+  banner_label: { ar: 'صورة الغلاف (البانر)', en: 'Cover Banner' },
+  upload_banner: { ar: 'رفع بانر', en: 'Upload Banner' },
+  remove_banner: { ar: 'استعادة الافتراضي', en: 'Reset Cover' },
+  upload_avatar: { ar: 'تغيير الصورة', en: 'Upload Photo' },
+  remove_avatar: { ar: 'إزالة الصورة', en: 'Remove Photo' },
+  err_name_short: { ar: 'الاسم يجب أن يكون حرفين على الأقل', en: 'Name must be at least 2 characters' },
+  err_invalid_image: { ar: 'الصورة غير صالحة أو حجمها كبير جداً', en: 'Invalid or unsupported image' },
 };
 
 const experienceIcons: Record<string, React.ReactNode> = {
@@ -512,17 +534,40 @@ const experienceLabels: Record<string, { ar: string; en: string; fr?: string; es
   language_changed: S.type_language,
 };
 
-export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentLang, isAdmin, onLogout, onClose }) => {
-  const rtl = isRTL(currentLang);
+export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentLang, isAdmin, onUpdateUser, onLogout, onClose }) => {
   const L = makeT(currentLang, S);
 
-  const [experiences, setExperiences] = React.useState<ReturnType<typeof getUserExperiences>>([]);
-  const [orders, setOrders] = React.useState<ReturnType<typeof getUserOrders>>([]);
-  const [analytics, setAnalytics] = React.useState<ReturnType<typeof getUserAnalytics>>(null);
-  const [confirmClear, setConfirmClear] = React.useState(false);
-  const [showPaymentVault, setShowPaymentVault] = React.useState(false);
-  const [savedMethods, setSavedMethods] = React.useState(() => getSavedPaymentMethods(user.id));
-  const [savedTxCount, setSavedTxCount] = React.useState(() => getPaymentTransactions(user.id).length);
+  const [experiences, setExperiences] = useState<ReturnType<typeof getUserExperiences>>([]);
+  const [orders, setOrders] = useState<ReturnType<typeof getUserOrders>>([]);
+  const [analytics, setAnalytics] = useState<ReturnType<typeof getUserAnalytics>>(null);
+  const [confirmClear, setConfirmClear] = useState(false);
+  const [showPaymentVault, setShowPaymentVault] = useState(false);
+  const [savedMethods, setSavedMethods] = useState(() => getSavedPaymentMethods(user.id));
+  const [savedTxCount, setSavedTxCount] = useState(() => getPaymentTransactions(user.id).length);
+
+  const [isEditing, setIsEditing] = useState(false);
+  const [savingProfile, setSavingProfile] = useState(false);
+  const [editError, setEditError] = useState<string | null>(null);
+  const [avatarFailed, setAvatarFailed] = useState(false);
+  const [draftName, setDraftName] = useState(user.name || '');
+  const [draftCraftLevel, setDraftCraftLevel] = useState<CraftLevel>(user.craftLevel || 'hobbyist');
+  const [draftBio, setDraftBio] = useState(user.bio || '');
+  const [draftAvatar, setDraftAvatar] = useState<string | undefined>(user.avatar);
+  const [draftCover, setDraftCover] = useState<string | undefined>(user.cover);
+  const avatarInputRef = useRef<HTMLInputElement>(null);
+  const coverInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    setAvatarFailed(false);
+  }, [user.avatar, draftAvatar]);
+
+  useEffect(() => {
+    setDraftName(user.name || '');
+    setDraftCraftLevel(user.craftLevel || 'hobbyist');
+    setDraftBio(user.bio || '');
+    setDraftAvatar(user.avatar);
+    setDraftCover(user.cover);
+  }, [user]);
 
   const refreshPayments = () => {
     setSavedMethods(getSavedPaymentMethods(user.id));
@@ -538,10 +583,7 @@ export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentL
     setAnalytics(anls);
     refreshPayments();
     
-    // Update last login
     updateUserAnalytics(user, 'login');
-    
-    // Re-fetch after update
     const updated = getUserAnalytics(user.id);
     setAnalytics(updated);
 
@@ -550,33 +592,39 @@ export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentL
     return () => window.removeEventListener('sham-payment-methods-updated', handleUpdate);
   }, [user.id]);
 
-  const handleAddExperience = (type: UserExperience['type'], titleAr: string, titleEn: string, descAr?: string, descEn?: string) => {
-    const exp = saveUserExperience(user, {
-      type,
-      titleAr,
-      titleEn,
-      descriptionAr: descAr,
-      descriptionEn: descEn,
-    });
-    setExperiences(prev => [exp, ...prev]);
-    updateUserAnalytics(user, eventTypeMap[type] || 'login');
-  };
+  const activeCover = isEditing ? draftCover : user.cover;
+  const activeAvatar = isEditing ? draftAvatar : user.avatar;
+  const craftLevelText =
+    (isEditing ? draftCraftLevel : user.craftLevel) === 'master_lab'
+      ? L('craft_master')
+      : (isEditing ? draftCraftLevel : user.craftLevel) === 'perfumer'
+      ? L('craft_perfumer')
+      : L('craft_hobbyist');
 
-  const eventTypeMap: Record<string, 'login' | 'formula' | 'calculation' | 'pyramid' | 'ai' | 'print'> = {
-    formula_saved: 'formula',
-    calculation_completed: 'calculation',
-    pyramid_created: 'pyramid',
-    news_viewed: 'login',
-    ai_consulted: 'ai',
-    spec_printed: 'print',
-    address_set: 'login',
-    language_changed: 'login',
-  };
-
-  const formatDescription = (descAr?: string, descEn?: string) => {
-    if (currentLang === 'ar' && descAr) return descAr;
-    if (currentLang === 'fr' && (experiences as any).fr) return (experiences as any).fr;
-    return descEn || descAr || '';
+  const handleSaveProfile = async () => {
+    const cleanName = draftName.trim();
+    if (cleanName.length < 2) {
+      setEditError(L('err_name_short'));
+      return;
+    }
+    setEditError(null);
+    setSavingProfile(true);
+    try {
+      const updated: UserProfile = {
+        ...user,
+        name: cleanName,
+        craftLevel: draftCraftLevel,
+        bio: draftBio.trim() || undefined,
+        avatar: draftAvatar || undefined,
+        cover: draftCover || undefined,
+      };
+      if (onUpdateUser) {
+        await onUpdateUser(updated);
+      }
+      setIsEditing(false);
+    } finally {
+      setSavingProfile(false);
+    }
   };
 
   return (
@@ -588,64 +636,263 @@ export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentL
         className="bg-white w-full max-w-2xl rounded-3xl shadow-2xl border border-stone-200 overflow-hidden my-4 animate-in fade-in zoom-in-95 text-stone-900"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Header */}
-        <div className="bg-gradient-to-r from-stone-900 via-stone-850 to-amber-950 text-white p-6 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-base border border-amber-500/30">
-              <User className="w-5 h-5" />
+        {/* Banner & Header */}
+        <div className="relative h-36 sm:h-44 bg-gradient-to-r from-stone-900 via-stone-850 to-amber-950 text-white overflow-hidden">
+          <img
+            src={resolveSceneSrc(activeCover || 'scene:compounding')}
+            alt=""
+            onError={(e) => {
+              (e.currentTarget as HTMLImageElement).src = SCENE_CATALOG[0].src;
+            }}
+            className="h-full w-full object-cover opacity-80"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/35 to-black/30" />
+          <div className="absolute top-4 inset-x-5 flex items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <div className="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold border border-amber-400/30 backdrop-blur">
+                <User className="w-4 h-4" />
+              </div>
+              <div>
+                <h3 className="text-base font-bold font-serif-luxury">{L('title')}</h3>
+                <p className="text-[11px] text-stone-300">{L('subtitle')}</p>
+              </div>
             </div>
-            <div>
-              <h3 className="text-lg font-bold font-serif-luxury">
-                {L('title')}
-              </h3>
-              <p className="text-[11px] text-stone-300">
-                {L('subtitle')}
-              </p>
+            <div className="flex items-center gap-2">
+              {isAdmin && (
+                <span className="px-2 py-1 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-semibold border border-emerald-500/30">
+                  {L('admin_warning')}
+                </span>
+              )}
+              <button
+                type="button"
+                onClick={onClose}
+                className="p-1.5 text-stone-300 hover:text-white rounded-lg bg-black/30 hover:bg-black/50 cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
             </div>
           </div>
-          <div className="flex items-center gap-2">
-            {isAdmin && (
-              <span className="px-2 py-1 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-semibold border border-emerald-500/30">
-                {L('admin_warning')}
-              </span>
-            )}
+
+          {onUpdateUser && !isEditing && (
             <button
-              onClick={onClose}
-              className="p-1.5 text-stone-400 hover:text-white rounded-lg cursor-pointer"
+              type="button"
+              onClick={() => {
+                setEditError(null);
+                setIsEditing(true);
+              }}
+              className="absolute bottom-3 end-4 inline-flex items-center gap-1.5 rounded-xl bg-white/90 px-3 py-1.5 text-xs font-bold text-stone-900 shadow hover:bg-white cursor-pointer"
             >
-              <Eye className="w-5 h-5" />
+              <Edit3 className="w-3.5 h-3.5 text-amber-700" />
+              {L('edit_profile')}
             </button>
-          </div>
+          )}
         </div>
 
         {/* User Info */}
-        <div className="p-6 border-b border-stone-200 bg-stone-50">
-          <div className="flex items-start gap-4">
-            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-700 text-white flex items-center justify-center font-bold text-xl shadow-md shrink-0">
-              {user.name?.charAt(0).toUpperCase() || user.email?.charAt(0).toUpperCase() || 'U'}
+        <div className="px-6 pb-5 pt-3 border-b border-stone-200 bg-stone-50">
+          <div className="flex items-end gap-4">
+            <div className="-mt-12 relative w-20 h-20 rounded-2xl border-4 border-white bg-gradient-to-br from-amber-500 to-amber-700 text-white flex items-center justify-center font-bold text-2xl shadow-lg shrink-0 overflow-hidden">
+              {activeAvatar && !avatarFailed ? (
+                <img
+                  src={activeAvatar}
+                  alt=""
+                  onError={() => setAvatarFailed(true)}
+                  className="w-full h-full object-cover"
+                />
+              ) : (
+                user.name?.charAt(0).toUpperCase() || user.email?.charAt(0).toUpperCase() || 'U'
+              )}
             </div>
-            <div className="flex-1 min-w-0">
+            <div className="flex-1 min-w-0 pt-1">
               <h4 className="font-bold text-stone-900 text-base truncate">
                 {user.name || 'Guest User'}
               </h4>
               <p className="text-xs text-stone-500 font-mono truncate">
-                {user.email}
+                {user.handle ? `@${user.handle} · ${user.email}` : user.email}
               </p>
-              <div className="flex items-center gap-3 mt-2">
-                {user.craftLevelLabelAr && (
-                  <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10px] font-medium border border-amber-200/50">
-                    {user.craftLevelLabelAr}
-                  </span>
-                )}
-                {user.avatar && (
-                  <img src={user.avatar} alt="avatar" className="object-cover rounded-full" style={{ width: 64, height: 64 }} />
-                )}
+              <div className="flex flex-wrap items-center gap-2 mt-1.5">
+                <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10px] font-semibold border border-amber-200/50">
+                  {craftLevelText}
+                </span>
                 <span className="text-[10px] text-stone-500">
                   {L('member_since')}: {localeDate(currentLang, new Date(user.createdAt || Date.now()))}
                 </span>
               </div>
             </div>
           </div>
+          {user.bio && !isEditing && (
+            <p className="mt-3 text-xs leading-relaxed text-stone-700 bg-white rounded-xl border border-stone-200/70 p-2.5">
+              {user.bio}
+            </p>
+          )}
+
+          {/* Inline Profile & Banner Editor */}
+          {isEditing && (
+            <div className="mt-4 rounded-2xl border border-amber-200 bg-white p-4 space-y-3">
+              {editError && (
+                <div className="rounded-xl bg-rose-50 border border-rose-200 px-3 py-2 text-xs font-semibold text-rose-700">
+                  {editError}
+                </div>
+              )}
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div>
+                  <label className="block text-[11px] font-bold text-stone-700 mb-1">{L('full_name')}</label>
+                  <input
+                    type="text"
+                    value={draftName}
+                    maxLength={60}
+                    onChange={(e) => setDraftName(e.target.value)}
+                    className="w-full rounded-xl border border-stone-200 px-3 py-2 text-xs focus:border-amber-500 focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[11px] font-bold text-stone-700 mb-1">{L('craft_level')}</label>
+                  <select
+                    value={draftCraftLevel}
+                    onChange={(e) => setDraftCraftLevel(e.target.value as CraftLevel)}
+                    className="w-full rounded-xl border border-stone-200 px-3 py-2 text-xs bg-white focus:border-amber-500 focus:outline-none"
+                  >
+                    <option value="hobbyist">{L('craft_hobbyist')}</option>
+                    <option value="perfumer">{L('craft_perfumer')}</option>
+                    <option value="master_lab">{L('craft_master')}</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-[11px] font-bold text-stone-700 mb-1">{L('bio_label')}</label>
+                <textarea
+                  rows={2}
+                  maxLength={500}
+                  value={draftBio}
+                  placeholder={L('bio_placeholder')}
+                  onChange={(e) => setDraftBio(e.target.value)}
+                  className="w-full rounded-xl border border-stone-200 px-3 py-2 text-xs focus:border-amber-500 focus:outline-none"
+                />
+              </div>
+
+              {/* Avatar & Banner Upload Controls */}
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                <input
+                  ref={avatarInputRef}
+                  type="file"
+                  accept="image/*"
+                  hidden
+                  onChange={async (e) => {
+                    const f = e.target.files?.[0];
+                    e.target.value = '';
+                    if (!f) return;
+                    try {
+                      const img = await resizeImage(f, 400, 0.85, 220);
+                      setDraftAvatar(img);
+                      setEditError(null);
+                    } catch {
+                      setEditError(L('err_invalid_image'));
+                    }
+                  }}
+                />
+                <input
+                  ref={coverInputRef}
+                  type="file"
+                  accept="image/*"
+                  hidden
+                  onChange={async (e) => {
+                    const f = e.target.files?.[0];
+                    e.target.value = '';
+                    if (!f) return;
+                    try {
+                      const img = await resizeImage(f, 1280, 0.85, 420);
+                      setDraftCover(img);
+                      setEditError(null);
+                    } catch {
+                      setEditError(L('err_invalid_image'));
+                    }
+                  }}
+                />
+                <button
+                  type="button"
+                  onClick={() => avatarInputRef.current?.click()}
+                  className="inline-flex items-center gap-1 rounded-xl border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-[11px] font-bold text-stone-800 hover:bg-amber-50 cursor-pointer"
+                >
+                  <Camera className="w-3.5 h-3.5 text-amber-700" />
+                  {L('upload_avatar')}
+                </button>
+                {draftAvatar && (
+                  <button
+                    type="button"
+                    onClick={() => setDraftAvatar(undefined)}
+                    className="inline-flex items-center gap-1 rounded-xl border border-stone-200 px-2.5 py-1.5 text-[11px] font-semibold text-stone-600 hover:bg-stone-100 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3 h-3" />
+                    {L('remove_avatar')}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => coverInputRef.current?.click()}
+                  className="inline-flex items-center gap-1 rounded-xl border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-[11px] font-bold text-stone-800 hover:bg-amber-50 cursor-pointer"
+                >
+                  <Camera className="w-3.5 h-3.5 text-amber-700" />
+                  {L('upload_banner')}
+                </button>
+                {draftCover && (
+                  <button
+                    type="button"
+                    onClick={() => setDraftCover(undefined)}
+                    className="inline-flex items-center gap-1 rounded-xl border border-stone-200 px-2.5 py-1.5 text-[11px] font-semibold text-stone-600 hover:bg-stone-100 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3 h-3" />
+                    {L('remove_banner')}
+                  </button>
+                )}
+              </div>
+
+              {/* Cover scene presets */}
+              <div className="flex gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+                {SCENE_CATALOG.map((sc) => (
+                  <button
+                    key={sc.key}
+                    type="button"
+                    onClick={() => setDraftCover(sc.key)}
+                    className={`shrink-0 overflow-hidden rounded-lg border-2 cursor-pointer ${
+                      draftCover === sc.key ? 'border-amber-600 ring-1 ring-amber-300' : 'border-transparent opacity-80 hover:opacity-100'
+                    }`}
+                    title={currentLang === 'ar' ? sc.ar : sc.en}
+                  >
+                    <img src={sc.src} alt="" className="h-9 w-14 object-cover" />
+                  </button>
+                ))}
+              </div>
+
+              <div className="flex justify-end gap-2 pt-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDraftName(user.name || '');
+                    setDraftCraftLevel(user.craftLevel || 'hobbyist');
+                    setDraftBio(user.bio || '');
+                    setDraftAvatar(user.avatar);
+                    setDraftCover(user.cover);
+                    setEditError(null);
+                    setIsEditing(false);
+                  }}
+                  className="px-3 py-1.5 rounded-xl border border-stone-200 text-xs font-semibold text-stone-600 hover:bg-stone-100 cursor-pointer"
+                >
+                  {L('cancel_edit')}
+                </button>
+                <button
+                  type="button"
+                  disabled={savingProfile}
+                  onClick={() => void handleSaveProfile()}
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl bg-amber-700 hover:bg-amber-800 text-white text-xs font-bold cursor-pointer disabled:opacity-60"
+                >
+                  <Check className="w-3.5 h-3.5" />
+                  {L('save_profile')}
+                </button>
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Content */}
@@ -656,7 +903,7 @@ export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentL
             <span className="text-xs text-emerald-800 font-medium">
               {L('security_badge')}
             </span>
-            <span className="ml-auto px-2 py-0.5 rounded bg-emerald-100 text-emerald-700 text-[10px] font-semibold">
+            <span className="ms-auto px-2 py-0.5 rounded bg-emerald-100 text-emerald-700 text-[10px] font-semibold">
               {L('encrypted_badge')}
             </span>
           </div>
@@ -700,7 +947,7 @@ export const UserProfilePage: React.FC<UserProfilePageProps> = ({ user, currentL
               </div>
               <div className="col-span-2 sm:col-span-1 p-2.5 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
                 <div className="space-y-0.5">
-                  <span className="text-[10px] text-stone-400 block">{currentLang === 'ar' ? 'الشبكات المعتمدة' : 'Gateways'}</span>
+                  <span className="text-[10px] text-stone-400 block">{L('gateways_label')}</span>
                   <div className="flex items-center gap-1 text-[9px] font-mono text-stone-300">
                     <span className="px-1 rounded bg-white/10 font-bold">VISA</span>
                     <span className="px-1 rounded bg-white/10 font-bold">MADA</span>

@@ -12,41 +12,18 @@ import {
   ChevronUp,
   Loader2,
   Wand2,
+  Trash2,
+  MessageCircle,
 } from 'lucide-react';
-import { Avatar, Card, tx, type Lang } from './ui';
-import { cx, type AiComposeResult, type AiReplyAssistResult, type PublicUser } from './api';
-
-import heroLuxuryImg from '../assets/images/hero_luxury_perfume_1791692409081.jpg';
-import grasseRoseImg from '../assets/images/grasse_rose_harvest_1791696039244.jpg';
-import nicheRevealImg from '../assets/images/niche_perfume_reveal_1791968798991.jpg';
-import botanicalHarvestImg from '../assets/images/botanical_harvest_raw_1791968832488.jpg';
-import labCompoundingImg from '../assets/images/perfume_lab_compounding_1791692420116.jpg';
-
-export interface DiscussionThread {
-  id: string;
-  author: Pick<PublicUser, 'id' | 'name' | 'handle' | 'avatar' | 'craftLevel' | 'online'>;
-  category: string;
-  categoryName: { ar: string; en: string };
-  title: string;
-  content: string;
-  tags: string[];
-  upvotes: number;
-  userVoted?: boolean;
-  repliesCount: number;
-  solved?: boolean;
-  pinned?: boolean;
-  createdAt: string;
-  replies: DiscussionReply[];
-}
-
-export interface DiscussionReply {
-  id: string;
-  author: Pick<PublicUser, 'id' | 'name' | 'handle' | 'avatar' | 'craftLevel'>;
-  content: string;
-  upvotes: number;
-  isAccepted?: boolean;
-  createdAt: string;
-}
+import { Avatar, Btn, Card, Empty, Sheet, Spinner, errorText, timeAgo, tx, useLoad, type Lang } from './ui';
+import {
+  cx,
+  type AiComposeResult,
+  type AiReplyAssistResult,
+  type DiscussionReply,
+  type DiscussionThread,
+} from './api';
+import type { SessionState } from './session';
 
 const CATEGORIES = [
   { id: 'all', icon: '🌟', ar: 'كل النقاشات', en: 'All Topics' },
@@ -57,153 +34,15 @@ const CATEGORIES = [
   { id: 'sourcing', icon: '🛒', ar: 'مصادر الشراء والزجاجات والتغليف', en: 'Sourcing & Bottles' },
 ];
 
-const INITIAL_THREADS: DiscussionThread[] = [
-  {
-    id: 'disc_1',
-    author: {
-      id: 'u_ahmed_shaheen',
-      name: 'الكابتن أحمد شاهين — خبير العطور',
-      handle: 'ahmed_shaheen',
-      avatar: nicheRevealImg,
-      craftLevel: 'perfumer',
-      online: true,
-    },
-    category: 'maceration',
-    categoryName: { ar: 'تقنيات المعمل والتعتيق', en: 'Lab & Maceration' },
-    title: 'نقاش فني: ما هي المدة المثالية لتعتيق العطور الشرقية الثقيلة؟ (عود، عنبر، مسك)',
-    content:
-      'الكثير من صناع العطور يتساءلون هل التعتيق لمدة شهرين كافٍ للزيوت الراتنجية مثل العود الكمبودي واللبان الجاوي؟ من واقع تجارب المعمل، أجد أن التعتيق البارد على 15 درجة مئوية لمدة 60 يوماً يعطي اندماجاً هيدروجينياً متفوقاً يمنع انفصال الزيوت عند التبريد. ما هي خبرتكم في هذا الصدد؟',
-    tags: ['تعتيق_العطور', 'دهن_العود', 'الكيمياء_العطرية'],
-    upvotes: 42,
-    repliesCount: 6,
-    solved: true,
-    pinned: true,
-    createdAt: 'منذ يومين',
-    replies: [
-      {
-        id: 'rep_1',
-        author: {
-          id: 'u_dar_sham',
-          name: 'دار شام للعطور — الحساب الرسمي',
-          handle: 'dar_sham',
-          avatar: heroLuxuryImg,
-          craftLevel: 'master_lab',
-        },
-        content:
-          'نؤيد تماماً ما تفضل به الكابتن أحمد. في دار شام، نترك دفعات العود والباتشولي حتى 75 يوماً مع تقليب أسبوعي هادئ بالموجات الصوتية (Ultrasonic Sonication) لضمان تفكك الجزيئات الكبيرة وتجانسها مع الإيثانول.',
-        upvotes: 28,
-        isAccepted: true,
-        createdAt: 'منذ يوم',
-      },
-      {
-        id: 'rep_2',
-        author: {
-          id: 'u_tariq_oud',
-          name: 'الشيخ طارق العتيبي — خبير العود المعتق',
-          handle: 'tariq_oud',
-          avatar: botanicalHarvestImg,
-          craftLevel: 'perfumer',
-        },
-        content:
-          'بالنسبة للأخشاب المعتقة تحديداً، الزجاج العسلي المعزول عن الأشعة فوق البنفسجية هو السر الأهم. أي تعرض للضوء أثناء التعتيق يفسد النوتات العليا.',
-        upvotes: 19,
-        createdAt: 'منذ 18 ساعة',
-      },
-    ],
-  },
-  {
-    id: 'disc_2',
-    author: {
-      id: 'u_nourhan',
-      name: 'م. نورهان الكردي — خبيرة التقطير',
-      handle: 'nourhan_lab',
-      avatar: grasseRoseImg,
-      craftLevel: 'perfumer',
-      online: true,
-    },
-    category: 'materials',
-    categoryName: { ar: 'المواد الخام والزيوت النادرة', en: 'Raw Materials & Oils' },
-    title: 'كيف تفرق بين دهن العود الطبيعي الصافي والمغشوش بالدوبروبيلين أو الزيوت المعدنية؟',
-    content:
-      'نظراً لانتشار الزيوت المخلوطة بمذيب DPG أو الزيوت الخاملة التي تقتل الفوحان الطبيعي، إليكم اختبار قطرة الماء واختبار التبخير على ورقة الشم (Smelling Strip): العود الطبيعي يترك هالة عطرية متصاعدة تدوم أياماً دون رائحة بلاستيكية أو دهنية ثقيلة.',
-    tags: ['غش_الزيوت', 'فحص_العود', 'نقاء_المواد'],
-    upvotes: 56,
-    repliesCount: 4,
-    solved: false,
-    pinned: true,
-    createdAt: 'منذ 3 أيام',
-    replies: [
-      {
-        id: 'rep_3',
-        author: {
-          id: 'u_layla_scents',
-          name: 'ليلى الأندلسي',
-          handle: 'layla_scents',
-          avatar: labCompoundingImg,
-          craftLevel: 'hobbyist',
-        },
-        content:
-          'اختبار ميزان الكثافة ومعامل الانكسار الضوئي (Refractometer) ساعدني جداً في كشف الزيوت المغشوشة بالزيوت المعدنية. شكراً على التوضيح المفصل!',
-        upvotes: 11,
-        createdAt: 'منذ يومين',
-      },
-    ],
-  },
-  {
-    id: 'disc_3',
-    author: {
-      id: 'u_layla_scents',
-      name: 'ليلى الأندلسي — هاوية تركيبات النيش',
-      handle: 'layla_scents',
-      avatar: labCompoundingImg,
-      craftLevel: 'hobbyist',
-      online: false,
-    },
-    category: 'review',
-    categoryName: { ar: 'نقد وتحليل التركيبات العطرية', en: 'Formula Reviews' },
-    title: 'مراجعة تركيبة عطر خريفي: برغموت + هيل + زعفران + توباكو وعنبر',
-    content:
-      'صممت تركيبة بنسبة زيت 24% وأشعر أن نوتة الهيل تسيطر في أول 15 دقيقة بشكل زائد يغطي على نعومة الزعفران. هل أقوم بتقليل الهيل من 8% إلى 4% أم أرفع نسبة البرغموت لتفتيح المقدمة؟ أنصحكم بتجربة الحاسبة في الموقع لتعديل النسب.',
-    tags: ['استشارة_تركيب', 'توباكو_وعنبر', 'موازنة_الهرم'],
-    upvotes: 23,
-    repliesCount: 3,
-    solved: false,
-    pinned: false,
-    createdAt: 'منذ 4 ساعات',
-    replies: [],
-  },
-  {
-    id: 'disc_4',
-    author: {
-      id: 'u_tariq_oud',
-      name: 'الشيخ طارق العتيبي — خبير العود المعتق',
-      handle: 'tariq_oud',
-      avatar: botanicalHarvestImg,
-      craftLevel: 'perfumer',
-      online: false,
-    },
-    category: 'cafe',
-    categoryName: { ar: 'قهوة العطارين واستشارات حرة', en: 'Artisan Cafe' },
-    title: 'سؤال الأسبوع: ما هو العطر الكلاسيكي الذي تعتبره مرجعاً في ثبات النوتات الخشبية؟',
-    content:
-      'عبر تاريخ صناعة العطور، هناك عطور أسطورية أرست معايير الثبات مثل عطور الشيبر القديمة وعطور الفوجير الخشبية. ما هو العطر الذي كان ملهمك الأول لدخول عالم صناعة العطور؟',
-    tags: ['تاريخ_العطور', 'إلهام_العطارين', 'قهوة_الصالون'],
-    upvotes: 35,
-    repliesCount: 8,
-    solved: false,
-    pinned: false,
-    createdAt: 'منذ 5 أيام',
-    replies: [],
-  },
-];
-
 export function DiscussionsPage({
   lang,
+  session,
   go,
   toast,
   onOpenMessenger,
 }: {
   lang: Lang;
+  session?: SessionState;
   go: (route: string) => void;
   toast: (s: string) => void;
   onOpenMessenger?: (userId: string) => void;
@@ -211,21 +50,38 @@ export function DiscussionsPage({
   const t = tx(lang);
   const [category, setCategory] = useState('all');
   const [search, setSearch] = useState('');
-  const [threads, setThreads] = useState<DiscussionThread[]>(INITIAL_THREADS);
+  const { data: loadedThreads, setData: setThreads, loading, error, reload } = useLoad(
+    () => cx<DiscussionThread[]>(`/community/discussions?category=${encodeURIComponent(category)}`),
+    [category]
+  );
+  const threads = loadedThreads || [];
+
   const [activeThread, setActiveThread] = useState<DiscussionThread | null>(null);
   const [showCreateModal, setShowCreateModal] = useState(false);
+  const [confirmDeleteThread, setConfirmDeleteThread] = useState<DiscussionThread | null>(null);
 
   // New discussion form
   const [newTitle, setNewTitle] = useState('');
   const [newContent, setNewContent] = useState('');
   const [newCategory, setNewCategory] = useState('maceration');
   const [newTags, setNewTags] = useState('');
+  const [busyCreate, setBusyCreate] = useState(false);
 
   // Reply & AI state
   const [replyText, setReplyText] = useState('');
+  const [busyReply, setBusyReply] = useState(false);
   const [aiThreadAssist, setAiThreadAssist] = useState<AiReplyAssistResult | null>(null);
   const [aiThreadBusy, setAiThreadBusy] = useState(false);
   const [aiComposeBusy, setAiComposeBusy] = useState(false);
+
+  const requireMember = () => {
+    if (session && !session.me) {
+      toast(t('سجّل دخولك أولاً للمشاركة في الصالون', 'Sign in first to participate'));
+      go('login');
+      return false;
+    }
+    return true;
+  };
 
   const runThreadAi = async (th: DiscussionThread) => {
     setAiThreadBusy(true);
@@ -277,95 +133,126 @@ export function DiscussionsPage({
     const matchSearch =
       !search.trim() ||
       th.title.toLowerCase().includes(search.toLowerCase()) ||
-      th.content.toLowerCase().includes(search.toLowerCase());
+      th.content.toLowerCase().includes(search.toLowerCase()) ||
+      th.tags.some((tg) => tg.toLowerCase().includes(search.toLowerCase()));
     return matchCat && matchSearch;
   });
 
-  const handleUpvote = (id: string, e?: React.MouseEvent) => {
+  const handleUpvote = async (id: string, e?: React.MouseEvent) => {
     e?.stopPropagation();
-    setThreads((prev) =>
-      prev.map((th) => {
-        if (th.id !== id) return th;
-        const voted = th.userVoted;
-        return {
-          ...th,
-          upvotes: voted ? th.upvotes - 1 : th.upvotes + 1,
-          userVoted: !voted,
-        };
-      })
-    );
-    if (activeThread?.id === id) {
-      setActiveThread((prev) =>
-        prev
-          ? {
-              ...prev,
-              upvotes: prev.userVoted ? prev.upvotes - 1 : prev.upvotes + 1,
-              userVoted: !prev.userVoted,
-            }
-          : null
+    if (!requireMember()) return;
+    try {
+      const res = await cx<{ id: string; upvotes: number; userVoted: boolean }>(
+        `/community/discussions/${encodeURIComponent(id)}/vote`,
+        { body: {} }
       );
+      setThreads((prev) =>
+        (prev || []).map((th) =>
+          th.id === id ? { ...th, upvotes: res.upvotes, userVoted: res.userVoted } : th
+        )
+      );
+      setActiveThread((prev) =>
+        prev?.id === id ? { ...prev, upvotes: res.upvotes, userVoted: res.userVoted } : prev
+      );
+    } catch (err) {
+      toast(errorText(err, lang));
     }
   };
 
-  const handleCreateDiscussion = () => {
-    if (!newTitle.trim() || !newContent.trim()) return;
-    const catObj = CATEGORIES.find((c) => c.id === newCategory) || CATEGORIES[1];
-    const newTh: DiscussionThread = {
-      id: `disc_${Date.now()}`,
-      author: {
-        id: 'me',
-        name: t('أنت (صانع عطور)', 'You (Perfumer)'),
-        handle: 'me',
-        avatar: null,
-        craftLevel: 'perfumer',
-        online: true,
-      },
-      category: newCategory,
-      categoryName: { ar: catObj.ar, en: catObj.en },
-      title: newTitle.trim(),
-      content: newContent.trim(),
-      tags: newTags
-        .split(',')
-        .map((s) => s.trim().replace(/^#/, ''))
-        .filter(Boolean),
-      upvotes: 1,
-      userVoted: true,
-      repliesCount: 0,
-      createdAt: t('الآن', 'Just now'),
-      replies: [],
-    };
-    setThreads([newTh, ...threads]);
-    setShowCreateModal(false);
-    setNewTitle('');
-    setNewContent('');
-    setNewTags('');
-    toast(t('تم نشر موضوع النقاش في الصالون العطري 🎉', 'Discussion published! 🎉'));
+  const handleReplyVote = async (replyId: string) => {
+    if (!requireMember() || !activeThread) return;
+    try {
+      const res = await cx<{ id: string; upvotes: number; userVoted: boolean }>(
+        `/community/discussion-replies/${encodeURIComponent(replyId)}/vote`,
+        { body: {} }
+      );
+      const patchReplies = (reps: DiscussionReply[]) =>
+        reps.map((r) => (r.id === replyId ? { ...r, upvotes: res.upvotes, userVoted: res.userVoted } : r));
+      const updated = { ...activeThread, replies: patchReplies(activeThread.replies) };
+      setActiveThread(updated);
+      setThreads((prev) => (prev || []).map((th) => (th.id === updated.id ? updated : th)));
+    } catch (err) {
+      toast(errorText(err, lang));
+    }
   };
 
-  const handleAddReply = () => {
-    if (!replyText.trim() || !activeThread) return;
-    const newRep: DiscussionReply = {
-      id: `rep_${Date.now()}`,
-      author: {
-        id: 'me',
-        name: t('أنت', 'You'),
-        handle: 'me',
-        avatar: null,
-        craftLevel: 'perfumer',
-      },
-      content: replyText.trim(),
-      upvotes: 0,
-      createdAt: t('الآن', 'Just now'),
-    };
-    const updated = {
-      ...activeThread,
-      replies: [...activeThread.replies, newRep],
-      repliesCount: activeThread.repliesCount + 1,
-    };
-    setActiveThread(updated);
-    setThreads((prev) => prev.map((th) => (th.id === updated.id ? updated : th)));
-    setReplyText('');
-    toast(t('تمت إضافة ردك على النقاش 💬', 'Reply added 💬'));
+  const handleAcceptReply = async (replyId: string) => {
+    if (!requireMember() || !activeThread) return;
+    try {
+      const updated = await cx<DiscussionThread>(
+        `/community/discussions/${encodeURIComponent(activeThread.id)}/replies/${encodeURIComponent(replyId)}/accept`,
+        { body: {} }
+      );
+      setActiveThread(updated);
+      setThreads((prev) => (prev || []).map((th) => (th.id === updated.id ? updated : th)));
+      toast(
+        updated.solved
+          ? t('تم اعتماد الإجابة كأفضل حل ✅', 'Solution marked as accepted ✅')
+          : t('تم إلغاء اعتماد الإجابة', 'Accepted status cleared')
+      );
+    } catch (err) {
+      toast(errorText(err, lang));
+    }
+  };
+
+  const handleCreateDiscussion = async () => {
+    if (!requireMember() || !newTitle.trim() || !newContent.trim()) return;
+    setBusyCreate(true);
+    try {
+      const tags = newTags
+        .split(',')
+        .map((s) => s.trim().replace(/^#/, ''))
+        .filter(Boolean);
+      const created = await cx<DiscussionThread>('/community/discussions', {
+        body: {
+          category: newCategory,
+          title: newTitle.trim(),
+          content: newContent.trim(),
+          tags,
+        },
+      });
+      setThreads((prev) => [created, ...(prev || [])]);
+      setShowCreateModal(false);
+      setNewTitle('');
+      setNewContent('');
+      setNewTags('');
+      toast(t('تم نشر موضوع النقاش في الصالون العطري 🎉', 'Discussion published! 🎉'));
+    } catch (err) {
+      toast(errorText(err, lang));
+    } finally {
+      setBusyCreate(false);
+    }
+  };
+
+  const handleAddReply = async () => {
+    if (!requireMember() || !replyText.trim() || !activeThread) return;
+    setBusyReply(true);
+    try {
+      const updated = await cx<DiscussionThread>(
+        `/community/discussions/${encodeURIComponent(activeThread.id)}/replies`,
+        { body: { content: replyText.trim() } }
+      );
+      setActiveThread(updated);
+      setThreads((prev) => (prev || []).map((th) => (th.id === updated.id ? updated : th)));
+      setReplyText('');
+      toast(t('تمت إضافة ردك على النقاش 💬', 'Reply added 💬'));
+    } catch (err) {
+      toast(errorText(err, lang));
+    } finally {
+      setBusyReply(false);
+    }
+  };
+
+  const handleDeleteThread = async (th: DiscussionThread) => {
+    try {
+      await cx(`/community/discussions/${encodeURIComponent(th.id)}`, { method: 'DELETE' });
+      setConfirmDeleteThread(null);
+      if (activeThread?.id === th.id) setActiveThread(null);
+      setThreads((prev) => (prev || []).filter((x) => x.id !== th.id));
+      toast(t('تم حذف النقاش', 'Discussion deleted'));
+    } catch (err) {
+      toast(errorText(err, lang));
+    }
   };
 
   return (
@@ -390,7 +277,10 @@ export function DiscussionsPage({
           </div>
           <button
             type="button"
-            onClick={() => setShowCreateModal(true)}
+            onClick={() => {
+              if (!requireMember()) return;
+              setShowCreateModal(true);
+            }}
             className="flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-amber-600 to-amber-700 px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:scale-105 hover:from-amber-500 hover:to-amber-600 cursor-pointer"
           >
             <Plus className="h-4 w-4" />
@@ -432,16 +322,25 @@ export function DiscussionsPage({
       </div>
 
       {/* Discussion List */}
+      {Boolean(error) && (
+        <p className="rounded-xl bg-rose-50 p-3 text-xs text-rose-700">
+          {errorText(error, lang)}{' '}
+          <button type="button" onClick={() => void reload()} className="underline font-bold cursor-pointer">
+            {t('إعادة المحاولة', 'Retry')}
+          </button>
+        </p>
+      )}
+
       <div className="space-y-3">
-        {!filtered.length ? (
+        {loading && !threads.length ? (
+          <Spinner />
+        ) : !filtered.length ? (
           <Card className="p-8 text-center text-stone-500">
-            <MessageSquare className="mx-auto h-12 w-12 text-stone-300" />
-            <p className="mt-2 text-sm font-bold text-stone-700">
-              {t('لا توجد نقاشات تطابق بحثك', 'No discussions found')}
-            </p>
-            <p className="mt-1 text-xs text-stone-400">
-              {t('كن أول من يطرح سؤالاً في هذا القسم!', 'Be the first to start a conversation here!')}
-            </p>
+            <Empty
+              icon={<MessageSquare className="h-12 w-12 text-stone-300" />}
+              title={t('لا توجد نقاشات تطابق بحثك', 'No discussions found')}
+              body={t('كن أول من يطرح سؤالاً في هذا القسم!', 'Be the first to start a conversation here!')}
+            />
           </Card>
         ) : (
           filtered.map((th) => (
@@ -456,18 +355,19 @@ export function DiscussionsPage({
               }`}
             >
               {/* Upvote Column */}
-              <div
-                onClick={(e) => handleUpvote(th.id, e)}
-                className={`flex h-20 w-12 shrink-0 flex-col items-center justify-center rounded-xl border transition ${
+              <button
+                type="button"
+                onClick={(e) => void handleUpvote(th.id, e)}
+                className={`flex h-20 w-12 shrink-0 flex-col items-center justify-center rounded-xl border transition cursor-pointer ${
                   th.userVoted
                     ? 'border-amber-400 bg-amber-100/70 text-amber-900'
                     : 'border-stone-200 bg-stone-50 text-stone-600 hover:bg-stone-100 hover:border-amber-300'
                 }`}
               >
                 <ChevronUp className="h-5 w-5" />
-                <span className="text-xs font-black">{th.upvotes}</span>
+                <span className="text-xs font-black tabular-nums">{th.upvotes}</span>
                 <span className="text-[9px] text-stone-400">{t('صوت', 'votes')}</span>
-              </div>
+              </button>
 
               {/* Main Content */}
               <div className="min-w-0 flex-1 space-y-2">
@@ -486,7 +386,7 @@ export function DiscussionsPage({
                       {t('إجابة معتمدة', 'Solved')}
                     </span>
                   )}
-                  <span className="ms-auto text-[11px] text-stone-400">{th.createdAt}</span>
+                  <span className="ms-auto text-[11px] text-stone-400">{timeAgo(th.createdAt, lang)}</span>
                 </div>
 
                 <h3 className="text-base font-bold text-stone-900 group-hover:text-amber-800">
@@ -516,7 +416,7 @@ export function DiscussionsPage({
                         {th.author.name.split(' ')[0]}
                       </span>
                     </span>
-                    <span className="flex items-center gap-1 font-bold text-amber-800">
+                    <span className="flex items-center gap-1 font-bold text-amber-800 tabular-nums">
                       <MessageSquare className="h-3.5 w-3.5" />
                       {th.repliesCount} {t('ردود', 'replies')}
                     </span>
@@ -540,36 +440,67 @@ export function DiscussionsPage({
                     ? activeThread.categoryName.ar
                     : activeThread.categoryName.en}
                 </span>
-                <span className="text-xs text-stone-400">{activeThread.createdAt}</span>
+                <span className="text-xs text-stone-400">{timeAgo(activeThread.createdAt, lang)}</span>
               </div>
-              <button
-                type="button"
-                onClick={() => setActiveThread(null)}
-                className="rounded-full p-1.5 text-stone-400 hover:bg-stone-200 cursor-pointer"
-              >
-                <X className="h-5 w-5" />
-              </button>
+              <div className="flex items-center gap-1.5">
+                {activeThread.mine && (
+                  <button
+                    type="button"
+                    onClick={() => setConfirmDeleteThread(activeThread)}
+                    title={t('حذف الموضوع', 'Delete discussion')}
+                    className="rounded-full p-1.5 text-rose-500 hover:bg-rose-50 cursor-pointer"
+                  >
+                    <Trash2 className="h-4.5 w-4.5" />
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setActiveThread(null)}
+                  className="rounded-full p-1.5 text-stone-400 hover:bg-stone-200 cursor-pointer"
+                >
+                  <X className="h-5 w-5" />
+                </button>
+              </div>
             </div>
 
             {/* Scrollable Thread Content */}
             <div className="flex-1 space-y-5 overflow-y-auto p-5 sm:p-6">
               {/* Question / Post */}
               <div className="space-y-3">
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <Avatar user={activeThread.author} size={44} ring />
-                    <div>
-                      <h4 className="font-bold text-stone-900">
-                        {activeThread.author.name}
-                      </h4>
-                      <p className="text-[11px] text-stone-500">
-                        @{activeThread.author.handle} · {t('صانع عطور', 'Perfumer')}
-                      </p>
-                    </div>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveThread(null);
+                        go(`u/${activeThread.author.handle}`);
+                      }}
+                      className="flex items-center gap-3 text-start cursor-pointer group"
+                    >
+                      <Avatar user={activeThread.author} size={44} ring />
+                      <div>
+                        <h4 className="font-bold text-stone-900 group-hover:text-amber-800">
+                          {activeThread.author.name}
+                        </h4>
+                        <p className="text-[11px] text-stone-500">
+                          @{activeThread.author.handle} · {t('صانع عطور', 'Perfumer')}
+                        </p>
+                      </div>
+                    </button>
+                    {!activeThread.mine && onOpenMessenger && (
+                      <button
+                        type="button"
+                        onClick={() => onOpenMessenger(activeThread.author.id)}
+                        title={t('مراسلة الكاتب', 'Message author')}
+                        className="rounded-xl border border-stone-200 p-1.5 text-stone-600 hover:bg-stone-100 cursor-pointer"
+                      >
+                        <MessageCircle className="h-4 w-4" />
+                      </button>
+                    )}
                   </div>
                   <button
                     type="button"
-                    onClick={() => handleUpvote(activeThread.id)}
+                    onClick={() => void handleUpvote(activeThread.id)}
                     className={`flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition cursor-pointer ${
                       activeThread.userVoted
                         ? 'bg-amber-100 text-amber-900 border border-amber-300'
@@ -577,7 +508,7 @@ export function DiscussionsPage({
                     }`}
                   >
                     <ChevronUp className="h-4 w-4" />
-                    <span>
+                    <span className="tabular-nums">
                       {activeThread.upvotes} {t('صوت مفيد', 'Helpful')}
                     </span>
                   </button>
@@ -662,25 +593,49 @@ export function DiscussionsPage({
                           : 'border-stone-200 bg-white'
                       }`}
                     >
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center gap-2.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setActiveThread(null);
+                            go(`u/${rep.author.handle}`);
+                          }}
+                          className="flex items-center gap-2.5 text-start cursor-pointer"
+                        >
                           <Avatar user={rep.author} size={34} />
                           <div>
                             <span className="block text-xs font-bold text-stone-900">
                               {rep.author.name}
                             </span>
                             <span className="text-[10px] text-stone-400">
-                              {rep.createdAt}
+                              {timeAgo(rep.createdAt, lang)}
                             </span>
                           </div>
-                        </div>
+                        </button>
 
-                        {rep.isAccepted && (
-                          <span className="flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-1 text-[11px] font-bold text-emerald-800">
-                            <CheckCircle2 className="h-3.5 w-3.5" />
-                            {t('إجابة مقبولة من السائل', 'Accepted Solution')}
-                          </span>
-                        )}
+                        <div className="flex items-center gap-2">
+                          {rep.isAccepted && (
+                            <span className="flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-1 text-[11px] font-bold text-emerald-800">
+                              <CheckCircle2 className="h-3.5 w-3.5" />
+                              {t('إجابة مقبولة من السائل', 'Accepted Solution')}
+                            </span>
+                          )}
+                          {activeThread.mine && (
+                            <button
+                              type="button"
+                              onClick={() => void handleAcceptReply(rep.id)}
+                              className={`rounded-full px-2.5 py-1 text-[11px] font-bold transition cursor-pointer ${
+                                rep.isAccepted
+                                  ? 'border border-emerald-300 bg-white text-emerald-800 hover:bg-emerald-50'
+                                  : 'border border-stone-200 bg-stone-50 text-stone-700 hover:bg-emerald-50 hover:text-emerald-800'
+                              }`}
+                            >
+                              {rep.isAccepted
+                                ? t('إلغاء الاعتماد', 'Unmark')
+                                : t('اعتماد كأفضل حل', 'Accept Solution')}
+                            </button>
+                          )}
+                        </div>
                       </div>
 
                       <p className="mt-2.5 whitespace-pre-wrap text-xs leading-relaxed text-stone-800 sm:text-sm">
@@ -690,10 +645,15 @@ export function DiscussionsPage({
                       <div className="mt-3 flex items-center gap-2 pt-2 border-t border-stone-100">
                         <button
                           type="button"
-                          className="flex items-center gap-1 text-[11px] font-semibold text-stone-500 hover:text-amber-800 cursor-pointer"
+                          onClick={() => void handleReplyVote(rep.id)}
+                          className={`flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                            rep.userVoted
+                              ? 'bg-amber-100 text-amber-900'
+                              : 'text-stone-500 hover:bg-stone-100 hover:text-amber-800'
+                          }`}
                         >
                           <ThumbsUp className="h-3.5 w-3.5" />
-                          <span>
+                          <span className="tabular-nums">
                             {rep.upvotes} {t('مفيد', 'Helpful')}
                           </span>
                         </button>
@@ -706,30 +666,63 @@ export function DiscussionsPage({
 
             {/* Reply Composer Box */}
             <div className="border-t border-stone-200 bg-stone-50 p-3 sm:p-4">
-              <div className="flex gap-2">
-                <textarea
-                  value={replyText}
-                  onChange={(e) => setReplyText(e.target.value)}
-                  rows={2}
-                  placeholder={t(
-                    'اكتب إجابتك أو خبرتك لمساعدة صانع العطور…',
-                    'Write your advice or answer to help fellow perfumers…'
-                  )}
-                  className="flex-1 resize-none rounded-xl border border-stone-200 bg-white p-2.5 text-xs text-stone-900 outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-200"
-                />
-                <button
-                  type="button"
-                  disabled={!replyText.trim()}
-                  onClick={handleAddReply}
-                  className="flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-amber-700 px-4 py-2 text-xs font-bold text-white transition hover:bg-amber-800 disabled:opacity-40 cursor-pointer"
-                >
-                  <Send className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">{t('إرسال الرد', 'Reply')}</span>
-                </button>
-              </div>
+              {session && !session.me ? (
+                <div className="flex items-center justify-between gap-3 rounded-xl bg-amber-50/80 px-3 py-2 text-xs">
+                  <span className="font-semibold text-amber-950">
+                    {t('سجّل دخولك لإضافة رد والمشاركة في النقاش.', 'Sign in to reply and participate.')}
+                  </span>
+                  <Btn small onClick={() => go('login')}>
+                    {t('دخول', 'Sign in')}
+                  </Btn>
+                </div>
+              ) : (
+                <div className="flex gap-2">
+                  <textarea
+                    value={replyText}
+                    onChange={(e) => setReplyText(e.target.value)}
+                    rows={2}
+                    placeholder={t(
+                      'اكتب إجابتك أو خبرتك لمساعدة صانع العطور…',
+                      'Write your advice or answer to help fellow perfumers…'
+                    )}
+                    className="flex-1 resize-none rounded-xl border border-stone-200 bg-white p-2.5 text-xs text-stone-900 outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-200"
+                  />
+                  <button
+                    type="button"
+                    disabled={!replyText.trim() || busyReply}
+                    onClick={() => void handleAddReply()}
+                    className="flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-amber-700 px-4 py-2 text-xs font-bold text-white transition hover:bg-amber-800 disabled:opacity-40 cursor-pointer"
+                  >
+                    {busyReply ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Send className="h-3.5 w-3.5" />}
+                    <span className="hidden sm:inline">{t('إرسال الرد', 'Reply')}</span>
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         </div>
+      )}
+
+      {/* Delete Thread Confirm Sheet */}
+      {confirmDeleteThread && (
+        <Sheet
+          title={t('حذف النقاش من الصالون؟', 'Delete salon discussion?')}
+          onClose={() => setConfirmDeleteThread(null)}
+        >
+          <div className="space-y-4">
+            <p className="text-sm text-stone-600">
+              {t('سيتم حذف هذا النقاش وجميع ردوده نهائياً.', 'This discussion and all of its replies will be permanently removed.')}
+            </p>
+            <div className="flex justify-end gap-2">
+              <Btn variant="ghost" onClick={() => setConfirmDeleteThread(null)}>
+                {t('إلغاء', 'Cancel')}
+              </Btn>
+              <Btn variant="danger" onClick={() => void handleDeleteThread(confirmDeleteThread)}>
+                {t('حذف نهائياً', 'Delete')}
+              </Btn>
+            </div>
+          </div>
+        </Sheet>
       )}
 
       {/* Start Discussion Modal */}
@@ -826,11 +819,11 @@ export function DiscussionsPage({
               <div className="flex gap-2 pt-3">
                 <button
                   type="button"
-                  disabled={!newTitle.trim() || !newContent.trim()}
-                  onClick={handleCreateDiscussion}
+                  disabled={!newTitle.trim() || !newContent.trim() || busyCreate}
+                  onClick={() => void handleCreateDiscussion()}
                   className="flex-1 rounded-xl bg-amber-700 py-2.5 font-bold text-white transition hover:bg-amber-800 disabled:opacity-50 cursor-pointer"
                 >
-                  {t('نشر النقاش الآن في الصالون ✨', 'Publish Discussion ✨')}
+                  {busyCreate ? t('جاري النشر…', 'Publishing…') : t('نشر النقاش الآن في الصالون ✨', 'Publish Discussion ✨')}
                 </button>
                 <button
                   type="button"

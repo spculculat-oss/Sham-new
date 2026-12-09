@@ -11,6 +11,7 @@ import {
   Volume2,
   VolumeX,
   ArrowRight,
+  ArrowLeft,
   Clock,
   Check,
 } from 'lucide-react';
@@ -162,6 +163,7 @@ export function WatchPage({
 
   const isLiked = likedIds.includes(current.id);
   const isSaved = savedIds.includes(current.id);
+  const BackIcon = lang === 'ar' ? ArrowRight : ArrowLeft;
 
   return (
     <div className="space-y-4">
@@ -172,7 +174,7 @@ export function WatchPage({
             onClick={() => go('')}
             className="rounded-lg p-1.5 text-stone-500 hover:bg-stone-100 cursor-pointer"
           >
-            <ArrowRight className="h-4 w-4" />
+            <BackIcon className="h-4 w-4" />
           </button>
           <div>
             <h1 className="text-lg font-black text-stone-900 flex items-center gap-2">

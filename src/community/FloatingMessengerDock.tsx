@@ -90,6 +90,14 @@ export function FloatingMessengerDock({
           if (exists) return prev;
           return [...prev.filter((m) => !m.id.startsWith('temp_') || m.text !== ev.message.text), ev.message];
         });
+      } else if (ev.type === 'chat:message-edited' && ev.conversationId === chatId) {
+        setMessages((prev) =>
+          prev.map((m) => (m.id === ev.messageId ? { ...m, text: ev.text, editedAt: ev.editedAt } : m)),
+        );
+      } else if (ev.type === 'chat:reaction' && ev.conversationId === chatId) {
+        setMessages((prev) =>
+          prev.map((m) => (m.id === ev.messageId ? { ...m, reactions: ev.reactions } : m)),
+        );
       } else if (ev.type === 'chat:message-deleted' && ev.conversationId === chatId) {
         setMessages((prev) => prev.map((m) => (m.id === ev.messageId ? { ...m, deleted: true, text: '' } : m)));
       } else if (ev.type === 'chat:typing' && ev.conversationId === chatId) {
