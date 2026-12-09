@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:57:06.884Z",
+ "updatedAt": "2026-12-09T20:53:53.444Z",
  "authors": [
   "s.p.culculat@gmail.com"
  ],
@@ -8,10 +8,33 @@
   "test": "success",
   "build": "success",
   "pages": "failure",
-  "at": "2026-12-09T18:57:06.884Z",
-  "sha": "e2d540a5b293edf300516a44deb9881ead3d848d"
+  "at": "2026-12-09T20:53:53.444Z",
+  "sha": "f9981464c5352a49d31cf1dc52891d3134467c00"
  },
  "commits": [
+  {
+   "sha": "f9981464c5352a49d31cf1dc52891d3134467c00",
+   "date": "2026-12-09T22:51:48+02:00",
+   "title": "feat(community): add ConcentrationInspector component and integrate with social portal",
+   "summary": "",
+   "files": 3,
+   "additions": 1812,
+   "deletions": 7,
+   "added": [
+    "src/community/ConcentrationInspector.tsx",
+    "tests/concentrationInspector.test.ts"
+   ],
+   "deleted": [],
+   "modified": 1,
+   "flags": [
+    {
+     "level": "info",
+     "kind": "tests",
+     "text": "ضاف/حدّث 1 ملف اختبارات"
+    }
+   ],
+   "verdict": "received"
+  },
   {
    "sha": "e2d540a5b293edf300516a44deb9881ead3d848d",
    "date": "2026-12-09T20:55:06+02:00",
@@ -1640,6 +1663,7 @@
   }
  ],
  "reviewed": [
+  "f9981464c5352a49d31cf1dc52891d3134467c00",
   "e2d540a5b293edf300516a44deb9881ead3d848d",
   "fb8abb63ce4375a6debc21cc8a2c93a3288c1280",
   "beafdf734f03640c31012001bb34a5e815b673c9",
@@ -1659,5 +1683,5 @@
   "5e3b1f2d2b244e8b3078bedea92d8f09398bd0af",
   "6271a804f4d5242ab1a01cfed2cbd7cb5b300638"
  ],
- "head": "e2d540a5b293edf300516a44deb9881ead3d848d"
+ "head": "f9981464c5352a49d31cf1dc52891d3134467c00"
 }
