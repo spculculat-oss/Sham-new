@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T21:40:18.801Z",
+ "updatedAt": "2026-12-10T10:47:47.695Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 85,
-  "warn": 1029,
+  "ok": 64,
+  "warn": 1050,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-09T21:39:48.079Z",
+  "at": "2026-12-10T10:47:13.274Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.0268,
+    "rate": 13.0546,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.0268,
+  "rate": 13.0546,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2900,
+   "median": 2895,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 30814
+  "durationMs": 34451
  },
  "items": [
   {
@@ -1809,14 +1809,104 @@
    "page": "p/nebras-elixir-by-lattafa-for-her-100-ml-151.html"
   },
   {
+   "sku": "LAT-152",
+   "id": 152,
+   "name": "Wajood by Lattafa – 100 ml Eau de Parfum for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/wajood-by-lattafa-100-ml-eau-de-parfum-for-men-152.html"
+  },
+  {
+   "sku": "LAT-153",
+   "id": 153,
+   "name": "Shaheen Gold by Lattafa Perfumes Unisex 100 ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/shaheen-gold-by-lattafa-perfumes-unisex-100-ml-153.html"
+  },
+  {
+   "sku": "LAT-154",
+   "id": 154,
+   "name": "Hala by Lattafa – 100 ml Eau de Parfum for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hala-by-lattafa-100-ml-eau-de-parfum-for-men-154.html"
+  },
+  {
    "sku": "LAT-155",
    "id": 155,
    "name": "Afaq Gold by Lattafa EDP 100 ml Unisex",
    "status": "warn",
    "issues": [
-    "وصف المورد قصير"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/afaq-gold-by-lattafa-edp-100-ml-unisex-155.html"
+  },
+  {
+   "sku": "LAT-156",
+   "id": 156,
+   "name": "Nebras by Lattafa Pride 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/nebras-by-lattafa-pride-100ml-edp-women-156.html"
+  },
+  {
+   "sku": "LAT-157",
+   "id": 157,
+   "name": "Al Ameed by Lattafa EDP 100ml For Him",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-ameed-by-lattafa-edp-100ml-for-him-157.html"
+  },
+  {
+   "sku": "LAT-158",
+   "id": 158,
+   "name": "Sheikh Al Shuyukh by Lattafa 50ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sheikh-al-shuyukh-by-lattafa-50ml-edp-men-158.html"
+  },
+  {
+   "sku": "LAT-159",
+   "id": 159,
+   "name": "Lail Maleki by Lattafa 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/lail-maleki-by-lattafa-100ml-edp-unisex-159.html"
+  },
+  {
+   "sku": "LAT-160",
+   "id": 160,
+   "name": "Tharwah Gold by Lattafa Pride 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/tharwah-gold-by-lattafa-pride-100ml-edp-160.html"
   },
   {
    "sku": "LAT-161",
@@ -1824,9 +1914,43 @@
    "name": "Thouq by Lattafa Pride 80ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/thouq-by-lattafa-pride-80ml-edp-161.html"
+  },
+  {
+   "sku": "LAT-162",
+   "id": 162,
+   "name": "Awraq Al Oud by Lattafa 100ml Man",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/awraq-al-oud-by-lattafa-100ml-man-162.html"
+  },
+  {
+   "sku": "LAT-163",
+   "id": 163,
+   "name": "Pure Crystal by Lattafa Pride 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/pure-crystal-by-lattafa-pride-100ml-edp-163.html"
+  },
+  {
+   "sku": "LAT-164",
+   "id": 164,
+   "name": "Rouat Al Musk by Lattafa 100ml for Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/rouat-al-musk-by-lattafa-100ml-for-women-164.html"
   },
   {
    "sku": "LAT-166",
@@ -8408,14 +8532,103 @@
    "page": "p/vanilla-voyage-by-maison-asrar-100ml-edp-unisex-759.html"
   },
   {
+   "sku": "ALW-760",
+   "id": 760,
+   "name": "Castilla by Al Wataniah Perfume Women 75ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/castilla-by-al-wataniah-perfume-women-75ml-edp-760.html"
+  },
+  {
+   "sku": "RUE-761",
+   "id": 761,
+   "name": "Exotic Paradise by Rue Broca 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/exotic-paradise-by-rue-broca-100ml-edp-women-761.html"
+  },
+  {
    "sku": "MAI-762",
    "id": 762,
    "name": "Vanguard by Maison Asrar 100ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/vanguard-by-maison-asrar-100ml-edp-unisex-762.html"
+  },
+  {
+   "sku": "MAI-763",
+   "id": 763,
+   "name": "Zeno by Maison Alhambra – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/zeno-by-maison-alhambra-100-ml-for-women-763.html"
+  },
+  {
+   "sku": "MAI-764",
+   "id": 764,
+   "name": "So Candid by Maison Alhambra 100 ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/so-candid-by-maison-alhambra-100-ml-edp-764.html"
+  },
+  {
+   "sku": "ARD-765",
+   "id": 765,
+   "name": "Teef Al Hub by Ard Al Zaafaran 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/teef-al-hub-by-ard-al-zaafaran-100-ml-unisex-765.html"
+  },
+  {
+   "sku": "AFN-766",
+   "id": 766,
+   "name": "Turathi Electric by Afnan 90ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/turathi-electric-by-afnan-90ml-edp-unisex-766.html"
+  },
+  {
+   "sku": "GRA-767",
+   "id": 767,
+   "name": "Cherry Luxe by Grandeur Tubbees For Her 50ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/cherry-luxe-by-grandeur-tubbees-for-her-50ml-767.html"
+  },
+  {
+   "sku": "ZIM-768",
+   "id": 768,
+   "name": "Andalusi Blue by Zimaya 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/andalusi-blue-by-zimaya-100ml-edp-men-768.html"
   },
   {
    "sku": "ALW-769",
@@ -8423,9 +8636,33 @@
    "name": "Shagaf Al Ward by Al Wataniah 100ml EDP Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/shagaf-al-ward-by-al-wataniah-100ml-edp-women-769.html"
+  },
+  {
+   "sku": "ALW-770",
+   "id": 770,
+   "name": "Granada by Al Wataniah – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/granada-by-al-wataniah-100-ml-for-women-770.html"
+  },
+  {
+   "sku": "ZIM-771",
+   "id": 771,
+   "name": "Itqan Gold by Zimaya 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/itqan-gold-by-zimaya-100ml-edp-unisex-771.html"
   },
   {
    "sku": "KHA-777",

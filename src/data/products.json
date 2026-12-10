@@ -7643,7 +7643,7 @@
       "nameAr": "Wajood by Lattafa – 100 ml Eau de Parfum for Men",
       "nameEn": "Wajood by Lattafa – 100 ml Eau de Parfum for Men",
       "descriptionAr": "",
-      "descriptionEn": "Wajood by Lattafa – 100 ml Eau de Parfum for Men\nFragrance Family: Fresh • Aqua • Woody Top Notes: Bergamot, Lemon, Marine Notes Middle Notes: Lavender, Sage, Cedarwood Base Notes: Amber, Musk, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/wajood-lattafa-100ml-men-perfume-malaysia-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/wajood-lattafa-100ml-men-perfume-malaysia-edp.jpg",
@@ -7657,8 +7657,8 @@
       ],
       "category": "رجالي",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2355.84,
-      "ourPrice": 3535,
+      "supplierPrice": 2023.46,
+      "ourPrice": 3040,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -7668,33 +7668,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Wajood-7405",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 180,
-      "supplierSalePrice": 155,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 155,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/wajood/",
       "slug": "wajood-by-lattafa-100-ml-eau-de-parfum-for-men-152",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Lemon",
-          "Marine Notes"
-        ],
-        "heart": [
-          "Lavender",
-          "Sage",
-          "Cedarwood"
-        ],
-        "base": [
-          "Amber",
-          "Musk",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Fresh",
-        "Aqua",
+        "Aquatic",
         "Woody"
       ],
       "seasonsSource": [
@@ -7703,12 +7690,17 @@
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108738283",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 153,
@@ -7716,7 +7708,7 @@
       "nameAr": "Shaheen Gold by Lattafa Perfumes Unisex 100 ml",
       "nameEn": "Shaheen Gold by Lattafa Perfumes Unisex 100 ml",
       "descriptionAr": "",
-      "descriptionEn": "Shaheen Gold by Lattafa Perfumes – 100 ml Eau de Parfum (Unisex)\nFragrance Family: Fruity • Gourmand • Woody Top Notes: Pineapple, Grapefruit Middle Notes: Lavender, Fig Base Notes: Vanilla, Tonka, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/shaheen-gold-by-lattafa-100ml-edp-unisex-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/shaheen-gold-by-lattafa-100ml-edp-unisex-malaysia.jpg",
@@ -7730,9 +7722,9 @@
       ],
       "category": "مختلط",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2094.08,
-      "ourPrice": 3145,
-      "stockStatus": "in_stock",
+      "supplierPrice": 2088.74,
+      "ourPrice": 3135,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -7742,31 +7734,20 @@
       "supplierSku": "Shaheen-La-50",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 160,
-      "supplierSalePrice": 155,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/shaheen-gold/",
       "slug": "shaheen-gold-by-lattafa-perfumes-unisex-100-ml-153",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Pineapple",
-          "Grapefruit"
-        ],
-        "heart": [
-          "Lavender",
-          "Fig"
-        ],
-        "base": [
-          "Vanilla",
-          "Tonka",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Fruity",
-        "Gourmand",
-        "Woody"
+        "Woody",
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -7774,12 +7755,18 @@
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291108738016",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
+      ]
     },
     {
       "id": 154,
@@ -7787,7 +7774,7 @@
       "nameAr": "Hala by Lattafa – 100 ml Eau de Parfum for Men",
       "nameEn": "Hala by Lattafa – 100 ml Eau de Parfum for Men",
       "descriptionAr": "",
-      "descriptionEn": "Hala by Lattafa – 100 ml Eau de Parfum for Men\nFragrance Family: Oriental • Woody • Spicy Top Notes: Pepper, Nutmeg Middle Notes: Cedarwood, Amber Base Notes: Incense, Labdanum",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/hala-lattafa-100ml-edp-men-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/hala-lattafa-100ml-edp-men-perfume-malaysia.jpg",
@@ -7801,8 +7788,8 @@
       ],
       "category": "رجالي",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2355.84,
-      "ourPrice": 3535,
+      "supplierPrice": 1958.19,
+      "ourPrice": 2940,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -7812,41 +7799,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Hala-latta-2815",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 180,
-      "supplierSalePrice": 150,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 150,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/hala/",
       "slug": "hala-by-lattafa-100-ml-eau-de-parfum-for-men-154",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Pepper",
-          "Nutmeg"
-        ],
-        "heart": [
-          "Cedarwood",
-          "Amber"
-        ],
-        "base": [
-          "Incense",
-          "Labdanum"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental",
         "Woody",
+        "Amber",
+        "Oriental",
         "Spicy"
       ],
       "seasonsSource": [
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event"
+      ],
       "barcode": "6291108738092",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 155,
@@ -7854,7 +7838,7 @@
       "nameAr": "Afaq Gold by Lattafa EDP 100 ml Unisex",
       "nameEn": "Afaq Gold by Lattafa EDP 100 ml Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Afaq Gold by Lattafa – 100 ml Eau De Parfum (Unisex)",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/afaq-gold-lattafa-perfume-unisex-fruity-amber-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/afaq-gold-lattafa-perfume-unisex-fruity-amber-100ml-edp.jpg",
@@ -7868,8 +7852,8 @@
       ],
       "category": "مختلط",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2290.4,
-      "ourPrice": 3440,
+      "supplierPrice": 2023.46,
+      "ourPrice": 3040,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -7879,29 +7863,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Afaq-BY-LA-3779",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 175,
-      "supplierSalePrice": 155,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 155,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/afaq-gold/",
       "slug": "afaq-gold-by-lattafa-edp-100-ml-unisex-155",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Fruity Notes",
-          "Citrus"
-        ],
-        "heart": [
-          "Amber",
-          "Woods"
-        ],
-        "base": [
-          "Musk",
-          "Soft Amber",
-          "Warm Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fruity",
+        "Woody",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -7909,14 +7887,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108738108",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
       "importedVia": "json-ld",
       "reviewIssues": [
-        "وصف المورد قصير"
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
       ]
     },
     {
@@ -7925,7 +7905,7 @@
       "nameAr": "Nebras by Lattafa Pride 100ml EDP Women",
       "nameEn": "Nebras by Lattafa Pride 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Nebras by Lattafa Pride – 100 ml Eau de Parfum for Women\nTop Notes: Red Berries, MandarinHeart Notes: Vanilla, Cacao, RoseBase Notes: Tonka Bean, Amber, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/nebras-lattafa-pride-100ml-edp-women-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/nebras-lattafa-pride-100ml-edp-women-malaysia.jpg",
@@ -7939,9 +7919,9 @@
       ],
       "category": "نسائي",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2879.36,
-      "ourPrice": 4320,
-      "stockStatus": "in_stock",
+      "supplierPrice": 2872.01,
+      "ourPrice": 4310,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -7951,32 +7931,40 @@
       "supplierSku": "Nebras-100-ml",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 220,
-      "supplierSalePrice": 169,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/nebras/",
       "slug": "nebras-by-lattafa-pride-100ml-edp-women-156",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Tonka Bean",
-          "Amber",
-          "Musk"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Fruity",
+        "Gourmand"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6291108738276",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
+      ]
     },
     {
       "id": 157,
@@ -7984,7 +7972,7 @@
       "nameAr": "Al Ameed by Lattafa EDP 100ml For Him",
       "nameEn": "Al Ameed by Lattafa EDP 100ml For Him",
       "descriptionAr": "",
-      "descriptionEn": "Al Ameed by Lattafa – Eau de Parfum 100 ml\nAl Ameed by Lattafa is a bold men’s fragrance that blends fresh aromatic with rich woods and incense. It opens with clean notes of bergamot and fresh lime-zest, transitions into a heart of rose, jasmine and cedarwood, and finishes with a strong base of oud, amber, leather and smoky incense. Perfect for confident men who want a Clearly structured fragrance scent that stands out.\nFragrance NotesTop: Bergamot, Lime ZestHeart: Rose, Jasmine, CedarwoodBase: Oud, Amber, Leather, Incense",
+      "descriptionEn": "Buy Al Ameed by Lattafa 100ml EDP – men’s luxury perfume with pineapple, rose, oud & leather. Bold scent. Perfect for confident men.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/al-ameed-lattafa-perfume-lelaki-woody-amber-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/al-ameed-lattafa-perfume-lelaki-woody-amber-100ml-edp.jpg",
@@ -7998,8 +7986,8 @@
       ],
       "category": "رجالي",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2342.75,
-      "ourPrice": 3515,
+      "supplierPrice": 2075.68,
+      "ourPrice": 3115,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8009,34 +7997,37 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Al-Ameed-L-72",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 179,
-      "supplierSalePrice": 159,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 159,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/al-ameed/",
       "slug": "al-ameed-by-lattafa-edp-100ml-for-him-157",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Oud",
-          "Amber",
-          "Leather",
-          "Incense"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Oud",
+        "Aromatic",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event"
+      ],
       "barcode": "6291108738252",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 158,
@@ -8044,7 +8035,7 @@
       "nameAr": "Sheikh Al Shuyukh by Lattafa 50ml EDP Men",
       "nameEn": "Sheikh Al Shuyukh by Lattafa 50ml EDP Men",
       "descriptionAr": "",
-      "descriptionEn": "Sheikh Al Shuyukh by Lattafa – 50 ml Eau de Parfum for Men\nFragrance Family: Oriental • Woody • Amber\nTop Notes: Rose, Cinnamon, Saffron\nMiddle Notes: Caramel, Patchouli\nBase Notes: Woods, Vanilla, Amber, Ambroxan",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-lattafa-50ml-edp-men-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-lattafa-50ml-edp-men-perfume-malaysia.jpg",
@@ -8053,13 +8044,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/lattafa-sheikh-al-shuyukh-oriental-woody-perfume-50ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/beli-perfume-sheikh-al-shuyukh-malaysia-50ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/perfume-lelaki-sheikh-al-shuyukh-haruman-mewah-50ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/lattafa/haruman-premium-sheikh-al-shuyukh-lattafa-malaysia-50ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/lattafa/sheikh-al-shuyukh-lattafa-50ml-edp-men-perfume-malaysia.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa/haruman-premium-sheikh-al-shuyukh-lattafa-malaysia-50ml-edp.jpg"
       ],
       "category": "رجالي",
       "brand": "Lattafa",
-      "supplierPrice": 1439.68,
-      "ourPrice": 2160,
+      "supplierPrice": 1148.8,
+      "ourPrice": 1725,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8069,34 +8059,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Sheikh-shu-1335",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 110,
-      "supplierSalePrice": 88,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 88,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa/sheikh-al-shuyukh/",
       "slug": "sheikh-al-shuyukh-by-lattafa-50ml-edp-men-158",
       "sizeMl": 50,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Rose",
-          "Cinnamon",
-          "Saffron"
-        ],
-        "heart": [
-          "Caramel",
-          "Patchouli"
-        ],
-        "base": [
-          "Woods",
-          "Vanilla",
-          "Amber",
-          "Ambroxan"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental",
         "Woody",
-        "Amber"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -8105,12 +8082,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6479211627964",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 159,
@@ -8118,7 +8100,7 @@
       "nameAr": "Lail Maleki by Lattafa 100ml EDP Unisex",
       "nameEn": "Lail Maleki by Lattafa 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Lail Maleki by Lattafa – 100 ml Eau De Parfum (Unisex)\nFragrance Notes:\nTop: Fruity Notes, Jasmine, Honey\nHeart: Rose, Orchid, Spices\nBase: Amber, Vanilla, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/lail-maleki-100ml-edp-unisex-lattafa-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/lail-maleki-100ml-edp-unisex-lattafa-malaysia.jpg",
@@ -8132,8 +8114,8 @@
       ],
       "category": "مختلط",
       "brand": "Lattafa",
-      "supplierPrice": 1505.12,
-      "ourPrice": 2260,
+      "supplierPrice": 1044.37,
+      "ourPrice": 1570,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8143,31 +8125,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "LAIL-MALEK-827",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 115,
-      "supplierSalePrice": 80,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 80,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa/lail-maleki/",
       "slug": "lail-maleki-by-lattafa-100ml-edp-unisex-159",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Fruity Notes",
-          "Jasmine",
-          "Honey"
-        ],
-        "heart": [
-          "Rose",
-          "Orchid",
-          "Spices"
-        ],
-        "base": [
-          "Amber",
-          "Vanilla",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Floral"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -8175,12 +8148,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291107451527",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 160,
@@ -8188,22 +8166,22 @@
       "nameAr": "Tharwah Gold by Lattafa Pride 100ml EDP",
       "nameEn": "Tharwah Gold by Lattafa Pride 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Tharwah Gold by Lattafa Pride – 100 ml Eau de Parfum.\nTharwah Gold ni bau dia manis warm, amber creamy, woody lembut dan spices ringan. Perfume Arab mewah dan tahan lama sesuai untuk siang & malam.\nTop Notes: Sweet Notes, Soft Spices\nMiddle Notes: Amber, Woody Notes\nBase Notes: Vanilla, Musk, Creamy Woods",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/d5ed34cd-9e44-4b5d-9762-0a7f8ff8e800.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-1.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/d5ed34cd-9e44-4b5d-9762-0a7f8ff8e800.jpg",
-        "https://www.shamperfume.com/cdn/large/2898be83-9494-4b12-2939-5c1911e89100.jpg",
-        "https://www.shamperfume.com/cdn/large/b3c24448-160d-4d6d-26c4-aafcb9cee500.jpg",
-        "https://www.shamperfume.com/cdn/large/66c9c939-d45e-46a8-0873-602545acbc00.jpg",
-        "https://www.shamperfume.com/cdn/large/35bc7492-d415-4689-847e-11e2bbccf400.jpg",
-        "https://www.shamperfume.com/cdn/large/4b4bda87-fb59-4497-4e50-28b9c00db000.jpg",
-        "https://www.shamperfume.com/cdn/large/859a6b29-443a-4c32-d991-897317055000.jpg",
-        "https://www.shamperfume.com/cdn/large/49147f3d-06d6-418b-ae42-1e3ff6299b00.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-6.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-5.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-7.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/tharwah-gold-by-lattafa-pride-100ml-edp-8.jpg"
       ],
       "category": "مختلط",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2604.51,
-      "ourPrice": 3910,
+      "supplierPrice": 2075.68,
+      "ourPrice": 3115,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8213,31 +8191,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "THARWAH-GOLD",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 199,
-      "supplierSalePrice": 159,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 159,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/tharwah-gold/",
       "slug": "tharwah-gold-by-lattafa-pride-100ml-edp-160",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Sweet Notes",
-          "Soft Spices"
-        ],
-        "heart": [
-          "Amber",
-          "Woody Notes"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Creamy Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental Amber"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -8247,12 +8215,16 @@
       "occasionsSource": [
         "Evening",
         "Special Event",
-        "Casual"
+        "Daily"
       ],
       "barcode": "6291108738177",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 161,
@@ -8260,20 +8232,19 @@
       "nameAr": "Thouq by Lattafa Pride 80ml EDP",
       "nameEn": "Thouq by Lattafa Pride 80ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Thouq by Lattafa Pride – 80 ml Eau de Parfum.\nThouq ni bau dia fresh, clean dan modern—ada citrus segar, floral lembut dan amber creamy yang tahan lama. Perfume Arab yang elegant dan sesuai dipakai harian.\nTop Notes: Citrus, Fresh Notes\nMiddle Notes: Soft Florals, Amber\nBase Notes: Musk, Vanilla, Woody Notes",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/91b15886-eddd-42f9-7c9e-69cd0f832800.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/thouq-by-lattafa-pride-80ml-edp-1.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/91b15886-eddd-42f9-7c9e-69cd0f832800.jpg",
-        "https://www.shamperfume.com/cdn/large/5b6b3fad-bbda-495a-6b36-83d1a2329700.jpg",
-        "https://www.shamperfume.com/cdn/large/2cd889e2-e614-4b13-8e7a-595138e50f00.jpg",
-        "https://www.shamperfume.com/cdn/large/5eb25977-e09b-45ec-c6b5-b3724e76fc00.jpg",
-        "https://www.shamperfume.com/cdn/large/66e4214e-4c12-46ac-74f5-db21c5c46d00.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/91b15886-eddd-42f9-7c9e-69cd0f832800.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/thouq-by-lattafa-pride-80ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/thouq-by-lattafa-pride-80ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/thouq-by-lattafa-pride-80ml-edp-3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/thouq-by-lattafa-pride-80ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/thouq-by-lattafa-pride-80ml-edp-5.jpg"
       ],
       "category": "مختلط",
       "brand": "Lattafa Pride",
-      "supplierPrice": 2879.36,
-      "ourPrice": 4320,
+      "supplierPrice": 2872.01,
+      "ourPrice": 4310,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8284,28 +8255,23 @@
       "supplierSku": "THOUQ",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 220,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/thouq/",
       "slug": "thouq-by-lattafa-pride-80ml-edp-161",
       "sizeMl": 80,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Citrus",
-          "Fresh Notes"
-        ],
-        "heart": [
-          "Soft Florals",
-          "Amber"
-        ],
-        "base": [
-          "Musk",
-          "Vanilla",
-          "Woody Notes"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Fresh",
+        "Floral"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -8314,14 +8280,15 @@
       "occasionsSource": [
         "Daily",
         "Office",
-        "Evening",
-        "Casual"
+        "Evening"
       ],
       "barcode": "6290360590127",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -8331,7 +8298,7 @@
       "nameAr": "Awraq Al Oud by Lattafa 100ml Man",
       "nameEn": "Awraq Al Oud by Lattafa 100ml Man",
       "descriptionAr": "",
-      "descriptionEn": "Awraq Al Oud by Lattafa – 100 ml Eau De Parfum for Men\nFragrance Notes:\nTop: Oud, Spices, Smoke\nHeart: Amber, Woods\nBase: Dry Woods, Musk, Warm Amber",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-al-oud-lattafa-perfume-box-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-al-oud-lattafa-perfume-box-100ml-edp.jpg",
@@ -8340,13 +8307,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-oud-office-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-oud-malay-power-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-oud-car-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-oud-wood-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/lattafa/awraq-al-oud-lattafa-perfume-box-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa/awraq-oud-wood-100ml-edp.jpg"
       ],
       "category": "مختلط",
       "brand": "Lattafa",
-      "supplierPrice": 1688.35,
-      "ourPrice": 2535,
+      "supplierPrice": 1044.37,
+      "ourPrice": 1570,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8356,39 +8322,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Urooq-Al-O-2685",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 129,
-      "supplierSalePrice": 80,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 80,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa/awraq-al-oud/",
       "slug": "awraq-al-oud-by-lattafa-100ml-man-162",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Oud",
-          "Spices",
-          "Smoke"
-        ],
-        "heart": [
-          "Amber",
-          "Woods"
-        ],
-        "base": [
-          "Dry Woods",
-          "Musk",
-          "Warm Amber"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Oud",
+        "Woody",
+        "Spicy"
+      ],
       "seasonsSource": [
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6291107453675",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 163,
@@ -8396,22 +8361,21 @@
       "nameAr": "Pure Crystal by Lattafa Pride 100ml EDP",
       "nameEn": "Pure Crystal by Lattafa Pride 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Pure Crystal by Lattafa Pride – 100 ml Eau de Parfum.\nPure Crystal ni bau dia fresh, clean dan elegant—ada citrus segar, floral lembut dan amber creamy yang tahan lama. Perfume Arab moden dan premium untuk dipakai harian.\nTop Notes: Citrus, Fresh Notes\nMiddle Notes: Soft Florals, Amber\nBase Notes: Musk, Vanilla, Woody Notes",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/f673e09c-cf80-4b26-1e48-f6fa5f2b5700.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-1.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/f673e09c-cf80-4b26-1e48-f6fa5f2b5700.jpg",
-        "https://www.shamperfume.com/cdn/large/3518f578-b5a4-4737-6d38-76620676e400.jpg",
-        "https://www.shamperfume.com/cdn/large/83d03cb2-409b-4647-7c3b-11a89ac68700.jpg",
-        "https://www.shamperfume.com/cdn/large/1d127877-0d9a-4add-827e-abebbafd4800.jpg",
-        "https://www.shamperfume.com/cdn/large/28180bc2-bade-4b8a-b1c6-25e99624a800.jpg",
-        "https://www.shamperfume.com/cdn/large/bef72aed-faf7-4fb4-2efd-cdb2a29a3100.jpg",
-        "https://www.shamperfume.com/cdn/large/2dbd2a31-7b52-43f2-345e-cf6366358400.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/f673e09c-cf80-4b26-1e48-f6fa5f2b5700.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-5.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-6.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/pure-crystal-by-lattafa-pride-100ml-edp-7.jpg"
       ],
       "category": "مختلط",
       "brand": "Lattafa Pride",
-      "supplierPrice": 3258.91,
-      "ourPrice": 4890,
+      "supplierPrice": 2219.28,
+      "ourPrice": 3330,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8421,30 +8385,24 @@
       "supplierName": "Sham perfume",
       "supplierSku": "PURE-CRYSTAL",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 249,
-      "supplierSalePrice": 170,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 170,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/pure-crystal/",
       "slug": "pure-crystal-by-lattafa-pride-100ml-edp-163",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Citrus",
-          "Fresh Notes"
-        ],
-        "heart": [
-          "Soft Florals",
-          "Amber"
-        ],
-        "base": [
-          "Musk",
-          "Vanilla",
-          "Woody Notes"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fresh",
+        "Citrus",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -8453,13 +8411,16 @@
       "occasionsSource": [
         "Daily",
         "Office",
-        "Evening",
-        "Casual"
+        "Evening"
       ],
       "barcode": "6290362347095",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 164,
@@ -8467,7 +8428,7 @@
       "nameAr": "Rouat Al Musk by Lattafa 100ml for Women",
       "nameEn": "Rouat Al Musk by Lattafa 100ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Rouat Al Musk by Lattafa – 100 ml Eau De Parfum (For Women & Unisex)\nFragrance Notes:\nTop: Orange Blossom, Mandarin Orange, Fruits\nHeart: White Flowers, Jasmine, Sandalwood\nBase: Amber, Vanilla",
+      "descriptionEn": "Buy Rouat Al Musk 100ml EDP by Lattafa Perfumes – a soft floral, fruity, and musky scent for women with jasmine, amber, and vanilla. Elegant & lasting.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/rouat-al-musk-by-lattafa-100ml-wanita-malaysia-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/rouat-al-musk-by-lattafa-100ml-wanita-malaysia-edp.jpg",
@@ -8481,8 +8442,8 @@
       ],
       "category": "نسائي",
       "brand": "Lattafa",
-      "supplierPrice": 1897.76,
-      "ourPrice": 2850,
+      "supplierPrice": 1109.64,
+      "ourPrice": 1665,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8492,30 +8453,23 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Rouat-Al-M-926",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 145,
-      "supplierSalePrice": 85,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 85,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/lattafa/rouat-al-musk/",
       "slug": "rouat-al-musk-by-lattafa-100ml-for-women-164",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Orange Blossom",
-          "Mandarin Orange",
-          "Fruits"
-        ],
-        "heart": [
-          "White Flowers",
-          "Jasmine",
-          "Sandalwood"
-        ],
-        "base": [
-          "Amber",
-          "Vanilla"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Amber",
+        "Oriental",
+        "Musky"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -8523,12 +8477,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291106064834",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 165,
@@ -47145,7 +47103,7 @@
       "nameAr": "Castilla by Al Wataniah Perfume Women 75ml EDP",
       "nameEn": "Castilla by Al Wataniah Perfume Women 75ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Castilla by Al Wataniah – 75 ml Eau de Parfum for Women\nFragrance Family: Floral • Oriental • Sweet\nTop Notes: Mandarin, Pink Pepper\nMiddle Notes: Rose, Jasmine, Caramel\nBase Notes: Vanilla, Amber, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/perfume-wanita-castilla-original-al-wataniah-malaysia-75ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/perfume-wanita-castilla-original-al-wataniah-malaysia-75ml-edp.jpg",
@@ -47154,13 +47112,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/beli-perfume-castilla-original-malaysia-75ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/haruman-feminin-castilla-al-wataniah-malaysia-75ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/al-wataniah-castilla-perfume-women-malaysia-75ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/minyak-wangi-castilla-tahan-lama-al-wataniah-75ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/al-wataniah/perfume-wanita-castilla-original-al-wataniah-malaysia-75ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/minyak-wangi-castilla-tahan-lama-al-wataniah-75ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Al Wataniah",
-      "supplierPrice": 2211.87,
-      "ourPrice": 3320,
+      "supplierPrice": 1174.91,
+      "ourPrice": 1765,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47170,44 +47127,40 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Castilla-E-47",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 169,
-      "supplierSalePrice": 90,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 90,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/castilla/",
       "slug": "castilla-by-al-wataniah-perfume-women-75ml-edp-760",
       "sizeMl": 75,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Mandarin",
-          "Pink Pepper"
-        ],
-        "heart": [
-          "Rose",
-          "Jasmine",
-          "Caramel"
-        ],
-        "base": [
-          "Vanilla",
-          "Amber",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Floral",
+        "Amber",
         "Oriental",
-        "Sweet"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "5055810099152",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 761,
@@ -47215,7 +47168,7 @@
       "nameAr": "Exotic Paradise by Rue Broca 100ml EDP Women",
       "nameEn": "Exotic Paradise by Rue Broca 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Exotic Paradise by Rue Broca – 100 ml Eau de Parfum for Women\nTop Notes: Pear, Red Berries\nHeart Notes: Jasmine, Peony\nBase Notes: Vanilla, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/rue-broca/exotic-paradise-rue-broca-perfume-wanita-fruity-floral-long-lasting-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/rue-broca/exotic-paradise-rue-broca-perfume-wanita-fruity-floral-long-lasting-100ml-edp.jpg",
@@ -47229,8 +47182,8 @@
       ],
       "category": "نسائي",
       "brand": "Rue Broca",
-      "supplierPrice": 2342.75,
-      "ourPrice": 3515,
+      "supplierPrice": 1684.04,
+      "ourPrice": 2530,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47240,28 +47193,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Exotic-Par-47",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 179,
-      "supplierSalePrice": 129,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 129,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/rue-broca/exotic-paradise/",
       "slug": "exotic-paradise-by-rue-broca-100ml-edp-women-761",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Pear",
-          "Red Berries"
-        ],
-        "heart": [
-          "Jasmine",
-          "Peony"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fruity",
+        "Fresh",
+        "Floral"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -47269,12 +47216,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171074014",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 762,
@@ -47282,7 +47234,7 @@
       "nameAr": "Vanguard by Maison Asrar 100ml EDP Unisex",
       "nameEn": "Vanguard by Maison Asrar 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Vanguard by Maison Asrar – 100ml Eau de Parfum Unisex\nVanguard by Maison Asrar is a bold Chypre Leather fragrance for women and men. It opens with apple, bergamot, blackcurrant, grapefruit, pink pepper and pineapple, creating a crisp fruity-citrus start with a spicy edge. The heart combines carnation, ginger, cardamom and lily of the valley, adding warmth, freshness and aromatic depth. In the dry down, ambergris, cashmere, cedarwood, leather, moss and musk create a powerful woody-leathery finish with a smooth musky trail. It suits work, evenings, formal occasions and confident daily wear.\nFragrance Notes:\nTop: Apple, Bergamot, Blackcurrant, Grapefruit, Pink Pepper, Pineapple\nMiddle: Carnation, Ginger, Cardamom, Lily of the Valley\nBase: Ambergris, Cashmere, Cedarwood, Leather, Moss, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/vanguard-by-maison-asrar-100ml-edp-unisex-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/vanguard-by-maison-asrar-100ml-edp-unisex-1.jpg",
@@ -47296,8 +47248,8 @@
       ],
       "category": "مختلط",
       "brand": "Maison Asrar",
-      "supplierPrice": 4449.92,
-      "ourPrice": 6675,
+      "supplierPrice": 4438.56,
+      "ourPrice": 6660,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47308,39 +47260,20 @@
       "supplierSku": "MAISON-ASRAR-VANGUARD-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 340,
-      "supplierSalePrice": 218,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/maison-asrar/vanguard-maison-asrar/",
       "slug": "vanguard-by-maison-asrar-100ml-edp-unisex-762",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Apple",
-          "Bergamot",
-          "Blackcurrant",
-          "Grapefruit",
-          "Pink Pepper",
-          "Pineapple"
-        ],
-        "heart": [
-          "Carnation",
-          "Ginger",
-          "Cardamom",
-          "Lily of the Valley"
-        ],
-        "base": [
-          "Ambergris",
-          "Cashmere",
-          "Cedarwood",
-          "Leather",
-          "Moss",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Floral Fruity"
+        "Fruity",
+        "Floral"
       ],
       "seasonsSource": [
         "Spring",
@@ -47354,9 +47287,11 @@
       ],
       "barcode": "6290362164906",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -47366,21 +47301,20 @@
       "nameAr": "Zeno by Maison Alhambra – 100 ml for Women",
       "nameEn": "Zeno by Maison Alhambra – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Zeno by Maison Alhambra – 100 ml Eau de Parfum for Women\nFragrance Family: Fruity • Floral • Woody\nTop Notes: Grapefruit, Pineapple, Bergamot, Orange, Rose\nMiddle Notes: Hyacinth, Lotus, Lily-of-the-Valley, Apple, Freesia, Iris, Gardenia, Violet\nBase Notes: Pine, Patchouli, White Musk, Cedar, Amber-Incense",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/zeno-maison-alhambra-100ml-edp-women-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/zeno-maison-alhambra-100ml-edp-women-perfume-malaysia.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/perfume-wanita-zeno-haruman-mewah-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/maison-alhambra-zeno-fruity-floral-woody-perfume-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/haruman-premium-zeno-maison-alhambra-malaysia-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/products/migrated/487/maison-alhambra-zeno-fruity-floral-woody-perfume-pos4.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/perfume-wanita-zeno-original-malaysia-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/maison-alhambra/zeno-maison-alhambra-100ml-edp-women-perfume-malaysia.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/zeno-by-maison-alhambra-100-ml-for-women-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/perfume-wanita-zeno-original-malaysia-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1701.44,
-      "ourPrice": 2555,
+      "supplierPrice": 1449.06,
+      "ourPrice": 2175,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47390,38 +47324,16 @@
       "supplierName": "Sham perfume",
       "supplierSku": "zeno-by-7825",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 130,
-      "supplierSalePrice": 111,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 111,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/zeno/",
       "slug": "zeno-by-maison-alhambra-100-ml-for-women-763",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Grapefruit",
-          "Pineapple",
-          "Bergamot",
-          "Orange",
-          "Rose"
-        ],
-        "heart": [
-          "Hyacinth",
-          "Lotus",
-          "Lily-of-the-Valley",
-          "Apple",
-          "Freesia",
-          "Iris",
-          "Gardenia",
-          "Violet"
-        ],
-        "base": [
-          "Pine",
-          "Patchouli",
-          "White Musk",
-          "Cedar",
-          "Amber-Incense"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Fruity",
@@ -47434,12 +47346,17 @@
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108730348",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 764,
@@ -47447,7 +47364,7 @@
       "nameAr": "So Candid by Maison Alhambra 100 ml EDP",
       "nameEn": "So Candid by Maison Alhambra 100 ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "So Candid by Maison Alhambra – 100 ml Eau De Parfum\nFragrance Notes:\nTop: Fruity Notes, Citrus\nHeart: Soft Florals, Rose, Jasmine\nBase: Vanilla, Musk, Creamy Woods",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/so-candid-alhambra-perfume-wanita-floral-sweet-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/so-candid-alhambra-perfume-wanita-floral-sweet-100ml-edp.jpg",
@@ -47461,8 +47378,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1950.11,
-      "ourPrice": 2930,
+      "supplierPrice": 1201.02,
+      "ourPrice": 1805,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47472,40 +47389,39 @@
       "supplierName": "Sham perfume",
       "supplierSku": "so-candid-876",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 149,
-      "supplierSalePrice": 92,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 92,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/so-candid/",
       "slug": "so-candid-by-maison-alhambra-100-ml-edp-764",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Fruity Notes",
-          "Citrus"
-        ],
-        "heart": [
-          "Soft Florals",
-          "Rose",
-          "Jasmine"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Creamy Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fruity",
+        "Floral",
+        "Musky"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6291108735244",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 765,
@@ -47513,7 +47429,7 @@
       "nameAr": "Teef Al Hub by Ard Al Zaafaran 100 ml Unisex",
       "nameEn": "Teef Al Hub by Ard Al Zaafaran 100 ml Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Teef Al Hub by Ard Al Zaafaran – 100 ml Eau de Parfum (Unisex)\nFragrance Family: Fruity • Floral • Gourmand • Woody • Oriental\nTop Notes: Agarwood (Oud), Red Berries, Pineapple\nMiddle Notes: Rose, Almond Blossom, Magnolia\nBase Notes: Black Vanilla Husk, Caramel, Patchouli, Woody Notes, Agarwood (Oud)",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/teef-al-hub-zaafaran-perfume-unisex-sweet-floral-malaysia-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/teef-al-hub-zaafaran-perfume-unisex-sweet-floral-malaysia-100ml-edp.jpg",
@@ -47527,8 +47443,8 @@
       ],
       "category": "مختلط",
       "brand": "Ard Al Zaafaran",
-      "supplierPrice": 1505.12,
-      "ourPrice": 2260,
+      "supplierPrice": 1044.37,
+      "ourPrice": 1570,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47538,38 +47454,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Teef-al-hu-5429",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 115,
-      "supplierSalePrice": 80,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 80,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/ard-al-zaafaran/teef-al-hub/",
       "slug": "teef-al-hub-by-ard-al-zaafaran-100-ml-unisex-765",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Agarwood (Oud)",
-          "Red Berries",
-          "Pineapple"
-        ],
-        "heart": [
-          "Rose",
-          "Almond Blossom",
-          "Magnolia"
-        ],
-        "base": [
-          "Black Vanilla Husk",
-          "Caramel",
-          "Patchouli",
-          "Woody Notes",
-          "Agarwood (Oud)"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Fruity",
         "Floral",
-        "Gourmand",
-        "Woody",
-        "Oriental"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -47577,11 +47476,18 @@
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6254814578284",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 766,
@@ -47589,7 +47495,7 @@
       "nameAr": "Turathi Electric by Afnan 90ml EDP Unisex",
       "nameEn": "Turathi Electric by Afnan 90ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Turathi Electric by Afnan – 90 ml Eau de Parfum Unisex\nTop Notes: Bergamot, Grapefruit\nHeart Notes: Lavender, Patchouli\nBase Notes: Amber, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/afnan/turathi-electric-afnan-perfume-unisex-citrus-fresh-clean-malaysia-90ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/afnan/turathi-electric-afnan-perfume-unisex-citrus-fresh-clean-malaysia-90ml-edp.jpg",
@@ -47603,8 +47509,8 @@
       ],
       "category": "مختلط",
       "brand": "Afnan",
-      "supplierPrice": 3795.52,
-      "ourPrice": 5695,
+      "supplierPrice": 2845.9,
+      "ourPrice": 4270,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47614,28 +47520,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Afnan-Turathi-986",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 290,
-      "supplierSalePrice": 218,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 218,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/afnan/turathi-electric/",
       "slug": "turathi-electric-by-afnan-90ml-edp-unisex-766",
       "sizeMl": 90,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Grapefruit"
-        ],
-        "heart": [
-          "Lavender",
-          "Patchouli"
-        ],
-        "base": [
-          "Amber",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Citrus",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -47643,12 +47542,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171076001",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 767,
@@ -47656,7 +47560,7 @@
       "nameAr": "Cherry Luxe by Grandeur Tubbees For Her 50ml",
       "nameEn": "Cherry Luxe by Grandeur Tubbees For Her 50ml",
       "descriptionAr": "",
-      "descriptionEn": "Cherry Luxe by Grandeur Tubbees – 50 ml Eau De Parfum for Her\nFragrance Notes:\nTop: Sweet Cherry, Red Berries\nHeart: Soft Florals, Light Fruits\nBase: Vanilla, Musk, Warm Creamy Notes",
+      "descriptionEn": "Buy Cherry Luxe Grandeur Tubbees For Woman is a captivating fragrance that exudes sweetness and sophistication. It opens with luscious notes",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/grandeur/cherry-luxe-tubbees-grandeur-perfume-wanita-fruity-ceri-50ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/cherry-luxe-tubbees-grandeur-perfume-wanita-fruity-ceri-50ml-edp.jpg",
@@ -47664,13 +47568,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/cherry-luxe-tubbees-perfume-fruity-playful-50ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/kotak-cherry-luxe-tubbees-grandeur-original-50ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/grandeur/cherry-luxe-tubbees-grandeur-women-fragrance-fruity-sweet-50ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/cherry-luxe-tubbees-wangian-wanita-ceri-lembut-50ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/grandeur/cherry-luxe-tubbees-grandeur-perfume-wanita-fruity-ceri-50ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/grandeur/cherry-luxe-tubbees-wangian-wanita-ceri-lembut-50ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Grandeur",
-      "supplierPrice": 981.6,
-      "ourPrice": 1475,
+      "supplierPrice": 639.68,
+      "ourPrice": 960,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47680,39 +47583,37 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Cherry-Lux-72",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 75,
-      "supplierSalePrice": 49,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 49,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/grandeur/cherry-luxe/",
       "slug": "cherry-luxe-by-grandeur-tubbees-for-her-50ml-767",
       "sizeMl": 50,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Sweet Cherry",
-          "Red Berries"
-        ],
-        "heart": [
-          "Soft Florals",
-          "Light Fruits"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Warm Creamy Notes"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fruity",
+        "Gourmand"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "5055810099411",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 768,
@@ -47720,7 +47621,7 @@
       "nameAr": "Andalusi Blue by Zimaya 100ml EDP Men",
       "nameEn": "Andalusi Blue by Zimaya 100ml EDP Men",
       "descriptionAr": "",
-      "descriptionEn": "Andalusi Blue by Zimaya – 100 ml Eau de Parfum for Men\nTop Notes: Citrus, Pepper\nHeart Notes: Lavender, Geranium\nBase Notes: Amberwood, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/andalusi-blue-zimaya-100ml-edp-men-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/andalusi-blue-zimaya-100ml-edp-men-malaysia.jpg",
@@ -47728,13 +47629,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/minyak-wangi-lelaki-andalusi-blue-zimaya-tahan-lama-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/andalusi-blue-zimaya-beach-suit-walk-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/andalusi-blue-zimaya-ocean-drive-confidence-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/zimaya/andalusi-blue-zimaya-morning-desk-momentum-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/zimaya/andalusi-blue-zimaya-100ml-edp-men-malaysia.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/zimaya/andalusi-blue-zimaya-morning-desk-momentum-100ml-edp.jpg"
       ],
       "category": "رجالي",
       "brand": "Zimaya",
-      "supplierPrice": 2290.4,
-      "ourPrice": 3440,
+      "supplierPrice": 1370.73,
+      "ourPrice": 2060,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47744,28 +47644,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Andalusi-Blue-100ml",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 175,
-      "supplierSalePrice": 105,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 105,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/zimaya/andalusi-blue/",
       "slug": "andalusi-blue-by-zimaya-100ml-edp-men-768",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Citrus",
-          "Pepper"
-        ],
-        "heart": [
-          "Lavender",
-          "Geranium"
-        ],
-        "base": [
-          "Amberwood",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Spicy",
+        "Citrus",
+        "Aromatic"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -47773,12 +47667,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171070009",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 769,
@@ -47786,22 +47685,21 @@
       "nameAr": "Shagaf Al Ward by Al Wataniah 100ml EDP Women",
       "nameEn": "Shagaf Al Ward by Al Wataniah 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Shagaf Al Ward by Al Wataniah – 100 ml Eau De Parfum for Women\nFragrance Notes:\nTop: Rose, Jasmine, Osmanthus\nHeart: Tuberose, Narcissus\nBase: Amber, Cedarwood",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-5.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-5.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-6.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-1.jpg",
-        "https://www.shamperfume.com/cdn/large/products/migrated/54/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-1-pos3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-by-al-wataniah-100ml-edp-women-1.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-2.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-3.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-4.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-5.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/shagaf-al-ward-al-wataniah-100ml-edp-women-perfume-malaysia-4.jpg"
       ],
       "category": "نسائي",
       "brand": "Al Wataniah",
-      "supplierPrice": 2094.08,
-      "ourPrice": 3145,
+      "supplierPrice": 2088.74,
+      "ourPrice": 3135,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47812,27 +47710,21 @@
       "supplierSku": "Shagaf-Al-402",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 160,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/shagaf-al-ward/",
       "slug": "shagaf-al-ward-by-al-wataniah-100ml-edp-women-769",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Rose",
-          "Jasmine",
-          "Osmanthus"
-        ],
-        "heart": [
-          "Tuberose",
-          "Narcissus"
-        ],
-        "base": [
-          "Amber",
-          "Cedarwood"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Amber",
+        "Oriental"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -47840,13 +47732,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810007720",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -47856,7 +47751,7 @@
       "nameAr": "Granada by Al Wataniah – 100 ml for Women",
       "nameEn": "Granada by Al Wataniah – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Granada by Al Wataniah – 100 ml Eau de Parfum for Women\nFragrance Family: Gourmand • Oriental • Vanilla\nTop Notes: Vanilla Orchid, Jasmine\nMiddle Notes: Brown Sugar, Tonka Bean\nBase Notes: Amber, Amberwood, Musk, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/granada-al-wataniah-100ml-edp-women-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/granada-al-wataniah-100ml-edp-women-perfume-malaysia.jpg",
@@ -47865,13 +47760,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/granada-al-wataniah-vanilla-100ml-edp-vanilla-women-store.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/granada-al-wataniah-vanilla-100ml-edp-vanilla-women-perfume-store.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/wataniah-granada-100-ml-malaysia-kl-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/wataniah-granada-100-ml-women-vanilla-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/al-wataniah/granada-al-wataniah-100ml-edp-women-perfume-malaysia.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/al-wataniah/wataniah-granada-100-ml-women-vanilla-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Al Wataniah",
-      "supplierPrice": 1897.76,
-      "ourPrice": 2850,
+      "supplierPrice": 1253.24,
+      "ourPrice": 1880,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47881,33 +47775,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Granada-EDP-100",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 145,
-      "supplierSalePrice": 96,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 96,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/granada/",
       "slug": "granada-by-al-wataniah-100-ml-for-women-770",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Vanilla Orchid",
-          "Jasmine"
-        ],
-        "heart": [
-          "Brown Sugar",
-          "Tonka Bean"
-        ],
-        "base": [
-          "Amber",
-          "Amberwood",
-          "Musk",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Gourmand",
+        "Amber",
         "Oriental",
-        "Vanilla"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -47915,11 +47797,18 @@
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "5055810099480",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 771,
@@ -47927,7 +47816,7 @@
       "nameAr": "Itqan Gold by Zimaya 100ml EDP Unisex",
       "nameEn": "Itqan Gold by Zimaya 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Itqan Gold by Zimaya – 100 ml Eau de Parfum for Men & Women\nTop Notes: Saffron, Jasmine\nHeart Notes: Amberwood, Vanilla\nBase Notes: Musk, Cedarwood",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/zimaya/itqan-gold-by-zimaya-100ml-edp-unisex-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/zimaya/itqan-gold-by-zimaya-100ml-edp-unisex-malaysia.jpg",
@@ -47941,8 +47830,8 @@
       ],
       "category": "مختلط",
       "brand": "Zimaya",
-      "supplierPrice": 4580.8,
-      "ourPrice": 6875,
+      "supplierPrice": 2336.77,
+      "ourPrice": 3510,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47952,28 +47841,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Zimaya-Itqan-Gold-100ml",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 350,
-      "supplierSalePrice": 179,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 179,
+      "exchangeRate": 13.0546,
       "url": "https://www.shamperfume.com/perfumes/zimaya/itqan-gold/",
       "slug": "itqan-gold-by-zimaya-100ml-edp-unisex-771",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Saffron",
-          "Jasmine"
-        ],
-        "heart": [
-          "Amberwood",
-          "Vanilla"
-        ],
-        "base": [
-          "Musk",
-          "Cedarwood"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Floral"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -47981,12 +47864,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6290171075165",
       "importedAt": "2026-10-16T13:16:56.090Z",
-      "refreshedAt": "2026-11-20T03:43:39.577Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-10T10:47:47.683Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 772,
