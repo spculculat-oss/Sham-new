@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T16:28:54.316Z",
+ "updatedAt": "2026-12-10T17:59:30.076Z",
  "entries": [
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "For a citrus cologne, a fixative like **ambrette seed** or a clean, subtle **ISO E Super** works best to anchor those volatile top notes without muddying the bright character.\n\nYou typically want to keep it between **1% to 3%** of the total formula so it extends the longevity on skin without overpowering the fresh citrus punch.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Test\",\n  \"author\": \"Master Shahin\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"Experimental citrus formulation with ISO E Super as fixative\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"برجموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"آيزو إي سوبر\",\n      \"nameEn\": \"ISO E Super\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 15,\n      \"concentrationType\": \"edc\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 2\n    },\n    {\n      \"tool\": \"maceration\",\n      \"macerationDays\": 14\n    }\n  ]\n}\n```",
+   "at": "2026-12-10T17:59:30.076Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "العطر بيطير بسرعة غالباً لأن جلدك جاف أو البشرة مش رطبة كويس، وطبيعة جسمك بتفرز دهون بتكسر الجزيئات العطرية بسرعة، أو عشان التركيز اللي بتستخدمه خفيف زي الـ Eau de Toilette.\n\nعلشان تزود الثبات والريحة تفضل معاك طول اليوم، جرب الخطوات دي:\n\n1. **رطّب بشرتك الأول:** حط كريم مرطب بدون ريحة أو فازلين خفيف على نقط النبض قبل ما ترش العطر، لأن الجلد الرطب بيمسك في الزيوت العطرية لفترة أطول بكتير.\n2. **رش على أماكن النبض:** زي الرقبة، المعصم، وراء الودان، ومنطقة الصدر؛ الحرارة في الأماكن دي بتساعد العطر ينتشر ويثبت.\n3. **رش على الهدوم وشعرك:** الأقمشة زي القطن والصوف والحرير بتحتفظ بريحة العطر أكتر بكتير من الجلد.\n4.فرك المعصمين ببعض بعد الرش بيفرقع جزيئات العطر وبيخليه يطير أسرع، فبلاش تعمل الحركة دي.",
+   "at": "2026-12-10T17:59:30.076Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|عايز اخفف كحول 96% الي 80% واعمل منه 500 مل، احط كام مية",
    "question": "عايز أخفف كحول 96% إلى 80% وأعمل منه 500 مل، أحط كام مية؟",
@@ -43,16 +63,6 @@
    "source": "probe"
   },
   {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "Ambroxan works best as a fixative for a citrus cologne because it anchors the volatile top notes without muddying their clean, bright character. Use it at 1 to 2 percent of the total formula.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 1.5,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 90\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"fixatives\"},{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":15,\"concentrationType\":\"edc\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":1.5}]}\n```",
-   "at": "2026-12-09T01:17:57.746Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|كم يوم اعتق عطر فيه مسك وعنبر وعود",
    "question": "كم يوم أعتق عطر فيه مسك وعنبر وعود؟",
    "lang": "ar",
@@ -69,16 +79,6 @@
    "style": "auto",
    "answer": "الفرق بينهم في نسبة الزيت والتركيز بيأثر بشكل مباشر على الثبات وقوة الفوحان، وده جدول بيوضّح المقارنة بينهم:\n\n| التركيز | نسبة الزيت العطري | الثبات التقريبي |\n|:--- |:--- |:--- |\n| **Parfum (اكستريه)** | 20% إلى 30% أو أكتر | من 8 لحد 12 ساعة وأكتر |\n| **EDP (او دو بارفان)** | 15% إلى 20% | من 6 لحد 8 ساعات |\n| **EDT (او دو تواليت)** | 5% إلى 15% | من 4 لحد 6 ساعات |\n\nالتركيز الأعلى معناه كمية زيت أكثر وكحول أقل، علشان كده البارفان والـ EDP بيعيشوا أطول على الجلد والهدوم مقارنة بالـ EDT اللي بيكون خفيف ومنعش ومناسب أكتر للاستخدام اليومي الصباحي.",
    "at": "2026-12-06T22:22:01.071Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "جلع العطر يطير بسرعة سببه الأبرز إن بشرتك جافة وبتشرب الزيوت العطرية بسرعة، أو إن تركيز العطر خفيف، وطبيعة جلدك وسرعة إفرازاته ليها دور كبير.\n\nعشان تزود الثبات وتخليه يعيش معاك أكتر:\n- رطّب جسمك بمرطب خالي من الريحة (زي كريم فازلين أو جلسرين) قبل ما ترش العطر عشان يعمل حاجز يمسك الريحة.\n- رش على أماكن النبض زي الرقبة ومعصم الإيد، لأن الحرارة هناك بتساعد العطر يفوح ببطء.\n- بخّ العطر على هدومك بحرص لو نوع القماش يستحمل، لأن الأنسجة بتمسك الريحة أكتر بكتير من الجلد.\n- بلاش تفرك معصمك ببعضه بعد الرش عشان جزيئات العطر ما تتكسرش وتطير أسرع.\n\nتحب أقولك إيه التركيزات اللي بتعيش أطول على الجلد وتناسب بشرتك؟",
-   "at": "2026-12-05T22:17:12.229Z",
    "hits": 0,
    "source": "probe"
   },
