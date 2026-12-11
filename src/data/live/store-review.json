@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T10:47:47.695Z",
+ "updatedAt": "2026-12-11T06:08:45.254Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 64,
-  "warn": 1050,
+  "ok": 45,
+  "warn": 1069,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-10T10:47:13.274Z",
+  "at": "2026-12-11T06:08:16.176Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.0546,
+    "rate": 13.0806,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.0546,
+  "rate": 13.0806,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2895,
+   "median": 2835,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 34451
+  "durationMs": 29107
  },
  "items": [
   {
@@ -1953,14 +1953,81 @@
    "page": "p/rouat-al-musk-by-lattafa-100ml-for-women-164.html"
   },
   {
+   "sku": "LAT-165",
+   "id": 165,
+   "name": "Sakeena by Lattafa 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sakeena-by-lattafa-100ml-edp-women-165.html"
+  },
+  {
    "sku": "LAT-166",
    "id": 166,
    "name": "Shahd by Lattafa Perfumes 100 ml Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/shahd-by-lattafa-perfumes-100-ml-women-166.html"
+  },
+  {
+   "sku": "LAT-167",
+   "id": 167,
+   "name": "Al Noble Ameer by Lattafa 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/al-noble-ameer-by-lattafa-100ml-edp-men-167.html"
+  },
+  {
+   "sku": "LAT-168",
+   "id": 168,
+   "name": "Sheikh Al Shuyukh Concentrated by Lattafa 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/sheikh-al-shuyukh-concentrated-by-lattafa-100ml-168.html"
+  },
+  {
+   "sku": "LAT-169",
+   "id": 169,
+   "name": "Art of Nature II Horse by Lattafa Pride 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-169.html"
+  },
+  {
+   "sku": "LAT-170",
+   "id": 170,
+   "name": "Washwasha by Lattafa Perfumes – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/washwasha-by-lattafa-perfumes-100-ml-for-women-170.html"
+  },
+  {
+   "sku": "LAT-171",
+   "id": 171,
+   "name": "Maahir Black Edition by Lattafa 100ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/maahir-black-edition-by-lattafa-100ml-for-men-171.html"
   },
   {
    "sku": "LAT-172",
@@ -8665,14 +8732,81 @@
    "page": "p/itqan-gold-by-zimaya-100ml-edp-unisex-771.html"
   },
   {
+   "sku": "KHA-772",
+   "id": 772,
+   "name": "Panache Angel Dust by Khadlaj 100ml Extrait Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/panache-angel-dust-by-khadlaj-100ml-extrait-women-772.html"
+  },
+  {
+   "sku": "KHA-773",
+   "id": 773,
+   "name": "Stellar Musk by Khadlaj 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/stellar-musk-by-khadlaj-100ml-edp-773.html"
+  },
+  {
+   "sku": "MOO-774",
+   "id": 774,
+   "name": "Mood Naif For Her – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mood-naif-for-her-100-ml-for-women-774.html"
+  },
+  {
+   "sku": "KHA-775",
+   "id": 775,
+   "name": "Karus Oud Fire by Khadlaj 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/karus-oud-fire-by-khadlaj-100ml-edp-unisex-775.html"
+  },
+  {
+   "sku": "KHA-776",
+   "id": 776,
+   "name": "Karus Secret Musk by Khadlaj 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/karus-secret-musk-by-khadlaj-100ml-edp-unisex-776.html"
+  },
+  {
    "sku": "KHA-777",
    "id": 777,
    "name": "Karus Amber Gold by Khadlaj 100ml EDP Unisex",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/karus-amber-gold-by-khadlaj-100ml-edp-unisex-777.html"
+  },
+  {
+   "sku": "KHA-778",
+   "id": 778,
+   "name": "Karus Blu Spice by Khadlaj 100ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/karus-blu-spice-by-khadlaj-100ml-edp-men-778.html"
   },
   {
    "sku": "KHA-779",
@@ -8680,6 +8814,7 @@
    "name": "Cloud Candy Eau De Parfum 100ml by Khadlaj",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/cloud-candy-eau-de-parfum-100ml-by-khadlaj-779.html"
@@ -8690,9 +8825,32 @@
    "name": "Island Extrait de Parfum 100ml by Khadlaj",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/island-extrait-de-parfum-100ml-by-khadlaj-780.html"
+  },
+  {
+   "sku": "KHA-781",
+   "id": 781,
+   "name": "Karus Gold Absolu by Khadlaj 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/karus-gold-absolu-by-khadlaj-100ml-edp-unisex-781.html"
+  },
+  {
+   "sku": "KHA-782",
+   "id": 782,
+   "name": "Hareem Al Sultan Gold by Khadlaj 35ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/hareem-al-sultan-gold-by-khadlaj-35ml-782.html"
   },
   {
    "sku": "KHA-783",
@@ -8700,9 +8858,54 @@
    "name": "La Fede Elegant Kis s of Rose 100ml EDP",
    "status": "warn",
    "issues": [
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/la-fede-elegant-kis-s-of-rose-100ml-edp-783.html"
+  },
+  {
+   "sku": "KHA-784",
+   "id": 784,
+   "name": "Ombre Notes by Khadlaj 100ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ombre-notes-by-khadlaj-100ml-edp-unisex-784.html"
+  },
+  {
+   "sku": "KHA-785",
+   "id": 785,
+   "name": "La Fede Elegant Crisp Flower 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/la-fede-elegant-crisp-flower-100ml-edp-785.html"
+  },
+  {
+   "sku": "ARD-786",
+   "id": 786,
+   "name": "Ghality by Ard Al Zaafaran 100ml EDP Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ghality-by-ard-al-zaafaran-100ml-edp-women-786.html"
+  },
+  {
+   "sku": "ARM-787",
+   "id": 787,
+   "name": "Armaf Club De Nuit Iconic 105ml EDP Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/armaf-club-de-nuit-iconic-105ml-edp-men-787.html"
   },
   {
    "sku": "MAI-788",
@@ -8710,10 +8913,22 @@
    "name": "Perseus Exclusif by Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/perseus-exclusif-by-maison-alhambra-100ml-788.html"
+  },
+  {
+   "sku": "MAI-789",
+   "id": 789,
+   "name": "Delilah Blanc by Maison Alhambra 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/delilah-blanc-by-maison-alhambra-100ml-edp-789.html"
   },
   {
    "sku": "ZIM-796",

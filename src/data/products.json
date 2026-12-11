@@ -8494,7 +8494,7 @@
       "nameAr": "Sakeena by Lattafa 100ml EDP Women",
       "nameEn": "Sakeena by Lattafa 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Sakeena by Lattafa Perfumes – 100 ml Eau de Parfum (Women)\nFragrance Family: Floral • Fruity • Gourmand\nTop Notes: Passionfruit, Mandarin Orange, Ozonic Accord\nHeart Notes: Raspberry, Rose, Orange Blossom, Sea Salt\nBase Notes: Praline, Toffee, Vanilla, Musk",
+      "descriptionEn": "Buy Sakeena by Lattafa 100ml EDP – fruity gourmand, toffee & vanilla. Elegant women’s fragrance from UAE. modern, fruity fragrance for her.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sakeena-by-lattafa-100ml-edp-wanita-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sakeena-by-lattafa-100ml-edp-wanita-malaysia.jpg",
@@ -8508,8 +8508,8 @@
       ],
       "category": "نسائي",
       "brand": "Lattafa",
-      "supplierPrice": 2290.4,
-      "ourPrice": 3440,
+      "supplierPrice": 1438.87,
+      "ourPrice": 2160,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8519,35 +8519,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Sakeena-5612",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 175,
-      "supplierSalePrice": 110,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 110,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa/sakeena/",
       "slug": "sakeena-by-lattafa-100ml-edp-women-165",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Passionfruit",
-          "Mandarin Orange",
-          "Ozonic Accord"
-        ],
-        "heart": [
-          "Raspberry",
-          "Rose",
-          "Orange Blossom",
-          "Sea Salt"
-        ],
-        "base": [
-          "Praline",
-          "Toffee",
-          "Vanilla",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Floral",
         "Fruity",
+        "Floral",
         "Gourmand"
       ],
       "seasonsSource": [
@@ -8557,12 +8542,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291108738481",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 166,
@@ -8570,7 +8559,7 @@
       "nameAr": "Shahd by Lattafa Perfumes 100 ml Women",
       "nameEn": "Shahd by Lattafa Perfumes 100 ml Women",
       "descriptionAr": "",
-      "descriptionEn": "Shahd by Lattafa Perfumes – 100 ml Eau de Parfum (Women)\nFragrance Family: Floral • Yellow Florals • Woody\nTop Notes: Frangipani, Ylang-Ylang\nMiddle Notes: Tuberose, Solar Notes\nBase Notes: Musk, Vanilla, Amber, Cedarwood",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/shahd-by-lattafa-100ml-edp-wanita-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/shahd-by-lattafa-100ml-edp-wanita-malaysia.jpg",
@@ -8584,7 +8573,7 @@
       ],
       "category": "نسائي",
       "brand": "Lattafa",
-      "supplierPrice": 1701.44,
+      "supplierPrice": 1700.48,
       "ourPrice": 2555,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -8596,30 +8585,18 @@
       "supplierSku": "Shahd-00001A",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 130,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa/shahd/",
       "slug": "shahd-by-lattafa-perfumes-100-ml-women-166",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Frangipani",
-          "Ylang-Ylang"
-        ],
-        "heart": [
-          "Tuberose",
-          "Solar Notes"
-        ],
-        "base": [
-          "Musk",
-          "Vanilla",
-          "Amber",
-          "Cedarwood"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Floral",
-        "Yellow Florals",
         "Woody"
       ],
       "seasonsSource": [
@@ -8628,13 +8605,16 @@
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108737934",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -8644,7 +8624,7 @@
       "nameAr": "Al Noble Ameer by Lattafa 100ml EDP Men",
       "nameEn": "Al Noble Ameer by Lattafa 100ml EDP Men",
       "descriptionAr": "",
-      "descriptionEn": "Al Noble Ameer by Lattafa – 100 ml Eau de Parfum for Men\nFragrance Notes:\nTop Notes: Bergamot, Cardamom, Cinnamon\nHeart Notes: Amberwood, Lavender, Cedar\nBase Notes: Musk, Patchouli, Vanilla",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/al-noble-ameer-lattafa-perfume-lelaki-amber-woody-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/al-noble-ameer-lattafa-perfume-lelaki-amber-woody-100ml-edp.jpg",
@@ -8658,8 +8638,8 @@
       ],
       "category": "رجالي",
       "brand": "Lattafa",
-      "supplierPrice": 1819.23,
-      "ourPrice": 2730,
+      "supplierPrice": 1242.66,
+      "ourPrice": 1865,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8669,31 +8649,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Al-Noble-Ameer-00001A",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 139,
-      "supplierSalePrice": 95,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 95,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa/al-noble-ameer/",
       "slug": "al-noble-ameer-by-lattafa-100ml-edp-men-167",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Cardamom",
-          "Cinnamon"
-        ],
-        "heart": [
-          "Amberwood",
-          "Lavender",
-          "Cedar"
-        ],
-        "base": [
-          "Musk",
-          "Patchouli",
-          "Vanilla"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Spicy",
+        "Aromatic",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -8701,12 +8672,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108737996",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 168,
@@ -8714,7 +8690,7 @@
       "nameAr": "Sheikh Al Shuyukh Concentrated by Lattafa 100ml",
       "nameEn": "Sheikh Al Shuyukh Concentrated by Lattafa 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Sheikh Al Shuyukh by Lattafa – 100 ml Eau de Parfum Unisex (Concentrated Edition)\nFragrance Family: Oriental • Woody • Oud\nTop Notes: Oud, Saffron, Cinnamon\nMiddle Notes: Amber, Rose, Vanilla\nBase Notes: Musk, Sandalwood, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-concentrated-lattafa-perfume-lelaki-oud-amber-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-concentrated-lattafa-perfume-lelaki-oud-amber-100ml-edp.jpg",
@@ -8723,13 +8699,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-klcc-day-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/beli-perfume-sheikh-al-shuyukh-original-malaysia-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/perfume-sheikh-al-shuyukh-haruman-mewah-arab-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-concentrated-lattafa-men-fragrance-oud-amber-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/lattafa/sheikh-al-shuyukh-concentrated-lattafa-perfume-lelaki-oud-amber-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa/sheikh-al-shuyukh-concentrated-lattafa-men-fragrance-oud-amber-100ml-edp.jpg"
       ],
       "category": "مختلط",
       "brand": "Lattafa",
-      "supplierPrice": 1766.88,
-      "ourPrice": 2655,
+      "supplierPrice": 1177.25,
+      "ourPrice": 1770,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8739,33 +8714,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Sheikh-Concentrated-100ml",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 135,
-      "supplierSalePrice": 90,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 90,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa/sheikh-al-shuyukh-concentrated/",
       "slug": "sheikh-al-shuyukh-concentrated-by-lattafa-100ml-168",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Oud",
-          "Saffron",
-          "Cinnamon"
-        ],
-        "heart": [
-          "Amber",
-          "Rose",
-          "Vanilla"
-        ],
-        "base": [
-          "Musk",
-          "Sandalwood",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental",
         "Woody",
+        "Amber",
+        "Oriental",
         "Oud"
       ],
       "seasonsSource": [
@@ -8774,11 +8737,18 @@
         "Fall",
         "Winter"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "6291106064223",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 169,
@@ -8786,22 +8756,22 @@
       "nameAr": "Art of Nature II Horse by Lattafa Pride 100ml EDP",
       "nameEn": "Art of Nature II Horse by Lattafa Pride 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Art of Nature II (Horse) by Lattafa Pride – 100 ml Eau de Parfum.\nArt of Nature II (Horse) ni bau dia mewah, warm dan woody–ada saffron pedas lembut, pepper hangat, lepas tu masuk amber woods yang creamy dan resinous. Base dia smoky-woody dengan sentuhan leather & amber vanilla yang tahan lama gila. Sesuai sangat untuk peminat perfume Arab yang suka bau berat, classy dan premium.\nTop Notes: Saffron, Pepper\nMiddle Notes: Amber Woods, Balsamic Notes\nBase Notes: Smoky Woods, Leather, Amber, Vanilla",
-      "imageUrl": "https://www.shamperfume.com/cdn/large/0fd18587-8bb4-4cc2-00eb-c463cdb52400.jpg",
+      "descriptionEn": "",
+      "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-1.jpg",
       "images": [
-        "https://www.shamperfume.com/cdn/large/0fd18587-8bb4-4cc2-00eb-c463cdb52400.jpg",
-        "https://www.shamperfume.com/cdn/large/c836d83f-e0f5-4aec-479c-9bc864af7400.jpg",
-        "https://www.shamperfume.com/cdn/large/b350131f-d146-4b81-04c8-8e1e21716a00.jpg",
-        "https://www.shamperfume.com/cdn/large/1755c7be-b597-4c51-cd5f-63ad222cfa00.jpg",
-        "https://www.shamperfume.com/cdn/large/7faa8326-3006-456a-9d13-b43ec9d0ff00.jpg",
-        "https://www.shamperfume.com/cdn/large/fb8ff690-f773-413d-2296-82d2d04efe00.jpg",
-        "https://www.shamperfume.com/cdn/large/f5d24839-950b-466b-1a0f-f49738462700.jpg",
-        "https://www.shamperfume.com/cdn/large/dbaf9325-ef27-4fba-9da5-19afc6de0600.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-2.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-6.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-4.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-5.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-7.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/lattafa-pride/art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-8.jpg"
       ],
       "category": "مختلط",
       "brand": "Lattafa Pride",
-      "supplierPrice": 3795.52,
-      "ourPrice": 5695,
+      "supplierPrice": 2459.15,
+      "ourPrice": 3690,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8811,32 +8781,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "ART-OF-NATURE-II-HORSE",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 290,
-      "supplierSalePrice": 188,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 188,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa-pride/art-of-nature-ii-horse/",
       "slug": "art-of-nature-ii-horse-by-lattafa-pride-100ml-edp-169",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Saffron",
-          "Pepper"
-        ],
-        "heart": [
-          "Amber Woods",
-          "Balsamic Notes"
-        ],
-        "base": [
-          "Smoky Woods",
-          "Leather",
-          "Amber",
-          "Vanilla"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental Woody"
+        "Woody",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -8846,12 +8806,16 @@
       "occasionsSource": [
         "Evening",
         "Special Event",
-        "Casual"
+        "Daily"
       ],
       "barcode": "6290360592015",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 170,
@@ -8859,7 +8823,7 @@
       "nameAr": "Washwasha by Lattafa Perfumes – 100 ml for Women",
       "nameEn": "Washwasha by Lattafa Perfumes – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Washwasha by Lattafa Perfumes – 100 ml Eau de Parfum for Women\nFragrance Family: Floral • Sweet • Oriental\nTop Notes: Orange Blossom, Red Fruits, Soft Citrus\nMiddle Notes: Rose, Jasmine, Caramel, Warm Spices\nBase Notes: Vanilla, Musk, Amber, Light Woods",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/washwasha-by-lattafa-100ml-edp-wanita-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/washwasha-by-lattafa-100ml-edp-wanita-malaysia.jpg",
@@ -8873,8 +8837,8 @@
       ],
       "category": "نسائي",
       "brand": "Lattafa",
-      "supplierPrice": 1596.74,
-      "ourPrice": 2400,
+      "supplierPrice": 1098.77,
+      "ourPrice": 1650,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8884,36 +8848,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "washwashah-100ml",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 122,
-      "supplierSalePrice": 84,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 84,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa/washwashah/",
       "slug": "washwasha-by-lattafa-perfumes-100-ml-for-women-170",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Orange Blossom",
-          "Red Fruits",
-          "Soft Citrus"
-        ],
-        "heart": [
-          "Rose",
-          "Jasmine",
-          "Caramel",
-          "Warm Spices"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Amber",
-          "Light Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Floral",
-        "Sweet",
-        "Oriental"
+        "Amber",
+        "Oriental",
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -8922,12 +8872,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6456874097129",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 171,
@@ -8935,7 +8890,7 @@
       "nameAr": "Maahir Black Edition by Lattafa 100ml for Men",
       "nameEn": "Maahir Black Edition by Lattafa 100ml for Men",
       "descriptionAr": "",
-      "descriptionEn": "Maahir Black Edition by Lattafa Perfumes – 100 ml Eau de Parfum (Men & Unisex)\nFragrance Family: Oriental • Woody • Resinous\nTop Notes: Black Pepper, Pink Pepper, Saffron\nMiddle Notes: Labdanum, Cade Oil, Gurjan Balsam, Rhubarb\nBase Notes: Leather, Cedarwood, Patchouli, Guaiac Wood, Moss, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/lattafa/maahir-black-edition-lattafa-perfume-lelaki-amber-spicy-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/lattafa/maahir-black-edition-lattafa-perfume-lelaki-amber-spicy-100ml-edp.jpg",
@@ -8949,8 +8904,8 @@
       ],
       "category": "رجالي",
       "brand": "Lattafa",
-      "supplierPrice": 2028.64,
-      "ourPrice": 3045,
+      "supplierPrice": 1438.87,
+      "ourPrice": 2160,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -8960,38 +8915,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "maahir-black-00001A",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 155,
-      "supplierSalePrice": 110,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 110,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/lattafa/maahir-black/",
       "slug": "maahir-black-edition-by-lattafa-100ml-for-men-171",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Black Pepper",
-          "Pink Pepper",
-          "Saffron"
-        ],
-        "heart": [
-          "Labdanum",
-          "Cade Oil",
-          "Gurjan Balsam",
-          "Rhubarb"
-        ],
-        "base": [
-          "Leather",
-          "Cedarwood",
-          "Patchouli",
-          "Guaiac Wood",
-          "Moss",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental",
         "Woody",
-        "Resinous"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -9000,12 +8938,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291108730362",
       "importedAt": "2026-10-16T09:05:55.583Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 172,
@@ -47882,7 +47825,7 @@
       "nameAr": "Panache Angel Dust by Khadlaj 100ml Extrait Women",
       "nameEn": "Panache Angel Dust by Khadlaj 100ml Extrait Women",
       "descriptionAr": "",
-      "descriptionEn": "Panache Angel Dust by Khadlaj – 100ml Extrait de Parfum for Women\nPanache Angel Dust by Khadlaj is a rich Amber Vanilla fragrance for women with a creamy, sweet and indulgent character. It opens with mandarin, vanilla and redcurrant, combining bright citrus with smooth sweetness and a juicy fruity touch. The heart blends tuberose, sandalwood and rum for a creamy floral layer with warm woody depth. In the dry down, vanilla, whipped cream, benzoin and musk create a soft, velvety and addictive finish.\nFragrance Notes:\nTop: Mandarin, Vanilla, Redcurrant\nMiddle: Tuberose, Sandalwood, Rum\nBase: Vanilla, Whipped Cream, Benzoin, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/panache-angel-dust-by-khadlaj-100ml-extrait-women-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/panache-angel-dust-by-khadlaj-100ml-extrait-women-1.jpg",
@@ -47896,8 +47839,8 @@
       ],
       "category": "نسائي",
       "brand": "Khadlaj",
-      "supplierPrice": 2879.36,
-      "ourPrice": 4320,
+      "supplierPrice": 1687.4,
+      "ourPrice": 2535,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47907,34 +47850,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "KHADLAJ-PANACHE-ANGEL-DUST-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 220,
-      "supplierSalePrice": 129,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 129,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/panache-angel-dust-khadlaj/",
       "slug": "panache-angel-dust-by-khadlaj-100ml-extrait-women-772",
       "sizeMl": 100,
-      "concentration": "Extrait de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "Extrait",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Mandarin",
-          "Vanilla",
-          "Redcurrant"
-        ],
-        "heart": [
-          "Tuberose",
-          "Sandalwood",
-          "Rum"
-        ],
-        "base": [
-          "Vanilla",
-          "Whipped Cream",
-          "Benzoin",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Vanilla Creamy"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -47943,14 +47872,16 @@
       ],
       "occasionsSource": [
         "Evening",
-        "Date Night",
-        "Special Event",
-        "Dinner"
+        "Special Event"
       ],
       "barcode": "6298043070829",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 773,
@@ -47958,7 +47889,7 @@
       "nameAr": "Stellar Musk by Khadlaj 100ml EDP",
       "nameEn": "Stellar Musk by Khadlaj 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Stellar Musk by Khadlaj – 100 ml Eau De Parfum Unisex\nFragrance Notes: Top: White Musk, Fresh Notes Heart: Soft Florals, Light Powdery Notes Base: Vanilla, Woods, Warm Musk",
+      "descriptionEn": "Buy Stellar Musk by Khadlaj 100ml EDP – fresh citrus, soft musk & warm amber. Elegant women’s perfume. Ideal for daily wear, office hours.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-stellar-musk-eau-de-parfum-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-stellar-musk-eau-de-parfum-100ml-edp.jpg",
@@ -47966,14 +47897,13 @@
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-stellar-musk-box-woda-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-stellar-musk-eau-de-parfum-100ml-box-bottle-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/stellar-musk-wom-edp-100ml-khadlaj.jpg",
-        "https://www.shamperfume.com/cdn/large/products/migrated/235/khadlaj-stellar-musk-eau-de-parfum-pos5.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-stellar-musk-eau-de-parfum-100ml-malaysia-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/khadlaj/khadlaj-stellar-musk-eau-de-parfum-100ml-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/stellar-musk-by-khadlaj-100ml-edp-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-stellar-musk-eau-de-parfum-100ml-malaysia-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Khadlaj",
-      "supplierPrice": 2094.08,
-      "ourPrice": 3145,
+      "supplierPrice": 1242.66,
+      "ourPrice": 1865,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -47983,39 +47913,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "stellar-musk-5714",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 160,
-      "supplierSalePrice": 95,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 95,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/stellar-musk/",
       "slug": "stellar-musk-by-khadlaj-100ml-edp-773",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "White Musk",
-          "Fresh Notes"
-        ],
-        "heart": [
-          "Soft Florals",
-          "Light Powdery Notes"
-        ],
-        "base": [
-          "Vanilla",
-          "Woods",
-          "Warm Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Musky",
+        "Woody",
+        "Powdery"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6291107975610",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 774,
@@ -48023,7 +47952,7 @@
       "nameAr": "Mood Naif For Her – 100 ml for Women",
       "nameEn": "Mood Naif For Her – 100 ml for Women",
       "descriptionAr": "",
-      "descriptionEn": "Mood Naif For Her – 100 ml Eau de Parfum for Women\nFragrance Family: Floral • Oriental • Sweet\nTop Notes: Coconut, Jasmine, Neroli\nMiddle Notes: Tiaré Flower, Ylang-Ylang, Gardenia, Taif Rose\nBase Notes: Vanilla, Tonka Bean, Guaiac Wood, Cedarwood, Musk",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-100ml-perfume-box-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-100ml-perfume-box-edp.jpg",
@@ -48031,13 +47960,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-100ml-perfume-bottle-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-perfume-box-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-100ml-perfume-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-100ml-perfume-mood-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/mood-perfume/mood-naif-her-100ml-perfume-box-edp.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/mood-perfume/mood-naif-her-100ml-perfume-mood-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Mood Perfume",
-      "supplierPrice": 2748.48,
-      "ourPrice": 4125,
+      "supplierPrice": 1765.88,
+      "ourPrice": 2650,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48047,48 +47975,40 @@
       "supplierName": "Sham perfume",
       "supplierSku": "mood-naif",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 210,
-      "supplierSalePrice": 135,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 135,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/mood-perfume/mood-naif/",
       "slug": "mood-naif-for-her-100-ml-for-women-774",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Coconut",
-          "Jasmine",
-          "Neroli"
-        ],
-        "heart": [
-          "Tiaré Flower",
-          "Ylang-Ylang",
-          "Gardenia",
-          "Taif Rose"
-        ],
-        "base": [
-          "Vanilla",
-          "Tonka Bean",
-          "Guaiac Wood",
-          "Cedarwood",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Floral",
+        "Amber",
         "Oriental",
-        "Sweet"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Daily",
+        "Special Event"
+      ],
       "barcode": "8053629626757",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 775,
@@ -48096,7 +48016,7 @@
       "nameAr": "Karus Oud Fire by Khadlaj 100ml EDP Unisex",
       "nameEn": "Karus Oud Fire by Khadlaj 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Karus Oud Fire by Khadlaj – 100ml Eau de Parfum Unisex\nKarus Oud Fire by Khadlaj is a warm, spicy and rich fragrance with a smooth sweet-woody dry down. It opens with bergamot, rose and davana, combining citrus brightness with floral and aromatic depth. The heart brings nutmeg and cardamom for a warm spicy character. In the dry down, vanilla and patchouli create a sweet, earthy and softly smoky finish.\nFragrance Notes:\nTop: Bergamot, Rose, Davana\nMiddle: Nutmeg, Cardamom\nBase: Vanilla, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/karus-oud-fire-by-khadlaj-100ml-edp-unisex-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/karus-oud-fire-by-khadlaj-100ml-edp-unisex-1.jpg",
@@ -48110,8 +48030,8 @@
       ],
       "category": "مختلط",
       "brand": "Khadlaj",
-      "supplierPrice": 2813.92,
-      "ourPrice": 4225,
+      "supplierPrice": 1674.32,
+      "ourPrice": 2515,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48121,31 +48041,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "KHADLAJ-KARUS-OUD-FIRE-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 215,
-      "supplierSalePrice": 128,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 128,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/karus-oud-fire/",
       "slug": "karus-oud-fire-by-khadlaj-100ml-edp-unisex-775",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Rose",
-          "Davana"
-        ],
-        "heart": [
-          "Nutmeg",
-          "Cardamom"
-        ],
-        "base": [
-          "Vanilla",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental Vanilla"
+        "Amber",
+        "Oriental",
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -48154,14 +48065,16 @@
       ],
       "occasionsSource": [
         "Evening",
-        "Date Night",
-        "Special Event",
-        "Dinner"
+        "Special Event"
       ],
       "barcode": "6291107975863",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 776,
@@ -48169,7 +48082,7 @@
       "nameAr": "Karus Secret Musk by Khadlaj 100ml EDP Unisex",
       "nameEn": "Karus Secret Musk by Khadlaj 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Karus Secret Musk by Khadlaj – 100ml Eau de Parfum Unisex\nKarus Secret Musk by Khadlaj is a sweet, musky and warm Amber Floral fragrance with a rich gourmand character. It opens with musk and sugary notes, creating a soft, sweet and enveloping first impression. The heart blends tonka, chocolate and rose for a creamy, floral-gourmand texture. In the dry down, red fruits and saffron add a fruity, warm-spicy finish with extra depth.\nFragrance Notes:\nTop: Musk, Sugary\nMiddle: Tonka, Chocolate, Rose\nBase: Red Fruits, Saffron",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/karus-secret-musk-by-khadlaj-100ml-edp-unisex-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/karus-secret-musk-by-khadlaj-100ml-edp-unisex-1.jpg",
@@ -48183,8 +48096,8 @@
       ],
       "category": "مختلط",
       "brand": "Khadlaj",
-      "supplierPrice": 2748.48,
-      "ourPrice": 4125,
+      "supplierPrice": 1674.32,
+      "ourPrice": 2515,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48194,31 +48107,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "KHADLAJ-KARUS-SECRET-MUSK-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 210,
-      "supplierSalePrice": 128,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 128,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/karus-secret-musk/",
       "slug": "karus-secret-musk-by-khadlaj-100ml-edp-unisex-776",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Musk",
-          "Sugary"
-        ],
-        "heart": [
-          "Tonka",
-          "Chocolate",
-          "Rose"
-        ],
-        "base": [
-          "Red Fruits",
-          "Saffron"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Musk"
+        "Musky"
       ],
       "seasonsSource": [
         "Spring",
@@ -48227,14 +48129,16 @@
       ],
       "occasionsSource": [
         "Evening",
-        "Date Night",
-        "Special Event",
-        "Dinner"
+        "Special Event"
       ],
       "barcode": "6291107975870",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-20T21:58:10.716Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 777,
@@ -48242,7 +48146,7 @@
       "nameAr": "Karus Amber Gold by Khadlaj 100ml EDP Unisex",
       "nameEn": "Karus Amber Gold by Khadlaj 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Karus Amber Gold by Khadlaj – 100ml Eau de Parfum Unisex\nKarus Amber Gold by Khadlaj is a rich floral-woody fragrance with a warm, luxurious character. It opens with jasmine and narcissus, creating a bright white-floral and slightly green first impression. The heart blends rose, blackcurrant and cyclamen, adding a fruity-floral layer with soft freshness. In the dry down, oud and patchouli bring depth, earthiness and a smooth woody finish.\nFragrance Notes:\nTop: Jasmine, Narcissus\nMiddle: Rose, Blackcurrant, Cyclamen\nBase: Oud, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-1.jpg",
@@ -48251,13 +48155,12 @@
         "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-3.jpg",
         "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-4.jpg",
         "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-6.jpg",
-        "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-7.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/karus-amber-gold-by-khadlaj-100ml-edp-unisex-1.jpg"
+        "https://www.shamperfume.com/cdn/large/karus-amber-gold-by-khadlaj-100ml-edp-unisex-7.jpg"
       ],
       "category": "مختلط",
       "brand": "Khadlaj",
-      "supplierPrice": 2486.72,
-      "ourPrice": 3735,
+      "supplierPrice": 2485.31,
+      "ourPrice": 3730,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48268,29 +48171,21 @@
       "supplierSku": "KHADLAJ-KARUS-AMBER-GOLD-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 190,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/karus-amber-gold/",
       "slug": "karus-amber-gold-by-khadlaj-100ml-edp-unisex-777",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Jasmine",
-          "Narcissus"
-        ],
-        "heart": [
-          "Rose",
-          "Blackcurrant",
-          "Cyclamen"
-        ],
-        "base": [
-          "Oud",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental Floral"
+        "Floral",
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -48300,14 +48195,15 @@
       "occasionsSource": [
         "Office",
         "Evening",
-        "Special Event",
-        "Dinner"
+        "Special Event"
       ],
       "barcode": "6291107975849",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -48317,7 +48213,7 @@
       "nameAr": "Karus Blu Spice by Khadlaj 100ml EDP Men",
       "nameEn": "Karus Blu Spice by Khadlaj 100ml EDP Men",
       "descriptionAr": "",
-      "descriptionEn": "Karus Blu Spice by Khadlaj – 100ml Eau de Parfum for Men\nKarus Blu Spice by Khadlaj is a fresh aromatic fragrance for men with a clean citrus-tea opening and a warm spicy-woody finish. It opens with tea and bergamot, giving a bright, crisp and refreshing first impression. The heart blends neroli and ginger, adding clean floral freshness with a lively spicy edge. In the dry down, cinnamon and guaiacwood bring warmth, smoothness and a softly woody character.\nFragrance Notes:\nTop: Tea, Bergamot\nMiddle: Neroli, Ginger\nBase: Cinnamon, Guaiacwood",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/karus-blu-spice-by-khadlaj-100ml-edp-men-5.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/karus-blu-spice-by-khadlaj-100ml-edp-men-5.jpg",
@@ -48331,8 +48227,8 @@
       ],
       "category": "رجالي",
       "brand": "Khadlaj",
-      "supplierPrice": 2879.36,
-      "ourPrice": 4320,
+      "supplierPrice": 1635.08,
+      "ourPrice": 2455,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48342,29 +48238,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "KHADLAJ-KARUS-BLU-SPICE-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 220,
-      "supplierSalePrice": 125,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 125,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/karus-blu-spice/",
       "slug": "karus-blu-spice-by-khadlaj-100ml-edp-men-778",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Tea",
-          "Bergamot"
-        ],
-        "heart": [
-          "Neroli",
-          "Ginger"
-        ],
-        "base": [
-          "Cinnamon",
-          "Guaiacwood"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
+        "Amber",
         "Oriental"
       ],
       "seasonsSource": [
@@ -48374,13 +48261,16 @@
       ],
       "occasionsSource": [
         "Daily",
-        "Office",
-        "Casual"
+        "Office"
       ],
       "barcode": "6291107975856",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 779,
@@ -48388,7 +48278,7 @@
       "nameAr": "Cloud Candy Eau De Parfum 100ml by Khadlaj",
       "nameEn": "Cloud Candy Eau De Parfum 100ml by Khadlaj",
       "descriptionAr": "",
-      "descriptionEn": "Cloud Candy Eau De Parfum 100ml by Khadlaj\nCloud Candy Eau De Parfum 100ml by Khadlaj The fragrance opens with sparkling citrus and juicy red berries before revealing a sweet floral heart of jasmine, orange blossom, and cotton candy accords. It settles into a creamy base of vanilla, musk, sandalwood, and amber, creating a playful gourmand floral signature with long-lasting performance.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/cloud-candy-eau-de-parfum-100ml-by-khadlaj-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/cloud-candy-eau-de-parfum-100ml-by-khadlaj-1.jpg",
@@ -48402,8 +48292,8 @@
       ],
       "category": "نسائي",
       "brand": "Khadlaj",
-      "supplierPrice": 2879.36,
-      "ourPrice": 4320,
+      "supplierPrice": 2079.82,
+      "ourPrice": 3120,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48413,21 +48303,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "CLOUD-CANDY-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 220,
-      "supplierSalePrice": 159,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 159,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/cloud-candy-khadlaj-edp-100ml/",
       "slug": "cloud-candy-eau-de-parfum-100ml-by-khadlaj-779",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Fresh Citrus"
+        "Fresh",
+        "Citrus"
       ],
       "seasonsSource": [
         "Spring",
@@ -48438,14 +48328,14 @@
       "occasionsSource": [
         "Office",
         "Evening",
-        "Casual",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6291107979557",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -48455,7 +48345,7 @@
       "nameAr": "Island Extrait de Parfum 100ml by Khadlaj",
       "nameEn": "Island Extrait de Parfum 100ml by Khadlaj",
       "descriptionAr": "",
-      "descriptionEn": "Island Extrait de Parfum 100ml by Khadlaj\nIsland Extrait de Parfum 100ml by Khadlaj The fragrance opens with bright citrus, marine accords, and aromatic spices before evolving into a refined heart of lavender, geranium, and cedarwood. It settles into a smooth base of amber, musk, patchouli, and vetiver, creating a fresh woody aromatic signature with excellent longevity.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/island-extrait-de-parfum-100ml-by-khadlaj-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/island-extrait-de-parfum-100ml-by-khadlaj-1.jpg",
@@ -48469,8 +48359,8 @@
       ],
       "category": "رجالي",
       "brand": "Khadlaj",
-      "supplierPrice": 2604.51,
-      "ourPrice": 3910,
+      "supplierPrice": 2027.49,
+      "ourPrice": 3045,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48480,21 +48370,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "ISLAND-EXTRAIT-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 199,
-      "supplierSalePrice": 155,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 155,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/island-extrait-de-parfum-khadlaj-100ml/",
       "slug": "island-extrait-de-parfum-100ml-by-khadlaj-780",
       "sizeMl": 100,
-      "concentration": "Extrait de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "Extrait",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Woody Aromatic"
+        "Aromatic",
+        "Woody"
       ],
       "seasonsSource": [
         "Spring",
@@ -48506,13 +48396,14 @@
         "Office",
         "Evening",
         "Special Event",
-        "Daily Wear"
+        "Daily"
       ],
       "barcode": "6291107978789",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر"
       ]
     },
@@ -48522,7 +48413,7 @@
       "nameAr": "Karus Gold Absolu by Khadlaj 100ml EDP Unisex",
       "nameEn": "Karus Gold Absolu by Khadlaj 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Karus Gold Absolu by Khadlaj – 100ml Eau de Parfum Unisex\nKarus Gold Absolu by Khadlaj is a Floral Fruity Gourmand fragrance for women and men. It opens with blackcurrant, candied lemon and bergamot for a juicy, sparkling start. The heart blends praline, magnolia and violet, adding creamy gourmand warmth and soft florals. In the dry down, musk and vetiver create a clean, smooth and softly woody finish.\nFragrance Notes:\nTop: Blackcurrant, Candied Lemon, Bergamot\nMiddle: Praline, Magnolia, Violet\nBase: Musk, Vetiver",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/karus-gold-absolu-by-khadlaj-100ml-edp-unisex-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/karus-gold-absolu-by-khadlaj-100ml-edp-unisex-1.jpg",
@@ -48536,8 +48427,8 @@
       ],
       "category": "مختلط",
       "brand": "Khadlaj",
-      "supplierPrice": 3402.88,
-      "ourPrice": 5105,
+      "supplierPrice": 1687.4,
+      "ourPrice": 2535,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48547,32 +48438,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "KHADLAJ-KARUS-GOLD-ABSOLU-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 260,
-      "supplierSalePrice": 129,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 129,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/karus-gold-absolu-by-khadlaj/",
       "slug": "karus-gold-absolu-by-khadlaj-100ml-edp-unisex-781",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Blackcurrant",
-          "Candied Lemon",
-          "Bergamot"
-        ],
-        "heart": [
-          "Praline",
-          "Magnolia",
-          "Violet"
-        ],
-        "base": [
-          "Musk",
-          "Vetiver"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Floral Fruity Gourmand"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -48582,13 +48462,16 @@
       "occasionsSource": [
         "Daily",
         "Evening",
-        "Special Event",
-        "Casual"
+        "Special Event"
       ],
       "barcode": "6298043072458",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 782,
@@ -48596,7 +48479,7 @@
       "nameAr": "Hareem Al Sultan Gold by Khadlaj 35ml",
       "nameEn": "Hareem Al Sultan Gold by Khadlaj 35ml",
       "descriptionAr": "",
-      "descriptionEn": "Hareem Al Sultan Gold by Khadlaj – 35 ml Eau De Parfum for Women\nFragrance Notes:Top: Rose, Sweet NotesHeart: Vanilla, Amber, Floral NotesBase: Musk, Woods, Soft Spices",
+      "descriptionEn": "Buy Hareem Al Sultan Gold by Khadlaj 35ml – luxurious fruity floral with musk & sandalwood. Elegant perfume oil from UAE.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/hareem-al-sultan-gold-khadlaj-35ml-malaysia-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/hareem-al-sultan-gold-khadlaj-35ml-malaysia-edp.jpg",
@@ -48610,9 +48493,9 @@
       ],
       "category": "عطور",
       "brand": "Khadlaj",
-      "supplierPrice": 1950.11,
-      "ourPrice": 2930,
-      "stockStatus": "in_stock",
+      "supplierPrice": 1949.01,
+      "ourPrice": 2925,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -48622,32 +48505,39 @@
       "supplierSku": "Hareem-oil-35",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 149,
-      "supplierSalePrice": 105,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/hareem-al-sultan-gold/",
       "slug": "hareem-al-sultan-gold-by-khadlaj-35ml-782",
       "sizeMl": 35,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Woods",
-          "Soft Spices"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Amber",
+        "Oriental",
+        "Floral",
+        "Gourmand"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6291107970875",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
+      ]
     },
     {
       "id": 783,
@@ -48655,7 +48545,7 @@
       "nameAr": "La Fede Elegant Kis s of Rose 100ml EDP",
       "nameEn": "La Fede Elegant Kis s of Rose 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "La Fede Aromatic Kis s of Rose – 100 ml Eau De Parfum for Women\nFragrance Notes:Top: Fresh Rose, Fruity NotesHeart: White Florals, Jasmine, Soft RoseBase: Musk, Vanilla, Woods",
+      "descriptionEn": "Buy La Fede Aura Kiss of Rose 100ml EDP – Fruity apple & rose scent for women. Stylish perfume from Khadlaj. perfect for daytime.",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-perfume-100ml-edp-khadlaj.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-perfume-100ml-edp-khadlaj.jpg",
@@ -48663,13 +48553,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-perfume-100ml-edp-khadlaj-box.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-perfume-bottle-100ml-edp-khadlaj.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-perfume-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/khadlaj/la-fede-aura-kiss-rose-perfume-100ml-edp-khadlaj.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-kiss-rose-100ml-edp.jpg"
       ],
       "category": "عطور",
       "brand": "Khadlaj",
-      "supplierPrice": 2094.08,
-      "ourPrice": 3145,
+      "supplierPrice": 2092.9,
+      "ourPrice": 3140,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48680,34 +48569,34 @@
       "supplierSku": "kiss-of-rose-55",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 160,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/la-fede-aura-kiss/",
       "slug": "la-fede-elegant-kis-s-of-rose-100ml-edp-783",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
         "top": [],
         "heart": [],
-        "base": [
-          "Musk",
-          "Vanilla",
-          "Woods"
-        ]
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Fruity"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
         "Fall"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily"
       ],
       "barcode": "6291107975498",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
     },
@@ -48717,7 +48606,7 @@
       "nameAr": "Ombre Notes by Khadlaj 100ml EDP Unisex",
       "nameEn": "Ombre Notes by Khadlaj 100ml EDP Unisex",
       "descriptionAr": "",
-      "descriptionEn": "Ombre Notes by Khadlaj – 100ml Eau de Parfum Unisex\nOmbre Notes by Khadlaj is a warm amber-woody unisex fragrance with fresh, musky and gourmand facets. It opens with bright bergamot and musk, followed by a smooth heart of geranium, caramel and musk. The fragrance settles into a rich base of amber and cedarwood, creating a sweet, clean and woody trail. It suits everyday wear, evenings, date nights and special occasions.\nFragrance Notes:\nTop: Bergamot, Musk\nMiddle: Geranium, Caramel, Musk\nBase: Amber, Cedarwood",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/ombre-notes-by-khadlaj-100ml-edp-unisex-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/ombre-notes-by-khadlaj-100ml-edp-unisex-1.jpg",
@@ -48731,8 +48620,8 @@
       ],
       "category": "مختلط",
       "brand": "Khadlaj",
-      "supplierPrice": 2028.64,
-      "ourPrice": 3045,
+      "supplierPrice": 1412.7,
+      "ourPrice": 2120,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48742,31 +48631,21 @@
       "supplierName": "Sham perfume",
       "supplierSku": "KHADLAJ-OMBRE-NOTES-100ML",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 155,
-      "supplierSalePrice": 108,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 108,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/ombre-notes-khadlaj/",
       "slug": "ombre-notes-by-khadlaj-100ml-edp-unisex-784",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
-        "top": [
-          "Bergamot",
-          "Musk"
-        ],
-        "heart": [
-          "Geranium",
-          "Caramel",
-          "Musk"
-        ],
-        "base": [
-          "Amber",
-          "Cedarwood"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Oriental Amber"
+        "Amber",
+        "Oriental"
       ],
       "seasonsSource": [
         "Spring",
@@ -48776,13 +48655,16 @@
       "occasionsSource": [
         "Daily",
         "Evening",
-        "Date Night",
         "Special Event"
       ],
       "barcode": "6291107974156",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 785,
@@ -48790,7 +48672,7 @@
       "nameAr": "La Fede Elegant Crisp Flower 100ml EDP",
       "nameEn": "La Fede Elegant Crisp Flower 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "La Fede Aromatic Crisp Flower – 100 ml Eau De Parfum for Women\nFragrance Notes:\nTop: Citrus, Fresh Notes\nHeart: Soft Florals, White Petals\nBase: Musk, Light Woods",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-crisp-flower-100-ml-edp-spray-box.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-crisp-flower-100-ml-edp-spray-box.jpg",
@@ -48798,13 +48680,12 @@
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-crisp-flower-100-ml-edp-box.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-crisp-flower-100-ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/khadlaj-la-fede-aura-crisp-flower-my-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-crisp-flower-my-kl-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/OGImage/perfumes/khadlaj/la-fede-aura-crisp-flower-100-ml-edp-spray-box.jpg"
+        "https://www.shamperfume.com/cdn/large/perfumes/khadlaj/la-fede-aura-crisp-flower-my-kl-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Khadlaj",
-      "supplierPrice": 2159.52,
-      "ourPrice": 3240,
+      "supplierPrice": 1294.98,
+      "ourPrice": 1945,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48814,39 +48695,38 @@
       "supplierName": "Sham perfume",
       "supplierSku": "crisp-flower-266",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 165,
-      "supplierSalePrice": 99,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 99,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/khadlaj/la-fede-aura/",
       "slug": "la-fede-elegant-crisp-flower-100ml-edp-785",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Citrus",
-          "Fresh Notes"
-        ],
-        "heart": [
-          "Soft Florals",
-          "White Petals"
-        ],
-        "base": [
-          "Musk",
-          "Light Woods"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Floral",
+        "Fresh",
+        "Citrus"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer"
       ],
       "occasionsSource": [
-        "Casual"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291107975504",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 786,
@@ -48854,7 +48734,7 @@
       "nameAr": "Ghality by Ard Al Zaafaran 100ml EDP Women",
       "nameEn": "Ghality by Ard Al Zaafaran 100ml EDP Women",
       "descriptionAr": "",
-      "descriptionEn": "Ghality by Ard Al Zaafaran – 100 ml Eau de Parfum for Women\nFragrance Family: Floral • Oriental • Sweet\nTop Notes: Rose, Orange Blossom, Bergamot\nMiddle Notes: Jasmine, Vanilla, Amber\nBase Notes: Musk, Sandalwood, Patchouli",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/ghality-ard-al-zaafaran-100ml-edp-women-perfume-malaysia.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/ghality-ard-al-zaafaran-100ml-edp-women-perfume-malaysia.jpg",
@@ -48862,14 +48742,14 @@
         "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/perfume-wanita-ghality-haruman-rose-vanilla-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/haruman-feminin-ghality-ard-al-zaafaran-malaysia-100ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/ard-al-zaafaran-ghality-perfume-women-malaysia-100ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/products/migrated/80/perfume-wanita-ghality-original-malaysia-pos5.jpg",
-        "https://www.shamperfume.com/cdn/large/products/migrated/80/perfume-wanita-ghality-original-malaysia-100ml-edp-pos6.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/ghality-by-ard-al-zaafaran-100ml-edp-women-1.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/ghality-by-ard-al-zaafaran-100ml-edp-women-2.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/ard-al-zaafaran/ard-al-zaafaran-ghality-floral-oriental-perfume-women-100ml-edp.jpg"
       ],
       "category": "نسائي",
       "brand": "Ard Al Zaafaran",
-      "supplierPrice": 2028.64,
-      "ourPrice": 3045,
+      "supplierPrice": 1242.66,
+      "ourPrice": 1865,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48879,34 +48759,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Ghality-Ga-4213",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 155,
-      "supplierSalePrice": 95,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 95,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/ard-al-zaafaran/ghality/",
       "slug": "ghality-by-ard-al-zaafaran-100ml-edp-women-786",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Rose",
-          "Orange Blossom",
-          "Bergamot"
-        ],
-        "heart": [
-          "Jasmine",
-          "Vanilla",
-          "Amber"
-        ],
-        "base": [
-          "Musk",
-          "Sandalwood",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
         "Floral",
+        "Amber",
         "Oriental",
-        "Sweet"
+        "Gourmand"
       ],
       "seasonsSource": [
         "Spring",
@@ -48915,12 +48783,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6423080727133",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 787,
@@ -48928,13 +48801,13 @@
       "nameAr": "Armaf Club De Nuit Iconic 105ml EDP Men",
       "nameEn": "Armaf Club De Nuit Iconic 105ml EDP Men",
       "descriptionAr": "",
-      "descriptionEn": "Armaf Club De Nuit Iconic 105ml EDP for Men\nTop Notes: Citrus, Fresh Spices, Aromatic Notes\nHeart Notes: Woody Notes, Notes, Lavender\nBase Notes: Musk, Amber, Soft Woods\nQ: Is Club De Nuit Iconic ?\nQ: Is Iconic suitable for work or gym?\nA: Yes, its fresh–woody profile is perfect for office, gym and evening wear.\nQ: Is this perfume Arabian?",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/armaf/club-de-nuit-iconic-armaf-perfume-lelaki-fresh-citrus-105ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/club-de-nuit-iconic-armaf-perfume-lelaki-fresh-citrus-105ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/club-de-nuit-iconic-armaf-botol-wangian-citrus-woody-105ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/club-de-nuit-iconic-armaf-perfume-fresh-spicy-105ml-edp.jpg",
-        "https://www.shamperfume.com/cdn/large/products/migrated/122/cdniconic-car-console-night-pos3.jpg",
+        "https://www.shamperfume.com/cdn/large/perfumes/armaf/armaf-club-de-nuit-iconic-105ml-edp-men-1.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/cdniconic-klcc-walkway-105ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/cdniconic-car-sunroof-night-105ml-edp.jpg",
         "https://www.shamperfume.com/cdn/large/perfumes/armaf/cdniconic-car-console-night-105ml-edp.jpg",
@@ -48942,8 +48815,8 @@
       ],
       "category": "رجالي",
       "brand": "Armaf",
-      "supplierPrice": 3795.52,
-      "ourPrice": 5695,
+      "supplierPrice": 2812.33,
+      "ourPrice": 4220,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -48953,31 +48826,22 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Club-De-Nu-818",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 290,
-      "supplierSalePrice": 215,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 215,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/armaf/armaf-club-de-nuit-iconic/",
       "slug": "armaf-club-de-nuit-iconic-105ml-edp-men-787",
       "sizeMl": 105,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Citrus",
-          "Fresh Spices",
-          "Aromatic Notes"
-        ],
-        "heart": [
-          "Woody Notes",
-          "Notes",
-          "Lavender"
-        ],
-        "base": [
-          "Musk",
-          "Amber",
-          "masculine scents"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
-      "families": [],
+      "families": [
+        "Fresh",
+        "Aromatic",
+        "Woody"
+      ],
       "seasonsSource": [
         "Spring",
         "Summer",
@@ -48985,12 +48849,17 @@
         "Winter"
       ],
       "occasionsSource": [
-        "Casual"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6294015164152",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 788,
@@ -48998,7 +48867,7 @@
       "nameAr": "Perseus Exclusif by Maison Alhambra 100ml",
       "nameEn": "Perseus Exclusif by Maison Alhambra 100ml",
       "descriptionAr": "",
-      "descriptionEn": "Perseus Exclusif by Maison Alhambra – 100ml Eau de Parfum for Men.\nPerseus Exclusif by Maison Alhambra A woody aromatic fragrance with warm spice, powdery almond, aromatic florals and a creamy woody base. It opens with cardamom, heliotrope, red pepper and bergamot, creating a bright blend of citrus, soft powder and lively spice. The heart combines almond, lavender, jasmine and geranium for a smooth, aromatic and gently floral character. Vanilla, guaiac wood, sandalwood and ambergris form the base, adding creamy sweetness, warm woods and a refined amber-like finish. Suitable for men who enjoy elegant spicy fragrances with almond, vanilla and woody depth.",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perseus-exclusif-by-maison-alhambra-100ml-1.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perseus-exclusif-by-maison-alhambra-100ml-1.jpg",
@@ -49012,7 +48881,7 @@
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1819.23,
+      "supplierPrice": 1818.2,
       "ourPrice": 2730,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
@@ -49024,35 +48893,37 @@
       "supplierSku": "PERSEUS-EXCLUSIF-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 139,
-      "exchangeRate": 13.088,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/perseus-exclusif-maison-alhambra/",
       "slug": "perseus-exclusif-by-maison-alhambra-100ml-788",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
-      "longevity": "Lasting (6-8 hours)",
+      "concentration": "EDP",
+      "longevity": "5–8 hours (Moderate)",
       "notes": {
         "top": [],
         "heart": [],
         "base": []
       },
       "families": [
-        "Woody Aromatic"
+        "Aromatic",
+        "Woody"
       ],
       "seasonsSource": [
         "Fall",
         "Winter"
       ],
       "occasionsSource": [
-        "Office",
         "Evening",
+        "Office",
         "Special Event",
-        "Casual"
+        "Daily"
       ],
       "barcode": "6291108737002",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
       "importedVia": "json-ld",
       "reviewIssues": [
+        "وصف المورد قصير",
         "المورد لم ينشر نوتات العطر",
         "غير متوفر عند المورد"
       ]
@@ -49063,7 +48934,7 @@
       "nameAr": "Delilah Blanc by Maison Alhambra 100ml EDP",
       "nameEn": "Delilah Blanc by Maison Alhambra 100ml EDP",
       "descriptionAr": "",
-      "descriptionEn": "Delilah Blanc by Maison Alhambra – 100 ml Eau de Parfum for Women\nFragrance Family: Floral • Fresh • Musky\nTop Notes: Pear, Lychee, Bergamot\nMiddle Notes: Peony, Jasmine, Lily of the Valley\nBase Notes: Musk, Vanilla, Cashmeran",
+      "descriptionEn": "",
       "imageUrl": "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/delilah-blanc-maison-alhambra-perfume-wanita-floral-fruity-long-lasting-100ml-edp.jpg",
       "images": [
         "https://www.shamperfume.com/cdn/large/perfumes/maison-alhambra/delilah-blanc-maison-alhambra-perfume-wanita-floral-fruity-long-lasting-100ml-edp.jpg",
@@ -49077,8 +48948,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 2211.87,
-      "ourPrice": 3320,
+      "supplierPrice": 1569.67,
+      "ourPrice": 2355,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -49088,33 +48959,20 @@
       "supplierName": "Sham perfume",
       "supplierSku": "Delilah-Bl-66",
       "supplierCurrency": "MYR",
-      "supplierPriceOriginal": 169,
-      "supplierSalePrice": 120,
-      "exchangeRate": 13.088,
+      "supplierPriceOriginal": 120,
+      "exchangeRate": 13.0806,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/delilah-blanc/",
       "slug": "delilah-blanc-by-maison-alhambra-100ml-edp-789",
       "sizeMl": 100,
-      "concentration": "Eau de Parfum",
+      "concentration": "EDP",
       "notes": {
-        "top": [
-          "Pear",
-          "Lychee",
-          "Bergamot"
-        ],
-        "heart": [
-          "Peony",
-          "Jasmine",
-          "Lily of the Valley"
-        ],
-        "base": [
-          "Musk",
-          "Vanilla",
-          "Cashmeran"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "families": [
-        "Floral",
         "Fresh",
+        "Floral",
         "Musky"
       ],
       "seasonsSource": [
@@ -49122,11 +48980,18 @@
         "Summer",
         "Fall"
       ],
-      "occasionsSource": [],
+      "occasionsSource": [
+        "Special Event",
+        "Daily"
+      ],
       "barcode": "6290362340799",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-21T03:28:29.187Z",
-      "importedVia": "json-ld"
+      "refreshedAt": "2026-12-11T06:08:45.239Z",
+      "importedVia": "json-ld",
+      "reviewIssues": [
+        "وصف المورد قصير",
+        "المورد لم ينشر نوتات العطر"
+      ]
     },
     {
       "id": 790,
