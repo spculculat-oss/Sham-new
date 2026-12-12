@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T19:21:57.683Z",
- "nextUpdateAt": "2026-12-12T07:21:57.683Z",
+ "updatedAt": "2026-12-12T17:59:22.829Z",
+ "nextUpdateAt": "2026-12-13T05:59:22.829Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,16 +10,68 @@
  },
  "sources": [
   {
+   "name": "Vietnam.vn",
+   "count": 5
+  },
+  {
    "name": "Now Smell This",
-   "count": 6
-  },
-  {
-   "name": "Wisevoter",
    "count": 2
   },
   {
-   "name": "Premium Beauty News",
-   "count": 2
+   "name": "Style Weekly",
+   "count": 1
+  },
+  {
+   "name": "HOLR Magazine",
+   "count": 1
+  },
+  {
+   "name": "اليوم السابع",
+   "count": 1
+  },
+  {
+   "name": "جريدة عمان",
+   "count": 1
+  },
+  {
+   "name": "Byrdie",
+   "count": 1
+  },
+  {
+   "name": "The Zoe Report",
+   "count": 1
+  },
+  {
+   "name": "ACROFAN USA",
+   "count": 1
+  },
+  {
+   "name": "وطنى",
+   "count": 1
+  },
+  {
+   "name": "برس بي",
+   "count": 1
+  },
+  {
+   "name": "GQ India",
+   "count": 1
+  },
+  {
+   "name": "Independent Newspaper Nigeria",
+   "count": 1
+  },
+  {
+   "name": "PR Newswire",
+   "count": 1
+  },
+  {
+   "name": "aufeminin.com",
+   "count": 1
+  },
+  {
+   "name": "Masrawy",
+   "count": 1
   },
   {
    "name": "Marie France, magazine féminin",
@@ -56,53 +108,369 @@
   {
    "name": "ad-hoc-news.de",
    "count": 1
-  },
-  {
-   "name": "www.beauty-magazine.co.uk",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "Bloomberg.com",
-   "count": 1
-  },
-  {
-   "name": "Whatnow",
-   "count": 1
-  },
-  {
-   "name": "Les Echos",
-   "count": 1
-  },
-  {
-   "name": "openPR.com",
-   "count": 1
-  },
-  {
-   "name": "Presse Agence",
-   "count": 1
-  },
-  {
-   "name": "سانا",
-   "count": 1
-  },
-  {
-   "name": "Women's Health",
-   "count": 1
-  },
-  {
-   "name": "FM93",
-   "count": 1
-  },
-  {
-   "name": "Personal Care Insights",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "ntneewp",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xWkZGX1FZZ1FYUzZMRjg2cXNWeHJMWWJXNU0yLVRBYy01ZV9QcGxxdmR4eUU2QnlGY2NtcDVDdFlKb1BWZ1Z2bmFKRVpsZ0Rf?oc=5",
+   "source": "Style Weekly",
+   "publishedAt": "2026-12-12T17:25:22.000Z",
+   "original": "Perfect Scents",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Perfect Scents",
+    "en": "Perfect Scents"
+   },
+   "summary": {
+    "ar": "Perfect Scents",
+    "en": "Perfect Scents"
+   }
+  },
+  {
+   "id": "n8i4bbt",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd01hRmt3V2xTSmZsRmdla3hldXJqeUxnXzZPR0VXNS1DN0ljMGNQYU82THhvR1ZhRFFGUXROdkI4ZjZCMFVGUHRJWXpmNmxBeFZLdm9hbTdIZHByVkxlRU9MX1hqa0pVNjhMTU9kd1NvRmZYM1puakNGTTNBLVNzdHRMUVpvaHgxMi1OQWstSlhUeFd2MjlDYnhyMkx2SXc?oc=5",
+   "source": "HOLR Magazine",
+   "publishedAt": "2026-12-12T16:24:26.000Z",
+   "original": "Skin Scents: The Subtle Perfume Trend of 2026",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Skin Scents: The Subtle Perfume Trend of 2026",
+    "en": "Skin Scents: The Subtle Perfume Trend of 2026"
+   },
+   "summary": {
+    "ar": "Skin Scents: The Subtle Perfume Trend of 2026",
+    "en": "Skin Scents: The Subtle Perfume Trend of 2026"
+   }
+  },
+  {
+   "id": "niqcght",
+   "url": "https://nstperfume.com/2026/12/12/guerlain-lhomme-ideal-vert-damande-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-12T16:13:16.000Z",
+   "original": "Guerlain L’Homme Ideal Vert d’Amande ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Guerlain L’Homme Ideal Vert d’Amande ~ new fragrance",
+    "en": "Guerlain L’Homme Ideal Vert d’Amande ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Guerlain will launch L'Homme Idéal Vert d’Amande, a new flanker to 2014's L'Homme Idéal . Last year's model: L'Homme Idéal Cologne Forte ...",
+    "en": "Guerlain will launch L'Homme Idéal Vert d’Amande, a new flanker to 2014's L'Homme Idéal . Last year's model: L'Homme Idéal Cologne Forte ..."
+   }
+  },
+  {
+   "id": "n1jixda0",
+   "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxNRUw2bzVsRUR0dGx5b05tcmwtUldRMXMtb0NtbVZSdk91blBRVkpxQmxhdGNLMlowNzJhTW9WSFBaRG9CZkxsX3JieS1WY1llbXpwMzB1NkYzQmtlV3ppdkFXT2pOaGs5am1FbDNhbWMtZ2ZyajRJZXpwRHkxRzI3YVBMZVUtUVQ3QzZBZEUxWllVSjdmZjZWUzdNQW8tX3B2d283VmpIbGlIZzYtaUx0ZjFYNDZWY2lXN0Q0RWloWEJQWG94T3JOQ1kyaW5RWDNrRkFxUV9DSFRTUk5GS0t5MExQeWZjM0R2ZEQ4WDJvMjJkTGNUOFdPQ0FlbFVwZ1c4X1RIOXVkN1JFb2pzZmZXWlVlbDB5T1lMX0F4RkdtNVlZX0FLYV94NW96MHlKckh1bk9KUURsMDhUaEVfYlZ4YVVjaGRYcmN2b2pmbzRyZU9WNDJwaXNSRFhCR0d2WGlfd0NZWDkzM1YtcWRORFEwUGpnRjd2emFrbHptbVhBN056OFRfUWdaeVM3OEZVN2pIRnJ5VWM1Z3BQNGJtTzdwYUZFUG0tSENDbEcwMy1fb3g4d1FNMllJNmEwT2xRT3Z1YzRnZWdMZ2h5Qmc1cWV2aDdEcUJnNzVsNk02SmRmWjNEQ0dfY2RmX2xpQzl6eUZHeG5LT1hrX0tKU3pMbGI0ZmJ6bHpLS0R6NWNheEdHa2ZPTlNGTjI1SGdLSnJCVXl2RG90SFNRdHUtVV84N3pB0gGqBEFVX3lxTE53MzJwaHB5OGJKckwxMTBfT1dwUE9sY3NWZzVDX0NlUzMwdzVPWEsxQzQwWkxta3JCbE9VQUxRdS1pREZUVUZ5TkVpeGRqcTRYa2x2ZWEtYkREWEFsbWZ1Y0N2ajliYnB1cGhwTHctNTdIdm41VnRMRzZfSXZ1akVhREZxT2VObzdOaWR3S1Y1ZXJKeGcyVEVzdjA3RkJlekkwVnNCT0djUl9qVGY1SDdFR2hJRVoxU1N1WExXN3MyTmdRbDJ5NEw3TE8wVzlaT0hVR0RYNmc4ODgxU3Bfb2wwZ01LZlVkcTZYREpWNUhTOEpIREtNS2hvUnY0cV9UX1IxcldjNXI0UHluZ0hyTjgyQ3VJZGU5LXgtNFlxUlhjMjVsbEY4MVVUNGFoXzVQMVNMT1h4ZWY5R0Z0ME9kMXRBS0lNYWt0ZDkzZ0FyUFRZYjVEUThCaVYyMjNta1VlSUVfTEpOZXVPcXY3WjNnRFlueTR0VmNhd3F1aUZsRTBncWZwQkJTbjhGcmJVVEpzUmhnMUg5bkhnNXFDa2sxVWxVOU5OTHRlM3pZazc1RkR6V2VUTXZMZE92UUdBX1FId1pPNlJRR014cDhVX3RWX2pHRWZ5WmV1X0xPcmYxTTQ3ZnJJcEVyOG9zSFpKQno3R2tIUXRZRm14c1RIRUJWWXF5R0NZWS1oekFJZjBJTXlBQ3RJTm9jbWR3aEJ6TlJxOEpVbzNzZ0Myd0ZB?oc=5",
+   "source": "اليوم السابع",
+   "publishedAt": "2026-12-12T15:45:00.000Z",
+   "original": "وزيرة التنمية المحلية ومحافظا بنى سويف والفيوم يفتتحون معرض منتجات النباتات الطبية والعطرية",
+   "lang": "ar",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "وزيرة التنمية المحلية ومحافظا بنى سويف والفيوم يفتتحون معرض منتجات النباتات الطبية والعطرية",
+    "en": "وزيرة التنمية المحلية ومحافظا بنى سويف والفيوم يفتتحون معرض منتجات النباتات الطبية والعطرية"
+   },
+   "summary": {
+    "ar": "وزيرة التنمية المحلية ومحافظا بنى سويف والفيوم يفتتحون معرض منتجات النباتات الطبية والعطرية",
+    "en": "وزيرة التنمية المحلية ومحافظا بنى سويف والفيوم يفتتحون معرض منتجات النباتات الطبية والعطرية"
+   }
+  },
+  {
+   "id": "nwfgh34",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZUE9WdnVISktTbW9YejhscEVjS2ZpdDcyNTFnNUdyLWJnbVRmZXFnOF9NblkxamJ5Vm1QNkxvdzI5dUIyaHhfaEl3OXozMlpsVVHSAVZBVV95cUxPSXF5SlFjaDlSX0ZTRXdIYVRJM0Qyb3JVZlpZTTVRdFNjczF2Tm94MXVvd1FLcFZwYVVkYkNBWVRRZ3QxdUZkNl9oSWhBWnhFSHBpQ25pQQ?oc=5",
+   "source": "جريدة عمان",
+   "publishedAt": "2026-12-12T15:11:15.000Z",
+   "original": "11.9 ألف مؤسسة حرفية في سلطنة عُمان.. و'البخور' يتصدر الأنشطة بنسبة 30.8%",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "11.9 ألف مؤسسة حرفية في سلطنة عُمان.. و'البخور' يتصدر الأنشطة بنسبة 30.8%",
+    "en": "11.9 ألف مؤسسة حرفية في سلطنة عُمان.. و'البخور' يتصدر الأنشطة بنسبة 30.8%"
+   },
+   "summary": {
+    "ar": "11.9 ألف مؤسسة حرفية في سلطنة عُمان.. و'البخور' يتصدر الأنشطة بنسبة 30.8%",
+    "en": "11.9 ألف مؤسسة حرفية في سلطنة عُمان.. و'البخور' يتصدر الأنشطة بنسبة 30.8%"
+   }
+  },
+  {
+   "id": "nsawxih",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUm1GdWdsSkt4T0RLV0hDOFdWSXVRM2xWeldIUTN5cEFGNFZxeFczLWZRY1AzQzZ6d2kxdl9yM2hZTU14bVZ0X2owNE1TaWtZSUQzZjNnWlNVYzMxVE50dVQwYUM5OExOUkM1eWxuZlp5bXVKa01iUGpySW5UUVQ2UDdBY25BNThJdGJlUzQ2SXYxS3lTTHhaSktGUFRsS2R4cHo3a2d1UVBkdmRjZUdPMVNTNDVpS1ZOZlR2MGRrYWVqaTVtMS1V?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-12T15:09:15.000Z",
+   "original": "يقدم قادة المقاطعات البخور لإحياء الذكرى الخامسة والتسعين للنضال الدامي والإضراب عن الطعام في سجن كون توم.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "يقدم قادة المقاطعات البخور لإحياء الذكرى الخامسة والتسعين للنضال الدامي والإضراب عن الطعام في سجن كون توم.",
+    "en": "يقدم قادة المقاطعات البخور لإحياء الذكرى الخامسة والتسعين للنضال الدامي والإضراب عن الطعام في سجن كون توم."
+   },
+   "summary": {
+    "ar": "يقدم قادة المقاطعات البخور لإحياء الذكرى الخامسة والتسعين للنضال الدامي والإضراب عن الطعام في سجن كون توم.",
+    "en": "يقدم قادة المقاطعات البخور لإحياء الذكرى الخامسة والتسعين للنضال الدامي والإضراب عن الطعام في سجن كون توم."
+   }
+  },
+  {
+   "id": "n1xspjrz",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zY0ZuZDB1clNfYmxIcE81N0xsMW1WX1phVXV1eFJzbFpuUWowRVZMSFd4ajhxbUVuOUZhU0o0c3lvSmUyWHhFUm1CdXgyazltTjQyWW9Ta3JfUDFjSktkN0h4dzl4M3RJdC1YZE5ON0duTlU?oc=5",
+   "source": "Byrdie",
+   "publishedAt": "2026-12-12T14:20:00.000Z",
+   "original": "Hear Me Out—My New Favorite Skin Scent Is a Dora the Explorer Perfume",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Hear Me Out—My New Favorite Skin Scent Is a Dora the Explorer Perfume",
+    "en": "Hear Me Out—My New Favorite Skin Scent Is a Dora the Explorer Perfume"
+   },
+   "summary": {
+    "ar": "Hear Me Out—My New Favorite Skin Scent Is a Dora the Explorer Perfume",
+    "en": "Hear Me Out—My New Favorite Skin Scent Is a Dora the Explorer Perfume"
+   }
+  },
+  {
+   "id": "n1koryos",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSWVkbEpJZ0FFSU1yRDFEbzlWdDVWSVJ0cUo4aGhzekhsVU9BR0NKMFNuUTVUdGFrSHhDR0d1X0paTWt3UHlSODhNYlNaTkV2U21sZmU3M3JJNmhKMkx5VVFXT3VjbGdGZkthdXR5WQ?oc=5",
+   "source": "The Zoe Report",
+   "publishedAt": "2026-12-12T13:00:25.000Z",
+   "original": "The Perfume House That Won Over Grace Kelly, Audrey Hepburn, & Jackie O",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Perfume House That Won Over Grace Kelly, Audrey Hepburn, & Jackie O",
+    "en": "The Perfume House That Won Over Grace Kelly, Audrey Hepburn, & Jackie O"
+   },
+   "summary": {
+    "ar": "The Perfume House That Won Over Grace Kelly, Audrey Hepburn, & Jackie O",
+    "en": "The Perfume House That Won Over Grace Kelly, Audrey Hepburn, & Jackie O"
+   }
+  },
+  {
+   "id": "n18akgb1",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DNDQ3aVhEMDRFdFBXOWRNS1M4YWNUQm9fdWhpMFJnd0NMaVh2OS1jT2pqMzYwNVBzajhUUjJ4ZjlFVlRoZUpneVJfeG91WmhHRlV0ZUY0ZjRQdUh5?oc=5",
+   "source": "ACROFAN USA",
+   "publishedAt": "2026-12-12T12:43:23.000Z",
+   "original": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
+    "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
+   },
+   "summary": {
+    "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
+    "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
+   }
+  },
+  {
+   "id": "n1dc0zm0",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalJ6VG5zTFF0ajlBeTNQZnRsZnA1WU8yX1Y5R3N2MmstdllCUDV5YzV1RTVvV1lSZFBma1dORU9MQnZ5UkFSNVY5RnNrOUR6dGlCcEYzTjNPempNUkVlNkdSSl80UjlVRF9OaGJQQ2l3Qnc0NkxyU1dBNEQ0WExUSFZvWEx3UGluWTlNMHd3VUo1alVVOXpoOFhwXzREWFR1Znd6bzE5bUFiY24tVUZVN25B?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-12T12:15:13.000Z",
+   "original": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي.",
+    "en": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي."
+   },
+   "summary": {
+    "ar": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي.",
+    "en": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي."
+   }
+  },
+  {
+   "id": "nceqpgw",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkxvbU1xUEVLRC1HcVhXMEI0eEpMM0JzSU81dC1qem55dk5xTGNubnJmNi1aMmdWVnFGc2h3cVVDajlBVEhjYWpVNTdUemc3TXpCY090RTNZaHp1Q2xhSWp6U2E3THlJckFwVEYwWW9LT0Rka1JQUHJsc1Q1VC1PclZ1OUxJQ2xvLXdZNDdKYndoZzdSZVpNVFhaUQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-12T12:11:17.000Z",
+   "original": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »",
+   "lang": "fr",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »",
+    "en": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »"
+   },
+   "summary": {
+    "ar": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »",
+    "en": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »"
+   }
+  },
+  {
+   "id": "n13wj0fv",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3ZQSkMzeW81YlZVeGZzWUFQZXRwdjdpRzQwa0lyQmEtQk5nWW9ua2RHcFM1dV94RFlnODFmcmh6eU9zdW5vOTJMVGVFamFZc3MyT1FIeTliYktsMjVxQ3BxTUlpYjNkenBqMl85ZWlsTWdyTEQzZXhSSUxYeHFoY3pYYW4xTkcwdU5SZ1Bxa3pKV3hfTjNFRXpqWQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-12T12:01:58.000Z",
+   "original": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\"",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\"",
+    "en": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\""
+   },
+   "summary": {
+    "ar": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\"",
+    "en": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\""
+   }
+  },
+  {
+   "id": "n9yf1oo",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWVJvX00yejNTaGNTSnNWRmVHcS1pT2hKZEdkbTFUekptOFNmdmpmeGViVzVuQVNfS1JOMVRxSVhtR3VqTV9namg3S0lRQWt4eWZ6dFowd0VZZExBY21RY3EyOUNESU1RVHViaWNXRnN6UEpzLXpUaVpTTndlcWNFUXgzM0VKWTR2bDJvUF9LNjVxT05jTS1HaWFRdVV0aTd5SGlRM25PR284WGhic1l6a0dqU1Y1eFhUZlhWN083Wl9QSy10NmNSdkVYeloxLWt4V1NLMmFnMXpBTjVuOHlZanRhN01GaVpZR082YjRmMW9pWWg4QmFnYXRsNFpMRXJZVFpDSnZvVnhPRkNIVWhOQkxCZVFHbkcyb1pJZVhqX09yWmpqV2diQkNJN0NOZEtKcnZDbnEyOTItTVd0OW5fSHRFX3ZLX1BYZk5CMXgzZ0pWQQ?oc=5",
+   "source": "وطنى",
+   "publishedAt": "2026-12-12T11:54:46.000Z",
+   "original": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن",
+    "en": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن"
+   },
+   "summary": {
+    "ar": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن",
+    "en": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن"
+   }
+  },
+  {
+   "id": "n1jnxwrt",
+   "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNaGlraFZGOG1zVm0tSktlWFdkRVU4Y1I0ZjY1Rm1LaExTR1g5bFB4d0lNd0R2VFRpZU9RR0NlcmdIbHV4bndKOHZ0dFZtbHZ0SkVzTWZ0LU1tNUloUmlxM1k4aXVBR0hicGF0bjVMREhsd1ZaTWlORi1zNHljMS1IOF9jOEdjS2ZmVXEwcW4xb1ZsVzMwTzFZRmtMcF9tWVFTSnptblZKNlpUQUlRM29WTXZMbEVFenc4b3Rac05JQ1VkbFlRcFlwMllNS0xpTlA3V3d6WDBGeGRyY1NDZXRISFR1VHJfM1VrbF9Eb1R5a05VRVRuRkdweElkcWk1M1pXWWFfaEZJaHBHUV9ROUVNUG1zaDJRbGt3WVhTVkp4aHA5LThiQjVOZHh3Rzd5akI3Z2VEclB6Qm4yX3k2cmx0dGZGbGY5ODBzVUZleHVLRWlBYkYySGZGQXoyQlVscFBDdTlRMkJoN1hxY2MtNzlBTzE1bmNmbTJEUGsxZ0liZUdzQjAyMzMtT1hHa0Y1ZEhUS2o0VXEyT2xlcHMtT3EtcEh2cmJ3aUIzVDFLMHRqY1c0b25VdzhIcjV5by1FTW5HRTNWVHQtRHduQdIBXkFVX3lxTFB3YXFyNnNocG9YQjRCX3ZnSkNJMnBRSnRJbF9ZT3B3VjhFTFNaX2JUUzVWYzlZeFRIazc2Y0VtUjVxcjRRN2VseXVqTjA1T3dwcFJyMHJIN3lUclpfRnc?oc=5",
+   "source": "برس بي",
+   "publishedAt": "2026-12-12T10:36:55.000Z",
+   "original": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى",
+    "en": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى"
+   },
+   "summary": {
+    "ar": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى",
+    "en": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى"
+   }
+  },
+  {
+   "id": "n1eiwrdo",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVlrbzhnb3I0RkphVm1YRHVOeW1nVlpCampWMTFQdWhDSWxXZHBIN1IxLVNSelBlLWNoVnhFb1dDY2hUUy00MkxwdFJrcEo2VGd4X2xzeHZBaVcyUDFJeHRSd0NEQXFtQmZaZlllcFI2T0w3blM2UE5LMHQ1a2QwUndkTzZjQ2M4UHJ0U1gzWEZ3dC1kVXRTVEtBck5IWkVkMy1NakdHQQ?oc=5",
+   "source": "GQ India",
+   "publishedAt": "2026-12-12T10:30:00.000Z",
+   "original": "5 best oud perfumes that will make you the best-smelling man in the room",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "5 best oud perfumes that will make you the best-smelling man in the room",
+    "en": "5 best oud perfumes that will make you the best-smelling man in the room"
+   },
+   "summary": {
+    "ar": "5 best oud perfumes that will make you the best-smelling man in the room",
+    "en": "5 best oud perfumes that will make you the best-smelling man in the room"
+   }
+  },
+  {
+   "id": "n1un1i4w",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUW13ZnI0RmV4dEw4NzBiem90bmVHT0RDbjZ1VlU3OWxRR2x4UzM4Rjc0U0pvdkFFWVk3aHRDVHNOd1ZFdmRwcWJiU3VRV01FOW14STVBYVI4NFJ0NzA5cEpFcDM3TVRBYUhDQ0h3VjEtZHc5U3RWZXFLN3pJZGczb0lDbUlpWTVRT3RWYi1HckJYY0tyYkhJdVpmWlgtYi1Wb09ZSk9DTkFXQzkwMDJQaGluQi0?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-12T09:29:48.000Z",
+   "original": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم.",
+    "en": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم."
+   },
+   "summary": {
+    "ar": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم.",
+    "en": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم."
+   }
+  },
+  {
+   "id": "nsca888",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVktOGNZOVYtTUR2QWNleG9xZ21LMUJ5cmJQQ3FnTEhBZ291OWJ2ZzRqQlh5N0ZlSlBEZjN3NXk2M2UwVzJQRWQyRFdIc2pzQTNjXzg5b051bTJuTVdNcDZvZ25XUXpTSHF4ZVZFUjJvVTNrMEplUEJ1eVJtbjJfSkQzTGFzRHNTUXdCa3oyZUZQejViR1Fqal96dGxaZW1XaVR3ajJRYThpcUUwZ2p3UUVXOVFRV21fbXoxZFBTZGFGNWc2bVVvV3FRZEVLWFh1Rzd2amdxOWNVN2tC?oc=5",
+   "source": "Independent Newspaper Nigeria",
+   "publishedAt": "2026-12-12T07:44:32.000Z",
+   "original": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party",
+    "en": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party"
+   },
+   "summary": {
+    "ar": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party",
+    "en": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party"
+   }
+  },
+  {
+   "id": "npfuzvs",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQTMzNXRReEkyc2Roa0YwZWdjWEdrZWQ1dWwyNGFIMjNEdjFuWnhFZG9Pa1FaVzRsN19QemdZNktCaXNSR2xPZmh4alBMaUZiX212NmJZc20wZS1abG1ORWltd2RxTnc1UXMyTTRoaklCOVZuWW4tcnBUVUZROTlNSW5JUXdON2s0cVpHaWFfOS02bjk3RGZqeEpyYnlsRTJoMUhVM1htdXJXUkZVandvVEh3eW84TjRPWnljWFktSTQ3WktsMEM0VlBmWUk?oc=5",
+   "source": "PR Newswire",
+   "publishedAt": "2026-12-12T06:25:00.000Z",
+   "original": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
+    "en": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum"
+   },
+   "summary": {
+    "ar": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
+    "en": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum"
+   }
+  },
+  {
+   "id": "n1ac60dl",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTXNkWEVmOE9XYllycDVDNjUxSVZXRkREemxvaExLNDQwZzlXc0d3dEdWWGdFdDJBb0tZZlhoOFB6VDQ0RVhaSWMxemJPekIwd050VFpIS2tES1Ayai1HMzVMSVQ5a2NfeXBsM280ZUdsR2VxUzk3aWFvZFJQNG56OC15cEhHNUo1b0hJdDdGMUhQZnl2N3BSMlRnWi04YXQyYnMtVEdlZktaSmlhcjVfSWJlbGRlZUVMNUk4MGttNkRaNWo5bFVMS0pTc2lpLUpROUw5TGRObHgwd3ltQ3hIYUNnN0hFUGROcnZRVDk5aXdXRnJmQmZSTVRtLXdMcVpJcE9aTUtmUFRCcFNSSm9VdElpeE9tOXNnUWh1dnJPRFlPV0UwckRIc0Zn?oc=5",
+   "source": "aufeminin.com",
+   "publishedAt": "2026-12-12T04:59:27.000Z",
+   "original": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards",
+   "lang": "fr",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards",
+    "en": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards"
+   },
+   "summary": {
+    "ar": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards",
+    "en": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards"
+   }
+  },
+  {
+   "id": "n11z39pw",
+   "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQRTJpQmozeEF0aHVURTJWaXo4UFg4RllKMlY4aS1EZEVGSElpSXRheFZpNElGbnF4amNraC1ibnBBWW5jTzNZQmtnNHltbi12amRHZ1FEZUNLU25sakpaMFZUQlhwWk5hcXpfd3F5a1dWZU5NOUhNU21QRU5TOUliZWFvNTZzSEFfLVU1SVhWT0xCZVNfdUJfc0F0RnM2eEhvM21PLUlMbHRzSzgtU1BXWTc3TkFoakJEbVpLdGlBZHk5ZFFNV3B3OWlsU3NZTFVkX1VhanpzejlWYW9sNXo4QVJIVHdRenBwTlliSGdSbW05NzlkQVZyejJETzM4bTMwWlI1ZF9aNlJFV1B0QXRlaGVNdGtEY09Ja050RlAzYWl5QjZqQ3BlRE1uN2IxS2JreEl1Qk0tckJTQjZ1LTBIZ3RURDR3ZjZrZ2ltUVpBdUNSRzhuamxxVXZseWxHaTdCSjh6blFjZ1N1Smh2RlhLR29RV2w0c2dzNWlqVTRUM0F4c1ZTNktuTVpxNVpmdVNtc2x5VC1oamFzLXg1M2NCdlZGOTNvN3Awby01UUhTc2stWEZvWTVSUE0wQWprbnVmck1US1FBajZmNXp5ZjZFSUlPUEw4NHJWUHYwV0tWTldVdHQyRXAyNU1mSFI5clNHbTM3bjRXcGxfMmliWmcxaUUwYmpCaHNqZjI2NEo0aERLTXBnSEFlNW9WN2hhRUNrS3VjbTZONXZGalBqY2NZ0gG0BEFVX3lxTE9oaWt4Qk03WDhNWkRjUW9uODRjVGJTZExpTkpXNGpUeTNkaUVNZU9HMElCbXBJUFhibGNlRmQzcWJSWm1oUC05SUZxVTJPOHpaT3pGX05LT1VhUkFHRUdNTEdSem43Z0p3d0s0Q2ctUk5WdzMtaU96Z3FjWDM0dWJfNEVhdzJOdFp2WWllb0hrd1FCMlE4TDEwNW9aMXNHM1Y4RGZyVTdlZjRXdjZJak1oUFNocmZHSEMteEFtRjkyMEltTmNPSHBtWlFycll1ZU5KUHlWOU1tSml3c2R0dDFPdXFpMmlRNER6R3JHTXZsV2xGaDJSMDQyaFRYWXl1LWdPQjNILUlNWjJrZlFWaXFCUHl3VWdvbS1DOWNZRmJrYVJxOG43QjdWZ0xCaDJjbkhCU3liVk1zdkc4U1BCRl9WMXNHcDNlNHVxWEtjQTd5cnU2U2ZZSUNVYWkwU1lfNGhOaldYUzZ4TlZrMFZ4UTBhQngzbnlIWG11YXM0aGhqam1Ibjd5Mm9zbHEzX3FQOTd0VXBGbXBadWlEN2pxWE1MQmI3b3NnYTZjaXEwSkV4MHNnZ29TdVp4Q3hIa2ZmTE5nN3YzNUhXMzZheHFqOXJwZGdub3UyeXAtWVhqUTFuZ09PVkdQcnBOMFBkYlVnX0kwd3BmUUxNRUdjTmo5RHhRdGZKZXlvcXk5aWhpLVh6OHRJejlXTkdhR3JyZl84NUZHcHpmV3Y1TXpYTHpVMTlGeG10bA?oc=5",
+   "source": "Masrawy",
+   "publishedAt": "2026-12-12T04:30:00.000Z",
+   "original": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود",
+    "en": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود"
+   },
+   "summary": {
+    "ar": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود",
+    "en": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود"
+   }
+  },
   {
    "id": "ncfypc7",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVjhrVGtPNDZraDBDaF9UaTVuTFBWM0wxTTZrZmNVb0tEUzl0WHd1eWs0WmhJa052R2dmUGZMMEFsM0ZCelIyMVJWc1h3RGZqV2FiMVU0aHNsX3NmYWN2MF9ZLXRHV1A1ckFqSGZtdEJ4aVFuSUx4Z1E2bG9hbnFVVlEzcEJEdkdmRE5FdVExbndtS2VpenhlNUxFU1A3b2hZRDhxMXFLTlAwQlM3RVBQU1ZlV2g1V2l4a1BMXzVKVjhzVXpPdGI1VTVUZU9WVEo1M1RYUlRfLWc1V1ZTajhHMl9sbWczTlRTcjBWTC0zU01BcWpleVpSOQ?oc=5",
@@ -281,366 +649,6 @@
    "summary": {
     "ar": "A spot for L’Odyssée Céleste, an installation from Parfums de Marly in the Palais-Royal garden, celebrating the first hot air balloon flight by French brothers Joseph and Étienne de Montgolfier in 1783. You can visit for free through 3 January; scented clouds are released around the balloon during the day and there are light-and-sound shows […]",
     "en": "A spot for L’Odyssée Céleste, an installation from Parfums de Marly in the Palais-Royal garden, celebrating the first hot air balloon flight by French brothers Joseph and Étienne de Montgolfier in 1783. You can visit for free through 3 January; scented clouds are released around the balloon during the day and there are light-and-sound shows […]"
-   }
-  },
-  {
-   "id": "n12rrmz7",
-   "url": "https://nstperfume.com/2026/12/11/the-daily-lemming-1982/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-11T15:51:01.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "From Claus Porto, Tango Tobacco Blossom Soap Bar: \"Paris 1915. A couple dances to a new rhythm, passionate and seductive. The scent of sweet tobacco fills the air, and no one cares when the night will end. Intense and bold, this soap will give you a feeling of sensuous warmth. Tango’s rich and silky formula […]",
-    "en": "From Claus Porto, Tango Tobacco Blossom Soap Bar: \"Paris 1915. A couple dances to a new rhythm, passionate and seductive. The scent of sweet tobacco fills the air, and no one cares when the night will end. Intense and bold, this soap will give you a feeling of sensuous warmth. Tango’s rich and silky formula […]"
-   }
-  },
-  {
-   "id": "n1qgkw78",
-   "url": "https://nstperfume.com/2026/12/11/friday-scent-of-the-day-12-11-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-11T15:41:37.000Z",
-   "original": "Friday scent of the day 12/11",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Friday scent of the day 12/11",
-    "en": "Friday scent of the day 12/11"
-   },
-   "summary": {
-    "ar": "Happy Friday, happy International Mountain Day , and happy 95th to Rita Moreno ! Our community project for today: celebrate International Tango Day by wearing the fragrance that matches the dance! If you're not into tango and want to scent another kind of dance, do feel free. Suggested by LesLiesse. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I was planning on copying others in Frédéric Malle Portrait o",
-    "en": "Happy Friday, happy International Mountain Day , and happy 95th to Rita Moreno ! Our community project for today: celebrate International Tango Day by wearing the fragrance that matches the dance! If you're not into tango and want to scent another kind of dance, do feel free. Suggested by LesLiesse. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I was planning on copying others in Frédéric Malle Portrait o"
-   }
-  },
-  {
-   "id": "nhf0c3e",
-   "url": "https://nstperfume.com/2026/12/11/a-perfume-made-using-ancient-production-techniques/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-11T15:28:12.000Z",
-   "original": "A perfume made using ancient production techniques",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "A perfume made using ancient production techniques",
-    "en": "A perfume made using ancient production techniques"
-   },
-   "summary": {
-    "ar": "For the first time in its history, the Osmothèque, the internationally renowned fragrance archive in Versailles, France, has added a perfume made using ancient production techniques to its permanent collection. The perfume, known in antiquity as Susinum, was recreated by researchers at the Czech Academy of Sciences after more than three years of historical research […]",
-    "en": "For the first time in its history, the Osmothèque, the internationally renowned fragrance archive in Versailles, France, has added a perfume made using ancient production techniques to its permanent collection. The perfume, known in antiquity as Susinum, was recreated by researchers at the Czech Academy of Sciences after more than three years of historical research […]"
-   }
-  },
-  {
-   "id": "n13ja6x",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWVZNjQ0QU94YVliY1dzWkNFeXE3VHhQUnFSbWxJT2w2YUZLX0pLbWlYaWR4ZHc2a3k0bGVPdEpLVXVyWHhjMTUtNFB2UkFZQ0c5WWdXU0VrTHBMRHhFNkdxendtMk04ckxMSk4yTjZONUgtMDV6V3VmZjg0cDdRdjdsSjJnQkRtb3RiMDhXM2VvZnhtWDB1ZHJ4eTRJTkE?oc=5",
-   "source": "www.beauty-magazine.co.uk",
-   "publishedAt": "2026-12-11T14:29:12.000Z",
-   "original": "Sol de Janeiro launches its first men’s fragrance collection",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Sol de Janeiro launches its first men’s fragrance collection",
-    "en": "Sol de Janeiro launches its first men’s fragrance collection"
-   },
-   "summary": {
-    "ar": "Sol de Janeiro launches its first men’s fragrance collection",
-    "en": "Sol de Janeiro launches its first men’s fragrance collection"
-   }
-  },
-  {
-   "id": "nvsqoys",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDVlbmZsLThmZzI0Z1JDenNUMXpDQVloMVYwS3lOVnJZOENBNVRoWVgzZjdYRkdjdjhfZWxwZkFGQjQ5RXNNaEY3ZWQ5RVEtdDZqbmg2T2xxemV6SE5GOEwxM2NkSnBteWFBN29HTFE4SUo1YkREM3BGVlhfZkZJcVY4TVMzSzFVZDFGYW9zNlNVMXRFT0JmX1ZTakE5YVRSQ0ZxQTZGekV3NGxBc0xubmtFQXBMVzk5azlET013?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-11T13:51:17.000Z",
-   "original": "Lauric Aldehyde Market To 2035: Fragrance and Pharma Demand Drive Growth - News and Statistics",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Lauric Aldehyde Market To 2035: Fragrance and Pharma Demand Drive Growth - News and Statistics",
-    "en": "Lauric Aldehyde Market To 2035: Fragrance and Pharma Demand Drive Growth - News and Statistics"
-   },
-   "summary": {
-    "ar": "Lauric Aldehyde Market To 2035: Fragrance and Pharma Demand Drive Growth - News and Statistics",
-    "en": "Lauric Aldehyde Market To 2035: Fragrance and Pharma Demand Drive Growth - News and Statistics"
-   }
-  },
-  {
-   "id": "n1f7b285",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzVueGNjY0lVYlVGbXpReHFqeXFTRU1MN0hRVjZPWFExZG9KUVRPam9ZU05jSGFObVBVVW9ST0swMGxvR2pFVWZHUjJSRy1TMkxsaWJoN2s0d0dkaGs0c3JsaXEzNEkza0xKbWJhMUt6b29pNm1NQ1BZcXMycnF0WjJnR1c1V0RpSWU4MXp2VkQ5UDFfR01yN3ZXOGEza3VqMnBjOW5pUHRCbTFQMGwwRg?oc=5",
-   "source": "Bloomberg.com",
-   "publishedAt": "2026-12-11T13:39:23.000Z",
-   "original": "Dior Fragrance Supplier Eyes More Deals in Perfumes, Wellness",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Dior Fragrance Supplier Eyes More Deals in Perfumes, Wellness",
-    "en": "Dior Fragrance Supplier Eyes More Deals in Perfumes, Wellness"
-   },
-   "summary": {
-    "ar": "Dior Fragrance Supplier Eyes More Deals in Perfumes, Wellness",
-    "en": "Dior Fragrance Supplier Eyes More Deals in Perfumes, Wellness"
-   }
-  },
-  {
-   "id": "n1jlescd",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa0JSTmxBNXp0bzAwYk9ITFcwRHZRWEE2Q2h4ZG9LdWstMmpPb0tJNUFvSElub0xOMXY0OXpBVGI5d2Ytd1FpM3gxYVRvUmF4bjR6TExheXhPQWRCeHo4YktDenJJQ2lPY1hadk16YjAtZ19EQUk5UkNvZktVNVdpUUVWWjJ6QW43aS1WZHliZHdZRnNCeVd2Vmp6TWM1S29mcUtpMWJqclZHVGJ3WXJDM2tTWks?oc=5",
-   "source": "Whatnow",
-   "publishedAt": "2026-12-11T13:04:12.000Z",
-   "original": "A New Columbus Circle Boutique Is Bringing 45 Fragrance Brands Under One Roof",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A New Columbus Circle Boutique Is Bringing 45 Fragrance Brands Under One Roof",
-    "en": "A New Columbus Circle Boutique Is Bringing 45 Fragrance Brands Under One Roof"
-   },
-   "summary": {
-    "ar": "A New Columbus Circle Boutique Is Bringing 45 Fragrance Brands Under One Roof",
-    "en": "A New Columbus Circle Boutique Is Bringing 45 Fragrance Brands Under One Roof"
-   }
-  },
-  {
-   "id": "nacgyr",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0ZhaG53My1YSU1DOTdwMW5UaGN5WGdKcWlnOFdKZGlQNG5KbEFZLUpMZjlKelVhQWozWXByVTZYTXh2RzZoc1pld2MtNFJYUE1LR0stcE5Yb2hSVDJiYV9rb2lXTDBreWZmdTg3X2FLdVBhV3NvNkI0eWlCVHZMaE5ZNXM0dkZoOFdZMWNpc1RLc012SDZwWWh6TzhiX3I5dkMyV3M0QWc2LW11Nlk3a3BB?oc=5",
-   "source": "Les Echos",
-   "publishedAt": "2026-12-11T13:00:18.000Z",
-   "original": "Quand les grands groupes investissent la parfumerie de niche",
-   "lang": "fr",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Quand les grands groupes investissent la parfumerie de niche",
-    "en": "Quand les grands groupes investissent la parfumerie de niche"
-   },
-   "summary": {
-    "ar": "Quand les grands groupes investissent la parfumerie de niche",
-    "en": "Quand les grands groupes investissent la parfumerie de niche"
-   }
-  },
-  {
-   "id": "na5phb7",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEx2MUlFLXVjVEhVS0hycFdNbXhLT09OdXVHbTBkMjRxYzZvY1ZqWDl6RWI0cnJCbVFoTjVVZjBBZHgxM0VoSGoxM1I4ZHZpRjRUaXF4UGNSMWRjaXViNWFyVFZhNEcwR2E0eVZxS2RIb1RoX2tPNWpxa19iak4taE8wWHRtMEtoQmczT3ZzUEtrTUJkeUE0Nw?oc=5",
-   "source": "openPR.com",
-   "publishedAt": "2026-12-11T12:49:01.000Z",
-   "original": "🌸 Rare Perfume Molecule Synthesis Market May See a Big Move | Major Giants dsm-firmenich , IFF , Symrise, Takasago",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "🌸 Rare Perfume Molecule Synthesis Market May See a Big Move | Major Giants dsm-firmenich , IFF , Symrise, Takasago",
-    "en": "🌸 Rare Perfume Molecule Synthesis Market May See a Big Move | Major Giants dsm-firmenich , IFF , Symrise, Takasago"
-   },
-   "summary": {
-    "ar": "🌸 Rare Perfume Molecule Synthesis Market May See a Big Move | Major Giants dsm-firmenich , IFF , Symrise, Takasago",
-    "en": "🌸 Rare Perfume Molecule Synthesis Market May See a Big Move | Major Giants dsm-firmenich , IFF , Symrise, Takasago"
-   }
-  },
-  {
-   "id": "n1xiw02x",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcGVObUxjQS01T0NHTXhqWXllRkZyeGhUY3JYdF9XVjdUR3hTNUN2U3h5OUhFU29iRm5xakM3NTdLQW80UzNSbGFmNFBpMzJRdGlUNjBHUWY2ZENmVWFHMjZBenB3Z2VVTUgweWdkOE5iQXBuOTRvMWprTmlQUFhCN2dyYklEdjJZVjBZcG80cW1iYndpc3RfTS12Sm45VXBoZW0wX0NMWE0wWkN5cThyNUV4WQ?oc=5",
-   "source": "Presse Agence",
-   "publishedAt": "2026-12-11T12:00:00.000Z",
-   "original": "PARIS : Parfumerie - Synfonie et Naturecan dévoilent Cadence, fragrance aux accents tropicaux",
-   "lang": "fr",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "PARIS : Parfumerie - Synfonie et Naturecan dévoilent Cadence, fragrance aux accents tropicaux",
-    "en": "PARIS : Parfumerie - Synfonie et Naturecan dévoilent Cadence, fragrance aux accents tropicaux"
-   },
-   "summary": {
-    "ar": "PARIS : Parfumerie - Synfonie et Naturecan dévoilent Cadence, fragrance aux accents tropicaux",
-    "en": "PARIS : Parfumerie - Synfonie et Naturecan dévoilent Cadence, fragrance aux accents tropicaux"
-   }
-  },
-  {
-   "id": "n1ul437l",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzWUx2bkgwQW5nd0RTamQtai1qZXNISVRYaEstaEtRYURTSlMxVmJobUM0ZUdhWGlYam9EN3JTSFh2Nlc2MHhqZFhUOFY?oc=5",
-   "source": "سانا",
-   "publishedAt": "2026-12-10T16:34:42.000Z",
-   "original": "العود الدمشقي.. حرفة عريقة تجسد الصبر والإتقان والإبداع في تفاصيلها",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود الدمشقي.. حرفة عريقة تجسد الصبر والإتقان والإبداع في تفاصيلها",
-    "en": "العود الدمشقي.. حرفة عريقة تجسد الصبر والإتقان والإبداع في تفاصيلها"
-   },
-   "summary": {
-    "ar": "العود الدمشقي.. حرفة عريقة تجسد الصبر والإتقان والإبداع في تفاصيلها",
-    "en": "العود الدمشقي.. حرفة عريقة تجسد الصبر والإتقان والإبداع في تفاصيلها"
-   }
-  },
-  {
-   "id": "n2px4ze",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54aXNZdE56b29EOVlGLU53VDZVWF9xUGI2QWV5bzJnYTQ3U0tIRU5CWEt1SGZkaUowNHpCNkJXX0tZSFhrV1MwU21VVm16WmVfX1ZwV0VYTWVHRVVjaVBkOHhUc1BkSVNFbnN2dnhJMFljcEY5VHpwX1hSZWUxUQ?oc=5",
-   "source": "Women's Health",
-   "publishedAt": "2026-12-10T16:34:00.000Z",
-   "original": "I Added a ‘Sleep Perfume’ to My Bedtime Routine. Here’s What You Need to Know.",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "I Added a ‘Sleep Perfume’ to My Bedtime Routine. Here’s What You Need to Know.",
-    "en": "I Added a ‘Sleep Perfume’ to My Bedtime Routine. Here’s What You Need to Know."
-   },
-   "summary": {
-    "ar": "I Added a ‘Sleep Perfume’ to My Bedtime Routine. Here’s What You Need to Know.",
-    "en": "I Added a ‘Sleep Perfume’ to My Bedtime Routine. Here’s What You Need to Know."
-   }
-  },
-  {
-   "id": "n11ok28h",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWW96c3ZZdjQ4NUFmZ09UcWJZUGp1NXhUNTFVdmJ1Sy1vZGtKS2I2TWxSQUdDaWdYajhiVGRIbmhwOWdXRzEyQV90d0UwOHBBRjYyNXluUU5HUXJxMGdRYlZjSGZmQnJ5WWVFSFpLTi14M29JdUhDd2tQNjFkdDZrbnN4RUhJRWtwVUJHX3lyVQ?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-12-10T16:29:00.000Z",
-   "original": "Pinko Signs Global Fragrance and Beauty Licensing Deal With Allegrini S.p.A.",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Pinko Signs Global Fragrance and Beauty Licensing Deal With Allegrini S.p.A.",
-    "en": "Pinko Signs Global Fragrance and Beauty Licensing Deal With Allegrini S.p.A."
-   },
-   "summary": {
-    "ar": "Pinko Signs Global Fragrance and Beauty Licensing Deal With Allegrini S.p.A.",
-    "en": "Pinko Signs Global Fragrance and Beauty Licensing Deal With Allegrini S.p.A."
-   }
-  },
-  {
-   "id": "nbl6gwg",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjBQWG9wY0twUmwzTnJOM3BvUGpQRXE5dV9SR1RPb0p5RW9GYVljaEtqcmU4Q1dGU2ZUWkJCS3ZnLXQ3MmIxM0hGd1h6MDB4YXR4S1VzcHNXVklSbTBaaHVDWlFqZnRuc1FiZks2QW9pMTQ0NUNBamgwMWJDTTJ4bkJqdFV4dWc5eGsyREtvVW1VN2prN1ZFekxvYnVOSlFnbExDdA?oc=5",
-   "source": "FM93",
-   "publishedAt": "2026-12-10T16:21:00.000Z",
-   "original": "«Très difficile» de se distinguer en parfumerie, affirme Stewart Le Pif",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "«Très difficile» de se distinguer en parfumerie, affirme Stewart Le Pif",
-    "en": "«Très difficile» de se distinguer en parfumerie, affirme Stewart Le Pif"
-   },
-   "summary": {
-    "ar": "«Très difficile» de se distinguer en parfumerie, affirme Stewart Le Pif",
-    "en": "«Très difficile» de se distinguer en parfumerie, affirme Stewart Le Pif"
-   }
-  },
-  {
-   "id": "nvr44zn",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3OGlXNTIzZmw1WTZPOVdhRERxbzV4blJ3SmE4UkRJMVJjbzFjcl9keG9FVmFVN2xsZ0doSVBXcGxCZl8tNGRFbmR3Y1pmNXp0Tl85a0ZuZmpyN0lnbHI2UW5WMEZzNzFLUUFkdW5UTHlGVXFpSW1QS2Vpaw?oc=5",
-   "source": "Wisevoter",
-   "publishedAt": "2026-12-10T16:02:00.000Z",
-   "original": "Fragrance Safety Experts Gather in Beijing for International Seminar on December 3",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Safety Experts Gather in Beijing for International Seminar on December 3",
-    "en": "Fragrance Safety Experts Gather in Beijing for International Seminar on December 3"
-   },
-   "summary": {
-    "ar": "Fragrance Safety Experts Gather in Beijing for International Seminar on December 3",
-    "en": "Fragrance Safety Experts Gather in Beijing for International Seminar on December 3"
-   }
-  },
-  {
-   "id": "nuufqrg",
-   "url": "https://nstperfume.com/2026/12/10/lancome-idole-berry-latte-new-perfume/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-10T15:50:22.000Z",
-   "original": "Lancome Idole Berry Latte ~ new perfume",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Lancome Idole Berry Latte ~ new perfume",
-    "en": "Lancome Idole Berry Latte ~ new perfume"
-   },
-   "summary": {
-    "ar": "Lancôme has launched Idôle Berry Latte, a new fragrance for women. Idôle Berry Latte is a flanker to the 2019 Idôle fragrance for women, and follows 2024's Idôle Power and 2025's Idôle Peach ‘N Roses ...",
-    "en": "Lancôme has launched Idôle Berry Latte, a new fragrance for women. Idôle Berry Latte is a flanker to the 2019 Idôle fragrance for women, and follows 2024's Idôle Power and 2025's Idôle Peach ‘N Roses ..."
-   }
-  },
-  {
-   "id": "n1bmrkqd",
-   "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-12-10T15:32:37.000Z",
-   "original": "Paris Packaging Week unveils the finalists of its 2027 Innovation Awards",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Paris Packaging Week unveils the finalists of its 2027 Innovation Awards",
-    "en": "Paris Packaging Week unveils the finalists of its 2027 Innovation Awards"
-   },
-   "summary": {
-    "ar": "Paris Packaging Week 2027 has revealed the finalists of its 2027 Innovation Awards, selected from 453 entries across four programmes: PCD for fragrance and beauty, PLD for wine, spirits and premium drinks, ADF for aerosols and dispensing, and the Packaging Première Premium & Luxury Innovation Awards. The awards are judged by international juries co-chaired by senior packaging, development and design leaders from fragrance, beauty, spirits and luxury houses. Driven by environmental and... - Indus",
-    "en": "Paris Packaging Week 2027 has revealed the finalists of its 2027 Innovation Awards, selected from 453 entries across four programmes: PCD for fragrance and beauty, PLD for wine, spirits and premium drinks, ADF for aerosols and dispensing, and the Packaging Première Premium & Luxury Innovation Awards. The awards are judged by international juries co-chaired by senior packaging, development and design leaders from fragrance, beauty, spirits and luxury houses. Driven by environmental and... - Indus"
-   }
-  },
-  {
-   "id": "nzrj9u0",
-   "url": "https://nstperfume.com/2026/12/10/powerfully-universal/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-10T15:22:28.000Z",
-   "original": "Powerfully universal",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Powerfully universal",
-    "en": "Powerfully universal"
-   },
-   "summary": {
-    "ar": "But in other ways, the human sense of smell is powerfully universal. For example, around the world, everyone from Thai hunter-gatherers to New York City apartment dwellers seems to agree that vanilla smells delicious, and sweaty feet smell disgusting. Most humans recoil from the sulfurous scent of rotting garbage and spoiling food, and parents across […]",
-    "en": "But in other ways, the human sense of smell is powerfully universal. For example, around the world, everyone from Thai hunter-gatherers to New York City apartment dwellers seems to agree that vanilla smells delicious, and sweaty feet smell disgusting. Most humans recoil from the sulfurous scent of rotting garbage and spoiling food, and parents across […]"
-   }
-  },
-  {
-   "id": "nvgdmst",
-   "url": "https://www.premiumbeautynews.com/fr/la-paris-packaging-week-devoile,28674",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-12-10T15:21:45.000Z",
-   "original": "La Paris Packaging Week dévoile les finalistes de ses Innovation Awards 2027",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "La Paris Packaging Week dévoile les finalistes de ses Innovation Awards 2027",
-    "en": "La Paris Packaging Week dévoile les finalistes de ses Innovation Awards 2027"
-   },
-   "summary": {
-    "ar": "Retenus parmi 453 candidatures, les finalistes des Innovation Awards de la Paris Packaging Week 2027 reflètent la diversité des quatre secteurs de l'événement parisien : PCD pour le parfum et la beauté, PLD pour les vins, spiritueux et boissons premium, ADF pour les aérosols et systèmes de dispensing, et les Packaging Première Premium & Luxury Innovation Awards, qui couvrent l'ensemble des univers du luxe. Depuis plus de 20 ans, les Awards distinguent l'innovation packaging sous le... - Brèves",
-    "en": "Retenus parmi 453 candidatures, les finalistes des Innovation Awards de la Paris Packaging Week 2027 reflètent la diversité des quatre secteurs de l'événement parisien : PCD pour le parfum et la beauté, PLD pour les vins, spiritueux et boissons premium, ADF pour les aérosols et systèmes de dispensing, et les Packaging Première Premium & Luxury Innovation Awards, qui couvrent l'ensemble des univers du luxe. Depuis plus de 20 ans, les Awards distinguent l'innovation packaging sous le... - Brèves"
-   }
-  },
-  {
-   "id": "nya0a5h",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc3BSQjJjTjZwWHpVOVdMUVB0QTJnanZtN1p0VzVQcGNmUjNDRkxYVzJLblowRGFaNU45c1I0QWM4U1ZrLXQydmhIVnZPTGJmWXU3VTJjNkNVazZsOVhvNXBNUjlTaHNGM01KbC1pU2RYNjdWSTZvaWpYMkI5ZWdCZEhVazVFaVBjYWNHWXgyQ214b1E1b19rNlFKZ2Y5UGtNUHc?oc=5",
-   "source": "Personal Care Insights",
-   "publishedAt": "2026-12-10T14:50:00.000Z",
-   "original": "Oriflame takes niche fragrance to direct selling",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Oriflame takes niche fragrance to direct selling",
-    "en": "Oriflame takes niche fragrance to direct selling"
-   },
-   "summary": {
-    "ar": "Oriflame takes niche fragrance to direct selling",
-    "en": "Oriflame takes niche fragrance to direct selling"
    }
   }
  ]
