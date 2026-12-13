@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T17:59:22.829Z",
- "nextUpdateAt": "2026-12-13T05:59:22.829Z",
+ "updatedAt": "2026-12-13T17:28:05.380Z",
+ "nextUpdateAt": "2026-12-14T05:28:05.380Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,8 +14,68 @@
    "count": 5
   },
   {
-   "name": "Now Smell This",
+   "name": "خبر صح",
    "count": 2
+  },
+  {
+   "name": "www.icon-icon.com",
+   "count": 1
+  },
+  {
+   "name": "Grazia",
+   "count": 1
+  },
+  {
+   "name": "Paris Select Book",
+   "count": 1
+  },
+  {
+   "name": "Who What Wear",
+   "count": 1
+  },
+  {
+   "name": "The Detroit News",
+   "count": 1
+  },
+  {
+   "name": "الوصال",
+   "count": 1
+  },
+  {
+   "name": "جريدة الدستور",
+   "count": 1
+  },
+  {
+   "name": "جريدة المال",
+   "count": 1
+  },
+  {
+   "name": "جهينة نيوز",
+   "count": 1
+  },
+  {
+   "name": "خليجيون",
+   "count": 1
+  },
+  {
+   "name": "شبكة تواصل الإخبارية",
+   "count": 1
+  },
+  {
+   "name": "الشروق أونلاين",
+   "count": 1
+  },
+  {
+   "name": "تليجراف مصر",
+   "count": 1
+  },
+  {
+   "name": "THISDAYLIVE",
+   "count": 1
+  },
+  {
+   "name": "جريدة المدينة",
+   "count": 1
   },
   {
    "name": "Style Weekly",
@@ -23,6 +83,10 @@
   },
   {
    "name": "HOLR Magazine",
+   "count": 1
+  },
+  {
+   "name": "Now Smell This",
    "count": 1
   },
   {
@@ -44,73 +108,369 @@
   {
    "name": "ACROFAN USA",
    "count": 1
-  },
-  {
-   "name": "وطنى",
-   "count": 1
-  },
-  {
-   "name": "برس بي",
-   "count": 1
-  },
-  {
-   "name": "GQ India",
-   "count": 1
-  },
-  {
-   "name": "Independent Newspaper Nigeria",
-   "count": 1
-  },
-  {
-   "name": "PR Newswire",
-   "count": 1
-  },
-  {
-   "name": "aufeminin.com",
-   "count": 1
-  },
-  {
-   "name": "Masrawy",
-   "count": 1
-  },
-  {
-   "name": "Marie France, magazine féminin",
-   "count": 1
-  },
-  {
-   "name": "The Malaysian Reserve",
-   "count": 1
-  },
-  {
-   "name": "شبكة تواصل الإخبارية",
-   "count": 1
-  },
-  {
-   "name": "Gala",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "Arts in the City",
-   "count": 1
-  },
-  {
-   "name": "LionhearTV",
-   "count": 1
-  },
-  {
-   "name": "Marie Claire",
-   "count": 1
-  },
-  {
-   "name": "ad-hoc-news.de",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nvv2oj8",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnNzbTNELWkwZlREZkd2akRzVk5JVWZ0bFRfc3pOR2hoSmNWQ3d0djQ1UjZhZXdYbG5paE9oTVd1aUlJUjhhWFdvbDV6Vkd1N1RtRXg2UjEtSGVKcTFGdENjdnNuc1NEb3dUdUY1OHZwei1wdHA5NUhHbnlXWkdsSXlzTTA4LXdOU3c?oc=5",
+   "source": "www.icon-icon.com",
+   "publishedAt": "2026-12-13T16:07:54.000Z",
+   "original": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir",
+    "en": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir"
+   },
+   "summary": {
+    "ar": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir",
+    "en": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir"
+   }
+  },
+  {
+   "id": "n54n5oi",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYldWck9BVXBLWVBLR3lDR0ZneVVTbHFwNGdRR2ZaSEVOQWVoRktxaVc4Z1lMYzd6SmllNWw4Q1pzLVcwQzNuMjg1NmJfVnV6VnoyRFlSMTN1aXpYOTZGcXViVmNQMHVGdjNtSmtvdUwwUUhvVm9ZQ3c5aHlrMHFsSWNTVUlBeGowSEZnLWw1c2lmYlZqVm9ieEtJbFVETU9lcFlxb19BTjNYVHNpNjZZbkN4WXFZU2tJNUM3TDdQa19FNjFvczB5dk1DWnFScU9McDZFMDFOY3doNXBLUXc3X21BcHNoY01objh5WndaOUtYTWtlal85Ug?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-13T14:02:07.000Z",
+   "original": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
+    "en": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines"
+   },
+   "summary": {
+    "ar": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
+    "en": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines"
+   }
+  },
+  {
+   "id": "n72b7u9",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVlmZHdvQloweEN6d0JIanRiUUJicUI2OUhLS3h0WjdxUWVkZE1hSG9qandZclBweTBMQU5laW91Z3FnR0ZUMllnTmUxMU1ONmRaclFwNkRQWjBkcWpSOVZhLWF5WFJ0ZFJHR0c5cXFNblZJSlRNeTcxcnJSeVFRNDdTX2RKVUcwejR5cmJKY2tZWFdjTzUxcmJWeWdRZTdIb1RJUFNXMHg3NXI2RzJSTFhyakNodGtYZDgwV21qR2l2eWF6TXh6R1gxRDlVVUtKNC0wU2Z0VQ?oc=5",
+   "source": "Paris Select Book",
+   "publishedAt": "2026-12-13T13:57:36.000Z",
+   "original": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version",
+    "en": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version"
+   },
+   "summary": {
+    "ar": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version",
+    "en": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version"
+   }
+  },
+  {
+   "id": "nw25pk",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1RlUE9KNUMtbXFZbWFrcGRNczdhTk93NHdERTh1RTlVRGlBLWctODZNaUdYdXpWb0wzdmZfYnJzVjlVMFZrbFFTTVV6QllrdzEzMG1YZHpET2dSejlvTjlYc0Y5SGtSVUNsSmhVZmE4NnFqRmdlY3BILTFRWXM5ZzdzSVlldEVuWEE?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-13T13:23:26.000Z",
+   "original": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون.",
+    "en": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون."
+   },
+   "summary": {
+    "ar": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون.",
+    "en": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون."
+   }
+  },
+  {
+   "id": "n1ohpvnq",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWRvNHlnVnZIQVBQdTJJakFzdS1pbGl3TkJMV2lIdHFNRVRmR2lvU0tWbk9tSXdvVlpXQzJxVS1DcVp5cUk5d3plczI4RkMzMV9UbzhGR1R0d1VNMFZOLWluQ2dVZ0hlWGJtZjk2SnBmLUFNV0w1T2xyazBpbV9PWlI0Zw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-13T13:19:34.000Z",
+   "original": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه.",
+    "en": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه."
+   },
+   "summary": {
+    "ar": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه.",
+    "en": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه."
+   }
+  },
+  {
+   "id": "n1dnxkqh",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5aElGR0RLczFEd0g5N2wxNjBrcGw1U19HLTVKeHhqWl9COWVaZ3dqWmFOSjlpcW0zX1ZRUDNCQklqc3lHbGwzcXNZTWpFMXE5Slg2czhOVE1WUDg3MjJiWE5vb05BQ040VmVnWk04Q1JTSDA?oc=5",
+   "source": "Who What Wear",
+   "publishedAt": "2026-12-13T12:00:00.000Z",
+   "original": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027",
+    "en": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027"
+   },
+   "summary": {
+    "ar": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027",
+    "en": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027"
+   }
+  },
+  {
+   "id": "n1qan50f",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWpMU3g2VzhpMXVyM3E3OUhqeFNtZlhnUUkzUll1bFB6OFotZHRMTWlvSGJjOTFtYU8xeUZvb1BDd2liMi1PVjJTSjVmZ1QyVHpYRDM2NTJsSmFfcWgzalI0UWxlWFAxWlVXNUJUSjVFOW9WQ3hwYnpJNlRqYi1OYUh3bEVINnUxQmlQZUp1N2kzTkxLeEIxYmpkNEdYSldybS05elpVQnJ4WGp6dWhFQ1ljNXZraVI0d3gtYjNuckRSMWJNMzFsNkpBMA?oc=5",
+   "source": "The Detroit News",
+   "publishedAt": "2026-12-13T11:32:04.000Z",
+   "original": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms",
+    "en": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms"
+   },
+   "summary": {
+    "ar": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms",
+    "en": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms"
+   }
+  },
+  {
+   "id": "n154yknq",
+   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPa2xZRF9PNVdlajYwdUVnc21mbnNidERKQ1hwOGpnUG9lRkhEMUFJcE8tT0dDLURQYTNuVjlGUVVBOWxLV1dEclBNSk5TRUYwOE5DSzhZR3FaVE9YYWtyaWFKNkl6R0E1WXE2cEg5ampVMUlQZXFpcGp2NlI1Tks4cHdYNlpUYUFRLU0xbm96Q0lKM3JqX3BYck5kMkZBWUZoaUJtTUlRUzBLSXNGbzJvak5RWUg2azBTQ0xDX2dtb1B2N1dwelRVd0R0U3ZJd19kVnVnbEZwbXNlSUhoLWtJM0YtbUtlSDI1cWVvYnloME5JbU9WaWpnZzBubk5KMXFrWkl0eG9Nc2tVN0Z0SndjUjlWUk8zU0t2SlVBdVZ6Szh6enh1bDRBZ1FqeUZLMkdmMXlKVjhfZnNMamxkMXBOUDJwU1Y3QUFIWllUcGpjSzZIakI2TVoya3BCWGwtOWpyc0xucnE0bHFWN3BiZEV5U1hyb0FMbGtYNGtoeTA2OHpxbnVDbTRjX2pHTlJFQXpZaDV0S0loSDlLNE9GblNqZFRuOVRWNjVnN2pTTUhxVm9ZRzJuMi1TX1JxOU1WU0E1cHZMVHIzYXNkQmI1YlA5RzIyYUZLZw?oc=5",
+   "source": "خبر صح",
+   "publishedAt": "2026-12-13T11:19:15.000Z",
+   "original": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام",
+    "en": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام"
+   },
+   "summary": {
+    "ar": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام",
+    "en": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام"
+   }
+  },
+  {
+   "id": "n1vpde1p",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeUdsMGM2LXZLVnMyUHhUQXBnY0RYWUpHSlk1UDF5YXFhdG14bmJ1YlpocnVTYUtvT3JLYWxfU3l2cWR5NHJkX0xCdUdyZlQ5YjdDZ1RQYWJfZGJnTnVobWpnMWVHUXBjcEUyaGpVZG5rcUxXb0NIR1RNVUxFTURqS1BCdVA4M3lzTzdQUEFaa1lldE1HTFNYNEd5Z1VBSmxWMklvYzh3Z0NibE9oNl9NN2NrNHc2dGZTcGUzR0YxM1c5TnZVZmZwcF84cFFpMnNrMmhfaFVDaXptRUY0dHk5M3l6Z05HS1lBd0d2LXJNQ2JFRzlQWWJLTkRGU3pEdE1GbVpwRERtcWlSeGpwQ0xwZjhWSzM2R3RHUDZXY0dSQUpaLWZ1eU5URjl4Tm01NzM2cldJS2VpMVl1VmxXOTFJ?oc=5",
+   "source": "الوصال",
+   "publishedAt": "2026-12-13T10:52:01.000Z",
+   "original": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال",
+    "en": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال"
+   },
+   "summary": {
+    "ar": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال",
+    "en": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال"
+   }
+  },
+  {
+   "id": "n5syhwf",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0NklWd0NPTnVPVndzOFJMVjZCa3dfeFlBN0JpWk02SUtxUzNjLW9IbG9YYmZoZ2FHNW1ISHVUdG9mNmlw?oc=5",
+   "source": "جريدة الدستور",
+   "publishedAt": "2026-12-13T08:55:13.000Z",
+   "original": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا",
+    "en": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا"
+   },
+   "summary": {
+    "ar": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا",
+    "en": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا"
+   }
+  },
+  {
+   "id": "n1n2eflb",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPRkZCbXM5Z041RUplR2ZhV1B1eXhENUN4dWFnaHVrS1dLZkRZdVJVN0IwYWx0R1pENGJyc29PNV9hNld4djdrOFJWbEVONGJTMTJlVVJUbkx4UVI2Mm9rNFl3dzZxN0NnS2hpM1JLLVJ6aTlxSG1ta2YwYm83RlhVWUpreGdUWVFoTjF6TjR6cEhxSFo2WVN4ZXVQMlFvcHRrUXZBLVhkbTFPblpJc054MExGdm1rdkJnSjdRYjlJV0plMEZJWWVUSUZCUGVYaF9PMVVpUWZHbjdMRVp4a0pzWGlMMDdWc2psWTJMRkhhUHpGMEkxUGRaSWI1cGZkaVpnSjhfOGY2U1FNc3N4cmFLdW90MEtHT095X3V2cEV4WnlJWWdmTjJUbWVOUzdHaTR2SE1kNTRFVnVyOGhKeWFWNHcyRHp1TW14M2Npb05ZNEhvMERTMU9ib01JVS11Zw?oc=5",
+   "source": "جريدة المال",
+   "publishedAt": "2026-12-13T08:54:22.000Z",
+   "original": "من مدرسة بالقاهرة إلى قائمة اليونسكو.. بيت العود يتحول إلى ذاكرة موسيقية عابرة للحدود ​",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "من مدرسة بالقاهرة إلى قائمة اليونسكو.. بيت العود يتحول إلى ذاكرة موسيقية عابرة للحدود ​",
+    "en": "من مدرسة بالقاهرة إلى قائمة اليونسكو.. بيت العود يتحول إلى ذاكرة موسيقية عابرة للحدود ​"
+   },
+   "summary": {
+    "ar": "من مدرسة بالقاهرة إلى قائمة اليونسكو.. بيت العود يتحول إلى ذاكرة موسيقية عابرة للحدود ​",
+    "en": "من مدرسة بالقاهرة إلى قائمة اليونسكو.. بيت العود يتحول إلى ذاكرة موسيقية عابرة للحدود ​"
+   }
+  },
+  {
+   "id": "n1j96ztu",
+   "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPSTVOMUotemh2VHVlVkFEdkNhTElsYWY2bUhRTnB4d3NTbVpQaFI4NVRPM1psYkRFaTVuZWRnTVFRV1NRbzlDNmRuREVabHhRYl9Fb2ExaHRidXpMN0t3ZEJUOFZwV1V0WkFNT1FrRHJuQ0x2LUtxdFAwMXNzeWNnSkc2VG41eEtmcUs4dXE0Vm8zYk5QeWlQS1d4SnhPZXg3UGMyV0lVR1JLOUsxWnJsclV1cXJyMGprd3FTRHlmUG5sS1NfS3dkZm9GQTNmWmZrLW54MmNRYnFHY29qUTdfaVdWNS1wN2hnTVFpNG52YndjN0xOektROEdpLWRjQjNqOGJYWUlkbFB5MHREQmZPLWJIN1pZVk5XZFEwajF0dkxTTDRmaFFSRlBVbUlYNU44UjNLa0ZkSk02ZmZtenRwVFVUUWF4MzJiTGg1bFFzTnNkVHl5dDNJYzk1MENhZlQySUU1ODRaNkVWaXR3dURsMjQ1TWtIRE9Ta0h3VHBaMTFFeWJ5UVViNE5WRHB0WnlNTDF2Mmw2MVZfVm9ZOWNPdUQ1eXo1c1FXWW5vZmFFUExvWWFyQ1N6dFpTSVdwS3MtX0tySGNndV81cGFLMHZxejZrZ1RSdEVRWWZ2MkdqVlN4d2RqR0gtT1FoU2RPUQ?oc=5",
+   "source": "خبر صح",
+   "publishedAt": "2026-12-13T08:50:03.000Z",
+   "original": "داليا البحيري تكشف أسرار تجربتها الصعيدية في «القاصرات»: عطر من أقرب الشخصيات إلى قلبي",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "داليا البحيري تكشف أسرار تجربتها الصعيدية في «القاصرات»: عطر من أقرب الشخصيات إلى قلبي",
+    "en": "داليا البحيري تكشف أسرار تجربتها الصعيدية في «القاصرات»: عطر من أقرب الشخصيات إلى قلبي"
+   },
+   "summary": {
+    "ar": "داليا البحيري تكشف أسرار تجربتها الصعيدية في «القاصرات»: عطر من أقرب الشخصيات إلى قلبي",
+    "en": "داليا البحيري تكشف أسرار تجربتها الصعيدية في «القاصرات»: عطر من أقرب الشخصيات إلى قلبي"
+   }
+  },
+  {
+   "id": "n1ruy7ty",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFbzQ5UDNsYVg1ZHo5QTU5ZXV3bkdDUkUxVG5tbWRXQXA0aWhFS0VSOHctM05lbXVrVGdVMkFYQjVKazFKMUx0cktwVWVvQQ?oc=5",
+   "source": "جهينة نيوز",
+   "publishedAt": "2026-12-13T08:37:50.000Z",
+   "original": "نسقية الكحل والبخور في رواية «سوق المُلَح» لأناستاسيا الغشم",
+   "lang": "ar",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "نسقية الكحل والبخور في رواية «سوق المُلَح» لأناستاسيا الغشم",
+    "en": "نسقية الكحل والبخور في رواية «سوق المُلَح» لأناستاسيا الغشم"
+   },
+   "summary": {
+    "ar": "نسقية الكحل والبخور في رواية «سوق المُلَح» لأناستاسيا الغشم",
+    "en": "نسقية الكحل والبخور في رواية «سوق المُلَح» لأناستاسيا الغشم"
+   }
+  },
+  {
+   "id": "njhse3",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBCUDJ1S3RfQTNCaHExNTBLczN6Qy1QcXBsbkNUeERtbXVPdk1mSHRjQXJ5OUFRX2hpUF9tQjJoaTdITVk5WXV2SWtB?oc=5",
+   "source": "خليجيون",
+   "publishedAt": "2026-12-13T08:36:56.000Z",
+   "original": "بيت العود يحتفل بمرور 27 عامًا على تأسيسه.. وعودة نصير شمة لحفلاته في مصر بعد غياب 5 سنوات",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بيت العود يحتفل بمرور 27 عامًا على تأسيسه.. وعودة نصير شمة لحفلاته في مصر بعد غياب 5 سنوات",
+    "en": "بيت العود يحتفل بمرور 27 عامًا على تأسيسه.. وعودة نصير شمة لحفلاته في مصر بعد غياب 5 سنوات"
+   },
+   "summary": {
+    "ar": "بيت العود يحتفل بمرور 27 عامًا على تأسيسه.. وعودة نصير شمة لحفلاته في مصر بعد غياب 5 سنوات",
+    "en": "بيت العود يحتفل بمرور 27 عامًا على تأسيسه.. وعودة نصير شمة لحفلاته في مصر بعد غياب 5 سنوات"
+   }
+  },
+  {
+   "id": "n1q5webo",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FOXItSHhFZ1YwOFpsbFdlY3F4RnFpX2tHY0VtYzJjVDliankyemlDN211dlVxVjRpYVJVRlZiWEJWSmtuZERLY1ZVTzFYTVktei1R?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "publishedAt": "2026-12-13T07:59:10.000Z",
+   "original": "مخلفات المحال التجارية.. غرامة تصل إلى 100 ألف جنيه والحبس في حالة العود",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مخلفات المحال التجارية.. غرامة تصل إلى 100 ألف جنيه والحبس في حالة العود",
+    "en": "مخلفات المحال التجارية.. غرامة تصل إلى 100 ألف جنيه والحبس في حالة العود"
+   },
+   "summary": {
+    "ar": "مخلفات المحال التجارية.. غرامة تصل إلى 100 ألف جنيه والحبس في حالة العود",
+    "en": "مخلفات المحال التجارية.. غرامة تصل إلى 100 ألف جنيه والحبس في حالة العود"
+   }
+  },
+  {
+   "id": "n1hf2anf",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQSlRIM2JFV0szaWRyb0xWLXZPMC1sd1dTdndYWjAtcXREVzdaRGpQY2tVcC05YXltRDBUV1RReWk1VkZPZFFFTmhBWHIwR2VMNWJyN01jMktrQkhqYzQ1TTRIMjFxNlE2UjBfNW45ZHZRLU9NcGlZbDJnNnNVSEpRekU0TXJqdTVsWVNBd0FzYWRkZjFGNFZ5MjJ5WGpYbEM3eVp3LThvTmJzNXBGUkJlLXZYNXF4Mkt5NXY5OHB3X0ROcmhfRlBWUWp4S3UzQUJYcGh0b1QyS3U2Nkh3QmJHdjd2dGlZZVZwenoxbmNUNGhrbTAyOTluT1FWdU0zcTdvZlpteTg3dGJZNjhkNXlSTVpBM3k0Wml0cXRLamJlWWRDQ2VBWExQamI3N1FSRWJzc3FMWU8zajA3dThtN2t0RmJrSGdEalhXUm9EMU5zQXg?oc=5",
+   "source": "الشروق أونلاين",
+   "publishedAt": "2026-12-13T07:03:27.000Z",
+   "original": "الأجهزة والعطور والأحذية.. صادرات جزائرية جديدة نحو داكار",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "الأجهزة والعطور والأحذية.. صادرات جزائرية جديدة نحو داكار",
+    "en": "الأجهزة والعطور والأحذية.. صادرات جزائرية جديدة نحو داكار"
+   },
+   "summary": {
+    "ar": "الأجهزة والعطور والأحذية.. صادرات جزائرية جديدة نحو داكار",
+    "en": "الأجهزة والعطور والأحذية.. صادرات جزائرية جديدة نحو داكار"
+   }
+  },
+  {
+   "id": "n1fzdgvu",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHhBaHFRa05PbUNmUEJIMjlZQlVOcU1QNmpwZUtnNmlvQlg4bXhGeXQzWGNxSnRKS2RmbDZqam4yVy01OTBtUVFoV0M5cUZDRmFPc1dQbm9mdGZycGduSzkyOVRzdHlyYVBFak93VGVsZF8xb0NpenFlY1BSeTVaUmQ3b0YtdFhjTjZLNktpVFMwcnlYczVYcGpUT3FldVZqSTV0RVFVVXVxQ1V2UjB4S1lxcHhleHVBT1UxUFdqRjRHQ3ZJNmc?oc=5",
+   "source": "تليجراف مصر",
+   "publishedAt": "2026-12-13T03:42:58.000Z",
+   "original": "العطور الفاخرة",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "العطور الفاخرة",
+    "en": "العطور الفاخرة"
+   },
+   "summary": {
+    "ar": "العطور الفاخرة",
+    "en": "العطور الفاخرة"
+   }
+  },
+  {
+   "id": "n1sjcs7d",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeW4weENrSGlHYTc2Rjk4cXFYOGpKMW9Ha1FITWZad01USm0tNkJCTURSYVk0WlJLOGd4MWoyOXh4QTlOaDQzUEM4UjNnaVJtaFFiMi1XcGx0WUdhWGJEcm4wWUR1cGs5X0tMX2E4OWZwaVJNN2FVUG9SOA?oc=5",
+   "source": "THISDAYLIVE",
+   "publishedAt": "2026-12-13T02:05:09.000Z",
+   "original": "A Memorable Scentiversary Party",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A Memorable Scentiversary Party",
+    "en": "A Memorable Scentiversary Party"
+   },
+   "summary": {
+    "ar": "A Memorable Scentiversary Party",
+    "en": "A Memorable Scentiversary Party"
+   }
+  },
+  {
+   "id": "n1bk577q",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmU3ZFdqSktHdERTNUFmc0RkZ3dYVzBtek51alBlcHBUQk5jazd4ZDM2WUM0MjVLaVlieXJseWp1RzZfbVQ2V3JpUmkwa1kweVJYaDlPRXNfN1FoZ2tCV2NaUU5XcmtjQVZGVHM2VkVENGl4ZXNIRXI4QWRWZVJ5WkR4RUFfMUZsMmtxTzFBdFdJWDFEZ2pFRVlqVkRrN25nMjkxUWhvNDNpQTUxUFE?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-12T23:58:17.000Z",
+   "original": "قدم وفد من اللجنة العسكرية المركزية ووزارة الدفاع الوطني البخور تعبيراً عن الامتنان في مقاطعة كوانغ تري.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدم وفد من اللجنة العسكرية المركزية ووزارة الدفاع الوطني البخور تعبيراً عن الامتنان في مقاطعة كوانغ تري.",
+    "en": "قدم وفد من اللجنة العسكرية المركزية ووزارة الدفاع الوطني البخور تعبيراً عن الامتنان في مقاطعة كوانغ تري."
+   },
+   "summary": {
+    "ar": "قدم وفد من اللجنة العسكرية المركزية ووزارة الدفاع الوطني البخور تعبيراً عن الامتنان في مقاطعة كوانغ تري.",
+    "en": "قدم وفد من اللجنة العسكرية المركزية ووزارة الدفاع الوطني البخور تعبيراً عن الامتنان في مقاطعة كوانغ تري."
+   }
+  },
+  {
+   "id": "n1c6y70q",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzVFh4VkRTcDRCbnNJbWtmOG9vUDdqYVd5T3IxQi1QNlRYQTF3b2FBVUZCODNnN2xIQkdPUUFFcmRLZGhhREFwcjQ3SzZEX1gwRnBJQmo5VdIBV0FVX3lxTFBzVFh4VkRTcDRCbnNJbWtmOG9vUDdqYVd5T3IxQi1QNlRYQTF3b2FBVUZCODNnN2xIQkdPUUFFcmRLZGhhREFwcjQ3SzZEX1gwRnBJQmo5VQ?oc=5",
+   "source": "جريدة المدينة",
+   "publishedAt": "2026-12-12T22:01:41.000Z",
+   "original": "فرحٌ.. يعطر زوايا الوطن",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "فرحٌ.. يعطر زوايا الوطن",
+    "en": "فرحٌ.. يعطر زوايا الوطن"
+   },
+   "summary": {
+    "ar": "فرحٌ.. يعطر زوايا الوطن",
+    "en": "فرحٌ.. يعطر زوايا الوطن"
+   }
+  },
   {
    "id": "ntneewp",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xWkZGX1FZZ1FYUzZMRjg2cXNWeHJMWWJXNU0yLVRBYy01ZV9QcGxxdmR4eUU2QnlGY2NtcDVDdFlKb1BWZ1Z2bmFKRVpsZ0Rf?oc=5",
@@ -289,366 +649,6 @@
    "summary": {
     "ar": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي.",
     "en": "قدم نائب الوزير لي فان توين البخور لإحياء ذكرى الشهداء العشرة الأبطال لانتفاضة هون خواي."
-   }
-  },
-  {
-   "id": "nceqpgw",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkxvbU1xUEVLRC1HcVhXMEI0eEpMM0JzSU81dC1qem55dk5xTGNubnJmNi1aMmdWVnFGc2h3cVVDajlBVEhjYWpVNTdUemc3TXpCY090RTNZaHp1Q2xhSWp6U2E3THlJckFwVEYwWW9LT0Rka1JQUHJsc1Q1VC1PclZ1OUxJQ2xvLXdZNDdKYndoZzdSZVpNVFhaUQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-12T12:11:17.000Z",
-   "original": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »",
-   "lang": "fr",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »",
-    "en": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »"
-   },
-   "summary": {
-    "ar": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »",
-    "en": "Moments émouvants lors de la cérémonie de lancement de « Partager le Têt - Le parfum du riz frais »"
-   }
-  },
-  {
-   "id": "n13wj0fv",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3ZQSkMzeW81YlZVeGZzWUFQZXRwdjdpRzQwa0lyQmEtQk5nWW9ua2RHcFM1dV94RFlnODFmcmh6eU9zdW5vOTJMVGVFamFZc3MyT1FIeTliYktsMjVxQ3BxTUlpYjNkenBqMl85ZWlsTWdyTEQzZXhSSUxYeHFoY3pYYW4xTkcwdU5SZ1Bxa3pKV3hfTjNFRXpqWQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-12T12:01:58.000Z",
-   "original": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\"",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\"",
-    "en": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\""
-   },
-   "summary": {
-    "ar": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\"",
-    "en": "Heartwarming moments at the launch ceremony of \"Sharing Tet - The Fragrance of Fresh Rice\""
-   }
-  },
-  {
-   "id": "n9yf1oo",
-   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWVJvX00yejNTaGNTSnNWRmVHcS1pT2hKZEdkbTFUekptOFNmdmpmeGViVzVuQVNfS1JOMVRxSVhtR3VqTV9namg3S0lRQWt4eWZ6dFowd0VZZExBY21RY3EyOUNESU1RVHViaWNXRnN6UEpzLXpUaVpTTndlcWNFUXgzM0VKWTR2bDJvUF9LNjVxT05jTS1HaWFRdVV0aTd5SGlRM25PR284WGhic1l6a0dqU1Y1eFhUZlhWN083Wl9QSy10NmNSdkVYeloxLWt4V1NLMmFnMXpBTjVuOHlZanRhN01GaVpZR082YjRmMW9pWWg4QmFnYXRsNFpMRXJZVFpDSnZvVnhPRkNIVWhOQkxCZVFHbkcyb1pJZVhqX09yWmpqV2diQkNJN0NOZEtKcnZDbnEyOTItTVd0OW5fSHRFX3ZLX1BYZk5CMXgzZ0pWQQ?oc=5",
-   "source": "وطنى",
-   "publishedAt": "2026-12-12T11:54:46.000Z",
-   "original": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن",
-    "en": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن"
-   },
-   "summary": {
-    "ar": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن",
-    "en": "أمام مذبح البخور الملاك جبرائيل ورسالة السماء لزكريا الكاهن"
-   }
-  },
-  {
-   "id": "n1jnxwrt",
-   "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNaGlraFZGOG1zVm0tSktlWFdkRVU4Y1I0ZjY1Rm1LaExTR1g5bFB4d0lNd0R2VFRpZU9RR0NlcmdIbHV4bndKOHZ0dFZtbHZ0SkVzTWZ0LU1tNUloUmlxM1k4aXVBR0hicGF0bjVMREhsd1ZaTWlORi1zNHljMS1IOF9jOEdjS2ZmVXEwcW4xb1ZsVzMwTzFZRmtMcF9tWVFTSnptblZKNlpUQUlRM29WTXZMbEVFenc4b3Rac05JQ1VkbFlRcFlwMllNS0xpTlA3V3d6WDBGeGRyY1NDZXRISFR1VHJfM1VrbF9Eb1R5a05VRVRuRkdweElkcWk1M1pXWWFfaEZJaHBHUV9ROUVNUG1zaDJRbGt3WVhTVkp4aHA5LThiQjVOZHh3Rzd5akI3Z2VEclB6Qm4yX3k2cmx0dGZGbGY5ODBzVUZleHVLRWlBYkYySGZGQXoyQlVscFBDdTlRMkJoN1hxY2MtNzlBTzE1bmNmbTJEUGsxZ0liZUdzQjAyMzMtT1hHa0Y1ZEhUS2o0VXEyT2xlcHMtT3EtcEh2cmJ3aUIzVDFLMHRqY1c0b25VdzhIcjV5by1FTW5HRTNWVHQtRHduQdIBXkFVX3lxTFB3YXFyNnNocG9YQjRCX3ZnSkNJMnBRSnRJbF9ZT3B3VjhFTFNaX2JUUzVWYzlZeFRIazc2Y0VtUjVxcjRRN2VseXVqTjA1T3dwcFJyMHJIN3lUclpfRnc?oc=5",
-   "source": "برس بي",
-   "publishedAt": "2026-12-12T10:36:55.000Z",
-   "original": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى",
-    "en": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى"
-   },
-   "summary": {
-    "ar": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى",
-    "en": "نصير شمة يحتفل بمرور 27 عاماً على تأسيس بيت العود العربى"
-   }
-  },
-  {
-   "id": "n1eiwrdo",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVlrbzhnb3I0RkphVm1YRHVOeW1nVlpCampWMTFQdWhDSWxXZHBIN1IxLVNSelBlLWNoVnhFb1dDY2hUUy00MkxwdFJrcEo2VGd4X2xzeHZBaVcyUDFJeHRSd0NEQXFtQmZaZlllcFI2T0w3blM2UE5LMHQ1a2QwUndkTzZjQ2M4UHJ0U1gzWEZ3dC1kVXRTVEtBck5IWkVkMy1NakdHQQ?oc=5",
-   "source": "GQ India",
-   "publishedAt": "2026-12-12T10:30:00.000Z",
-   "original": "5 best oud perfumes that will make you the best-smelling man in the room",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "5 best oud perfumes that will make you the best-smelling man in the room",
-    "en": "5 best oud perfumes that will make you the best-smelling man in the room"
-   },
-   "summary": {
-    "ar": "5 best oud perfumes that will make you the best-smelling man in the room",
-    "en": "5 best oud perfumes that will make you the best-smelling man in the room"
-   }
-  },
-  {
-   "id": "n1un1i4w",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUW13ZnI0RmV4dEw4NzBiem90bmVHT0RDbjZ1VlU3OWxRR2x4UzM4Rjc0U0pvdkFFWVk3aHRDVHNOd1ZFdmRwcWJiU3VRV01FOW14STVBYVI4NFJ0NzA5cEpFcDM3TVRBYUhDQ0h3VjEtZHc5U3RWZXFLN3pJZGczb0lDbUlpWTVRT3RWYi1HckJYY0tyYkhJdVpmWlgtYi1Wb09ZSk9DTkFXQzkwMDJQaGluQi0?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-12T09:29:48.000Z",
-   "original": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم.",
-    "en": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم."
-   },
-   "summary": {
-    "ar": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم.",
-    "en": "قام قادة قيادة حرس الحدود ومقاطعة جيا لاي بتقديم البخور لإحياء ذكرى الشهداء في كومونة إيا دوم."
-   }
-  },
-  {
-   "id": "nsca888",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVktOGNZOVYtTUR2QWNleG9xZ21LMUJ5cmJQQ3FnTEhBZ291OWJ2ZzRqQlh5N0ZlSlBEZjN3NXk2M2UwVzJQRWQyRFdIc2pzQTNjXzg5b051bTJuTVdNcDZvZ25XUXpTSHF4ZVZFUjJvVTNrMEplUEJ1eVJtbjJfSkQzTGFzRHNTUXdCa3oyZUZQejViR1Fqal96dGxaZW1XaVR3ajJRYThpcUUwZ2p3UUVXOVFRV21fbXoxZFBTZGFGNWc2bVVvV3FRZEVLWFh1Rzd2amdxOWNVN2tC?oc=5",
-   "source": "Independent Newspaper Nigeria",
-   "publishedAt": "2026-12-12T07:44:32.000Z",
-   "original": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party",
-    "en": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party"
-   },
-   "summary": {
-    "ar": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party",
-    "en": "A ₦50m Car, An iPhone 18 Pro Max, And Fine Scents: How Seinde Signature Turned SORA Into Lagos’s Best-Smelling Party"
-   }
-  },
-  {
-   "id": "npfuzvs",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQTMzNXRReEkyc2Roa0YwZWdjWEdrZWQ1dWwyNGFIMjNEdjFuWnhFZG9Pa1FaVzRsN19QemdZNktCaXNSR2xPZmh4alBMaUZiX212NmJZc20wZS1abG1ORWltd2RxTnc1UXMyTTRoaklCOVZuWW4tcnBUVUZROTlNSW5JUXdON2s0cVpHaWFfOS02bjk3RGZqeEpyYnlsRTJoMUhVM1htdXJXUkZVandvVEh3eW84TjRPWnljWFktSTQ3WktsMEM0VlBmWUk?oc=5",
-   "source": "PR Newswire",
-   "publishedAt": "2026-12-12T06:25:00.000Z",
-   "original": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
-    "en": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum"
-   },
-   "summary": {
-    "ar": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
-    "en": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum"
-   }
-  },
-  {
-   "id": "n1ac60dl",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTXNkWEVmOE9XYllycDVDNjUxSVZXRkREemxvaExLNDQwZzlXc0d3dEdWWGdFdDJBb0tZZlhoOFB6VDQ0RVhaSWMxemJPekIwd050VFpIS2tES1Ayai1HMzVMSVQ5a2NfeXBsM280ZUdsR2VxUzk3aWFvZFJQNG56OC15cEhHNUo1b0hJdDdGMUhQZnl2N3BSMlRnWi04YXQyYnMtVEdlZktaSmlhcjVfSWJlbGRlZUVMNUk4MGttNkRaNWo5bFVMS0pTc2lpLUpROUw5TGRObHgwd3ltQ3hIYUNnN0hFUGROcnZRVDk5aXdXRnJmQmZSTVRtLXdMcVpJcE9aTUtmUFRCcFNSSm9VdElpeE9tOXNnUWh1dnJPRFlPV0UwckRIc0Zn?oc=5",
-   "source": "aufeminin.com",
-   "publishedAt": "2026-12-12T04:59:27.000Z",
-   "original": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards",
-   "lang": "fr",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards",
-    "en": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards"
-   },
-   "summary": {
-    "ar": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards",
-    "en": "\"Meilleur parfum de niche en 2027\" : cette marque de parfum est la meilleure pour porter un parfum original selon les Red Beauty Awards"
-   }
-  },
-  {
-   "id": "n11z39pw",
-   "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQRTJpQmozeEF0aHVURTJWaXo4UFg4RllKMlY4aS1EZEVGSElpSXRheFZpNElGbnF4amNraC1ibnBBWW5jTzNZQmtnNHltbi12amRHZ1FEZUNLU25sakpaMFZUQlhwWk5hcXpfd3F5a1dWZU5NOUhNU21QRU5TOUliZWFvNTZzSEFfLVU1SVhWT0xCZVNfdUJfc0F0RnM2eEhvM21PLUlMbHRzSzgtU1BXWTc3TkFoakJEbVpLdGlBZHk5ZFFNV3B3OWlsU3NZTFVkX1VhanpzejlWYW9sNXo4QVJIVHdRenBwTlliSGdSbW05NzlkQVZyejJETzM4bTMwWlI1ZF9aNlJFV1B0QXRlaGVNdGtEY09Ja050RlAzYWl5QjZqQ3BlRE1uN2IxS2JreEl1Qk0tckJTQjZ1LTBIZ3RURDR3ZjZrZ2ltUVpBdUNSRzhuamxxVXZseWxHaTdCSjh6blFjZ1N1Smh2RlhLR29RV2w0c2dzNWlqVTRUM0F4c1ZTNktuTVpxNVpmdVNtc2x5VC1oamFzLXg1M2NCdlZGOTNvN3Awby01UUhTc2stWEZvWTVSUE0wQWprbnVmck1US1FBajZmNXp5ZjZFSUlPUEw4NHJWUHYwV0tWTldVdHQyRXAyNU1mSFI5clNHbTM3bjRXcGxfMmliWmcxaUUwYmpCaHNqZjI2NEo0aERLTXBnSEFlNW9WN2hhRUNrS3VjbTZONXZGalBqY2NZ0gG0BEFVX3lxTE9oaWt4Qk03WDhNWkRjUW9uODRjVGJTZExpTkpXNGpUeTNkaUVNZU9HMElCbXBJUFhibGNlRmQzcWJSWm1oUC05SUZxVTJPOHpaT3pGX05LT1VhUkFHRUdNTEdSem43Z0p3d0s0Q2ctUk5WdzMtaU96Z3FjWDM0dWJfNEVhdzJOdFp2WWllb0hrd1FCMlE4TDEwNW9aMXNHM1Y4RGZyVTdlZjRXdjZJak1oUFNocmZHSEMteEFtRjkyMEltTmNPSHBtWlFycll1ZU5KUHlWOU1tSml3c2R0dDFPdXFpMmlRNER6R3JHTXZsV2xGaDJSMDQyaFRYWXl1LWdPQjNILUlNWjJrZlFWaXFCUHl3VWdvbS1DOWNZRmJrYVJxOG43QjdWZ0xCaDJjbkhCU3liVk1zdkc4U1BCRl9WMXNHcDNlNHVxWEtjQTd5cnU2U2ZZSUNVYWkwU1lfNGhOaldYUzZ4TlZrMFZ4UTBhQngzbnlIWG11YXM0aGhqam1Ibjd5Mm9zbHEzX3FQOTd0VXBGbXBadWlEN2pxWE1MQmI3b3NnYTZjaXEwSkV4MHNnZ29TdVp4Q3hIa2ZmTE5nN3YzNUhXMzZheHFqOXJwZGdub3UyeXAtWVhqUTFuZ09PVkdQcnBOMFBkYlVnX0kwd3BmUUxNRUdjTmo5RHhRdGZKZXlvcXk5aWhpLVh6OHRJejlXTkdhR3JyZl84NUZHcHpmV3Y1TXpYTHpVMTlGeG10bA?oc=5",
-   "source": "Masrawy",
-   "publishedAt": "2026-12-12T04:30:00.000Z",
-   "original": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود",
-    "en": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود"
-   },
-   "summary": {
-    "ar": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود",
-    "en": "بعد غياب 5 سنوات.. نصير شمة يعود للأوبرا في احتفالية تأسيس بيت العود"
-   }
-  },
-  {
-   "id": "ncfypc7",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVjhrVGtPNDZraDBDaF9UaTVuTFBWM0wxTTZrZmNVb0tEUzl0WHd1eWs0WmhJa052R2dmUGZMMEFsM0ZCelIyMVJWc1h3RGZqV2FiMVU0aHNsX3NmYWN2MF9ZLXRHV1A1ckFqSGZtdEJ4aVFuSUx4Z1E2bG9hbnFVVlEzcEJEdkdmRE5FdVExbndtS2VpenhlNUxFU1A3b2hZRDhxMXFLTlAwQlM3RVBQU1ZlV2g1V2l4a1BMXzVKVjhzVXpPdGI1VTVUZU9WVEo1M1RYUlRfLWc1V1ZTajhHMl9sbWczTlRTcjBWTC0zU01BcWpleVpSOQ?oc=5",
-   "source": "Marie France, magazine féminin",
-   "publishedAt": "2026-12-11T18:56:23.000Z",
-   "original": "Isabelle Huppert, 73 ans, ne jure que par ce parfum Guerlain créé en 1912 et il est l’un des plus tendance de l'hiver 2026",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Isabelle Huppert, 73 ans, ne jure que par ce parfum Guerlain créé en 1912 et il est l’un des plus tendance de l'hiver 2026",
-    "en": "Isabelle Huppert, 73 ans, ne jure que par ce parfum Guerlain créé en 1912 et il est l’un des plus tendance de l'hiver 2026"
-   },
-   "summary": {
-    "ar": "Isabelle Huppert, 73 ans, ne jure que par ce parfum Guerlain créé en 1912 et il est l’un des plus tendance de l'hiver 2026",
-    "en": "Isabelle Huppert, 73 ans, ne jure que par ce parfum Guerlain créé en 1912 et il est l’un des plus tendance de l'hiver 2026"
-   }
-  },
-  {
-   "id": "nynst1m",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbTV5MVVicDBqb2xzeE5ld1U4WFZQM3lHUUdNWG8xZzQxRVdMbFhwNTdvdFVYWlc2bVlWWE11Y1FDbTE2cjUzVFN4RGg3MmNSeG5UVjRzR0I0Zk9EMklMSzJLSE44aEU4WTJELTVLMUJhekNXQjR6VUt1ckw0bVpCYkFpTXhuRFFVd2JXSVM2eDI0WEZobTFZemdwaEgwWE00U3VndUdqaThZdFRmZGQ1ZTROYw?oc=5",
-   "source": "The Malaysian Reserve",
-   "publishedAt": "2026-12-11T18:45:43.000Z",
-   "original": "Arabian Oud celebrates one of the world’s oldest horse breeds in AlUla",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Arabian Oud celebrates one of the world’s oldest horse breeds in AlUla",
-    "en": "Arabian Oud celebrates one of the world’s oldest horse breeds in AlUla"
-   },
-   "summary": {
-    "ar": "Arabian Oud celebrates one of the world’s oldest horse breeds in AlUla",
-    "en": "Arabian Oud celebrates one of the world’s oldest horse breeds in AlUla"
-   }
-  },
-  {
-   "id": "nns2xx5",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMzY3RjVmTW5aVC1MT21WSjc3WjdhMVJ6dGNOQ2JET2cxb0ZBdWxXX1FVMm5xbmR4djB0TlF1YnlRUFgwZE1KaHpiM2N1eERPWkNz?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "publishedAt": "2026-12-11T18:11:32.000Z",
-   "original": "أندريه مانوكيان: أدخلتُ العود والقانون إلى أغنيات داليدا",
-   "lang": "ar",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "أندريه مانوكيان: أدخلتُ العود والقانون إلى أغنيات داليدا",
-    "en": "أندريه مانوكيان: أدخلتُ العود والقانون إلى أغنيات داليدا"
-   },
-   "summary": {
-    "ar": "أندريه مانوكيان: أدخلتُ العود والقانون إلى أغنيات داليدا",
-    "en": "أندريه مانوكيان: أدخلتُ العود والقانون إلى أغنيات داليدا"
-   }
-  },
-  {
-   "id": "nfp25pt",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUHRjbnpRc0pJRURZWGlMTzB4cjNzaG9DMU1URV9ibS1ybFJwS1RMX0ZjMlhFM0lUUWlSQXB3amZxaHp0UHhJNlVySlRZVGNSMnp6a0FXVmZQOFA0NjVLVTdQTjBzaks5WFJiaUJBcmpzSTlqZTVPTm5iMXAxNmdkcGljcDVLX0tWc1JJQVlRTkV2Nk5kYkVZQ2VhakplMnhNb2dIR0ZCX3ZVVVRGdXBwX0VFYU04V1dFZEl4TUtpVjB3eHc2cDRPU3pSTWJGTkdRNXFSOEtkRGZtZlZ6ME1ST25ubUM?oc=5",
-   "source": "Gala",
-   "publishedAt": "2026-12-11T17:32:00.000Z",
-   "original": "INTERVIEW - Michèle Laroque : “Ma règle d’or : ne jamais porter mon propre parfum pour jouer un personnage”",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "INTERVIEW - Michèle Laroque : “Ma règle d’or : ne jamais porter mon propre parfum pour jouer un personnage”",
-    "en": "INTERVIEW - Michèle Laroque : “Ma règle d’or : ne jamais porter mon propre parfum pour jouer un personnage”"
-   },
-   "summary": {
-    "ar": "INTERVIEW - Michèle Laroque : “Ma règle d’or : ne jamais porter mon propre parfum pour jouer un personnage”",
-    "en": "INTERVIEW - Michèle Laroque : “Ma règle d’or : ne jamais porter mon propre parfum pour jouer un personnage”"
-   }
-  },
-  {
-   "id": "n1i5xkc4",
-   "url": "https://cafleurebon.com/dannam-pho-breakfast-anh-ngo-review-a-coriander-soliflore/?utm_source=rss&utm_medium=rss&utm_campaign=dannam-pho-breakfast-anh-ngo-review-a-coriander-soliflore",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-11T17:28:08.000Z",
-   "original": "d’Annam Pho Breakfast (Anh Ngo) Review “a coriander soliflore”",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "d’Annam Pho Breakfast (Anh Ngo) Review “a coriander soliflore”",
-    "en": "d’Annam Pho Breakfast (Anh Ngo) Review “a coriander soliflore”"
-   },
-   "summary": {
-    "ar": "d’Annam Pho Breakfast composed by Anh Ngo is essentially a coriander soliflore that captures the aroma of fresh herbs wilting into steam. The post d’Annam Pho Breakfast (Anh Ngo) Review “a coriander soliflore” appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "d’Annam Pho Breakfast composed by Anh Ngo is essentially a coriander soliflore that captures the aroma of fresh herbs wilting into steam. The post d’Annam Pho Breakfast (Anh Ngo) Review “a coriander soliflore” appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1enq6tw",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmItdHl5ZGF0ZWN4QlNDV2xTeVFLOE5HS0N4VmJGNlVoRnBSb1gyRXNvT3lEVEFHSm50MU0wUzFuWHV6cWpSaTNmNFE5bm4wUnVUbDBYLUQ3U08yQ1ZSSU9HWEt1UVl5WmtfZVowd0pFMWZQM3I5QnpqNFJxd0RxVzJOMkJaQWtf?oc=5",
-   "source": "Arts in the City",
-   "publishedAt": "2026-12-11T17:18:00.000Z",
-   "original": "L'Odyssée Céleste, la montgolfière de Parfums de Marly au Jardin du Palais-Royal",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "L'Odyssée Céleste, la montgolfière de Parfums de Marly au Jardin du Palais-Royal",
-    "en": "L'Odyssée Céleste, la montgolfière de Parfums de Marly au Jardin du Palais-Royal"
-   },
-   "summary": {
-    "ar": "L'Odyssée Céleste, la montgolfière de Parfums de Marly au Jardin du Palais-Royal",
-    "en": "L'Odyssée Céleste, la montgolfière de Parfums de Marly au Jardin du Palais-Royal"
-   }
-  },
-  {
-   "id": "n8xnjp7",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uX2IxTHhKVHhVVE9jS1U4MmF2QVp3a2hhN2pTRzRDOEs3a1JqMFJTazJoZldybDYyNUJvR2hLdDBUSV9xWW5zTHZCbFVvTjJnTXFqUGo2LXVTMThfUERaTFRCX2VmZVZYTEpqN2V5bVBXZw?oc=5",
-   "source": "LionhearTV",
-   "publishedAt": "2026-12-11T17:12:23.000Z",
-   "original": "The Grasse Fragrance Co. celebrates 20 years of perfumery, opens new opportunities for aspiring entrepreneurs",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Grasse Fragrance Co. celebrates 20 years of perfumery, opens new opportunities for aspiring entrepreneurs",
-    "en": "The Grasse Fragrance Co. celebrates 20 years of perfumery, opens new opportunities for aspiring entrepreneurs"
-   },
-   "summary": {
-    "ar": "The Grasse Fragrance Co. celebrates 20 years of perfumery, opens new opportunities for aspiring entrepreneurs",
-    "en": "The Grasse Fragrance Co. celebrates 20 years of perfumery, opens new opportunities for aspiring entrepreneurs"
-   }
-  },
-  {
-   "id": "ntorj25",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3MGdqNllhZUFiWlZ2Tnh0WExuUURJVWcxdWxGSDBWZ1NxUnZQbFVPU1BBbl9mYzZnYjUtN1NCLUZRRklrOUhNX2dUVGV6WWpFbkhPSDR4U2FURXpaczdDSm9rVllLTlZxUG5LcWJTUVJneVJSVEdj?oc=5",
-   "source": "Marie Claire",
-   "publishedAt": "2026-12-11T17:00:00.000Z",
-   "original": "6 parfums d'exception à offrir à une collectionneuse de flacons pour Noël",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "6 parfums d'exception à offrir à une collectionneuse de flacons pour Noël",
-    "en": "6 parfums d'exception à offrir à une collectionneuse de flacons pour Noël"
-   },
-   "summary": {
-    "ar": "6 parfums d'exception à offrir à une collectionneuse de flacons pour Noël",
-    "en": "6 parfums d'exception à offrir à une collectionneuse de flacons pour Noël"
-   }
-  },
-  {
-   "id": "nt4vo4g",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlhGX25BMnZkVk8wTHFqdllIdzFJbEk1b1pmYzJQLUlwaG4xSWhVWTVTUHVRMDktbnpFOXQzMUdrZ2xVTFl4eXFUN2RVaUdfV0V0S1lWeGtBRmRRTFV0ZmllX00xVTNneVZOQ2Y1SXBEVXBOcWxNOThYN2J3a1VPX2RSTE43ZmJnekdjT1NGUHJaMHN3RHhQc3ZxdWpGR1JKOXZvb2dRWTFpM3RHcnFEbVFqSEdBYThVR1N6ekxhRkhsQQ?oc=5",
-   "source": "ad-hoc-news.de",
-   "publishedAt": "2026-12-11T16:40:21.000Z",
-   "original": "Symrise stock: CEO targets fragrance and wellness acquisitions",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Symrise stock: CEO targets fragrance and wellness acquisitions",
-    "en": "Symrise stock: CEO targets fragrance and wellness acquisitions"
-   },
-   "summary": {
-    "ar": "Symrise stock: CEO targets fragrance and wellness acquisitions",
-    "en": "Symrise stock: CEO targets fragrance and wellness acquisitions"
-   }
-  },
-  {
-   "id": "n4ic77i",
-   "url": "https://nstperfume.com/2026/12/11/lodyssee-celeste/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-11T16:12:05.000Z",
-   "original": "L’Odyssee Celeste",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "L’Odyssee Celeste",
-    "en": "L’Odyssee Celeste"
-   },
-   "summary": {
-    "ar": "A spot for L’Odyssée Céleste, an installation from Parfums de Marly in the Palais-Royal garden, celebrating the first hot air balloon flight by French brothers Joseph and Étienne de Montgolfier in 1783. You can visit for free through 3 January; scented clouds are released around the balloon during the day and there are light-and-sound shows […]",
-    "en": "A spot for L’Odyssée Céleste, an installation from Parfums de Marly in the Palais-Royal garden, celebrating the first hot air balloon flight by French brothers Joseph and Étienne de Montgolfier in 1783. You can visit for free through 3 January; scented clouds are released around the balloon during the day and there are light-and-sound shows […]"
    }
   }
  ]
