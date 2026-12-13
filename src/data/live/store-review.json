@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T06:37:43.475Z",
+ "updatedAt": "2026-12-13T22:18:18.236Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 3,
-  "warn": 1111,
+  "ok": 0,
+  "warn": 1114,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-13T06:37:11.635Z",
+  "at": "2026-12-13T22:17:47.722Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2755,
+   "median": 2745,
    "max": 7970,
    "top": [
     {
@@ -54,8 +54,8 @@
     {
      "sku": "AFN-879",
      "name": "Lynked Forever by Afnan 100ml Eau De Parfum",
-     "price": 7835,
-     "supplierEgp": 5221.07,
+     "price": 7795,
+     "supplierEgp": 5193.82,
      "sizeMl": 100
     },
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 31863
+  "durationMs": 30539
  },
  "items": [
   {
@@ -9774,7 +9774,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/winsome-by-maison-alhambra-90ml-edp-865.html"
   },
@@ -9794,6 +9795,7 @@
    "name": "Exquisite Prive Maison Alhambra 100 ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/exquisite-prive-maison-alhambra-100-ml-edp-men-867.html"
@@ -9804,7 +9806,7 @@
    "name": "Armaf Imperiale Eau De Parfum Armaf 105ml",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/armaf-imperiale-eau-de-parfum-armaf-105ml-868.html"
   },
@@ -9814,7 +9816,8 @@
    "name": "Salvo Intense by Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/salvo-intense-by-maison-alhambra-100ml-edp-869.html"
   },
@@ -9824,9 +9827,22 @@
    "name": "9 AM – Pour Femme by Afnan Perfumes – 100 ml for Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/9-am-pour-femme-by-afnan-perfumes-100-ml-for-women-870.html"
+  },
+  {
+   "sku": "ZIM-871",
+   "id": 871,
+   "name": "Fatima Velvet Love by Zimaya 100ml Extrait Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/fatima-velvet-love-by-zimaya-100ml-extrait-women-871.html"
   },
   {
    "sku": "GRA-872",
@@ -9834,7 +9850,9 @@
    "name": "Illusion by Grandeur 100 ml EDP Men",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/illusion-by-grandeur-100-ml-edp-men-872.html"
   },
@@ -9854,9 +9872,33 @@
    "name": "Voyage Exclusif by Grandeur Elite – 100 ml for Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/voyage-exclusif-by-grandeur-elite-100-ml-for-men-874.html"
+  },
+  {
+   "sku": "MAI-875",
+   "id": 875,
+   "name": "Infini Oud by Maison Alhambra Man 100ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/infini-oud-by-maison-alhambra-man-100ml-edp-875.html"
+  },
+  {
+   "sku": "MAI-876",
+   "id": 876,
+   "name": "Luxe Street by Maison Alhambra – 100 ml Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/luxe-street-by-maison-alhambra-100-ml-unisex-876.html"
   },
   {
    "sku": "MAI-877",
