@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T15:04:24.781Z",
+ "updatedAt": "2026-12-13T06:37:43.475Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
   "imported": 1063,
-  "ok": 18,
-  "warn": 1096,
+  "ok": 3,
+  "warn": 1111,
   "hidden": 0,
   "imagesChecked": 80,
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-12T15:03:56.642Z",
+  "at": "2026-12-13T06:37:11.635Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.0066,
+    "rate": 13.0171,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.0066,
+  "rate": 13.0171,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2770,
+   "median": 2755,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 28164
+  "durationMs": 31863
  },
  "items": [
   {
@@ -9497,9 +9497,20 @@
    "name": "Amber Leather 100ml by Grandeur Perfumes",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/amber-leather-100ml-by-grandeur-perfumes-840.html"
+  },
+  {
+   "sku": "MAI-841",
+   "id": 841,
+   "name": "Victorioso Heroic by Maison Alhambra 100ml",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/victorioso-heroic-by-maison-alhambra-100ml-841.html"
   },
   {
    "sku": "MAI-842",
@@ -9507,9 +9518,64 @@
    "name": "Exclusif Rose Maison Alhambra 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
     "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/exclusif-rose-maison-alhambra-100ml-edp-842.html"
+  },
+  {
+   "sku": "ZIM-843",
+   "id": 843,
+   "name": "Mazaaj Rhythm by Zimaya 100 ml EDP Unisex",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mazaaj-rhythm-by-zimaya-100-ml-edp-unisex-843.html"
+  },
+  {
+   "sku": "GRA-844",
+   "id": 844,
+   "name": "Glitz Glam by Grandeur Elite 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/glitz-glam-by-grandeur-elite-100-ml-for-women-844.html"
+  },
+  {
+   "sku": "ZIM-845",
+   "id": 845,
+   "name": "Wameed by Zimaya 100ml Unisex EDP",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/wameed-by-zimaya-100ml-unisex-edp-845.html"
+  },
+  {
+   "sku": "AFN-846",
+   "id": 846,
+   "name": "Rare Reef by Afnan 100ml Extrait de Parfum",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/rare-reef-by-afnan-100ml-extrait-de-parfum-846.html"
+  },
+  {
+   "sku": "ALW-847",
+   "id": 847,
+   "name": "Eqaab by Al Wataniah Elite 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/eqaab-by-al-wataniah-elite-100-ml-for-men-847.html"
   },
   {
    "sku": "RUE-848",
@@ -9517,6 +9583,8 @@
    "name": "Pride Pour Femme Rue Broca 100ml EDP",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/pride-pour-femme-rue-broca-100ml-edp-848.html"
@@ -9527,8 +9595,8 @@
    "name": "Cassius 100ml by Maison Alhambra",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/cassius-100ml-by-maison-alhambra-849.html"
   },
@@ -9538,9 +9606,22 @@
    "name": "Kayaan Classic by Al Wataniah Homme Intense 100ml For Man",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/kayaan-classic-by-al-wataniah-homme-intense-100ml-for-man-850.html"
+  },
+  {
+   "sku": "MAI-851",
+   "id": 851,
+   "name": "Versencia Noir by Maison Alhambra – 100 ml for Women",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/versencia-noir-by-maison-alhambra-100-ml-for-women-851.html"
   },
   {
    "sku": "MAI-852",
@@ -9554,14 +9635,59 @@
    "page": "p/camille-by-maison-alhambra-100ml-edp-852.html"
   },
   {
+   "sku": "AFN-853",
+   "id": 853,
+   "name": "Turathi Brown by Afnan Perfumes – 90 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/turathi-brown-by-afnan-perfumes-100-ml-for-men-853.html"
+  },
+  {
    "sku": "MAI-854",
    "id": 854,
    "name": "Como Moiselle by Maison Alhambra 100ml for Her",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/como-moiselle-by-maison-alhambra-100ml-for-her-854.html"
+  },
+  {
+   "sku": "GRA-855",
+   "id": 855,
+   "name": "Mountain Nuit Paris 100ml EDP Grandeur Elite for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/mountain-nuit-paris-100ml-edp-grandeur-elite-for-men-855.html"
+  },
+  {
+   "sku": "ALW-856",
+   "id": 856,
+   "name": "Duha By Al Wataniah 100ml Her Arab Luxury",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/duha-by-al-wataniah-100ml-her-arab-luxury-856.html"
+  },
+  {
+   "sku": "KHA-857",
+   "id": 857,
+   "name": "Hareem Al Sultan Gold 75ml Khadlaj",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/hareem-al-sultan-gold-75ml-khadlaj-857.html"
   },
   {
    "sku": "ARM-858",
@@ -9579,6 +9705,8 @@
    "name": "Odyssey Homme White by Armaf 100ml EDP Men",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/odyssey-homme-white-by-armaf-100ml-edp-men-859.html"
@@ -9589,9 +9717,55 @@
    "name": "Odyssey Candee Special Edition by Armaf 100 ml for Women",
    "status": "warn",
    "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر",
     "غير متوفر عند المورد"
    ],
    "page": "p/odyssey-candee-special-edition-by-armaf-100-ml-for-women-860.html"
+  },
+  {
+   "sku": "MAI-861",
+   "id": 861,
+   "name": "Kalos by Maison Alhambra Woman 100ml",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/kalos-by-maison-alhambra-woman-100ml-861.html"
+  },
+  {
+   "sku": "MAI-862",
+   "id": 862,
+   "name": "Ebene by Maison Alhambra Perfume 90 ml EDP",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/ebene-by-maison-alhambra-perfume-90-ml-edp-862.html"
+  },
+  {
+   "sku": "MAI-863",
+   "id": 863,
+   "name": "Toro Pour Homme Glace by Maison Alhambra – 100 ml for Men",
+   "status": "warn",
+   "issues": [
+    "وصف المورد قصير",
+    "المورد لم ينشر نوتات العطر"
+   ],
+   "page": "p/toro-pour-homme-glace-by-maison-alhambra-100-ml-for-men-863.html"
+  },
+  {
+   "sku": "KHA-864",
+   "id": 864,
+   "name": "Stellar Oud by Khadlaj 100ml EDP Man",
+   "status": "warn",
+   "issues": [
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
+   ],
+   "page": "p/stellar-oud-by-khadlaj-100ml-edp-man-864.html"
   },
   {
    "sku": "MAI-865",
