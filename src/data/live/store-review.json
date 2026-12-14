@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T22:18:18.236Z",
+ "updatedAt": "2026-12-14T10:12:51.627Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-13T22:17:47.722Z",
+  "at": "2026-12-14T10:12:13.611Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 13.0171,
+    "rate": 12.9673,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 13.0171,
+  "rate": 12.9673,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2745,
+   "median": 2730,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 30539
+  "durationMs": 38095
  },
  "items": [
   {
@@ -803,7 +803,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/hawas-private-terra-by-rasasi-extrait-de-parfum-100ml-61.html"
   },

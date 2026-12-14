@@ -1496,8 +1496,8 @@
       ],
       "category": "نسائي",
       "brand": "Rasasi",
-      "supplierPrice": 3412.71,
-      "ourPrice": 5120,
+      "supplierPrice": 3358.53,
+      "ourPrice": 5040,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -1508,7 +1508,7 @@
       "supplierSku": "RASASI-HAWAS-REINA-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 259,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-reina-rasasi-100ml-edp/",
       "slug": "hawas-reina-by-rasasi-100ml-edp-57",
       "sizeMl": 100,
@@ -1529,10 +1529,11 @@
         "Winter"
       ],
       "occasionsSource": [
-        "evening"
+        "Evening",
+        "Special Event"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -1558,8 +1559,8 @@
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3294.13,
-      "ourPrice": 4945,
+      "supplierPrice": 3241.83,
+      "ourPrice": 4865,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -1570,7 +1571,7 @@
       "supplierSku": "RASASI-HAWAS-CHROME-FOR-HIM-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 250,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-chrome-for-him-rasasi-100ml-edp/",
       "slug": "hawas-chrome-for-him-by-rasasi-100ml-edp-58",
       "sizeMl": 100,
@@ -1591,11 +1592,11 @@
         "Summer"
       ],
       "occasionsSource": [
-        "daily",
-        "evening"
+        "Daily",
+        "Evening"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -1621,8 +1622,8 @@
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3360.01,
-      "ourPrice": 5045,
+      "supplierPrice": 3306.66,
+      "ourPrice": 4960,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -1633,7 +1634,7 @@
       "supplierSku": "RASASI-HAWAS-VENOM-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 255,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-venom-rasasi-100ml-edp/",
       "slug": "hawas-venom-by-rasasi-100ml-edp-59",
       "sizeMl": 100,
@@ -1654,10 +1655,11 @@
         "Winter"
       ],
       "occasionsSource": [
-        "evening"
+        "Evening",
+        "Special Event"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -1683,8 +1685,8 @@
       ],
       "category": "رجالي",
       "brand": "Rasasi",
-      "supplierPrice": 3491.77,
-      "ourPrice": 5240,
+      "supplierPrice": 3436.33,
+      "ourPrice": 5155,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -1695,7 +1697,7 @@
       "supplierSku": "RASASI-HAWAS-NAUTILUS-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 265,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-nautilus-rasasi-100ml-edp/",
       "slug": "hawas-nautilus-by-rasasi-100ml-edp-60",
       "sizeMl": 100,
@@ -1715,11 +1717,11 @@
         "Summer"
       ],
       "occasionsSource": [
-        "daily",
-        "office"
+        "Daily",
+        "Office"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -1746,9 +1748,9 @@
       ],
       "category": "مختلط",
       "brand": "Rasasi",
-      "supplierPrice": 3887.07,
-      "ourPrice": 5835,
-      "stockStatus": "in_stock",
+      "supplierPrice": 3825.35,
+      "ourPrice": 5740,
+      "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
       "reviewCount": 0,
@@ -1758,7 +1760,7 @@
       "supplierSku": "RASASI-HAWAS-PRIVATE-TERRA-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 295,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/rasasi/hawas-private-terra-rasasi-100ml/",
       "slug": "hawas-private-terra-by-rasasi-extrait-de-parfum-100ml-61",
       "sizeMl": 100,
@@ -1779,14 +1781,16 @@
         "Winter"
       ],
       "occasionsSource": [
-        "evening"
+        "Evening",
+        "Special Event"
       ],
       "importedAt": "2026-10-16T07:14:07.456Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
-        "المورد لم ينشر نوتات العطر"
+        "المورد لم ينشر نوتات العطر",
+        "غير متوفر عند المورد"
       ]
     },
     {
@@ -55386,8 +55390,8 @@
       ],
       "category": "رجالي",
       "brand": "Volare",
-      "supplierPrice": 1439.39,
-      "ourPrice": 2160,
+      "supplierPrice": 1426.4,
+      "ourPrice": 2140,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55398,7 +55402,7 @@
       "supplierSku": "Reload-Gold-61",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 110,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/volare/reload-gold/",
       "slug": "reload-gold-by-volare-man-100-ml-for-him-890",
       "sizeMl": 100,
@@ -55421,11 +55425,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294019023493",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -55447,8 +55452,8 @@
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1504.82,
-      "ourPrice": 2260,
+      "supplierPrice": 1491.24,
+      "ourPrice": 2240,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55459,7 +55464,7 @@
       "supplierSku": "SUGAR-ME-DULCE-DE-LECHE",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 115,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/sugar-me-dulce-de-leche/",
       "slug": "sugar-me-dulce-de-leche-by-maison-alhambra-100ml-edp-891",
       "sizeMl": 100,
@@ -55477,12 +55482,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "evening",
-        "daily"
+        "Evening",
+        "Daily"
       ],
       "barcode": "6290362349181",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55509,8 +55514,8 @@
       ],
       "category": "رجالي",
       "brand": "Lattafa",
-      "supplierPrice": 1112.26,
-      "ourPrice": 1670,
+      "supplierPrice": 1102.22,
+      "ourPrice": 1655,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55521,7 +55526,7 @@
       "supplierSku": "Hayaati-Ma-6031",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 85,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/lattafa/hayaati-men/",
       "slug": "hayaati-men-by-lattafa-perfumes100ml-edp-892",
       "sizeMl": 100,
@@ -55544,11 +55549,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291107450193",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55575,8 +55581,8 @@
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1570.25,
-      "ourPrice": 2360,
+      "supplierPrice": 1556.08,
+      "ourPrice": 2335,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55587,7 +55593,7 @@
       "supplierSku": "Kismet-Magic",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 120,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/kismet-magic/",
       "slug": "kismet-magic-by-maison-alhambra-100ml-edp-unisex-893",
       "sizeMl": 100,
@@ -55609,11 +55615,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291108736579",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -55636,8 +55643,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1570.25,
-      "ourPrice": 2360,
+      "supplierPrice": 1556.08,
+      "ourPrice": 2335,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55648,7 +55655,7 @@
       "supplierSku": "L-IMPRESSIO-FEMME",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 120,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/l-impressio-pour/",
       "slug": "l-impressio-pour-femme-by-maison-alhambra-100ml-894",
       "sizeMl": 100,
@@ -55668,12 +55675,12 @@
         "Summer"
       ],
       "occasionsSource": [
-        "daily",
-        "office"
+        "Daily",
+        "Office"
       ],
       "barcode": "6291108730164",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55701,8 +55708,8 @@
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1674.93,
-      "ourPrice": 2515,
+      "supplierPrice": 1659.81,
+      "ourPrice": 2490,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55713,7 +55720,7 @@
       "supplierSku": "Avant-00001A",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 128,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/avant/",
       "slug": "avant-by-maison-alhambra-100ml-edp-men-895",
       "sizeMl": 100,
@@ -55733,11 +55740,12 @@
         "Fall"
       ],
       "occasionsSource": [
-        "daily"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291107459110",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55765,8 +55773,8 @@
       ],
       "category": "رجالي",
       "brand": "Grandeur",
-      "supplierPrice": 1439.39,
-      "ourPrice": 2160,
+      "supplierPrice": 1426.4,
+      "ourPrice": 2140,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55777,7 +55785,7 @@
       "supplierSku": "Avento-MAn-27",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 110,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/grandeur/avento/",
       "slug": "avento-perfume-man-100ml-edp-grandeur-896",
       "sizeMl": 100,
@@ -55798,11 +55806,12 @@
         "Fall"
       ],
       "occasionsSource": [
-        "daily"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "5055810027902",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55829,8 +55838,8 @@
       ],
       "category": "نسائي",
       "brand": "Gulf Orchid",
-      "supplierPrice": 1243.11,
-      "ourPrice": 1865,
+      "supplierPrice": 1231.89,
+      "ourPrice": 1850,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55841,7 +55850,7 @@
       "supplierSku": "Sham-Attri-66",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 95,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/gulf-orchid/sham-perfume/",
       "slug": "sham-perfume-woman-gulf-orchid-her-100-ml-897",
       "sizeMl": 100,
@@ -55862,11 +55871,12 @@
         "Fall"
       ],
       "occasionsSource": [
-        "daily"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6291107019734",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55892,8 +55902,8 @@
       ],
       "category": "رجالي",
       "brand": "Volare",
-      "supplierPrice": 1570.25,
-      "ourPrice": 2360,
+      "supplierPrice": 1556.08,
+      "ourPrice": 2335,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55904,7 +55914,7 @@
       "supplierSku": "Amazone-Ra-21",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 120,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/volare/amazon-rainfall/",
       "slug": "amazon-rainfall-by-volare-100ml-edp-men-898",
       "sizeMl": 100,
@@ -55926,11 +55936,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294019023752",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -55955,8 +55966,8 @@
       ],
       "category": "مختلط",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1177.69,
-      "ourPrice": 1770,
+      "supplierPrice": 1167.06,
+      "ourPrice": 1755,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -55967,7 +55978,7 @@
       "supplierSku": "LAVA",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 90,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/lava/",
       "slug": "lava-by-maison-alhambra-100ml-edp-899",
       "sizeMl": 100,
@@ -55988,11 +55999,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "evening"
+        "Evening",
+        "Special Event"
       ],
       "barcode": "6290360599267",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56019,8 +56031,8 @@
       ],
       "category": "مختلط",
       "brand": "Armaf",
-      "supplierPrice": 3140.5,
-      "ourPrice": 4715,
+      "supplierPrice": 3112.15,
+      "ourPrice": 4670,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56031,7 +56043,7 @@
       "supplierSku": "Mandarin-S-4906",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 240,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/armaf/odyssey-mandarin-sky/",
       "slug": "odyssey-mandarin-sky-by-armaf-100ml-edp-men-900",
       "sizeMl": 100,
@@ -56052,11 +56064,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6294015149371",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56082,8 +56095,8 @@
       ],
       "category": "نسائي",
       "brand": "Armaf",
-      "supplierPrice": 3794.77,
-      "ourPrice": 5695,
+      "supplierPrice": 3760.52,
+      "ourPrice": 5645,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56094,7 +56107,7 @@
       "supplierSku": "Feroce-Arm-19",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 290,
-      "exchangeRate": 13.0854,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/armaf/feroce-armaf/",
       "slug": "feroce-by-armaf-100ml-edp-women-901",
       "sizeMl": 100,
@@ -56115,11 +56128,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Special Event",
+        "Daily"
       ],
       "barcode": "6294015181326",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-22T20:49:55.489Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56147,8 +56161,8 @@
       ],
       "category": "مختلط",
       "brand": "Zimaya",
-      "supplierPrice": 2490.36,
-      "ourPrice": 3740,
+      "supplierPrice": 2450.82,
+      "ourPrice": 3680,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56159,7 +56173,7 @@
       "supplierSku": "brave-heart",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 189,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/zimaya/brave-heart/",
       "slug": "brave-heart-by-zimaya-edp-100ml-unisex-902",
       "sizeMl": 100,
@@ -56182,11 +56196,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6290171071037",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56212,8 +56227,8 @@
       ],
       "category": "رجالي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1120,
-      "ourPrice": 1680,
+      "supplierPrice": 1102.22,
+      "ourPrice": 1655,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56224,7 +56239,7 @@
       "supplierSku": "Hercules-H-127",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 85,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/hercules/",
       "slug": "hercules-by-maison-alhambra-for-him-100ml-903",
       "sizeMl": 100,
@@ -56245,11 +56260,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291107459233",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56276,8 +56292,8 @@
       ],
       "category": "نسائي",
       "brand": "Al Wataniah",
-      "supplierPrice": 1251.77,
-      "ourPrice": 1880,
+      "supplierPrice": 1231.89,
+      "ourPrice": 1850,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56288,7 +56304,7 @@
       "supplierSku": "Tiara-Al-W-6",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 95,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/al-wataniah/tiara/",
       "slug": "tiara-by-al-wataniah-100-ml-for-women-904",
       "sizeMl": 100,
@@ -56309,11 +56325,12 @@
         "Fall"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "5055810035518",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56339,8 +56356,8 @@
       ],
       "category": "نسائي",
       "brand": "Maison Alhambra",
-      "supplierPrice": 1581.18,
-      "ourPrice": 2375,
+      "supplierPrice": 1556.08,
+      "ourPrice": 2335,
       "stockStatus": "out_of_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56351,7 +56368,7 @@
       "supplierSku": "Olivia-00001A",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 120,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/maison-alhambra/olivia/",
       "slug": "olivia-by-maison-alhambra-80ml-edp-905",
       "sizeMl": 80,
@@ -56371,11 +56388,12 @@
         "Fall"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6291108733905",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "وصف المورد قصير",
@@ -56403,8 +56421,8 @@
       ],
       "category": "عطور",
       "brand": "Osma",
-      "supplierPrice": 1976.48,
-      "ourPrice": 2965,
+      "supplierPrice": 1945.1,
+      "ourPrice": 2920,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56415,7 +56433,7 @@
       "supplierSku": "ambry-a-75ml",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 150,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/osma/osma-ambry-a/",
       "slug": "osma-ambry-a-fresh-and-fly-75ml-edp-906",
       "sizeMl": 75,
@@ -56433,11 +56451,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily"
+        "Daily",
+        "Special Event"
       ],
       "barcode": "6287036281953",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -56463,8 +56482,8 @@
       ],
       "category": "رجالي",
       "brand": "TADangel",
-      "supplierPrice": 1844.71,
-      "ourPrice": 2770,
+      "supplierPrice": 1815.42,
+      "ourPrice": 2725,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56475,7 +56494,7 @@
       "supplierSku": "TAD-ANGEL-DYNASTY-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 140,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/tadangel/dynasty-by-tadangel-100ml/",
       "slug": "dynasty-by-tadangel-100ml-edp-men-907",
       "sizeMl": 100,
@@ -56498,13 +56517,13 @@
         "Winter"
       ],
       "occasionsSource": [
-        "daily",
-        "office",
-        "evening"
+        "Daily",
+        "Office",
+        "Evening"
       ],
       "barcode": "6290171077275",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -56530,8 +56549,8 @@
       ],
       "category": "رجالي",
       "brand": "TADangel",
-      "supplierPrice": 1844.71,
-      "ourPrice": 2770,
+      "supplierPrice": 1815.42,
+      "ourPrice": 2725,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56542,7 +56561,7 @@
       "supplierSku": "TAD-ANGEL-PATHWAY-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 140,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/tadangel/pathway-tadangel/",
       "slug": "pathway-by-tadangel-100ml-edp-men-908",
       "sizeMl": 100,
@@ -56563,12 +56582,12 @@
         "Fall"
       ],
       "occasionsSource": [
-        "daily",
-        "office"
+        "Daily",
+        "Office"
       ],
       "barcode": "6290171073604",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
@@ -56594,8 +56613,8 @@
       ],
       "category": "نسائي",
       "brand": "TADangel",
-      "supplierPrice": 1844.71,
-      "ourPrice": 2770,
+      "supplierPrice": 1815.42,
+      "ourPrice": 2725,
       "stockStatus": "in_stock",
       "isFeatured": false,
       "isNew": true,
@@ -56606,7 +56625,7 @@
       "supplierSku": "TADANGEL-MAGIC-BLOSSOM-100ML",
       "supplierCurrency": "MYR",
       "supplierPriceOriginal": 140,
-      "exchangeRate": 13.1765,
+      "exchangeRate": 12.9673,
       "url": "https://www.shamperfume.com/perfumes/tadangel/magic-blossom/",
       "slug": "magic-blossom-by-tadangel-100ml-edp-women-909",
       "sizeMl": 100,
@@ -56626,11 +56645,12 @@
         "Winter"
       ],
       "occasionsSource": [
-        "evening"
+        "Evening",
+        "Special Event"
       ],
       "barcode": "6290171074755",
       "importedAt": "2026-10-16T13:35:47.267Z",
-      "refreshedAt": "2026-11-23T15:19:33.377Z",
+      "refreshedAt": "2026-12-14T10:12:51.613Z",
       "importedVia": "json-ld",
       "reviewIssues": [
         "المورد لم ينشر نوتات العطر"
