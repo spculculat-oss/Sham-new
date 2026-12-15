@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T18:58:56.281Z",
- "nextUpdateAt": "2026-12-15T06:58:56.281Z",
+ "updatedAt": "2026-12-15T22:55:54.414Z",
+ "nextUpdateAt": "2026-12-16T10:55:54.414Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,12 +10,76 @@
  },
  "sources": [
   {
-   "name": "Vietnam.vn",
+   "name": "Now Smell This",
    "count": 3
   },
   {
    "name": "Grazia",
-   "count": 3
+   "count": 2
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 2
+  },
+  {
+   "name": "وكالة الانباء العراقية (واع)",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "NewBeauty",
+   "count": 1
+  },
+  {
+   "name": "Marie France, magazine féminin",
+   "count": 1
+  },
+  {
+   "name": "saywhomedia.com",
+   "count": 1
+  },
+  {
+   "name": "21News",
+   "count": 1
+  },
+  {
+   "name": "India's News.Net",
+   "count": 1
+  },
+  {
+   "name": "NewsBreak: Local News & Alerts",
+   "count": 1
+  },
+  {
+   "name": "فيتو",
+   "count": 1
+  },
+  {
+   "name": "Marie Claire",
+   "count": 1
+  },
+  {
+   "name": "Boutique Hotelier USA",
+   "count": 1
+  },
+  {
+   "name": "WWD",
+   "count": 1
+  },
+  {
+   "name": "بوابة أخبار اليوم الإلكترونية",
+   "count": 1
+  },
+  {
+   "name": "جريدة القدس",
+   "count": 1
+  },
+  {
+   "name": "بيلبورد عربية",
+   "count": 1
   },
   {
    "name": "Grazia Daily UK",
@@ -48,73 +112,369 @@
   {
    "name": "Chain Store Age",
    "count": 1
-  },
-  {
-   "name": "Beauty Packaging",
-   "count": 1
-  },
-  {
-   "name": "River Journal Online",
-   "count": 1
-  },
-  {
-   "name": "Harper's Bazaar Arabia",
-   "count": 1
-  },
-  {
-   "name": "Cosmetics Business",
-   "count": 1
-  },
-  {
-   "name": "Indian Retailer",
-   "count": 1
-  },
-  {
-   "name": "Dans Ta Pub",
-   "count": 1
-  },
-  {
-   "name": "Ethiopian Business Review",
-   "count": 1
-  },
-  {
-   "name": "Hypebeast",
-   "count": 1
-  },
-  {
-   "name": "مجلة الرجل",
-   "count": 1
-  },
-  {
-   "name": "www.icon-icon.com",
-   "count": 1
-  },
-  {
-   "name": "Paris Select Book",
-   "count": 1
-  },
-  {
-   "name": "Who What Wear",
-   "count": 1
-  },
-  {
-   "name": "The Detroit News",
-   "count": 1
-  },
-  {
-   "name": "خبر صح",
-   "count": 1
-  },
-  {
-   "name": "الوصال",
-   "count": 1
-  },
-  {
-   "name": "جريدة الدستور",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nzkoi7a",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiS3RiQkh6QmR1WUFJR1hvQ1dyN0Jlem44Yk9GdVNpZ3JtbzZCZGluOXVwXzMwdmhMMkJUem5uME5jZjR6UC1rQWJ3?oc=5",
+   "source": "وكالة الانباء العراقية (واع)",
+   "publishedAt": "2026-12-15T22:26:52.000Z",
+   "original": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق",
+    "en": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق"
+   },
+   "summary": {
+    "ar": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق",
+    "en": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق"
+   }
+  },
+  {
+   "id": "nri7y4a",
+   "url": "https://nstperfume.com/2026/12/15/giorgio-armani-power-of-you-extremely-stronger-with-you-extremely-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-15T21:56:53.000Z",
+   "original": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances",
+    "en": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances"
+   },
+   "summary": {
+    "ar": "Giorgio Armani will launch two new fragrances, Power of You Extremely and Stronger With You Extremely, later this month. Power of You Extremely is a flanker to 2026's Power of You for Women , and Stronger With You Extremely is a flanker to 2017’s Stronger With You for Men ...",
+    "en": "Giorgio Armani will launch two new fragrances, Power of You Extremely and Stronger With You Extremely, later this month. Power of You Extremely is a flanker to 2026's Power of You for Women , and Stronger With You Extremely is a flanker to 2017’s Stronger With You for Men ..."
+   }
+  },
+  {
+   "id": "n16uc7k",
+   "url": "https://cafleurebon.com/cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-15T21:09:35.000Z",
+   "original": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
+    "en": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway"
+   },
+   "summary": {
+    "ar": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n148hmju",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0h1cHVnUUMwNGhTT2pLbVd6ZlNjX2Nta09lY0c2WUg1aU5hZm9ra0FFOTItN25ZZzdPNHc1QUdHdkRJUjNVQ1hqck5ISkNaMnlpb1pwUXhNcjdZY2UyamlqVnRQRGVESGN4dmUxRlpKdGpVNmxuLXB2OEUzdC12RnR1SEpUQ2tv?oc=5",
+   "source": "NewBeauty",
+   "publishedAt": "2026-12-15T18:46:15.000Z",
+   "original": "Melanie Martinez Launches 3 New Portals Parfums Scents",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Melanie Martinez Launches 3 New Portals Parfums Scents",
+    "en": "Melanie Martinez Launches 3 New Portals Parfums Scents"
+   },
+   "summary": {
+    "ar": "Melanie Martinez Launches 3 New Portals Parfums Scents",
+    "en": "Melanie Martinez Launches 3 New Portals Parfums Scents"
+   }
+  },
+  {
+   "id": "n12izmq5",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTTl3MGdoQnVOWUFXd1doOVlhZXVGOXd1RXBlenlJdV9scmhIUkllOGluZzlvR3FuMEYtOER6N01XODQtM0ppOEpaeEUybFFjQkZjckljWUpNakUwel9RdnV4Q0x4QWc0QWt5OEVQSlQtLVJhc3Zvc2VlZnp1NDBOUmRfZnpSYktsR1JaVi05Um9wQTYwUG81SWlId1QtajcxMFowVFJhTHp1MFlsczI0bGFVbmk2T3ZHRF9NamE3a2JZWlZLME01ekhoWkJ2cmFhak1oR3FhcHZBVFVNdmI3R3d2WnZDelZUMWc?oc=5",
+   "source": "Marie France, magazine féminin",
+   "publishedAt": "2026-12-15T18:45:22.000Z",
+   "original": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027",
+    "en": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027"
+   },
+   "summary": {
+    "ar": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027",
+    "en": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027"
+   }
+  },
+  {
+   "id": "n2dkxri",
+   "url": "https://nstperfume.com/2026/12/15/anatole-lebreton-kinkybanana-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-15T17:16:06.000Z",
+   "original": "Anatole Lebreton Kinkybanana ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Anatole Lebreton Kinkybanana ~ new fragrance",
+    "en": "Anatole Lebreton Kinkybanana ~ new fragrance"
+   },
+   "summary": {
+    "ar": "French niche line Anatole Lebreton has launched Kinkybanana, a new limited edition fragrance in collaboration with \"cinemagician\" David Vitry Ferreira aka Kinkybanana ...",
+    "en": "French niche line Anatole Lebreton has launched Kinkybanana, a new limited edition fragrance in collaboration with \"cinemagician\" David Vitry Ferreira aka Kinkybanana ..."
+   }
+  },
+  {
+   "id": "nwvuyb6",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0dwSG1zc1hudUhIV245enBCQlBMUmJac2FSU1lYUkVqSHJnQUFmYnU4bVI5c1RPT2t3ODJBUnVuQks2WVlSdkM2ZjZ4MzNUck1tWXFTMldJXzR2bHptaF9DZ0NmUHR2ZkkzT0JxazgyX054akpfOUVmLWxFUTFyWFdQTk1wX2dwRktRTkpKaEJwaVQ3ZWtDRnFwSkQ3UHI0S0t2TTltNA?oc=5",
+   "source": "saywhomedia.com",
+   "publishedAt": "2026-12-15T16:43:34.000Z",
+   "original": "Un créateur de bijou s'associe à un parfumeur",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Un créateur de bijou s'associe à un parfumeur",
+    "en": "Un créateur de bijou s'associe à un parfumeur"
+   },
+   "summary": {
+    "ar": "Un créateur de bijou s'associe à un parfumeur",
+    "en": "Un créateur de bijou s'associe à un parfumeur"
+   }
+  },
+  {
+   "id": "n1lgi5wa",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXlXYXY0MTRzOTQyS0h4QzhUQ0lVQlF6blZKUjlLdzRiSVpDbk93eW9WelpmRXp2VFluM2ZYck9oR3BoM3A2Tk94TnBNcmRFVHoySkRQRGtydDZJVk9HUm5Mc1hIdDN0VXhPc0VSQi1DblR0NTJmUklDMVNqTElNcUJoTmhRX2JLZlpvV2szaFZIOExld0xB?oc=5",
+   "source": "21News",
+   "publishedAt": "2026-12-15T16:21:49.000Z",
+   "original": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation",
+    "en": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation"
+   },
+   "summary": {
+    "ar": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation",
+    "en": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation"
+   }
+  },
+  {
+   "id": "n1780eo4",
+   "url": "https://nstperfume.com/2026/12/15/tuesday-scent-of-the-day-12-15-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-15T15:52:27.000Z",
+   "original": "Tuesday scent of the day 12/15",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Tuesday scent of the day 12/15",
+    "en": "Tuesday scent of the day 12/15"
+   },
+   "summary": {
+    "ar": "It's Tuesday, Bill of Rights Day and National Cupcake Day. Birthdays: Gustave Eiffel , John Hammond , Edna O’Brien . What fragrance are you wearing? I'm in Donna Karan Black Cashmere , because Zephyr2 mentioned it yesterday. Tea at the moment is Bombay Breakfast from The Jasmine Pearl Tea Co. Reminder: on 12/18, we're doing Best of 2026...",
+    "en": "It's Tuesday, Bill of Rights Day and National Cupcake Day. Birthdays: Gustave Eiffel , John Hammond , Edna O’Brien . What fragrance are you wearing? I'm in Donna Karan Black Cashmere , because Zephyr2 mentioned it yesterday. Tea at the moment is Bombay Breakfast from The Jasmine Pearl Tea Co. Reminder: on 12/18, we're doing Best of 2026..."
+   }
+  },
+  {
+   "id": "nxerns0",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3hlVWhfa0paN1pDU3EzSnQzODE5ZDQzN1VoRmY5VGpWcUZzQWl6YnREaEg2REw1UTRNcEszVElUVkM2YXJPeTJMZE0wc0FuRVo1WGhIYW5Ka19QcEN5QWttTC1Jek1KclByb0RodEJrWWlDUGRpMlNCNzZ0WGNyQXdMeUViV3ZlOWVwTXdjWHhEaDRMWnN5akRYVUp0ZktsSDBHZ0J2a3ZQSzZzVFluM2F5RlMzRDVCQjBhYmhuTmY4SVdpYm5ocHpNaDZnZw?oc=5",
+   "source": "India's News.Net",
+   "publishedAt": "2026-12-15T15:43:00.000Z",
+   "original": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume",
+    "en": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume"
+   },
+   "summary": {
+    "ar": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume",
+    "en": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume"
+   }
+  },
+  {
+   "id": "n1101khw",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0hzRUY4Tk5jczJzX2t2N251Q3d6emZpSkVXYTlzdUVLZHdkazE2V0ZWbTFKOTNmYmR6amZ0ekp0ZWtraHQ4RVZDazZ4SDlDaElJUC1rdnNiWDJ0WjlxTWx2V2pESW9sVXgxZ21PMFVVQlRfeVQ0S241ZXRNVWFFWl9EZUQteFVyQ0xaZXJQMkthc0x6RUhIdlJSRHpZSHV6aHBrX3poVWJITWh4dTREUnRMajZhbFRQTXE2LS1KT3BkM1pKZkRPNE5fMGluYWpGNzk2a1VYdVVTMHJoWnBlek5IYXpsUQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "publishedAt": "2026-12-15T15:22:11.000Z",
+   "original": "Dusting powder questions answered: how to use it, who should skip it and how to layer scents",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Dusting powder questions answered: how to use it, who should skip it and how to layer scents",
+    "en": "Dusting powder questions answered: how to use it, who should skip it and how to layer scents"
+   },
+   "summary": {
+    "ar": "Dusting powder questions answered: how to use it, who should skip it and how to layer scents",
+    "en": "Dusting powder questions answered: how to use it, who should skip it and how to layer scents"
+   }
+  },
+  {
+   "id": "nfn6sy3",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5dlhaakp0Wk9jZ25RSTBVaFhwRkpjOVJmQXM2eTZraWFjUXBvRlJDNi1CVG51cmFKTmh0ZmVMMklWcmVfUElB?oc=5",
+   "source": "فيتو",
+   "publishedAt": "2026-12-15T15:05:00.000Z",
+   "original": "أوتار التراث.. عشق المصريين لآلة العود عبر الأجيال",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "أوتار التراث.. عشق المصريين لآلة العود عبر الأجيال",
+    "en": "أوتار التراث.. عشق المصريين لآلة العود عبر الأجيال"
+   },
+   "summary": {
+    "ar": "أوتار التراث.. عشق المصريين لآلة العود عبر الأجيال",
+    "en": "أوتار التراث.. عشق المصريين لآلة العود عبر الأجيال"
+   }
+  },
+  {
+   "id": "nwuuh3r",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOckdPa1JKdTV3Rm04RUVvRFF3TkpkSVBRSU9tNTNxYUJMWWNkN0NSdmcyYzdQblRvTXh3ODAtODVBWmRENGxsTFB2dGY2QVRYNlZGbkVjZ0lvTUhTb0VJa3VkaG02UENUSEhfbVctRUFYZkVDQUY2UGxfRzZDMVBVd2VKOGVKOURnbTB6U25pb0t1bEhPNU9lc202VEg3al9YSjNwMDhtQ2hZdF8wTW5GMTRCR0VIMDhORnlYOExKdFdCbDVCbGU4V1E3RmlKRllMdS1pcUFSY3BnRFRUYk9Ga1hTbklFVnk1Vk5UcGkybnRMMW05b3N0cFlQUXZ1d2hFMExHSk13a2JpcjNpaG92UmdIX1o?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-15T15:00:25.000Z",
+   "original": "“Toute une génération a grandi avec son odeur” : adoré de nos mamans, ce parfum Clinique vieux de 55 ans que les Françaises s'arrachent en 2026",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "“Toute une génération a grandi avec son odeur” : adoré de nos mamans, ce parfum Clinique vieux de 55 ans que les Françaises s'arrachent en 2026",
+    "en": "“Toute une génération a grandi avec son odeur” : adoré de nos mamans, ce parfum Clinique vieux de 55 ans que les Françaises s'arrachent en 2026"
+   },
+   "summary": {
+    "ar": "“Toute une génération a grandi avec son odeur” : adoré de nos mamans, ce parfum Clinique vieux de 55 ans que les Françaises s'arrachent en 2026",
+    "en": "“Toute une génération a grandi avec son odeur” : adoré de nos mamans, ce parfum Clinique vieux de 55 ans que les Françaises s'arrachent en 2026"
+   }
+  },
+  {
+   "id": "nhtoiv5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnhDNW1SUk4wZmE3SEJGanpJSEFwX1FtV1hiZjJMV196TU1NV3VvcW9hZkFySS1aMzY3TEZwdTU2czBsRldFVE9TUG5tV3JTM2E0MHpIRnZhVDNtTnhBVkpvUFEtSk9OYnZyQ0UzM202UG9Bem9ucldxeGRkMXkwNW1oVzdhbS00WFE2d0RYSDlJQQ?oc=5",
+   "source": "Marie Claire",
+   "publishedAt": "2026-12-15T14:43:01.000Z",
+   "original": "It Girls Love That Max Mara's Perfume Fits Like a Second Skin—Just Like the Brand's Iconic Tailoring",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "It Girls Love That Max Mara's Perfume Fits Like a Second Skin—Just Like the Brand's Iconic Tailoring",
+    "en": "It Girls Love That Max Mara's Perfume Fits Like a Second Skin—Just Like the Brand's Iconic Tailoring"
+   },
+   "summary": {
+    "ar": "It Girls Love That Max Mara's Perfume Fits Like a Second Skin—Just Like the Brand's Iconic Tailoring",
+    "en": "It Girls Love That Max Mara's Perfume Fits Like a Second Skin—Just Like the Brand's Iconic Tailoring"
+   }
+  },
+  {
+   "id": "n1d7nz1k",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHZlVnp2U2owcFp4QmN2cExKMGNZd1FiVXloRjY5TmJqaXdEcXh2dkdnbkJia1JZSEJsYlQ4alFPblM1R044djNVdm9BU3JGdF9SSXZuSkRBUWdUYjZsQ29HcEZ2T2c4cDAtU1dra25BTGRPUm9kMThzQ2RXZjIxdUVNNXNuZlJvczVLSHVCcW9xckx3X25UamJjU0ZLQkNPcURHQkNn?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-15T14:33:22.000Z",
+   "original": "تقدم المنطقة العسكرية الخامسة البخور لإحياء ذكرى الشهداء الأبطال والأمهات البطلات الفيتناميات.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تقدم المنطقة العسكرية الخامسة البخور لإحياء ذكرى الشهداء الأبطال والأمهات البطلات الفيتناميات.",
+    "en": "تقدم المنطقة العسكرية الخامسة البخور لإحياء ذكرى الشهداء الأبطال والأمهات البطلات الفيتناميات."
+   },
+   "summary": {
+    "ar": "تقدم المنطقة العسكرية الخامسة البخور لإحياء ذكرى الشهداء الأبطال والأمهات البطلات الفيتناميات.",
+    "en": "تقدم المنطقة العسكرية الخامسة البخور لإحياء ذكرى الشهداء الأبطال والأمهات البطلات الفيتناميات."
+   }
+  },
+  {
+   "id": "n137s642",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iczV4ZUNEX1NjLWhWSmp3NktGZ0JUaEE1amtSeDhtN3F2NjJ6R2xYSmJrZEpxallFcEI1R191UC1JaThrSVlPd3BNQjE0eDkzUkUzZHhHX3hYZWtpSHhDSjk2ZF90WVlYdWdvSk9DcTlGMU40UTZNby05LUU1OUE?oc=5",
+   "source": "Boutique Hotelier USA",
+   "publishedAt": "2026-12-15T14:22:18.000Z",
+   "original": "A scent of Yucatán",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A scent of Yucatán",
+    "en": "A scent of Yucatán"
+   },
+   "summary": {
+    "ar": "A scent of Yucatán",
+    "en": "A scent of Yucatán"
+   }
+  },
+  {
+   "id": "ngeawoz",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWdtTklpS3ptRGRhai12Um5FckoxeTdxVWJKTmZMY0VrWEJzSlRpNHRGeHEyVjlyeHZxcHB3cE5ZUThrUWU4bDdwTHA2cW9abUllTmk2RS1DZWlxRmdDV0I4RHFQX3pwTjY3ZV9BTDN6cTM2dTZLUXYzOE1nakw5NDlndjdJaEFaRGswbndLUjlLMW1VQzZKU1VGeldvVjQyZVAwZjJZbzEtV0tDamc?oc=5",
+   "source": "WWD",
+   "publishedAt": "2026-12-15T14:04:11.000Z",
+   "original": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+    "en": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances"
+   },
+   "summary": {
+    "ar": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+    "en": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances"
+   }
+  },
+  {
+   "id": "nedbm4r",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc2FndTVJbko0MHZRcU5CM0c3dmhKYkNNVlFpeFlxZ1N6d3VRY1pfbW52ckRSLWdkQzQzZnRLZTJNTmJkcHBVVzFXZVJuQ2pFbFRCX29HRWVyVVp0aVoxT3dYbW0ySG96bWF0NkloZmhscTByNVE4N3hVMVhSVHk5NlZDd1BzcTFXdklidE16cGFnamY1YlZKWm9HWlYya0xzQ19OV2VEU3kyR3FaRE9VdTdGZ3pwTFZBcmNfRWdzRmE2a2RzT3ZqSXpRSURPakFpU0hUZmhnR18yU093dmdXTWtxaExneVAxdm9GRzFYY05GV0t1Mi1jUDJodnp0SWM?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "publishedAt": "2026-12-15T14:02:37.000Z",
+   "original": "ثنائي العود غسان ودينا",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "ثنائي العود غسان ودينا",
+    "en": "ثنائي العود غسان ودينا"
+   },
+   "summary": {
+    "ar": "ثنائي العود غسان ودينا",
+    "en": "ثنائي العود غسان ودينا"
+   }
+  },
+  {
+   "id": "n1u37z0f",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmp3ZHB4SXoyVWpfSEtqRDI1NjlFcTkzVlFhZGVlQm8xb2Nkdlc4ci1RQWo5RWVrV0xOYVFGTTVRTFZadk5rR2hQd3RvRXJORmZVNXc4UHBrNktQYWZPRFdldUkteXNtNU1KYmhhS2lMLW45bU91SkpPdTJfMHdPVUpkdw?oc=5",
+   "source": "جريدة القدس",
+   "publishedAt": "2026-12-15T13:32:52.000Z",
+   "original": "اكتشاف أقدم دليل على استخدام البخور في العالم شمال غرب السعودية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "اكتشاف أقدم دليل على استخدام البخور في العالم شمال غرب السعودية",
+    "en": "اكتشاف أقدم دليل على استخدام البخور في العالم شمال غرب السعودية"
+   },
+   "summary": {
+    "ar": "اكتشاف أقدم دليل على استخدام البخور في العالم شمال غرب السعودية",
+    "en": "اكتشاف أقدم دليل على استخدام البخور في العالم شمال غرب السعودية"
+   }
+  },
+  {
+   "id": "na1mrub",
+   "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNdXhLWjV1eElrMXRLOGR3NkUwOV9yZW55ZTVkWFpQY05wUkJCS1JjYlpFQmFpVnAtZmVlVU9rZUNHRXV0NXJ5WWJzSzNhcEFCSF90aVFNMmRlSW8taENncjlOSjlOVE4zTURVMTNJaGdCS3BjS19JVm5vX3AxTmxWOUNWV0tZX3d2ZXJ5SHlDcHhXaEdhWDRORC12bmJIQTgxRzBOcDFTcmFUY0xWeUZwMEJLVlFxQWdndDE3Y2tHYUMyMFBKZTRNaXcwZDJlTjM4VzVfbHY1TllkOW9ZZXQ4c0dpU3NNOGdSY3JtS0pjLW9YQ0JUa0xSam1RM3JPbGNYTWpKaVpNc251a2YwazYxRWlQcGZwcUlFbUFmMzB4UFJxZ0tiQ3NaWVg5T19pMU1nVzdqRjBhUjJac3h0cUM4NGxJdEVtZ29RcS1mMjVZVS00RWp0ZGdXa1NLZnpYWTl1UGxBSDNLRkh0aHRKLWc1UGZhSDRQRUlrdDNKaHVheVRxczFNb0Vna1hiVnV5dTdybS0zVk5yNks5aEpkRUdFb1hWaWFjdDhTY3R3bWVOVnlIV1ZGd1hMdmRTTnpBVnN0ODlqeS1zVF9zd05jdWJqV2NadlBGbnI0WDlQNHNSMEVqNWhkZmV1YkRMcmpGMWE1ZHNxNHl2Y0ttQkR2QS12M0JoRENvNVlCTldaaFplWFBZTTRwR2Zldg?oc=5",
+   "source": "بيلبورد عربية",
+   "publishedAt": "2026-12-15T13:20:52.000Z",
+   "original": "بعد غياب 5 سنوات.. نصير شمه يعود إلى دار الأوبرا المصرية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بعد غياب 5 سنوات.. نصير شمه يعود إلى دار الأوبرا المصرية",
+    "en": "بعد غياب 5 سنوات.. نصير شمه يعود إلى دار الأوبرا المصرية"
+   },
+   "summary": {
+    "ar": "بعد غياب 5 سنوات.. نصير شمه يعود إلى دار الأوبرا المصرية",
+    "en": "بعد غياب 5 سنوات.. نصير شمه يعود إلى دار الأوبرا المصرية"
+   }
+  },
   {
    "id": "ndw1rq4",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzAwa1N3VkVzMGFQamE1TEtOaXNXalBwc0lpdmJ3WHFmTXV3VDNEOTlUY1JYa3BtQzdvU1FjZVpuUTVqV0NfQ0Z0dGRoVzN4NV96aUFObGlHSlltTXBjRy1nWU05V21TUDZ3aEFHSW1BQ0NDRmc2R1VFQnh3b29VdGUwQkVrbzlULXNQRW9R?oc=5",
@@ -293,366 +653,6 @@
    "summary": {
     "ar": "Sylvie Tellier \"infidèle\" : à 48 ans, elle dévoile le nom de ce nouveau parfum envoûtant qui lui a fait oublier tous les autres",
     "en": "Sylvie Tellier \"infidèle\" : à 48 ans, elle dévoile le nom de ce nouveau parfum envoûtant qui lui a fait oublier tous les autres"
-   }
-  },
-  {
-   "id": "n1iu95m2",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeThualJLNU0tTzBtRUM3aEtYdmJnN2NlMWhUNjA5NE9Hd25vTVdYXzZudVhRTTdOQ3dfOWJqM2RDVkFtMk04V19TOURPY3dJY2dwV0JJd2ZFYkYxbGpGWGRYSzd5aTNNM0ZDMDVUMGp5ZG9sSE44RC1SNEV2U1hhazhMMlRiTUYtdXFNallHSjZHSThvdUduVXFDOHlvTlAt?oc=5",
-   "source": "Beauty Packaging",
-   "publishedAt": "2026-12-14T14:05:00.000Z",
-   "original": "BeautySpace Offers Niche Fragrance at The Scent Edit",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "BeautySpace Offers Niche Fragrance at The Scent Edit",
-    "en": "BeautySpace Offers Niche Fragrance at The Scent Edit"
-   },
-   "summary": {
-    "ar": "BeautySpace Offers Niche Fragrance at The Scent Edit",
-    "en": "BeautySpace Offers Niche Fragrance at The Scent Edit"
-   }
-  },
-  {
-   "id": "n4vxeov",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUE44VDFUY05lUlNZcFYtU2h2YmtISU1MOFdldHVwNm5mSXdDOEkzR1VGdHl0ZWYzQld2Z2QxNGp4djBmQmppcGtBUHlPMS12MGd1eWhrc3RIUUxSbS1UeF9ZUTY3SEpqQ3Y2TF85YmlueFJYZUNXTk1CRENqYnpWSjFOOGlJNDR6OVBNZVFsUWliemVCdVRDNFJ1S09jZnF3X2VQaDVFVl9IcFlXZGJQN0pzckdFWXJ3?oc=5",
-   "source": "River Journal Online",
-   "publishedAt": "2026-12-14T12:55:27.000Z",
-   "original": "From Rikers to Luxury Fragrances: Peekskill Woman Builds Her Own Brand",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "From Rikers to Luxury Fragrances: Peekskill Woman Builds Her Own Brand",
-    "en": "From Rikers to Luxury Fragrances: Peekskill Woman Builds Her Own Brand"
-   },
-   "summary": {
-    "ar": "From Rikers to Luxury Fragrances: Peekskill Woman Builds Her Own Brand",
-    "en": "From Rikers to Luxury Fragrances: Peekskill Woman Builds Her Own Brand"
-   }
-  },
-  {
-   "id": "n1xioe6y",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWIxY3pEZmNVdFdyeld3M3hmNUVsdUZWTjVnc3h2QmVuZ0J4Ti1qMTl5a1VhTmNIa1dHSEdwMGlxeVpGOHRrVEdJY1pnMnFoNlRNdXdSMjU1V1ZTRlA4Q1RVMG9jV3M0TmZ4WEd4T29jVVBvUmh4cDdLWDVsZEVVa2gwZGNsNjNrcDVreS1qVVc0NzREZ3p5OFVSRjV5NlpiUmdkRERiZmNrNGdyN19KVFMwN0JPX2o4U3c?oc=5",
-   "source": "Harper's Bazaar Arabia",
-   "publishedAt": "2026-12-14T12:46:10.000Z",
-   "original": "An Ode To Olfaction: S7M Groupe Brings The World Of Niche Perfumery To Doha",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "An Ode To Olfaction: S7M Groupe Brings The World Of Niche Perfumery To Doha",
-    "en": "An Ode To Olfaction: S7M Groupe Brings The World Of Niche Perfumery To Doha"
-   },
-   "summary": {
-    "ar": "An Ode To Olfaction: S7M Groupe Brings The World Of Niche Perfumery To Doha",
-    "en": "An Ode To Olfaction: S7M Groupe Brings The World Of Niche Perfumery To Doha"
-   }
-  },
-  {
-   "id": "nyi25kq",
-   "url": "https://cosmeticsbusiness.com/7-of-2026s-best-beauty-book-launches",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-14T12:28:00.000Z",
-   "original": "7 of 2026’s best beauty book launches: from Dr Sam Bunting to Caroline Hirons",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "7 of 2026’s best beauty book launches: from Dr Sam Bunting to Caroline Hirons",
-    "en": "7 of 2026’s best beauty book launches: from Dr Sam Bunting to Caroline Hirons"
-   },
-   "summary": {
-    "ar": "From skin care guides and insights into the world of fragrance, to wellness rituals and retail insights, discover 2026’s best beauty book launches from Caroline Hirons, Dr Sam Bunting, Lush’s Mark Constantine and more",
-    "en": "From skin care guides and insights into the world of fragrance, to wellness rituals and retail insights, discover 2026’s best beauty book launches from Caroline Hirons, Dr Sam Bunting, Lush’s Mark Constantine and more"
-   }
-  },
-  {
-   "id": "n1wztj7k",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeDFOWmV5MmxJOFQ3LWFtZXlFZmk4SnltaTlfYUxpUHF1UFhCWWk2MlU5VVkzUlZYR2xqaG9PQkhORUhUM1IzT3l3eV8yVzVteDZMMzJoeXBxT2M5a1BpS2VMZ0Ixd3I2ZTZYU2lrWkgyTGZmZzhnUWduT3E2czkwZzQtaFpQZE11bG1ndFVFYl9LMEUyMXRrQjlvVlh5ek9xSkpJR2ZQYUtrMEtueDNIMVZCd1Nia3J3eXptSC1QcEF0NWdTMFdCQmY1dmIwSnhXWE5FT2tfRkRCZ0E4QUNpLVBnWVlVZmI1M0YzcFJNSU5vT1lpRV8wbWN6MW1oeDJoNEFz?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-14T12:00:34.000Z",
-   "original": "\"Il a marqué toute une génération\" : adoré par Jane Birkin, ce parfum Caron star des années 1930 est de retour en tête des ventes",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Il a marqué toute une génération\" : adoré par Jane Birkin, ce parfum Caron star des années 1930 est de retour en tête des ventes",
-    "en": "\"Il a marqué toute une génération\" : adoré par Jane Birkin, ce parfum Caron star des années 1930 est de retour en tête des ventes"
-   },
-   "summary": {
-    "ar": "\"Il a marqué toute une génération\" : adoré par Jane Birkin, ce parfum Caron star des années 1930 est de retour en tête des ventes",
-    "en": "\"Il a marqué toute une génération\" : adoré par Jane Birkin, ce parfum Caron star des années 1930 est de retour en tête des ventes"
-   }
-  },
-  {
-   "id": "ny6xd9w",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFFRWDBpbmJQQkxOQnp1cDB2bngwRlFWaDdEUllXUDh4RmQyX3MwZnFqQUtGMndrbnVOT1BmWEgxcmQxSDJFTHhMSVhKVXhkS3JadGExVEdORUFLaVBYOW9tQ1BjalhLRGFPWUoxMTkxWktwd09TeFg4Vl82aWhGNzFnSDJ4LWFRc0c5RmZrNElnbDJuSmNacE9RY01OQVMwcTJFdFcxTkNNYVNIZ3hkZWlmczBNZEw4SXpOVlBndXF3WXQ2RGtndQ?oc=5",
-   "source": "Indian Retailer",
-   "publishedAt": "2026-12-14T10:51:37.000Z",
-   "original": "The House of Rare Enters Niche Perfumery with Rare Axis, Eyes Long-Term Fragrance Growth",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The House of Rare Enters Niche Perfumery with Rare Axis, Eyes Long-Term Fragrance Growth",
-    "en": "The House of Rare Enters Niche Perfumery with Rare Axis, Eyes Long-Term Fragrance Growth"
-   },
-   "summary": {
-    "ar": "The House of Rare Enters Niche Perfumery with Rare Axis, Eyes Long-Term Fragrance Growth",
-    "en": "The House of Rare Enters Niche Perfumery with Rare Axis, Eyes Long-Term Fragrance Growth"
-   }
-  },
-  {
-   "id": "nrgp8ha",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkZkJUek13Z29pQjlYRUtwWXJsNExnTWs4bFpsV3lEalFkNEM5LVJQZU1RclF4azE4cmRPY1JSWkZoMVBuVnBfanJXNlJuX2FaSEJDa3YwNktDdnJkVll2czJPc2VKbHQ1V09wdVplMjVrQnFJUnN3?oc=5",
-   "source": "Dans Ta Pub",
-   "publishedAt": "2026-12-14T10:16:34.000Z",
-   "original": "Le Crédit Agricole Aquitaine invente un faux parfum pour apprendre à flairer l’arnaque",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le Crédit Agricole Aquitaine invente un faux parfum pour apprendre à flairer l’arnaque",
-    "en": "Le Crédit Agricole Aquitaine invente un faux parfum pour apprendre à flairer l’arnaque"
-   },
-   "summary": {
-    "ar": "Le Crédit Agricole Aquitaine invente un faux parfum pour apprendre à flairer l’arnaque",
-    "en": "Le Crédit Agricole Aquitaine invente un faux parfum pour apprendre à flairer l’arnaque"
-   }
-  },
-  {
-   "id": "n13nwob7",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzhGQzlOZnZib2F2a0xmaFlyUFN2dW01ZnJPVXlBN0RSZTl5cE5LVlJLdmVrb1FCMHUtY1dvZkx3Uzg4cWI5bG9oTndQMkdyOXd3enBKX2VlbWpiWkU3aGpXMmhUMXVwV2N0MkhUcEdfWXQwWGxnR0RNR0g4WWpvaVV2ZEl6cUNCTmQwQmdOY2lSMWZab2FmaEVac1B3b0VLVVpYR290T0ZPNkZ2RV9NNWwxZkc2OGt0?oc=5",
-   "source": "Ethiopian Business Review",
-   "publishedAt": "2026-12-14T10:15:18.000Z",
-   "original": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
-    "en": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia"
-   },
-   "summary": {
-    "ar": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
-    "en": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia"
-   }
-  },
-  {
-   "id": "nisyewp",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0s0amtWSmVSaXNJQUJPeVZDUDBfQlh2TUhnQUwtVE9oZHd3MGx6YjVnbGhkeW9NYjB3Mnd5c0U4Z1BNSDhIYm81eEhEOVJTUXVVc1JMQ0ZaY0pNMHdta2U5UzBXN3hka0k1cDRLbHRuRFdXTXVqUEFFRE5KVUJUOEFJNVA4elVTQjVZeEdkeW1VSy1UVjFJTg?oc=5",
-   "source": "Hypebeast",
-   "publishedAt": "2026-12-14T10:00:12.000Z",
-   "original": "The Tulpa Club x ‘Cowboy Bebop’ \"Jupiter Jazz\" Fragrance Smells Like Callisto's Snow and a Smoky Sax Bar",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Tulpa Club x ‘Cowboy Bebop’ \"Jupiter Jazz\" Fragrance Smells Like Callisto's Snow and a Smoky Sax Bar",
-    "en": "The Tulpa Club x ‘Cowboy Bebop’ \"Jupiter Jazz\" Fragrance Smells Like Callisto's Snow and a Smoky Sax Bar"
-   },
-   "summary": {
-    "ar": "The Tulpa Club x ‘Cowboy Bebop’ \"Jupiter Jazz\" Fragrance Smells Like Callisto's Snow and a Smoky Sax Bar",
-    "en": "The Tulpa Club x ‘Cowboy Bebop’ \"Jupiter Jazz\" Fragrance Smells Like Callisto's Snow and a Smoky Sax Bar"
-   }
-  },
-  {
-   "id": "ni51ok0",
-   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPanc4UUF1b3UyZXN3aEh4WUtFcDNBWjRfRHdxeEkyeGxfcDN3cXVXT05wbkFDT3J3WU5wSVJ4dGlrcmlTUnNOamRsUHNNZEVzaUhKbkEwc1hSVlFSOUVmcTlzMTYwaWx5OXFqTElweUpEcmJlRWxHOVc2YWdLVjluaWlfTVpmSXR5bjJGMHlTNk93YWx4aGc2TldMNG90TkNWRXp0UHhZYk9qbzJyckNlOFR2V2ZQY2lTWk9EajRoQWdYZVVaODZKMXB3WG4yRm9URjViaTF3aGtDeDJTMngyVkl2NmstZDlTSjJ0enRUOEJ5UEQ5dVNwdUx1eVBrTDZudlBsT3RSR3M2YnQ4ZnNTaXRBYXhTN1lLcXhVNXNDdGxETXJYZEZxSXpfTjh2TWY5bjlJYzBla3RocmJWSzRudG1MbG4zU1NoSW1MVHRUQldxRWxPdi0xbTdMVzhmWU1sVXJFRGlLRTFFeGZJMnBDVmI1NGRpVHoxeTBxMU5YdzZ0S2tYWlNFVVFoOVpzVXZqQ2Y1UlZSdUdwOGh3dGRZQkJTdE9iMFF5WFBtc3J4cUFTQQ?oc=5",
-   "source": "مجلة الرجل",
-   "publishedAt": "2026-12-14T09:34:58.000Z",
-   "original": "تراجع أسعار الذهب في السعودية اليوم الاثنين",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تراجع أسعار الذهب في السعودية اليوم الاثنين",
-    "en": "تراجع أسعار الذهب في السعودية اليوم الاثنين"
-   },
-   "summary": {
-    "ar": "تراجع أسعار الذهب في السعودية اليوم الاثنين",
-    "en": "تراجع أسعار الذهب في السعودية اليوم الاثنين"
-   }
-  },
-  {
-   "id": "nvv2oj8",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnNzbTNELWkwZlREZkd2akRzVk5JVWZ0bFRfc3pOR2hoSmNWQ3d0djQ1UjZhZXdYbG5paE9oTVd1aUlJUjhhWFdvbDV6Vkd1N1RtRXg2UjEtSGVKcTFGdENjdnNuc1NEb3dUdUY1OHZwei1wdHA5NUhHbnlXWkdsSXlzTTA4LXdOU3c?oc=5",
-   "source": "www.icon-icon.com",
-   "publishedAt": "2026-12-13T16:07:54.000Z",
-   "original": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir",
-    "en": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir"
-   },
-   "summary": {
-    "ar": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir",
-    "en": "Parfums Iconiques : Des Senteurs Emblématiques A Offrir"
-   }
-  },
-  {
-   "id": "n54n5oi",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYldWck9BVXBLWVBLR3lDR0ZneVVTbHFwNGdRR2ZaSEVOQWVoRktxaVc4Z1lMYzd6SmllNWw4Q1pzLVcwQzNuMjg1NmJfVnV6VnoyRFlSMTN1aXpYOTZGcXViVmNQMHVGdjNtSmtvdUwwUUhvVm9ZQ3c5aHlrMHFsSWNTVUlBeGowSEZnLWw1c2lmYlZqVm9ieEtJbFVETU9lcFlxb19BTjNYVHNpNjZZbkN4WXFZU2tJNUM3TDdQa19FNjFvczB5dk1DWnFScU9McDZFMDFOY3doNXBLUXc3X21BcHNoY01objh5WndaOUtYTWtlal85Ug?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-13T14:02:07.000Z",
-   "original": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
-    "en": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines"
-   },
-   "summary": {
-    "ar": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
-    "en": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines"
-   }
-  },
-  {
-   "id": "n72b7u9",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVlmZHdvQloweEN6d0JIanRiUUJicUI2OUhLS3h0WjdxUWVkZE1hSG9qandZclBweTBMQU5laW91Z3FnR0ZUMllnTmUxMU1ONmRaclFwNkRQWjBkcWpSOVZhLWF5WFJ0ZFJHR0c5cXFNblZJSlRNeTcxcnJSeVFRNDdTX2RKVUcwejR5cmJKY2tZWFdjTzUxcmJWeWdRZTdIb1RJUFNXMHg3NXI2RzJSTFhyakNodGtYZDgwV21qR2l2eWF6TXh6R1gxRDlVVUtKNC0wU2Z0VQ?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-12-13T13:57:36.000Z",
-   "original": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version",
-    "en": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version"
-   },
-   "summary": {
-    "ar": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version",
-    "en": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq exemplaires par version"
-   }
-  },
-  {
-   "id": "nw25pk",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1RlUE9KNUMtbXFZbWFrcGRNczdhTk93NHdERTh1RTlVRGlBLWctODZNaUdYdXpWb0wzdmZfYnJzVjlVMFZrbFFTTVV6QllrdzEzMG1YZHpET2dSejlvTjlYc0Y5SGtSVUNsSmhVZmE4NnFqRmdlY3BILTFRWXM5ZzdzSVlldEVuWEE?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-13T13:23:26.000Z",
-   "original": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون.",
-    "en": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون."
-   },
-   "summary": {
-    "ar": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون.",
-    "en": "مراسم تقديم البخور لإحياء ذكرى يوم وفاة القديس تان فيين سون."
-   }
-  },
-  {
-   "id": "n1ohpvnq",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWRvNHlnVnZIQVBQdTJJakFzdS1pbGl3TkJMV2lIdHFNRVRmR2lvU0tWbk9tSXdvVlpXQzJxVS1DcVp5cUk5d3plczI4RkMzMV9UbzhGR1R0d1VNMFZOLWluQ2dVZ0hlWGJtZjk2SnBmLUFNV0w1T2xyazBpbV9PWlI0Zw?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-13T13:19:34.000Z",
-   "original": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه.",
-    "en": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه."
-   },
-   "summary": {
-    "ar": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه.",
-    "en": "توديع رفات الشهيد هوانغ هو آنه أثناء عودتهم إلى مسقط رأسه."
-   }
-  },
-  {
-   "id": "n1dnxkqh",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5aElGR0RLczFEd0g5N2wxNjBrcGw1U19HLTVKeHhqWl9COWVaZ3dqWmFOSjlpcW0zX1ZRUDNCQklqc3lHbGwzcXNZTWpFMXE5Slg2czhOVE1WUDg3MjJiWE5vb05BQ040VmVnWk04Q1JTSDA?oc=5",
-   "source": "Who What Wear",
-   "publishedAt": "2026-12-13T12:00:00.000Z",
-   "original": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027",
-    "en": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027"
-   },
-   "summary": {
-    "ar": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027",
-    "en": "I Asked 3 French Women for the Perfumes They Actually Wear and the Ones They're Eyeing for 2027"
-   }
-  },
-  {
-   "id": "n1qan50f",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWpMU3g2VzhpMXVyM3E3OUhqeFNtZlhnUUkzUll1bFB6OFotZHRMTWlvSGJjOTFtYU8xeUZvb1BDd2liMi1PVjJTSjVmZ1QyVHpYRDM2NTJsSmFfcWgzalI0UWxlWFAxWlVXNUJUSjVFOW9WQ3hwYnpJNlRqYi1OYUh3bEVINnUxQmlQZUp1N2kzTkxLeEIxYmpkNEdYSldybS05elpVQnJ4WGp6dWhFQ1ljNXZraVI0d3gtYjNuckRSMWJNMzFsNkpBMA?oc=5",
-   "source": "The Detroit News",
-   "publishedAt": "2026-12-13T11:32:04.000Z",
-   "original": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms",
-    "en": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms"
-   },
-   "summary": {
-    "ar": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms",
-    "en": "Scentmoir Launches Cold Air Diffuser with Wi-Fi App Control for Large Rooms"
-   }
-  },
-  {
-   "id": "n154yknq",
-   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPa2xZRF9PNVdlajYwdUVnc21mbnNidERKQ1hwOGpnUG9lRkhEMUFJcE8tT0dDLURQYTNuVjlGUVVBOWxLV1dEclBNSk5TRUYwOE5DSzhZR3FaVE9YYWtyaWFKNkl6R0E1WXE2cEg5ampVMUlQZXFpcGp2NlI1Tks4cHdYNlpUYUFRLU0xbm96Q0lKM3JqX3BYck5kMkZBWUZoaUJtTUlRUzBLSXNGbzJvak5RWUg2azBTQ0xDX2dtb1B2N1dwelRVd0R0U3ZJd19kVnVnbEZwbXNlSUhoLWtJM0YtbUtlSDI1cWVvYnloME5JbU9WaWpnZzBubk5KMXFrWkl0eG9Nc2tVN0Z0SndjUjlWUk8zU0t2SlVBdVZ6Szh6enh1bDRBZ1FqeUZLMkdmMXlKVjhfZnNMamxkMXBOUDJwU1Y3QUFIWllUcGpjSzZIakI2TVoya3BCWGwtOWpyc0xucnE0bHFWN3BiZEV5U1hyb0FMbGtYNGtoeTA2OHpxbnVDbTRjX2pHTlJFQXpZaDV0S0loSDlLNE9GblNqZFRuOVRWNjVnN2pTTUhxVm9ZRzJuMi1TX1JxOU1WU0E1cHZMVHIzYXNkQmI1YlA5RzIyYUZLZw?oc=5",
-   "source": "خبر صح",
-   "publishedAt": "2026-12-13T11:19:15.000Z",
-   "original": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام",
-    "en": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام"
-   },
-   "summary": {
-    "ar": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام",
-    "en": "من عبق التاريخ.. باحثون تشيكيون يعيدون إنتاج عطر يعود لأكثر من ألفي عام"
-   }
-  },
-  {
-   "id": "n1vpde1p",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeUdsMGM2LXZLVnMyUHhUQXBnY0RYWUpHSlk1UDF5YXFhdG14bmJ1YlpocnVTYUtvT3JLYWxfU3l2cWR5NHJkX0xCdUdyZlQ5YjdDZ1RQYWJfZGJnTnVobWpnMWVHUXBjcEUyaGpVZG5rcUxXb0NIR1RNVUxFTURqS1BCdVA4M3lzTzdQUEFaa1lldE1HTFNYNEd5Z1VBSmxWMklvYzh3Z0NibE9oNl9NN2NrNHc2dGZTcGUzR0YxM1c5TnZVZmZwcF84cFFpMnNrMmhfaFVDaXptRUY0dHk5M3l6Z05HS1lBd0d2LXJNQ2JFRzlQWWJLTkRGU3pEdE1GbVpwRERtcWlSeGpwQ0xwZjhWSzM2R3RHUDZXY0dSQUpaLWZ1eU5URjl4Tm01NzM2cldJS2VpMVl1VmxXOTFJ?oc=5",
-   "source": "الوصال",
-   "publishedAt": "2026-12-13T10:52:01.000Z",
-   "original": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال",
-    "en": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال"
-   },
-   "summary": {
-    "ar": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال",
-    "en": "صباح_الوصال | ضيفة البرنامج أشواق ال بلابل والحديث عن الموسم العماني السعودي لسيدات الأعمال"
-   }
-  },
-  {
-   "id": "n5syhwf",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0NklWd0NPTnVPVndzOFJMVjZCa3dfeFlBN0JpWk02SUtxUzNjLW9IbG9YYmZoZ2FHNW1ISHVUdG9mNmlw?oc=5",
-   "source": "جريدة الدستور",
-   "publishedAt": "2026-12-13T08:55:13.000Z",
-   "original": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا",
-    "en": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا"
-   },
-   "summary": {
-    "ar": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا",
-    "en": "نصير شمة يحيي حفلًا موسيقيًا مع بيت العود على المسرح الكبير بدار الأوبرا"
    }
   }
  ]
