@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:12:51.627Z",
+ "updatedAt": "2026-12-15T07:56:13.310Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-14T10:12:13.611Z",
+  "at": "2026-12-15T07:55:36.459Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9673,
+    "rate": 12.9803,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9673,
+  "rate": 12.9803,
   "prices": {
    "count": 1063,
    "min": 515,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 38095
+  "durationMs": 36887
  },
  "items": [
   {
@@ -826,7 +826,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/hawas-private-dulce-by-rasasi-extrait-de-parfum-100ml-63.html"
   },
@@ -848,7 +849,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/hawas-thunder-by-rasasi-100ml-edp-65.html"
   },
