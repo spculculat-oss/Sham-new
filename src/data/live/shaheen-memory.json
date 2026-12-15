@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T18:59:55.070Z",
+ "updatedAt": "2026-12-15T22:56:31.204Z",
  "entries": [
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "البشرة الجافة بتشرب العطر وبتخليه يطير بسرعة، وجوّنا هنا بيخلي الزيوت تتطاير أسرع، وطريقة الرش نفسها بتفرق جامد.\n\nعلشان تثبّت العطر معاك طول اليوم:\n- رطّب جسمك بكريم مرطب خالي من الريحة قبل ما ترش، العطر بيمسك في الجلد الرطب أحسن بكتير.\n- رش على أماكن النبض زي الرقبة ومعصم الإيد ورا الودان، الحرارة هناك بتفوّح العطر ببطء.\n- رش بخّة خفيفة على هدومك أو شعرك لو نوع العطر يسمح، النسيج بيحتفظ بالريحة أطول بكتير من الجلد.\n- بلاش تفرك معصمك ببعضه بعد ما ترش، الحركة دي بتكسر جزيئات العطر وبتخليه يطير أسرع.\n\nتحب أقولك إيه التركيزات اللي بتعيش أطول على الهدوم؟",
+   "at": "2026-12-15T22:56:31.204Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "Benzoin and Hedione work best for a citrus cologne to anchor the volatile top notes without weighing them down. Use Benzoin at 1.5% to 2% and Hedione at 5% to 8% of the total formula.",
+   "at": "2026-12-15T22:56:31.204Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ايه افضل خلطة شتوية دافية",
    "question": "ايه أفضل خلطة شتوية دافية؟",
@@ -43,32 +63,12 @@
    "source": "probe"
   },
   {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "السبب الأساسي إن جلدك جاف أو البشرة سخنة فبتخلّي جزيئات العطر تتبخر بسرعة. عشان تثبّته أكتر، ارطّب جسمك بكريم مرطب عديم الرائحة أو فازلين خفيف قبل ما ترش، ورش على أماكن النبض زي المعصم والرقبة وورا الودان، وماتفركش العطر في بعضه بعد الرش عشان ما تكسرش جزيئاته.",
-   "at": "2026-12-13T17:28:52.675Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
    "question": "اقترح نوتات لعطر صيفي منعش للرجال",
    "lang": "ar",
    "style": "auto",
    "answer": "صيفي منعش للرجال بيعتمد على نفحات حمضية خفيفة في البداية، وبعدها قلب خشبي وأوراق خضراء، وفي الآخر قاعدة مسك خفيفة تظبط الثبات من غير ما تضايق في الحر.\n\nإليك مقترح تجريبي لحجم 50 مل بتركيز 20 بالمئة:\n\n| المكون | الفئة | النسبة من الزيت |\n|:--- |:--- |:--- |\n| زيت البرغموت الإيطالي | افتتاحية | 35 بالمئة |\n| نفحات البحر والنسيم | افتتاحية | 15 بالمئة |\n| أوراق النعناع البري | قلب العطر | 20 بالمئة |\n| خشب الأرز | القاعدة | 18 بالمئة |\n| مسك أبيض | القاعدة | 12 بالمئة |\n\n```sham-formula\n{\"title\":\"عطر صيفي منعش للرجال\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"زيت البرغموت الإيطالي\",\"nameEn\":\"Bergamot essential oil\",\"category\":\"top\",\"percentageOfOil\":35},{\"id\":\"note-2\",\"nameAr\":\"نفحات البحر والنسيم\",\"nameEn\":\"Marine notes\",\"category\":\"top\",\"percentageOfOil\":15},{\"id\":\"note-3\",\"nameAr\":\"أوراق النعناع البري\",\"nameEn\":\"Wild mint leaves\",\"category\":\"heart\",\"percentageOfOil\":20},{\"id\":\"note-4\",\"nameAr\":\"خشب الأرز\",\"nameEn\":\"Cedarwood\",\"category\":\"base\",\"percentageOfOil\":18},{\"id\":\"note-5\",\"nameAr\":\"مسك أبيض\",\"nameEn\":\"White musk\",\"category\":\"base\",\"percentageOfOil\":12}]}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nتحب نزود لمسة خفيفة من اللافندر في قلب العطر عشان تعمق الانتعاش شوية؟",
    "at": "2026-12-13T17:28:52.675Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "For a citrus cologne, Hedione or Ambroxan work best because they boost the fresh, airy top notes without weighing down the blend or altering its clean character. You can use them at around 2% to 5% of your total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 3,\n  \"macerationDays\": 21,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":15,\"concentrationType\":\"edc\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":3},{\"tool\":\"maceration\",\"macerationDays\":21}]}\n```",
-   "at": "2026-12-12T18:00:23.908Z",
    "hits": 0,
    "source": "probe"
   },
