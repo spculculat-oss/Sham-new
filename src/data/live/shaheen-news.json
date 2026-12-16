@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T14:13:09.742Z",
- "nextUpdateAt": "2026-12-17T02:13:09.742Z",
+ "updatedAt": "2026-12-16T22:36:22.787Z",
+ "nextUpdateAt": "2026-12-17T10:36:22.787Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,8 +14,56 @@
    "count": 3
   },
   {
-   "name": "Paris Select Book",
+   "name": "Grazia",
    "count": 2
+  },
+  {
+   "name": "Premium Beauty News",
+   "count": 2
+  },
+  {
+   "name": "FashionNetwork France",
+   "count": 2
+  },
+  {
+   "name": "Daily Beirut",
+   "count": 2
+  },
+  {
+   "name": "The Eastern Herald",
+   "count": 1
+  },
+  {
+   "name": "خليجيون",
+   "count": 1
+  },
+  {
+   "name": "Paris Select Book",
+   "count": 1
+  },
+  {
+   "name": "W Magazine",
+   "count": 1
+  },
+  {
+   "name": "مجلة هي",
+   "count": 1
+  },
+  {
+   "name": "Big News Network.com",
+   "count": 1
+  },
+  {
+   "name": "Numéro Magazine",
+   "count": 1
+  },
+  {
+   "name": "Cosmopolitan.fr",
+   "count": 1
+  },
+  {
+   "name": "Magzter",
+   "count": 1
   },
   {
    "name": "Femme Actuelle",
@@ -23,10 +71,6 @@
   },
   {
    "name": "Le Point",
-   "count": 1
-  },
-  {
-   "name": "businessnewsthisweek.com",
    "count": 1
   },
   {
@@ -60,65 +104,369 @@
   {
    "name": "اليوم السابع",
    "count": 1
-  },
-  {
-   "name": "BeautyNewsDaily",
-   "count": 1
-  },
-  {
-   "name": "البيان",
-   "count": 1
-  },
-  {
-   "name": "Creapills",
-   "count": 1
-  },
-  {
-   "name": "Prestige Online Singapore",
-   "count": 1
-  },
-  {
-   "name": "Vietnam.vn",
-   "count": 1
-  },
-  {
-   "name": "صيدا اون لاين",
-   "count": 1
-  },
-  {
-   "name": "Whole Foods Market",
-   "count": 1
-  },
-  {
-   "name": "وكالة الانباء العراقية (واع)",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "NewBeauty",
-   "count": 1
-  },
-  {
-   "name": "Marie France, magazine féminin",
-   "count": 1
-  },
-  {
-   "name": "saywhomedia.com",
-   "count": 1
-  },
-  {
-   "name": "21News",
-   "count": 1
-  },
-  {
-   "name": "India's News.Net",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1996cn7",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcThWaGpGR25zZlFFZmxlczJEU1NFc1F5cU5jZ2daaHUzdVNNSUFCcmtZNEZiWGhJWGh4OW53U0M5N1NaTmFwb1VOOWhwZmZ1VDFBQzFXVGROYm1Lc0JSNU9HVjk1RVRRcW93cTNCN1Q3d0FiSUt1UE9WVG5lXy1wZGtNQmwtVk85dV9qRHZFM0RkTWQ2YWYyNHRTR0dpZjZ2a3F5TEozNTA2UU45cFE5eXdPZ0stVVk1akdGUThSVWRXUjZNT08zMlZFcTVOOW01b1hlcHI3WnJhcFV4cDcwZFltNVpXbkhTTHlSTmNZTnE?oc=5",
+   "source": "The Eastern Herald",
+   "publishedAt": "2026-12-16T21:33:19.000Z",
+   "original": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market",
+    "en": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market"
+   },
+   "summary": {
+    "ar": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market",
+    "en": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market"
+   }
+  },
+  {
+   "id": "n1tnc9fd",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04OE1EQ2FEVk1rUjFYMFN5Q2YxTkFSem1XWHNONm1kY0xpcm00cF9LQ1dISFBIWkh5elVpVFNjYXRRV0NJVUt1NENR?oc=5",
+   "source": "خليجيون",
+   "publishedAt": "2026-12-16T20:03:50.000Z",
+   "original": "علماء يعيدون إحياء عطر فرعوني عمره أكثر من ألفي عام.. كيف كانت رائحته؟",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "علماء يعيدون إحياء عطر فرعوني عمره أكثر من ألفي عام.. كيف كانت رائحته؟",
+    "en": "علماء يعيدون إحياء عطر فرعوني عمره أكثر من ألفي عام.. كيف كانت رائحته؟"
+   },
+   "summary": {
+    "ar": "علماء يعيدون إحياء عطر فرعوني عمره أكثر من ألفي عام.. كيف كانت رائحته؟",
+    "en": "علماء يعيدون إحياء عطر فرعوني عمره أكثر من ألفي عام.. كيف كانت رائحته؟"
+   }
+  },
+  {
+   "id": "nuvjzkb",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ3ZIUnBfM0Jzd1dhcjBLd1d5UXZQcDNFNkxaOXpoaXI5d2t1OGJ0WTBEeFFMX29oTUNjQldvaTN6c2FuUkhHUzVNdUlyaHlsVERJSlg5U0hSV2h2UmhKV0FEbTBJNnFQcmQ1YXlpOV9aNmNVNGo0VUZxbTBFLVBIN1I1RW5IREdoV21HUFk5RWtVdEtZQVN0djRCaEl1Z1h1SnRwbUNvNUNoMHkwQjIwNHE3dTBRZzlJMkFsd3dONGF5MDdnRmFsNTZGV2ZuRXdWbU1zVW1VX21HN2o4dktXMU1YUXdJM040SzBTR21kZWdTenZJ?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-16T20:00:59.000Z",
+   "original": "Shana Mendes (Miss France 2027) ne jure que par ce parfum Givenchy culte des années 1950, \"mes parents me l'ont offert\"",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Shana Mendes (Miss France 2027) ne jure que par ce parfum Givenchy culte des années 1950, \"mes parents me l'ont offert\"",
+    "en": "Shana Mendes (Miss France 2027) ne jure que par ce parfum Givenchy culte des années 1950, \"mes parents me l'ont offert\""
+   },
+   "summary": {
+    "ar": "Shana Mendes (Miss France 2027) ne jure que par ce parfum Givenchy culte des années 1950, \"mes parents me l'ont offert\"",
+    "en": "Shana Mendes (Miss France 2027) ne jure que par ce parfum Givenchy culte des années 1950, \"mes parents me l'ont offert\""
+   }
+  },
+  {
+   "id": "nx3e3j8",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlmODAtMGNJYi1PWURZSGYxZFhMX3h3bjJaMXNUSzRBRDAtc1ZsM2dHUXpON1dRdFpBMWNxbE11ZlVTVVJ3S0Q5b01mZFdLMXdRZ2RYeEI4bWNsMGpEOWlxamxVVzdYTTZ4SFNtUkxHdUZVbjNVdURoZUJhY1pQcUwyang1TFM4NDdLLWZNd3R4VHJsLUgtVUlPX09FcTU5ZUpDd0M0N2h4a3pwS3RYXzEtdUNTOU14cy1FTC1RRHR6dw?oc=5",
+   "source": "Paris Select Book",
+   "publishedAt": "2026-12-16T19:41:20.000Z",
+   "original": "L.T. Piver : le charme fou d’une maison de parfumerie française que Paris redécouvre",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "L.T. Piver : le charme fou d’une maison de parfumerie française que Paris redécouvre",
+    "en": "L.T. Piver : le charme fou d’une maison de parfumerie française que Paris redécouvre"
+   },
+   "summary": {
+    "ar": "L.T. Piver : le charme fou d’une maison de parfumerie française que Paris redécouvre",
+    "en": "L.T. Piver : le charme fou d’une maison de parfumerie française que Paris redécouvre"
+   }
+  },
+  {
+   "id": "n1yqvhyu",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03ZjBvNU01bTRNRUVlVUtCMTBqc3k2UUF1MWNaZnJscExnVHp1RVJZREc4V0c5TjV5RkJwUUNaSVJZSGNEc1FtNGhRNlYwWEdUUnktbldaekJFLTR2eG1GMGpGWkZINVFnVVg2blVvQQ?oc=5",
+   "source": "W Magazine",
+   "publishedAt": "2026-12-16T19:36:32.000Z",
+   "original": "The Biggest Perfume Trends of 2027 Will Buck the Gourmand",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Biggest Perfume Trends of 2027 Will Buck the Gourmand",
+    "en": "The Biggest Perfume Trends of 2027 Will Buck the Gourmand"
+   },
+   "summary": {
+    "ar": "The Biggest Perfume Trends of 2027 Will Buck the Gourmand",
+    "en": "The Biggest Perfume Trends of 2027 Will Buck the Gourmand"
+   }
+  },
+  {
+   "id": "n60gfpq",
+   "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxOWlZsNDQ4TWFyekV6VDlSaG9LdVN1ZHkwak1aNTJndnZsNE9BMXRkQ05IaW5Lc09CUkRuTlNaOHVyRlIydzVDVDV0TXRUUmNTSXhoZHN6Wk4yU2MtbHh1eUdMQjl3OTI1LVk4UmRTU1BITExnS29td012NnlxTVMtYXFxRTczZEZNdTJ1bEdLeDcyX3hfZDFrZFFpUUVlcVVSYVRwTC1jbzFiTE1WVjZsYThaV1JRNi1UODdhTU5zazdVeFJYQWx6U0pyaUItaXBWdkNoaEQ2MFpRTjJUY0pvRWxGSG5CaXhuVUxCRmJlQ243WVFIVnpHODVfVEo2c0xFR0tyWlhpaVYzeXdiU2hRYWREdklVckxXdFVxcF9hcHRaYnJCQm9HME1JQUREM3phWTdUckh5UlR0QlNrdVk4bXJDNGFjb0JmVlBJWkl2M1lsNFg2S3pHYmdtSld0Zzgwb2JfSjRkVEl4QWV2UGlySkxFREhTZXhvaE9LMUs4LXF5WXZFQ0NJSm4zbTIzQjJGSzFScnBKaGlsNGlpTkRCSXh1SW96ZHUzNWJFOGVHY20yMVYwOE5ZdlhBQkljdmdpSlhscUlqRlBvaElfTWpFdktVOTdiZ21SRjdzdmZ2YkhZcGNrdWhIUUtHMUk1amx5M2E3Vl9MNnFySmY1Y1lTM3QwN1poSk10c1pJNjJVNDFxRy1xZUNTd2RRaTZLdGN5RWxWOFJsOTJZejdlS1BLZjlldDhrRENZdHd3ZUlXZkFXQnNJcmZwWmtnLWk0S3FCeTNWSXJ4Vi1nWjQ1cnlYWlhUTnY4TTY3RFFrcmVxa3F2Q3M2aVpHWV9IdWlWeFhlMUhpVEpfRmpoWHVfOWNKancySVkyTzBZYXdzUUxlU2dfWlRKLVlEZVpPZ3BpUjhLeGRlOFpyOTNTM0NKVy1z?oc=5",
+   "source": "مجلة هي",
+   "publishedAt": "2026-12-16T19:21:39.000Z",
+   "original": "توقيعات عطرية تترك أثراً.. ترشيحاتنا من أحدث العطور بين النفحات الزهرية والخشبية والشرقية",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "توقيعات عطرية تترك أثراً.. ترشيحاتنا من أحدث العطور بين النفحات الزهرية والخشبية والشرقية",
+    "en": "توقيعات عطرية تترك أثراً.. ترشيحاتنا من أحدث العطور بين النفحات الزهرية والخشبية والشرقية"
+   },
+   "summary": {
+    "ar": "توقيعات عطرية تترك أثراً.. ترشيحاتنا من أحدث العطور بين النفحات الزهرية والخشبية والشرقية",
+    "en": "توقيعات عطرية تترك أثراً.. ترشيحاتنا من أحدث العطور بين النفحات الزهرية والخشبية والشرقية"
+   }
+  },
+  {
+   "id": "n1hd4qt9",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdVV2LV9BaVVwQ3F6WUYzSFFnOFUwQlhlZllHX2h3MEtzcnNreHpkdkxFOVVTVjdOQWFKMXg4YzRHemRzRlRXQjNsNU04Vm9WWXR0Y0dfYUFwVEllNmlKaXhvT1dFMVVVTGcwOWFPS0RDZ3Q0UGR6djRkTXQtRE50Zy1oWU9aY2VUWHFCUWM2eXAtX184UXI0UVNIaGVFUFk3eHpiYm41b2VHcURwYkFTbVV2dnpNSGk1ZWdVQkRqODM5ZHBVV3pKMTBYUzNCdzFxYmlIUDYzbldZclF4aEluZFZ5QXFtdXdUX1E?oc=5",
+   "source": "Big News Network.com",
+   "publishedAt": "2026-12-16T19:17:00.000Z",
+   "original": "Cosmoprof North America Miami 2027 Announces Record Fragrance and K-Beauty Lineups and New Executive Program",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Cosmoprof North America Miami 2027 Announces Record Fragrance and K-Beauty Lineups and New Executive Program",
+    "en": "Cosmoprof North America Miami 2027 Announces Record Fragrance and K-Beauty Lineups and New Executive Program"
+   },
+   "summary": {
+    "ar": "Cosmoprof North America Miami 2027 Announces Record Fragrance and K-Beauty Lineups and New Executive Program",
+    "en": "Cosmoprof North America Miami 2027 Announces Record Fragrance and K-Beauty Lineups and New Executive Program"
+   }
+  },
+  {
+   "id": "nyixr7g",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUURzdXhmcy1mb1N3eVZic1ZHTVhkbER2U0xxdEdmUFBQa3JTclNkY1BBdHlIYzhwa3JMRWRoLTMyR2xESjctNGRYWFdWWVNrbVhYQnlqTkZDNF90bEYydzNhZ201N21ob2NfNUl0ejBjS3F2MEQzQ2lBZ3FzV2xhRW9PREtLV1d0NFhNMGpXeWhoaTN4QTJWRWNpZnlTaXZ2TUxIWGh4VkV5YVRtM29NdTdaUGNZazBEUW11OW5QZmZvZk1KaUY4bmhYTUVYczJmbmFYNkxycHU2cFVrM2dFTFdCb0NfeGJPLVU5YjhCVFdQVTBBMUhjcTMzUUZaZVhUbkNZT2lQYlZFaWx4S1E?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-16T18:45:51.000Z",
+   "original": "\"Ca fait 20 ans que je le porte\" : noté 4,6 sur 5 plus de 6000 fois, ce parfum Yves Rocher à moins de 40 euros fait partie des plus vendus",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "\"Ca fait 20 ans que je le porte\" : noté 4,6 sur 5 plus de 6000 fois, ce parfum Yves Rocher à moins de 40 euros fait partie des plus vendus",
+    "en": "\"Ca fait 20 ans que je le porte\" : noté 4,6 sur 5 plus de 6000 fois, ce parfum Yves Rocher à moins de 40 euros fait partie des plus vendus"
+   },
+   "summary": {
+    "ar": "\"Ca fait 20 ans que je le porte\" : noté 4,6 sur 5 plus de 6000 fois, ce parfum Yves Rocher à moins de 40 euros fait partie des plus vendus",
+    "en": "\"Ca fait 20 ans que je le porte\" : noté 4,6 sur 5 plus de 6000 fois, ce parfum Yves Rocher à moins de 40 euros fait partie des plus vendus"
+   }
+  },
+  {
+   "id": "n1ays18z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZDR3cWJNb3VpQ3VnWVdIUFM0SlNoZkFmbnRiZVNhUkphSDE4cWd6Z2dCdVZpVTNvNnYyUGtSRGRDQmJRMTJ0MFZ3SEFNNm9kNXNDOThBXzRyZEhuLTVjRDhzVWJlRFY2dFJiZkQwSlBBLVZuQTl4UFJUZG1qR0xxaGZyZWVfUmc?oc=5",
+   "source": "Numéro Magazine",
+   "publishedAt": "2026-12-16T18:22:05.000Z",
+   "original": "Parfums en héritage, les maisons révèlent nos émotions",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfums en héritage, les maisons révèlent nos émotions",
+    "en": "Parfums en héritage, les maisons révèlent nos émotions"
+   },
+   "summary": {
+    "ar": "Parfums en héritage, les maisons révèlent nos émotions",
+    "en": "Parfums en héritage, les maisons révèlent nos émotions"
+   }
+  },
+  {
+   "id": "n1bgwhnb",
+   "url": "https://www.premiumbeautynews.com/en/l-oreal-pays-tribute-to-cacharel,28726",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-12-16T18:04:51.000Z",
+   "original": "L'Oréal pays tribute to Cacharel founder, Jean Bousquet",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "L'Oréal pays tribute to Cacharel founder, Jean Bousquet",
+    "en": "L'Oréal pays tribute to Cacharel founder, Jean Bousquet"
+   },
+   "summary": {
+    "ar": "L'Oréal has paid tribute to Jean Bousquet, founder of Cacharel, who passed away on December 11 at the age of 94. The group honoured the vision of a designer who helped reshape the codes of fashion and perfumery, placing youth and women's empowerment at the heart of his creative approach. “Jean Bousquet was a remarkable figure in fashion. With Cacharel, he built a brand that contributed to the emancipation of young women,” said Cyril Chapuy, President of L'Oréal Luxe. He also highlighted the... -",
+    "en": "L'Oréal has paid tribute to Jean Bousquet, founder of Cacharel, who passed away on December 11 at the age of 94. The group honoured the vision of a designer who helped reshape the codes of fashion and perfumery, placing youth and women's empowerment at the heart of his creative approach. “Jean Bousquet was a remarkable figure in fashion. With Cacharel, he built a brand that contributed to the emancipation of young women,” said Cyril Chapuy, President of L'Oréal Luxe. He also highlighted the... -"
+   }
+  },
+  {
+   "id": "niewug1",
+   "url": "https://www.premiumbeautynews.com/fr/l-oreal-rend-hommage-a-jean,28725",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-12-16T17:58:28.000Z",
+   "original": "L'Oréal rend hommage à Jean Bousquet, fondateur de Cacharel",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "L'Oréal rend hommage à Jean Bousquet, fondateur de Cacharel",
+    "en": "L'Oréal rend hommage à Jean Bousquet, fondateur de Cacharel"
+   },
+   "summary": {
+    "ar": "L'Oréal a rendu hommage à Jean Bousquet, fondateur de Cacharel, décédé le 11 décembre à l'âge de 94 ans. Le groupe a salué la vision d'un créateur qui a contribué à renouveler les codes de la mode et de la parfumerie, en plaçant la jeunesse et l'émancipation féminine au cœur de son approche. « Jean Bousquet était une figure remarquable de la mode. Avec Cacharel, il a bâti une marque qui a contribué à l'émancipation des jeunes femmes », a déclaré Cyril Chapuy, président de L'Oréal Luxe,... - Brèv",
+    "en": "L'Oréal a rendu hommage à Jean Bousquet, fondateur de Cacharel, décédé le 11 décembre à l'âge de 94 ans. Le groupe a salué la vision d'un créateur qui a contribué à renouveler les codes de la mode et de la parfumerie, en plaçant la jeunesse et l'émancipation féminine au cœur de son approche. « Jean Bousquet était une figure remarquable de la mode. Avec Cacharel, il a bâti une marque qui a contribué à l'émancipation des jeunes femmes », a déclaré Cyril Chapuy, président de L'Oréal Luxe,... - Brèv"
+   }
+  },
+  {
+   "id": "n1fczjs2",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2hBX1Vab3hjdkFlVFV6eE1rR0FmNGRoWFJ6em95T1FhQi1vbElNQkxiUTR0UVBKV01ZbkN2bF9xQVVkV3VSTG1GTDV3eGxwcmd4d3RpLW9abXNXdnBLZ21SRjFOeEs4NndkSjRVSlVtSzJqX1NZOW1obFZEUUZlMndtRTRYOEo1Wnd6Y0YwWkNMbnNoUl9pamswZmVPd2wyZy1YNA?oc=5",
+   "source": "Cosmopolitan.fr",
+   "publishedAt": "2026-12-16T17:53:03.000Z",
+   "original": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026",
+    "en": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026"
+   },
+   "summary": {
+    "ar": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026",
+    "en": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026"
+   }
+  },
+  {
+   "id": "n1eexlrr",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXy1xQ0pTSTVrcWhJRjB4a3AyNFFIU0hpRXIySjNMWXlrLVVjX05xdHZ0bmtVTHpqU0w1MzdZbnpWcEtLQVVlTHE5ZG5kR2hXSFdaRDY0eDVlQ011SlBjRkU4U2xHNXZ3eGpSMkU0R2FqdTdMeFYzd2xWSVNPbzRzZ1dlRm0yR2pPTDZHZllvQ01wc254cEg1NnBRZ3NnZzZTaHhwdjc4Mkg?oc=5",
+   "source": "FashionNetwork France",
+   "publishedAt": "2026-12-16T17:15:04.000Z",
+   "original": "Ode launches as ambitious new contender in perfume market",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Ode launches as ambitious new contender in perfume market",
+    "en": "Ode launches as ambitious new contender in perfume market"
+   },
+   "summary": {
+    "ar": "Ode launches as ambitious new contender in perfume market",
+    "en": "Ode launches as ambitious new contender in perfume market"
+   }
+  },
+  {
+   "id": "n1az1ugs",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkVvY2RwaUV2cFRUdHhOYkZfaFE1Q2ZoS0ZCZm9YMzVHYWVYdm5ZcWh4c3NRXzZBdWk5SnQxV2ZOOFo5TXhQOW9ZdEdUcnEwME5VSU10aTlSbUR5YVRXbmQ3dkJtZGM1cnBFZk9UV3UyUkZuc01mLXd0UUVqVDU0czBQT2pqYlRDTW4zalk5NEQ2MC0zTzlycWR6RzlXLW8teDJqOHNKVkV4OE5maThwdmhUdkFXQWlT?oc=5",
+   "source": "Daily Beirut",
+   "publishedAt": "2026-12-16T17:14:50.000Z",
+   "original": "Czech Team Recreates Ancient Egyptian Susinum Scent",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Czech Team Recreates Ancient Egyptian Susinum Scent",
+    "en": "Czech Team Recreates Ancient Egyptian Susinum Scent"
+   },
+   "summary": {
+    "ar": "Czech Team Recreates Ancient Egyptian Susinum Scent",
+    "en": "Czech Team Recreates Ancient Egyptian Susinum Scent"
+   }
+  },
+  {
+   "id": "no6lh0v",
+   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQUmpVazdteEwzU3pJNTVqSDRXaGlXMWhMRlNCR1plMDhGSFV4Y3FxaC1mSmZyTGYza2NhUlZUNTktVEFKSDY0SlItdHpZMS15bk1CajZtOEdIY09SbzZrQ0FZOS1WOFdnRkxYdXZyUENBRHFuTFc5UjJKbUpnQVR0LVRNSVFjWEM1VFRFQ09KUG5jQ19ERGZyZ0ZXb3FYeDFDWWFVS3RIN2RHaGQ1X0d3ZndnNHdQVE9HblltVC1TMy1FNTNCaGRQT2pEX0JPYXUzVE45SFBaVUtYZmJCZnhpMGJfU0VjaVNBUk1YMTFlSDFMdktDOTJzaEU4Vks3X2JPQ28zVldfWmdEbDlxX28zcWRRTjJHWlBKREx1dGpHZ05aOEhldHVwdHZfaUEwTGFnTGhhUldNaFl5MHZjTXk2eVFJbWxFRDBoQ2pvelpENl9ZcEg1ckcyMzRzSno2QWhkMlJtSzM3ZWQzaWNDekFhMTlTSjEzY3p5eC1pZFdBdGhjVThNNUtDR20xYlVGY1EyYWNXQ1VRdFk3SHVCNDVLUjNVbGMtTGt6SVZidjJic1pmTDBoMlUxR0Z6U0dhM0ZtTnZXaldKcW9abjYzc0xHZ2hR?oc=5",
+   "source": "Daily Beirut",
+   "publishedAt": "2026-12-16T17:14:38.000Z",
+   "original": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت",
+    "en": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت"
+   },
+   "summary": {
+    "ar": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت",
+    "en": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت"
+   }
+  },
+  {
+   "id": "nu4ivqc",
+   "url": "https://nstperfume.com/2026/12/16/costume-national-universal-vanilla-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-16T17:10:04.000Z",
+   "original": "Costume National Universal Vanilla ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Costume National Universal Vanilla ~ new fragrance",
+    "en": "Costume National Universal Vanilla ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance...",
+    "en": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance..."
+   }
+  },
+  {
+   "id": "n1256wqh",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUEzZ3pneDBzWWFaNE1UTHdmZUpmem10RWQ3ajVzN1FFYzZod1FEakZGVGFkWVZpZWREdFBqRVhrUENTWnJNUVdrOVVGN19HMUJrYk1uUFRLZHljcm4zYUVOWFlhSlB2eVRhX0EwQnpJNTItUnBCNnZsSzQ4Z2lUVWRNbnY2SkZOUWc?oc=5",
+   "source": "Magzter",
+   "publishedAt": "2026-12-16T16:35:17.000Z",
+   "original": "When art meets fragrance | Manila Bulletin - newspaper",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "When art meets fragrance | Manila Bulletin - newspaper",
+    "en": "When art meets fragrance | Manila Bulletin - newspaper"
+   },
+   "summary": {
+    "ar": "When art meets fragrance | Manila Bulletin - newspaper",
+    "en": "When art meets fragrance | Manila Bulletin - newspaper"
+   }
+  },
+  {
+   "id": "np0zn6h",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB1SVpkdFJ1WGxwM0pEdS15UGlkRmM1RzkxdmNBcDBSY0dWdExMdUlvVmF4RVRUR0tEQnRCWlhiQWMydXJRZWpKSmstVXlYczI0TURrQXNFX1pvOC1rMmh6SEp0d0lRLURYLVJMN1FjcjBISGxoQzBaZ0pHSkdaMVE2djhuVm5Ka1pGb0ZiVWxKRng2TlAxRVhGLTJHUQ?oc=5",
+   "source": "FashionNetwork France",
+   "publishedAt": "2026-12-16T16:21:58.000Z",
+   "original": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL",
+    "en": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL"
+   },
+   "summary": {
+    "ar": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL",
+    "en": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL"
+   }
+  },
+  {
+   "id": "n1sstp2l",
+   "url": "https://nstperfume.com/2026/12/16/wednesday-scent-of-the-day-12-16-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-16T16:20:37.000Z",
+   "original": "Wednesday scent of the day 12/16",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Wednesday scent of the day 12/16",
+    "en": "Wednesday scent of the day 12/16"
+   },
+   "summary": {
+    "ar": "It's Hump Day and Jane Austen’s birthday . What fragrance are you wearing? I'm wearing Hermès L'Ambre des Merveilles , because Kris wore it yesterday. Reminder: on 12/18, we're doing Best of 2026...",
+    "en": "It's Hump Day and Jane Austen’s birthday . What fragrance are you wearing? I'm wearing Hermès L'Ambre des Merveilles , because Kris wore it yesterday. Reminder: on 12/18, we're doing Best of 2026..."
+   }
+  },
+  {
+   "id": "n17gp2yv",
+   "url": "https://nstperfume.com/2026/12/16/the-scents-dont-always-quite-match-the-art/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-16T16:10:29.000Z",
+   "original": "The scents don’t always quite match the art",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The scents don’t always quite match the art",
+    "en": "The scents don’t always quite match the art"
+   },
+   "summary": {
+    "ar": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]",
+    "en": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]"
+   }
+  },
   {
    "id": "nbqrnwc",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYXB3eFpXX0tLRWY4VmZha0RRTXdBcl9qSjBHZ2dIR1JYTFRyNmNqeEI3aFdpSVltVmdMcUQwYTJXNUhjSW5zeU1WY2t0aWNMY092WlVvcERsN2NCMzdxMXpZNUU0Zm9ESmdDanZibVB3Vy1jbHV5WkdqSkY5VGg0V1d4Qi1saXp3ZjRXZGxWdFdjbnYzTFg3ckdjT09aNHZmMlVSZGpiei1DUVpfdlBRQXltclFLTEJBOUlLM2VkdXU3bENmbHVhUjJ3a2RYZk9jVHdXbUNvWHpNdmNiR1FrVDVoSnFGMFU0REl3UmJYUQ?oc=5",
@@ -153,24 +501,6 @@
    "summary": {
     "ar": "URBANBEAST : le parfum comme rituel de conquête masculine",
     "en": "URBANBEAST : le parfum comme rituel de conquête masculine"
-   }
-  },
-  {
-   "id": "n1dlyf9",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcC1MY1g2V193ck5tVmJsRXQ2SnF5QWdBS3BaU1V0TXR0VHFGZldvaTZ5VktlN3pXcW96djhMSTF1Q3A5SmVqMmVTYXV3dTRaLVpsZERTZDM4bk5QVTdIYXdNeGUzVWxDbE5wOUt0NGFVUXd3Z3RMYW00WXlRQVpaVFhYNkNfNEpiR3lQNlE3VnZpamJ4d05McjE1YzlWTzYwTG1janhLWGowa2RrQU05cHo5cEdhYi05ZXEyR3JrdlpURHdSMEVBMm5WX3l3c1AxR2FlSGQ4Ul9wLWpjanlPQ2NxZUZtR00tUFljVnVfTU9XT1E?oc=5",
-   "source": "businessnewsthisweek.com",
-   "publishedAt": "2026-12-16T13:52:39.000Z",
-   "original": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market",
-    "en": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market"
-   },
-   "summary": {
-    "ar": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market",
-    "en": "From Keralam to a ₹10 Crore ARR Brand: THE PERFUME PROJECT Emerges as a Rising Force in India’s Fragrance Market"
    }
   },
   {
@@ -315,348 +645,6 @@
    "summary": {
     "ar": "احتفالية مرور 28 عامًا على بيت العود",
     "en": "احتفالية مرور 28 عامًا على بيت العود"
-   }
-  },
-  {
-   "id": "n8dxo14",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Pa0ZHcTlyeVZPd1J4XzZZT0tEWFJaQ1ZYNGVGRjY2RWZnb0NwclRJRGUyY1hpWEJvRnVGT3JEU1lLOHFLRmxJUHlVY3Z1cDc1c1pISmVYNlJoZkdWZUVYanp2U0FMdw?oc=5",
-   "source": "BeautyNewsDaily",
-   "publishedAt": "2026-12-16T10:07:42.000Z",
-   "original": "New London Fragrance Brand Idiom Launches With Soho Store",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "New London Fragrance Brand Idiom Launches With Soho Store",
-    "en": "New London Fragrance Brand Idiom Launches With Soho Store"
-   },
-   "summary": {
-    "ar": "New London Fragrance Brand Idiom Launches With Soho Store",
-    "en": "New London Fragrance Brand Idiom Launches With Soho Store"
-   }
-  },
-  {
-   "id": "nqpjzwy",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Qb3E3cHIyTV90V3lidmVpc3NwVXkyQ1hmU2NJNDN2Y2Q0R0kxTk43d3JNRWVRS1g3TmZmUEhtWWg1RFlVRHF1Qzg1TnJBZzZ3ZzF5VktsanI2Z3lsY0RqdWFQSzFfWTA?oc=5",
-   "source": "البيان",
-   "publishedAt": "2026-12-16T10:06:00.000Z",
-   "original": "دليل أثري يكشف استخدام البخور قبل 7 آلاف عام",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "دليل أثري يكشف استخدام البخور قبل 7 آلاف عام",
-    "en": "دليل أثري يكشف استخدام البخور قبل 7 آلاف عام"
-   },
-   "summary": {
-    "ar": "دليل أثري يكشف استخدام البخور قبل 7 آلاف عام",
-    "en": "دليل أثري يكشف استخدام البخور قبل 7 آلاف عام"
-   }
-  },
-  {
-   "id": "nyc6cx6",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNldaV0dkSXNsb1dRWWFjdF9uNHM3VEhBQWg5OW9XZHQzVElzeEFfb1ZTa05hNl9GMmNTUzNnekw2bFJEaXVaZ1gxSGFWVFE2YXp3MkwxeFpGbi1KYmdOaWJxU3dYX1ZJUW16R2ZDemlBV00tNW1ONnkxWHRkdkpTTFhDMVc?oc=5",
-   "source": "Creapills",
-   "publishedAt": "2026-12-16T09:57:38.000Z",
-   "original": "Le Crédit Agricole Aquitaine lance « Fraudeur », un faux parfum pour flairer les arnaques",
-   "lang": "fr",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Le Crédit Agricole Aquitaine lance « Fraudeur », un faux parfum pour flairer les arnaques",
-    "en": "Le Crédit Agricole Aquitaine lance « Fraudeur », un faux parfum pour flairer les arnaques"
-   },
-   "summary": {
-    "ar": "Le Crédit Agricole Aquitaine lance « Fraudeur », un faux parfum pour flairer les arnaques",
-    "en": "Le Crédit Agricole Aquitaine lance « Fraudeur », un faux parfum pour flairer les arnaques"
-   }
-  },
-  {
-   "id": "nitvqpp",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2ZrVVVvb1FVcHpwUW1OdGd1OEFWbUJhbEhUeUphbnU2YUw1RW95c2NwZjRBcFpYREJvVnJPaW85TlFWTlBlZW1TZTFwVTBlZVZpLUpaRXBfbDdBMVdHUktiU3dSSzN2cHdsdEpraHBQRUZSd1lnYUFZQU5oS01nbkdxc2UydzFpbUZqY1JoRHU4UGxxYVRrSDNIZEhYMFhnNzhGdE9SbmtMdDN5UkxsYVk5eUhrc1Uydktkcko5WmxwY3I5UlE?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-12-16T09:23:16.000Z",
-   "original": "Angel by Mugler, the cult 1990s fragrance Gen Z is making its own thirty years on",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Angel by Mugler, the cult 1990s fragrance Gen Z is making its own thirty years on",
-    "en": "Angel by Mugler, the cult 1990s fragrance Gen Z is making its own thirty years on"
-   },
-   "summary": {
-    "ar": "Angel by Mugler, the cult 1990s fragrance Gen Z is making its own thirty years on",
-    "en": "Angel by Mugler, the cult 1990s fragrance Gen Z is making its own thirty years on"
-   }
-  },
-  {
-   "id": "ni4q8jd",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalpwS0NaZGNOZXBkSEpZb0NJdXFSRVJwVlhqeDYzWDFfX0FvcmZ4TzhqS29SU19mbWF3cnFwbmFpTlFEWVZDZmkwdzRlMHh5TkZXQjhOOEJ4OXpWME5WUTlQTGlha0phTnRBYTVlMU9BTGMybTlyYktERVlPeG1GLXFHOUwyVkxYSUYyVHBKdlZZY0k0d0pwQm1uRm9WRGR2Q21BQUxsT0M5MEViWnc?oc=5",
-   "source": "Prestige Online Singapore",
-   "publishedAt": "2026-12-16T09:13:29.000Z",
-   "original": "Beyond the stage looks: Luxury perfumes best suited for each BTS member",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Beyond the stage looks: Luxury perfumes best suited for each BTS member",
-    "en": "Beyond the stage looks: Luxury perfumes best suited for each BTS member"
-   },
-   "summary": {
-    "ar": "Beyond the stage looks: Luxury perfumes best suited for each BTS member",
-    "en": "Beyond the stage looks: Luxury perfumes best suited for each BTS member"
-   }
-  },
-  {
-   "id": "nv9phi6",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSUxvbnpqZ3FmYVVCR19fR0VoNjB1bVA2X1RLaHAtTWgxMXM1SGp6WFU5QTBtZ2pGcEpuY3FBbTVkMnIzUnV2azNUdl9jODZST09MOFVuWHpJS1c3UVl0blhrRWtKRnZzZTNkVWdZRmphR2hUT1NiRW9xTm1QSTZyZmlTTl9kM0l3dkRXcXlhUHJ4TzFIRTJvbHgzamlXV0FTWFE?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-16T09:12:41.000Z",
-   "original": "قدمت القيادة العسكرية لمقاطعة نغي آن البخور إحياءً لذكرى الرئيس هو تشي منه.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قدمت القيادة العسكرية لمقاطعة نغي آن البخور إحياءً لذكرى الرئيس هو تشي منه.",
-    "en": "قدمت القيادة العسكرية لمقاطعة نغي آن البخور إحياءً لذكرى الرئيس هو تشي منه."
-   },
-   "summary": {
-    "ar": "قدمت القيادة العسكرية لمقاطعة نغي آن البخور إحياءً لذكرى الرئيس هو تشي منه.",
-    "en": "قدمت القيادة العسكرية لمقاطعة نغي آن البخور إحياءً لذكرى الرئيس هو تشي منه."
-   }
-  },
-  {
-   "id": "nsqnase",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzb3lvTXJ3T1lIcFFtbElTN2w1WjhkZGE4T2E4SmE2dnBoT2ktYzNLa1JsOG1wQmJLcmRRUmQ1NnZzQ2IyNE1kSkZ3?oc=5",
-   "source": "صيدا اون لاين",
-   "publishedAt": "2026-12-16T08:58:27.000Z",
-   "original": "وفاة الحاج روحي محي الدين البخور، الدفن عصر يوم الاربعاء 16 كانون الاول 2026",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "وفاة الحاج روحي محي الدين البخور، الدفن عصر يوم الاربعاء 16 كانون الاول 2026",
-    "en": "وفاة الحاج روحي محي الدين البخور، الدفن عصر يوم الاربعاء 16 كانون الاول 2026"
-   },
-   "summary": {
-    "ar": "وفاة الحاج روحي محي الدين البخور، الدفن عصر يوم الاربعاء 16 كانون الاول 2026",
-    "en": "وفاة الحاج روحي محي الدين البخور، الدفن عصر يوم الاربعاء 16 كانون الاول 2026"
-   }
-  },
-  {
-   "id": "n6hdubz",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVIta2ZQbnY2Ym1kb1JyZFRCS21DclMyMU5vd0xGNmJpTTgzTzdSZ1pYSDRlMUg2NTVLZWZrUXJncW9leUNQSEJHNGFqbEZac2pPb2VXVjJraWtNWFBzUW9yNGMtWVdNMjliSUFrbUhFYlJ5MXBqT2t5XzBrXzlId1c1ejZzdXpXVGRYbEVoSDlrTmoyNUNRWjI3WF9qNnZJNTdONldCNTNVNkVZX2dNX1RRN0h2WWdaUHFpZ0M4MmVEMEwtYkt4cXhR?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-12-16T08:26:25.000Z",
-   "original": "Angel de Mugler, ce parfum culte des années 90 que la Gen Z s’approprie trente ans après",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Angel de Mugler, ce parfum culte des années 90 que la Gen Z s’approprie trente ans après",
-    "en": "Angel de Mugler, ce parfum culte des années 90 que la Gen Z s’approprie trente ans après"
-   },
-   "summary": {
-    "ar": "Angel de Mugler, ce parfum culte des années 90 que la Gen Z s’approprie trente ans après",
-    "en": "Angel de Mugler, ce parfum culte des années 90 que la Gen Z s’approprie trente ans après"
-   }
-  },
-  {
-   "id": "nau87t",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5TWhjQUotaUpDblRDVEI0bWxZUGdOWTJPdGdJUVVKamJrZVRnRWNsU1dEOXFnR0xBWXI0S1N3Sk5kNFNlc3o5WVl0cTlWSGhFenl1TlpTME1PZ0tRUFZpRUl4Y2IycmUzRDZhdkxVN3BSc1g3UmtKZQ?oc=5",
-   "source": "Whole Foods Market",
-   "publishedAt": "2026-12-16T08:19:20.000Z",
-   "original": "Cliganic Organic Patchouli Essential Oil for Diffuser, 100% Pure,1 Fl Oz | Natural for Aromatherapy, Skin, Hair & Massage, Soap, Candle Making, Home Fragrance, DIY Blends, Non-GMO, Undiluted",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Cliganic Organic Patchouli Essential Oil for Diffuser, 100% Pure,1 Fl Oz | Natural for Aromatherapy, Skin, Hair & Massage, Soap, Candle Making, Home Fragrance, DIY Blends, Non-GMO, Undiluted",
-    "en": "Cliganic Organic Patchouli Essential Oil for Diffuser, 100% Pure,1 Fl Oz | Natural for Aromatherapy, Skin, Hair & Massage, Soap, Candle Making, Home Fragrance, DIY Blends, Non-GMO, Undiluted"
-   },
-   "summary": {
-    "ar": "Cliganic Organic Patchouli Essential Oil for Diffuser, 100% Pure,1 Fl Oz | Natural for Aromatherapy, Skin, Hair & Massage, Soap, Candle Making, Home Fragrance, DIY Blends, Non-GMO, Undiluted",
-    "en": "Cliganic Organic Patchouli Essential Oil for Diffuser, 100% Pure,1 Fl Oz | Natural for Aromatherapy, Skin, Hair & Massage, Soap, Candle Making, Home Fragrance, DIY Blends, Non-GMO, Undiluted"
-   }
-  },
-  {
-   "id": "nzkoi7a",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiS3RiQkh6QmR1WUFJR1hvQ1dyN0Jlem44Yk9GdVNpZ3JtbzZCZGluOXVwXzMwdmhMMkJUem5uME5jZjR6UC1rQWJ3?oc=5",
-   "source": "وكالة الانباء العراقية (واع)",
-   "publishedAt": "2026-12-15T22:26:52.000Z",
-   "original": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق",
-    "en": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق"
-   },
-   "summary": {
-    "ar": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق",
-    "en": "نصير شمة: تسجيل آلة العود في اليونسكو وحفلات دار الأوبرا تتميز بطابع خاص » وكالة الانباء العراقية (واع) | اخبار العراق"
-   }
-  },
-  {
-   "id": "nri7y4a",
-   "url": "https://nstperfume.com/2026/12/15/giorgio-armani-power-of-you-extremely-stronger-with-you-extremely-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-15T21:56:53.000Z",
-   "original": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances",
-    "en": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances"
-   },
-   "summary": {
-    "ar": "Giorgio Armani will launch two new fragrances, Power of You Extremely and Stronger With You Extremely, later this month. Power of You Extremely is a flanker to 2026's Power of You for Women , and Stronger With You Extremely is a flanker to 2017’s Stronger With You for Men ...",
-    "en": "Giorgio Armani will launch two new fragrances, Power of You Extremely and Stronger With You Extremely, later this month. Power of You Extremely is a flanker to 2026's Power of You for Women , and Stronger With You Extremely is a flanker to 2017’s Stronger With You for Men ..."
-   }
-  },
-  {
-   "id": "n16uc7k",
-   "url": "https://cafleurebon.com/cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-15T21:09:35.000Z",
-   "original": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
-    "en": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway"
-   },
-   "summary": {
-    "ar": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n148hmju",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0h1cHVnUUMwNGhTT2pLbVd6ZlNjX2Nta09lY0c2WUg1aU5hZm9ra0FFOTItN25ZZzdPNHc1QUdHdkRJUjNVQ1hqck5ISkNaMnlpb1pwUXhNcjdZY2UyamlqVnRQRGVESGN4dmUxRlpKdGpVNmxuLXB2OEUzdC12RnR1SEpUQ2tv?oc=5",
-   "source": "NewBeauty",
-   "publishedAt": "2026-12-15T18:46:15.000Z",
-   "original": "Melanie Martinez Launches 3 New Portals Parfums Scents",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Melanie Martinez Launches 3 New Portals Parfums Scents",
-    "en": "Melanie Martinez Launches 3 New Portals Parfums Scents"
-   },
-   "summary": {
-    "ar": "Melanie Martinez Launches 3 New Portals Parfums Scents",
-    "en": "Melanie Martinez Launches 3 New Portals Parfums Scents"
-   }
-  },
-  {
-   "id": "n12izmq5",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTTl3MGdoQnVOWUFXd1doOVlhZXVGOXd1RXBlenlJdV9scmhIUkllOGluZzlvR3FuMEYtOER6N01XODQtM0ppOEpaeEUybFFjQkZjckljWUpNakUwel9RdnV4Q0x4QWc0QWt5OEVQSlQtLVJhc3Zvc2VlZnp1NDBOUmRfZnpSYktsR1JaVi05Um9wQTYwUG81SWlId1QtajcxMFowVFJhTHp1MFlsczI0bGFVbmk2T3ZHRF9NamE3a2JZWlZLME01ekhoWkJ2cmFhak1oR3FhcHZBVFVNdmI3R3d2WnZDelZUMWc?oc=5",
-   "source": "Marie France, magazine féminin",
-   "publishedAt": "2026-12-15T18:45:22.000Z",
-   "original": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027",
-    "en": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027"
-   },
-   "summary": {
-    "ar": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027",
-    "en": "Sephora : avec son \"odeur douce et sucrée de miel\", ce parfum à moins de 35 euros va réchauffer l’hiver 2026-2027"
-   }
-  },
-  {
-   "id": "n2dkxri",
-   "url": "https://nstperfume.com/2026/12/15/anatole-lebreton-kinkybanana-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-15T17:16:06.000Z",
-   "original": "Anatole Lebreton Kinkybanana ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Anatole Lebreton Kinkybanana ~ new fragrance",
-    "en": "Anatole Lebreton Kinkybanana ~ new fragrance"
-   },
-   "summary": {
-    "ar": "French niche line Anatole Lebreton has launched Kinkybanana, a new limited edition fragrance in collaboration with \"cinemagician\" David Vitry Ferreira aka Kinkybanana ...",
-    "en": "French niche line Anatole Lebreton has launched Kinkybanana, a new limited edition fragrance in collaboration with \"cinemagician\" David Vitry Ferreira aka Kinkybanana ..."
-   }
-  },
-  {
-   "id": "nwvuyb6",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0dwSG1zc1hudUhIV245enBCQlBMUmJac2FSU1lYUkVqSHJnQUFmYnU4bVI5c1RPT2t3ODJBUnVuQks2WVlSdkM2ZjZ4MzNUck1tWXFTMldJXzR2bHptaF9DZ0NmUHR2ZkkzT0JxazgyX054akpfOUVmLWxFUTFyWFdQTk1wX2dwRktRTkpKaEJwaVQ3ZWtDRnFwSkQ3UHI0S0t2TTltNA?oc=5",
-   "source": "saywhomedia.com",
-   "publishedAt": "2026-12-15T16:43:34.000Z",
-   "original": "Un créateur de bijou s'associe à un parfumeur",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Un créateur de bijou s'associe à un parfumeur",
-    "en": "Un créateur de bijou s'associe à un parfumeur"
-   },
-   "summary": {
-    "ar": "Un créateur de bijou s'associe à un parfumeur",
-    "en": "Un créateur de bijou s'associe à un parfumeur"
-   }
-  },
-  {
-   "id": "n1lgi5wa",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXlXYXY0MTRzOTQyS0h4QzhUQ0lVQlF6blZKUjlLdzRiSVpDbk93eW9WelpmRXp2VFluM2ZYck9oR3BoM3A2Tk94TnBNcmRFVHoySkRQRGtydDZJVk9HUm5Mc1hIdDN0VXhPc0VSQi1DblR0NTJmUklDMVNqTElNcUJoTmhRX2JLZlpvV2szaFZIOExld0xB?oc=5",
-   "source": "21News",
-   "publishedAt": "2026-12-15T16:21:49.000Z",
-   "original": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation",
-    "en": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation"
-   },
-   "summary": {
-    "ar": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation",
-    "en": "Achat plaisir : les Belges ne renoncent pas au parfum malgré l'inflation"
-   }
-  },
-  {
-   "id": "n1780eo4",
-   "url": "https://nstperfume.com/2026/12/15/tuesday-scent-of-the-day-12-15-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-15T15:52:27.000Z",
-   "original": "Tuesday scent of the day 12/15",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Tuesday scent of the day 12/15",
-    "en": "Tuesday scent of the day 12/15"
-   },
-   "summary": {
-    "ar": "It's Tuesday, Bill of Rights Day and National Cupcake Day. Birthdays: Gustave Eiffel , John Hammond , Edna O’Brien . What fragrance are you wearing? I'm in Donna Karan Black Cashmere , because Zephyr2 mentioned it yesterday. Tea at the moment is Bombay Breakfast from The Jasmine Pearl Tea Co. Reminder: on 12/18, we're doing Best of 2026...",
-    "en": "It's Tuesday, Bill of Rights Day and National Cupcake Day. Birthdays: Gustave Eiffel , John Hammond , Edna O’Brien . What fragrance are you wearing? I'm in Donna Karan Black Cashmere , because Zephyr2 mentioned it yesterday. Tea at the moment is Bombay Breakfast from The Jasmine Pearl Tea Co. Reminder: on 12/18, we're doing Best of 2026..."
-   }
-  },
-  {
-   "id": "nxerns0",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3hlVWhfa0paN1pDU3EzSnQzODE5ZDQzN1VoRmY5VGpWcUZzQWl6YnREaEg2REw1UTRNcEszVElUVkM2YXJPeTJMZE0wc0FuRVo1WGhIYW5Ka19QcEN5QWttTC1Jek1KclByb0RodEJrWWlDUGRpMlNCNzZ0WGNyQXdMeUViV3ZlOWVwTXdjWHhEaDRMWnN5akRYVUp0ZktsSDBHZ0J2a3ZQSzZzVFluM2F5RlMzRDVCQjBhYmhuTmY4SVdpYm5ocHpNaDZnZw?oc=5",
-   "source": "India's News.Net",
-   "publishedAt": "2026-12-15T15:43:00.000Z",
-   "original": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume",
-    "en": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume"
-   },
-   "summary": {
-    "ar": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume",
-    "en": "ISAK Fragrances Launches Co-Pilot, a Fragrance Enhancer Designed to Partner With Any Perfume"
    }
   }
  ]
