@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T03:55:48.260Z",
+ "updatedAt": "2026-12-16T15:37:25.406Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-16T03:55:22.085Z",
+  "at": "2026-12-16T15:36:58.354Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 26203
+  "durationMs": 27081
  },
  "items": [
   {
@@ -10743,7 +10743,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/rose-p-berry-and-rose-75ml-edp-953.html"
   },
@@ -10793,7 +10794,8 @@
    "name": "Osma A Tropical & Soft 150ml EDP",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/osma-a-tropical-and-soft-150ml-edp-958.html"
   },
@@ -10921,7 +10923,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/dream-catcher-by-paris-corner-pendora-100ml-edp-970.html"
   },
