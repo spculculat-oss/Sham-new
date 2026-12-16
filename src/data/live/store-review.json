@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T15:37:25.406Z",
+ "updatedAt": "2026-12-16T23:14:51.220Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-16T15:36:58.354Z",
+  "at": "2026-12-16T23:14:19.594Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 27081
+  "durationMs": 31645
  },
  "items": [
   {
@@ -11038,7 +11038,8 @@
    "name": "Fayora Paris Corner EDP 100ml Women",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/fayora-paris-corner-edp-100ml-women-980.html"
   },
@@ -11233,8 +11234,7 @@
    "name": "Pacific by Rayhaan 100ml Eau de Parfum for Men",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/pacific-by-rayhaan-100ml-eau-de-parfum-for-men-998.html"
   },
