@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T07:56:13.310Z",
+ "updatedAt": "2026-12-16T03:55:48.260Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-15T07:55:36.459Z",
+  "at": "2026-12-16T03:55:22.085Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9803,
+    "rate": 12.978,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9803,
+  "rate": 12.978,
   "prices": {
    "count": 1063,
    "min": 515,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 36887
+  "durationMs": 26203
  },
  "items": [
   {
@@ -10562,7 +10562,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/atomise-intensive-men-by-emir-paris-corner-100ml-936.html"
   },
@@ -10688,7 +10689,8 @@
    "name": "Osma O Tobacco & Pear 150ml EDP",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/osma-o-tobacco-and-pear-150ml-edp-948.html"
   },
@@ -10698,7 +10700,8 @@
    "name": "Osma Citrus F 75ml Eau de Parfum - Fruity & Rose",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/osma-citrus-f-75ml-eau-de-parfum-fruity-and-rose-949.html"
   },
