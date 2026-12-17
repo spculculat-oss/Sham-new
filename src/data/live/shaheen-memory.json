@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T22:37:16.491Z",
+ "updatedAt": "2026-12-17T09:40:17.190Z",
  "entries": [
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "العطر بيطير بسرعة عشان جلدك ممكن يكون ناشف، أو لأن طبيعة ريحتك بتتفاعل مع الزيوت الطيارة وتخلصها بسرعة، أحياناً كمان بيكون التركيز خفيف (زي الأود تو تواليت).\n\nتقدر تزود الثبات بكام خطوة بسيطة:\n1. **رطّب جلدك:** استعمل كريم مرطب أو فازلين خفيف قبل ما ترش العطر، الجلد الرطب بيمسك الريحة وقت أطول.\n2. **اماكن النبض:** رش على الرقبة، المعصم، وخلف الودان، الحرارة في الأماكن دي بتفّوح العطر وتخليه يعيش.\n3. **رش على الهدوم:** الأقمشة الطبيعية زي الصوف والقطن بتحتفظ بريحة العطر أيام أكتر من الجلد.\n4. **بلاش فرك:** بعد ما ترش على معصمك سيبه ينشف لوحده من غير ما تدعكهم ببعض عشان ماتكسرش جزيئات العطر.\n\nعشان أساعدك أكتر، نوع العطر اللي بتستعمله عادة بيكون تركيزه إيه (برفان ولا كولونيا)؟",
+   "at": "2026-12-17T09:40:17.190Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
+   "question": "اقترح نوتات لعطر صيفي منعش للرجال",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "العطر الصيفي الرجالي المظبوط محتاج افتتاحية تنعش الحواس، وبعدها قلب عطري هادئ وقاعدة ثابتة من غير ما تكون ثقيلة على الحر.\n\nجرب تركيبة البيرجاموت مع النعناع واللافندر، وقاعدة من خشب الأخشاب والمسك، ودي نسبتها التجريبية لزجاجة حجمها 50 مل بتركيز او دي بارفان 20 بالمية:\n\n### مقترح عطر صيفي منعش\n- حجم الزجاجة = 50 مل\n- التركيز = EDP بنسبة 20 بالمية (يعني 10 مل زيت عطري، و40 مل كحول 96 بالمية)\n- التعتيق المقترح = 3 أسابيع\n\n| النوتة العطرية | الفئة | نسبة من الزيت |\n|:--- |:--- |:--- |\n| بيرجاموت | افتتاحية | 40 بالمية |\n| نعناع | افتتاحية | 20 بالمية |\n| لافندر | قلب العطر | 20 بالمية |\n| خشب الأرز | القاعدة | 10 بالمية |\n| مسك أبيض | القاعدة | 10 بالمية |\n\n```sham-formula\n{\n  \"title\": \"عطر صيفي منعش\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 21,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"بيرجاموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"نعناع\",\n      \"nameEn\": \"Mint\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"لافندر\",\n      \"nameEn\": \"Lavender\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"خشب الأرز\",\n      \"nameEn\": \"Cedarwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    },\n    {\n      \"id\": \"note-5\",\n      \"nameAr\": \"مسك أبيض\",\n      \"nameEn\": \"White Musk\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 20,\n      \"concentrationType\": \"edp\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 0\n    },\n    {\n      \"tool\": \"maceration\",\n      \"macerationDays\": 21\n    }\n  ]\n}\n```\n\nتفضل نزود لمسة حمضية زي الليمون في الافتتاحية ولا تحب نخلي القاعدة خشبية أكتر؟",
+   "at": "2026-12-17T09:40:17.190Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|عايز اخفف كحول 96% الي 80% واعمل منه 500 مل، احط كام مية",
    "question": "عايز أخفف كحول 96% إلى 80% وأعمل منه 500 مل، أحط كام مية؟",
@@ -33,16 +53,6 @@
    "source": "probe"
   },
   {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "البشرة الجافة بتشرب العطر وبتخليه يطير بسرعة، وجوّنا هنا بيخلي الزيوت تتطاير أسرع، وطريقة الرش نفسها بتفرق جامد.\n\nعلشان تثبّت العطر معاك طول اليوم:\n- رطّب جسمك بكريم مرطب خالي من الريحة قبل ما ترش، العطر بيمسك في الجلد الرطب أحسن بكتير.\n- رش على أماكن النبض زي الرقبة ومعصم الإيد ورا الودان، الحرارة هناك بتفوّح العطر ببطء.\n- رش بخّة خفيفة على هدومك أو شعرك لو نوع العطر يسمح، النسيج بيحتفظ بالريحة أطول بكتير من الجلد.\n- بلاش تفرك معصمك ببعضه بعد ما ترش، الحركة دي بتكسر جزيئات العطر وبتخليه يطير أسرع.\n\nتحب أقولك إيه التركيزات اللي بتعيش أطول على الهدوم؟",
-   "at": "2026-12-15T22:56:31.204Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
    "question": "What fixative works best for a citrus cologne, and at what percentage?",
    "lang": "en",
@@ -69,16 +79,6 @@
    "style": "auto",
    "answer": "الخبير شاهين، مساعد العطور الخاص بشام.\n\nالتركيبة دي بتجمع بين فخامة العود وناعومة الورد بوزن مظبوط لعطر شرقي راقي بحجم 50 مل وتركيز 20 بالمية.\n\n### مقترح تركيبة عطر العود والورد\n\n| المكون | الفئة | نسبة الزيت | الكمية (مل) |\n|:--- |:--- |:--- |:--- |\n| زيت الورد الطائفي | قلب العطر | 40 بالمية | 4.0 مل |\n| زيت العود الهندي | القاعدة | 35 بالمية | 3.5 مل |\n| زيت الباتشولي | القاعدة | 15 بالمية | 1.5 مل |\n| زيت البرغموت | القمة | 10 بالمية | 1.0 مل |\n\n### حسابات الزجاجة (50 مل - EDP 20 بالمية)\n- كمية الزيوت العطرية = 10.0 مل\n- كمية الكحول (96 بالمية) = 40.0 مل\n- إجمالي الحجم = 50.0 مل\n- مدة التعتيق المقترحة = 30 يوم\n\n```sham-formula\n{\n  \"title\": \"عود وورد شرقي\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح متوازن يدمج قوة العود ونعومة الورد ويحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 10\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ورد طائفي\",\n      \"nameEn\": \"Taif Rose\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"عود هندي\",\n      \"nameEn\": \"Indian Agarwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 35\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"باتشولي\",\n      \"nameEn\": \"Patchouli\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 15\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 20,\n      \"concentrationType\": \"edp\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 0\n    },\n    {\n      \"tool\": \"maceration\",\n      \"macerationDays\": 30\n    }\n  ]\n}\n```\n\nتحب نزود لمسة صندل في القاعدة علشان تخليه أعمق؟",
    "at": "2026-12-14T18:59:55.070Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
-   "question": "اقترح نوتات لعطر صيفي منعش للرجال",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "صيفي منعش للرجال بيعتمد على نفحات حمضية خفيفة في البداية، وبعدها قلب خشبي وأوراق خضراء، وفي الآخر قاعدة مسك خفيفة تظبط الثبات من غير ما تضايق في الحر.\n\nإليك مقترح تجريبي لحجم 50 مل بتركيز 20 بالمئة:\n\n| المكون | الفئة | النسبة من الزيت |\n|:--- |:--- |:--- |\n| زيت البرغموت الإيطالي | افتتاحية | 35 بالمئة |\n| نفحات البحر والنسيم | افتتاحية | 15 بالمئة |\n| أوراق النعناع البري | قلب العطر | 20 بالمئة |\n| خشب الأرز | القاعدة | 18 بالمئة |\n| مسك أبيض | القاعدة | 12 بالمئة |\n\n```sham-formula\n{\"title\":\"عطر صيفي منعش للرجال\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"زيت البرغموت الإيطالي\",\"nameEn\":\"Bergamot essential oil\",\"category\":\"top\",\"percentageOfOil\":35},{\"id\":\"note-2\",\"nameAr\":\"نفحات البحر والنسيم\",\"nameEn\":\"Marine notes\",\"category\":\"top\",\"percentageOfOil\":15},{\"id\":\"note-3\",\"nameAr\":\"أوراق النعناع البري\",\"nameEn\":\"Wild mint leaves\",\"category\":\"heart\",\"percentageOfOil\":20},{\"id\":\"note-4\",\"nameAr\":\"خشب الأرز\",\"nameEn\":\"Cedarwood\",\"category\":\"base\",\"percentageOfOil\":18},{\"id\":\"note-5\",\"nameAr\":\"مسك أبيض\",\"nameEn\":\"White musk\",\"category\":\"base\",\"percentageOfOil\":12}]}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nتحب نزود لمسة خفيفة من اللافندر في قلب العطر عشان تعمق الانتعاش شوية؟",
-   "at": "2026-12-13T17:28:52.675Z",
    "hits": 0,
    "source": "probe"
   },
