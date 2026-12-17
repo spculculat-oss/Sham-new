@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T22:36:22.787Z",
- "nextUpdateAt": "2026-12-17T10:36:22.787Z",
+ "updatedAt": "2026-12-17T09:39:28.621Z",
+ "nextUpdateAt": "2026-12-17T21:39:28.621Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,24 +10,84 @@
  },
  "sources": [
   {
-   "name": "Now Smell This",
-   "count": 3
+   "name": "ANI News",
+   "count": 2
   },
   {
    "name": "Grazia",
    "count": 2
   },
   {
-   "name": "Premium Beauty News",
-   "count": 2
+   "name": "بوابة الفتح",
+   "count": 1
   },
   {
-   "name": "FashionNetwork France",
-   "count": 2
+   "name": "فيتو",
+   "count": 1
   },
   {
-   "name": "Daily Beirut",
-   "count": 2
+   "name": "جريدة الدستور",
+   "count": 1
+  },
+  {
+   "name": "Ethiopian Business Review",
+   "count": 1
+  },
+  {
+   "name": "Grazia Singapore",
+   "count": 1
+  },
+  {
+   "name": "Glamour South Africa",
+   "count": 1
+  },
+  {
+   "name": "EIN News",
+   "count": 1
+  },
+  {
+   "name": "openPR.com",
+   "count": 1
+  },
+  {
+   "name": "www.grazia.fr",
+   "count": 1
+  },
+  {
+   "name": "الإذاعة الجزائرية |",
+   "count": 1
+  },
+  {
+   "name": "ຂ່າວສານປະເທດລາວ",
+   "count": 1
+  },
+  {
+   "name": "StreetInsider",
+   "count": 1
+  },
+  {
+   "name": "Robinhood",
+   "count": 1
+  },
+  {
+   "name": "Nation Thailand",
+   "count": 1
+  },
+  {
+   "name": "뷰티경제",
+   "count": 1
+  },
+  {
+   "name": "Drug Store News",
+   "count": 1
+  },
+  {
+   "name": "TheGrio",
+   "count": 1
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 1
   },
   {
    "name": "The Eastern Herald",
@@ -58,55 +118,371 @@
    "count": 1
   },
   {
-   "name": "Cosmopolitan.fr",
-   "count": 1
-  },
-  {
-   "name": "Magzter",
-   "count": 1
-  },
-  {
-   "name": "Femme Actuelle",
-   "count": 1
-  },
-  {
-   "name": "Le Point",
-   "count": 1
-  },
-  {
-   "name": "Mashable India",
-   "count": 1
-  },
-  {
-   "name": "بوابة الفتح",
-   "count": 1
-  },
-  {
-   "name": "Who What Wear",
-   "count": 1
-  },
-  {
-   "name": "Daily Mail",
-   "count": 1
-  },
-  {
-   "name": "365 Retail",
-   "count": 1
-  },
-  {
-   "name": "Retail Times",
-   "count": 1
-  },
-  {
-   "name": "جريدة الدستور",
-   "count": 1
-  },
-  {
-   "name": "اليوم السابع",
+   "name": "Premium Beauty News",
    "count": 1
   }
  ],
  "items": [
+  {
+   "id": "naxzwxy",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOa25VeHpJbkpZbm5WVnVacHQxbTdja2dvYlp5ekNuQ3MxMWgzdHlOMGUtank4WkY1NVpkeTUzQXBrNDc4bGZXZmRHdkJya0dRN3ZELXBfR3d3U0I3Z3A1cVdfbHNqT2ZxODNvT0ZfOFc0STRBLU9SVVVoRTlXdGZBTVhfMkJNUFRvRVlXZEFfNmRNRTdVNXFCaTZMZWtPS0FjZVZ2WG5FYUEyRVVJY3l6ZkIySlREaTNNbmRqTUltQVIzTllFSFZ0cnJGU1UydkkwRDl1RW1TZU40dDIxRm11R204bklJWGNRcEh5MFktVDlZdWZ5T09jNVg3SVJKeGJlQ1g3d0tNRG5yOE5vbV9nQlBhYmtKSHJnejJQQ2FzS0htNnZ5bWRBNTdxRGVPdndDV2R1cDliMmNuT3VvQ2YzM09RT2tRTnRMOEhYaVVCdU84UGd6?oc=5",
+   "source": "بوابة الفتح",
+   "publishedAt": "2026-12-17T09:25:36.000Z",
+   "original": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
+    "en": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب"
+   },
+   "summary": {
+    "ar": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
+    "en": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب"
+   }
+  },
+  {
+   "id": "n158pfpt",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96VUFlQzZfczBRNkk4NUlDcnA5bkpET0hyWGN2VWlualRJbVFmbmJUWFZPQ1dkVEtjTXNDcjh3SkVtSG1WY3Jj?oc=5",
+   "source": "فيتو",
+   "publishedAt": "2026-12-17T09:18:00.000Z",
+   "original": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي",
+    "en": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي"
+   },
+   "summary": {
+    "ar": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي",
+    "en": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي"
+   }
+  },
+  {
+   "id": "n1e585ob",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGNkJSZUZEZ2lSemZLLU9IWmNrY0JmUkpZMGRjY0h6dnlHc0NFZGFsYUliNUV4cHg4bDVNVEpXRkRnVUJt?oc=5",
+   "source": "جريدة الدستور",
+   "publishedAt": "2026-12-17T08:57:31.000Z",
+   "original": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي",
+    "en": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي"
+   },
+   "summary": {
+    "ar": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي",
+    "en": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي"
+   }
+  },
+  {
+   "id": "n13nwob7",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzhGQzlOZnZib2F2a0xmaFlyUFN2dW01ZnJPVXlBN0RSZTl5cE5LVlJLdmVrb1FCMHUtY1dvZkx3Uzg4cWI5bG9oTndQMkdyOXd3enBKX2VlbWpiWkU3aGpXMmhUMXVwV2N0MkhUcEdfWXQwWGxnR0RNR0g4WWpvaVV2ZEl6cUNCTmQwQmdOY2lSMWZab2FmaEVac1B3b0VLVVpYR290T0ZPNkZ2RV9NNWwxZkc2OGt0?oc=5",
+   "source": "Ethiopian Business Review",
+   "publishedAt": "2026-12-17T08:56:04.000Z",
+   "original": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
+    "en": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia"
+   },
+   "summary": {
+    "ar": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
+    "en": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia"
+   }
+  },
+  {
+   "id": "n19mlinc",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblRnN3JsTmV3dmJrZGpQR3pBa1BnVm1mNUJFcldPdEtuQWJFM0NMU2lQYkg0TEE1SHZBbkdISVZuWi1BUGRuTXkwbWViXzl3cERacElTLXhsOEhuQVhRRGNBUGNwRkFPTkE1UXRGWUl1a1otNDRTd0lZZThyRGh4cEdsU2lPUQ?oc=5",
+   "source": "Grazia Singapore",
+   "publishedAt": "2026-12-17T08:54:58.000Z",
+   "original": "UK-Exclusive Perfumes: The Fragrances Worth The Flight",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "UK-Exclusive Perfumes: The Fragrances Worth The Flight",
+    "en": "UK-Exclusive Perfumes: The Fragrances Worth The Flight"
+   },
+   "summary": {
+    "ar": "UK-Exclusive Perfumes: The Fragrances Worth The Flight",
+    "en": "UK-Exclusive Perfumes: The Fragrances Worth The Flight"
+   }
+  },
+  {
+   "id": "n1fe8q9z",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaXhSdzRseGtDTDh0cENla1hQaXVTNWIyOVJqU1RiWXlSOXJCbjRMbUg4WDhHWnNoTFc2aFdJM1Z6ODJCLS1tRWEzYndOam1idTNUdnRCNzU2Y1dCYmsxUmFCdTI0VzRPMy1hNzhiUzVaOXpLd2tfQlJBZEowUnIwZVQ3MzJtRnp0WE5uRzBLSTZCZ0Myc2NpUlhzQ0JLdk4yQ3hCUjk3VmxrbFJpN0o5N3Z3UHN3ZU9fd3UwQ1B4Z1ZyZzQwenNYQnFmd1JUZEZnRXhXaDQ1OXlSUm9NQll0QnBrT0Z1WG94LUc5R3k2dVNHdGZ3czVScWQyaDl3QzF2THlTbWRVTQ?oc=5",
+   "source": "Glamour South Africa",
+   "publishedAt": "2026-12-17T08:31:20.000Z",
+   "original": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy",
+    "en": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy"
+   },
+   "summary": {
+    "ar": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy",
+    "en": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy"
+   }
+  },
+  {
+   "id": "nluezwe",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHBQMTg3QjdRQnFjUktYZnpqZ3Zral8yaTFzUjhmYURaeEFDdlk5c3hab0o1SzBVcFNod1JTZmxDVHdzV0NqMnpwTVpEQkY5STBtWjdEelhNUkdCeS15MUxqLUVZYTU1Y0wtSjMwR3RYQXREaW5VR19PSEFoM2lfanJrSllnbWVDTW10R0Y4SkxwWnpLUWFXazR6bmU2ZFRMOVJXcUdkTGUyaHZsZF95TVJTLVREbk9FS2pCS2pXWmVHNVJ4eGFzOHhvQXFxLVh6UUhfajVVaThwU3hCVHBTZ0dWWVlYeE95bjNTNFJEczAyUQ?oc=5",
+   "source": "EIN News",
+   "publishedAt": "2026-12-17T08:13:00.000Z",
+   "original": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients",
+    "en": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients"
+   },
+   "summary": {
+    "ar": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients",
+    "en": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients"
+   }
+  },
+  {
+   "id": "n7rlfst",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0xWa1BzOHlwWmRiZW44bFlEZmVCVFY1V1NJeEwxbjlUdFhncmRPbGgyRWJpWVRsOXY5a1E1MGJNOTRqRkRWcWRxQXdhTnVMZlROTk1ldFVaQjB2Y2RxVEdzdXVxbk04V0YxWERLUVRtRzRJUWFHWWdxS2tiSWQteVQ2WHJscjVqSjBLbGNiajhyLVNfdWVvZUpvaHdpS3R0YVdPT2xwTU9MdEcydl84TEtGbHFVOXdIZWpycHhLX1psWlFhUWpvYjFfdUhqZ2wtYlFqZg?oc=5",
+   "source": "ANI News",
+   "publishedAt": "2026-12-17T07:51:58.000Z",
+   "original": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
+    "en": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury"
+   },
+   "summary": {
+    "ar": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
+    "en": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury"
+   }
+  },
+  {
+   "id": "nrvhe26",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ09DMW11VS1VbGRVcERBNHlrYW9fUGFWLXNxR244ei1lYWhuVVZFMElWLTRnUmJSQ2h6dTI1Z2NvYmZvV3hCdjJkckxkcHdqSUtXQmZJRkVEbTZFRXdVcURiVmNxeFVza2xEVmt6bGxfRFp0UllDdDJYb0JUbEhobmQzMG5sUHBQcW5sN2dGYXJ0dmM1Vy1JUXdVSjU2elh1SDVRUDVQa20zdC0xcEtjVHpKYVIzbk92bGZyZ0RWRmNfWExmTnNWQ3o3SE1HajFaWkZBdHl3SGJIZzNiMnc?oc=5",
+   "source": "ANI News",
+   "publishedAt": "2026-12-17T07:51:48.000Z",
+   "original": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients",
+    "en": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients"
+   },
+   "summary": {
+    "ar": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients",
+    "en": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients"
+   }
+  },
+  {
+   "id": "n63x6q1",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3RDVGFVNElyYkJvc2s5dkFCTGdzajMzSHdILWY1Rl9qVWoyZnk0d2VobXh4VzhIQVdBdjRWWkdnXzh6RDJ5OGFTeWhCeHV2UHJmdUVCamxoU0RMbnBxVXdzVzFlTUhhMEw0OTdRdG5Uazk4LVlQVnFSUnl4SElvYm1YanUyREtxOEx3VGdRUVlORy1wakF6emZteGRMN3QwbEE?oc=5",
+   "source": "openPR.com",
+   "publishedAt": "2026-12-17T07:36:49.000Z",
+   "original": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036",
+    "en": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036"
+   },
+   "summary": {
+    "ar": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036",
+    "en": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036"
+   }
+  },
+  {
+   "id": "n1smupca",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQU3M0NXNpT2NPVXdFZ1ZkUVVxY3Nsd3FtLUV0ZjA1ZHozZDdiNHFtSWwwRWhwdnFRcllBYUlFUm1lY0h6UWVqR2hfWFFVZG9kYVhvWGhfYVFHNUcxUWFoSTM0LVFrdlV1VHNyRTUxcnJwZHFxWFFSYmgzUFV6WlZUMGhCUzFMN2JEeTVmZzU2dEFrbWhnMEg3NDZUZU9aTng1dVBYZERwT0pXdkdTb2JiNURWNXFkVFVCUFFSSHZvVFZyMzZNRl9yQjVsaWQ0b0s3Y3ROX1RmbW1tcS1wTGN1aWdvSXVsaFdOMVFVaS1ZcjJjSDl0SVFoVmVoNUMyQkc0TTl4ODhEQlJKSm9HYS1NQm5zbWdfU1ZJeW5nSVY4ek4?oc=5",
+   "source": "www.grazia.fr",
+   "publishedAt": "2026-12-17T07:15:13.000Z",
+   "original": "« C'est mon parfum préféré de tous les temps » : disparu depuis près de 20 ans, ce parfum culte des années 90 signé Dolce & Gabbana fait son grand retour en France",
+   "lang": "fr",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "« C'est mon parfum préféré de tous les temps » : disparu depuis près de 20 ans, ce parfum culte des années 90 signé Dolce & Gabbana fait son grand retour en France",
+    "en": "« C'est mon parfum préféré de tous les temps » : disparu depuis près de 20 ans, ce parfum culte des années 90 signé Dolce & Gabbana fait son grand retour en France"
+   },
+   "summary": {
+    "ar": "« C'est mon parfum préféré de tous les temps » : disparu depuis près de 20 ans, ce parfum culte des années 90 signé Dolce & Gabbana fait son grand retour en France",
+    "en": "« C'est mon parfum préféré de tous les temps » : disparu depuis près de 20 ans, ce parfum culte des années 90 signé Dolce & Gabbana fait son grand retour en France"
+   }
+  },
+  {
+   "id": "n1kabnrg",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZU15TWx2RGt0UGpHU2NOOFpSYm9kRkVobWZRc0dLc0pJUFAzbHpwX2ZZcXROd1d6UHJBMXdjckg1bFhFRzJZNU1FRjh4RC00ellZWlJR?oc=5",
+   "source": "الإذاعة الجزائرية |",
+   "publishedAt": "2026-12-17T06:18:55.000Z",
+   "original": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية",
+    "en": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية"
+   },
+   "summary": {
+    "ar": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية",
+    "en": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية"
+   }
+  },
+  {
+   "id": "n1s86a66",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSURfRmp2T0Q3MVk0OEd0TzJRdllZc202S0FvaFFRNUMzb3RZWTR2STBOMHhOcHoyMGtlblZlRmpnMGQteTI5dHhKRHQ1R3ctX0JNQ2t3?oc=5",
+   "source": "ຂ່າວສານປະເທດລາວ",
+   "publishedAt": "2026-12-17T06:09:00.000Z",
+   "original": "Luang Prabang to Launch 12 Signature Fragrances Inspired by Lao Culture to Boost Tourism Souvenir Industry",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Luang Prabang to Launch 12 Signature Fragrances Inspired by Lao Culture to Boost Tourism Souvenir Industry",
+    "en": "Luang Prabang to Launch 12 Signature Fragrances Inspired by Lao Culture to Boost Tourism Souvenir Industry"
+   },
+   "summary": {
+    "ar": "Luang Prabang to Launch 12 Signature Fragrances Inspired by Lao Culture to Boost Tourism Souvenir Industry",
+    "en": "Luang Prabang to Launch 12 Signature Fragrances Inspired by Lao Culture to Boost Tourism Souvenir Industry"
+   }
+  },
+  {
+   "id": "n1ndrk9c",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUtVb19MT1pUeEVtYmxIQ0NsY0RHVUtWVXpzZWRwNEcyQkxRSlJxS3poWWxFOXhvT0ZqT3BTbHNPWnRhZTYxQVVjTHlmaDJHX0x6ZnV5LXlPNnZWOUhETV9ONWgxQmZGZjk2ek9GZGEwNlhXU1ppdnpDY1R0VEpDZTUxdFlXbVlaM2Q5QURrTlhjVFRtWHNOc2tTd2c5akk4RWtnQVczb3NWaDNVN1Ixc25IMWE4UTV0OUhSWTdqVFZySnlmRjJN?oc=5",
+   "source": "StreetInsider",
+   "publishedAt": "2026-12-17T05:35:42.000Z",
+   "original": "Range Products Showcases Vetiver Essential Oil Sizes and Applications",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Range Products Showcases Vetiver Essential Oil Sizes and Applications",
+    "en": "Range Products Showcases Vetiver Essential Oil Sizes and Applications"
+   },
+   "summary": {
+    "ar": "Range Products Showcases Vetiver Essential Oil Sizes and Applications",
+    "en": "Range Products Showcases Vetiver Essential Oil Sizes and Applications"
+   }
+  },
+  {
+   "id": "n1cd0s0n",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkl0bkVjTXJSTUwzNS1oclhETGowZ1BJMmtseERPZEt6S3JPaUEyX3ZwOUFjaWtsb3lCVEo2QUl2ZnJLZ3ktZklLTU9ObFhJNVI3aXI2R0xSU2YtN0tZZFhZS01ZMHdoTW5QeHhXVVhqeTZVb0xnWjBCLUNpLWlMZHZqRlRiUnRDNEVka3JSQU51SHlUOU05Y0dFZExOQnU5NkJNbERzanNXM3QzdFh6MXhXSkNRdnBsMGE5Uk5BRjVUeFRIa29R?oc=5",
+   "source": "Robinhood",
+   "publishedAt": "2026-12-17T03:01:18.000Z",
+   "original": "December 19, 2026: Mustafa Fragrance House Strikers vs Muscat Thunderers Cricket Prediction Market",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "December 19, 2026: Mustafa Fragrance House Strikers vs Muscat Thunderers Cricket Prediction Market",
+    "en": "December 19, 2026: Mustafa Fragrance House Strikers vs Muscat Thunderers Cricket Prediction Market"
+   },
+   "summary": {
+    "ar": "December 19, 2026: Mustafa Fragrance House Strikers vs Muscat Thunderers Cricket Prediction Market",
+    "en": "December 19, 2026: Mustafa Fragrance House Strikers vs Muscat Thunderers Cricket Prediction Market"
+   }
+  },
+  {
+   "id": "n1l5joi6",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qcHZwTmJzNk5KOUV2WjJmZGxpX1NXMFRxVGl5NWRFbkJ3ajRCRzFfaWMtbmQzYU10MnZtRmRoUkpIdnJaOExhYjR3X1RBLTYxNXlJendMUS1uUWJ2R29jS21DZ1dMdEhFREE?oc=5",
+   "source": "Nation Thailand",
+   "publishedAt": "2026-12-17T01:52:00.000Z",
+   "original": "PAÑPURI Accelerates International Expansion, Strengthening Its Position in the Global Niche Fragrance Market",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "PAÑPURI Accelerates International Expansion, Strengthening Its Position in the Global Niche Fragrance Market",
+    "en": "PAÑPURI Accelerates International Expansion, Strengthening Its Position in the Global Niche Fragrance Market"
+   },
+   "summary": {
+    "ar": "PAÑPURI Accelerates International Expansion, Strengthening Its Position in the Global Niche Fragrance Market",
+    "en": "PAÑPURI Accelerates International Expansion, Strengthening Its Position in the Global Niche Fragrance Market"
+   }
+  },
+  {
+   "id": "n132ntma",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KRDh5Q2ZWSjh4bUd4TlR2c2ZCVEN1Z0lKNjlTSm9ueEVLTFVWSDYxN2lEbFE3MjVzcHJtV3RQTFRMZFktT1pPUmFiSGRnakdnVDY5LWRLWWhvanVZRFF6MmtCdkQ5ZEdualE?oc=5",
+   "source": "뷰티경제",
+   "publishedAt": "2026-12-17T01:40:00.000Z",
+   "original": "[Global Interview ①] Scent: The Next Competitive Edge in Beauty",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "[Global Interview ①] Scent: The Next Competitive Edge in Beauty",
+    "en": "[Global Interview ①] Scent: The Next Competitive Edge in Beauty"
+   },
+   "summary": {
+    "ar": "[Global Interview ①] Scent: The Next Competitive Edge in Beauty",
+    "en": "[Global Interview ①] Scent: The Next Competitive Edge in Beauty"
+   }
+  },
+  {
+   "id": "n1admka6",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ycVdQajNHSHJ2dTVXLUVjekpkbDhmOXJwZ295N2x0aUJvZHZJSUVONEVCenFtREFocE0xcjBzUzV1X3JBcnpRUHZId0VUNFlvVzZSMlhkRFNVVm1wb3h5dWtvb3FvYXBiY1d1SnhPX0NISTdyRGhGLWhKck10QUE?oc=5",
+   "source": "Drug Store News",
+   "publishedAt": "2026-12-17T01:35:23.000Z",
+   "original": "Holiday Gift Guide 2026: Fragrance + Nails + Wellness",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Holiday Gift Guide 2026: Fragrance + Nails + Wellness",
+    "en": "Holiday Gift Guide 2026: Fragrance + Nails + Wellness"
+   },
+   "summary": {
+    "ar": "Holiday Gift Guide 2026: Fragrance + Nails + Wellness",
+    "en": "Holiday Gift Guide 2026: Fragrance + Nails + Wellness"
+   }
+  },
+  {
+   "id": "n1vje808",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdHTkxRUFpPTVp5RXBjejFBZWFxdURaVnN4akdoTFJQMl9Uem96dFhNQmJXMHpqN3hGamhRVjhGVjhrdVVJRm5DQUljVWQwbDVoUUdqS0x5dElxdHRfN1FJQW83SGlFcDJnSktxb01NUHZab3llSzZWUUtuYjBkYmxsM0gxWVRjd1VIclpzdUV4QWZxcE10azVURG12Z3BFQTV2NXZxSUhTRGpJc1lqT1laa052OGFTZWZvaGFxQ0JHTkFxLWNSNUtfZjNrTVRP?oc=5",
+   "source": "TheGrio",
+   "publishedAt": "2026-12-17T00:00:06.000Z",
+   "original": "How Brown Sugar Babe turned Black womens' love affair with fragrance into a multimillion-dollar business",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "How Brown Sugar Babe turned Black womens' love affair with fragrance into a multimillion-dollar business",
+    "en": "How Brown Sugar Babe turned Black womens' love affair with fragrance into a multimillion-dollar business"
+   },
+   "summary": {
+    "ar": "How Brown Sugar Babe turned Black womens' love affair with fragrance into a multimillion-dollar business",
+    "en": "How Brown Sugar Babe turned Black womens' love affair with fragrance into a multimillion-dollar business"
+   }
+  },
+  {
+   "id": "n16wbcr",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEd1dFZiUFlmZGV1dU12NjJqR09xQktTMWhBY3laZ3VJN1dxTXhVclhaZjFGalJ5TXpBam5RVHZYc3BtNVFfRDJGNWswLWliX25SVmFGSy1qTlpldzYtN1ZObEZhZWhENjlraTVNSmMtMFhkX1FLOTlxVkQwUGFEREtIOVF1c29lM3Z0LU9KQzMxaUxEeGxHUmdnWQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-16T23:18:45.000Z",
+   "original": "جدة تبلغ من العمر 84 عاماً تبيع البخور لإعالة حفيدها الذي تخرج من الجامعة بمرتبة الشرف.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "جدة تبلغ من العمر 84 عاماً تبيع البخور لإعالة حفيدها الذي تخرج من الجامعة بمرتبة الشرف.",
+    "en": "جدة تبلغ من العمر 84 عاماً تبيع البخور لإعالة حفيدها الذي تخرج من الجامعة بمرتبة الشرف."
+   },
+   "summary": {
+    "ar": "جدة تبلغ من العمر 84 عاماً تبيع البخور لإعالة حفيدها الذي تخرج من الجامعة بمرتبة الشرف.",
+    "en": "جدة تبلغ من العمر 84 عاماً تبيع البخور لإعالة حفيدها الذي تخرج من الجامعة بمرتبة الشرف."
+   }
+  },
   {
    "id": "n1996cn7",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcThWaGpGR25zZlFFZmxlczJEU1NFc1F5cU5jZ2daaHUzdVNNSUFCcmtZNEZiWGhJWGh4OW53U0M5N1NaTmFwb1VOOWhwZmZ1VDFBQzFXVGROYm1Lc0JSNU9HVjk1RVRRcW93cTNCN1Q3d0FiSUt1UE9WVG5lXy1wZGtNQmwtVk85dV9qRHZFM0RkTWQ2YWYyNHRTR0dpZjZ2a3F5TEozNTA2UU45cFE5eXdPZ0stVVk1akdGUThSVWRXUjZNT08zMlZFcTVOOW01b1hlcHI3WnJhcFV4cDcwZFltNVpXbkhTTHlSTmNZTnE?oc=5",
@@ -285,366 +661,6 @@
    "summary": {
     "ar": "L'Oréal has paid tribute to Jean Bousquet, founder of Cacharel, who passed away on December 11 at the age of 94. The group honoured the vision of a designer who helped reshape the codes of fashion and perfumery, placing youth and women's empowerment at the heart of his creative approach. “Jean Bousquet was a remarkable figure in fashion. With Cacharel, he built a brand that contributed to the emancipation of young women,” said Cyril Chapuy, President of L'Oréal Luxe. He also highlighted the... -",
     "en": "L'Oréal has paid tribute to Jean Bousquet, founder of Cacharel, who passed away on December 11 at the age of 94. The group honoured the vision of a designer who helped reshape the codes of fashion and perfumery, placing youth and women's empowerment at the heart of his creative approach. “Jean Bousquet was a remarkable figure in fashion. With Cacharel, he built a brand that contributed to the emancipation of young women,” said Cyril Chapuy, President of L'Oréal Luxe. He also highlighted the... -"
-   }
-  },
-  {
-   "id": "niewug1",
-   "url": "https://www.premiumbeautynews.com/fr/l-oreal-rend-hommage-a-jean,28725",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-12-16T17:58:28.000Z",
-   "original": "L'Oréal rend hommage à Jean Bousquet, fondateur de Cacharel",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "L'Oréal rend hommage à Jean Bousquet, fondateur de Cacharel",
-    "en": "L'Oréal rend hommage à Jean Bousquet, fondateur de Cacharel"
-   },
-   "summary": {
-    "ar": "L'Oréal a rendu hommage à Jean Bousquet, fondateur de Cacharel, décédé le 11 décembre à l'âge de 94 ans. Le groupe a salué la vision d'un créateur qui a contribué à renouveler les codes de la mode et de la parfumerie, en plaçant la jeunesse et l'émancipation féminine au cœur de son approche. « Jean Bousquet était une figure remarquable de la mode. Avec Cacharel, il a bâti une marque qui a contribué à l'émancipation des jeunes femmes », a déclaré Cyril Chapuy, président de L'Oréal Luxe,... - Brèv",
-    "en": "L'Oréal a rendu hommage à Jean Bousquet, fondateur de Cacharel, décédé le 11 décembre à l'âge de 94 ans. Le groupe a salué la vision d'un créateur qui a contribué à renouveler les codes de la mode et de la parfumerie, en plaçant la jeunesse et l'émancipation féminine au cœur de son approche. « Jean Bousquet était une figure remarquable de la mode. Avec Cacharel, il a bâti une marque qui a contribué à l'émancipation des jeunes femmes », a déclaré Cyril Chapuy, président de L'Oréal Luxe,... - Brèv"
-   }
-  },
-  {
-   "id": "n1fczjs2",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2hBX1Vab3hjdkFlVFV6eE1rR0FmNGRoWFJ6em95T1FhQi1vbElNQkxiUTR0UVBKV01ZbkN2bF9xQVVkV3VSTG1GTDV3eGxwcmd4d3RpLW9abXNXdnBLZ21SRjFOeEs4NndkSjRVSlVtSzJqX1NZOW1obFZEUUZlMndtRTRYOEo1Wnd6Y0YwWkNMbnNoUl9pamswZmVPd2wyZy1YNA?oc=5",
-   "source": "Cosmopolitan.fr",
-   "publishedAt": "2026-12-16T17:53:03.000Z",
-   "original": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026",
-    "en": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026"
-   },
-   "summary": {
-    "ar": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026",
-    "en": "Avis Adopt Parfums : la marque française notée 4,6 sur 5 en 2026"
-   }
-  },
-  {
-   "id": "n1eexlrr",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXy1xQ0pTSTVrcWhJRjB4a3AyNFFIU0hpRXIySjNMWXlrLVVjX05xdHZ0bmtVTHpqU0w1MzdZbnpWcEtLQVVlTHE5ZG5kR2hXSFdaRDY0eDVlQ011SlBjRkU4U2xHNXZ3eGpSMkU0R2FqdTdMeFYzd2xWSVNPbzRzZ1dlRm0yR2pPTDZHZllvQ01wc254cEg1NnBRZ3NnZzZTaHhwdjc4Mkg?oc=5",
-   "source": "FashionNetwork France",
-   "publishedAt": "2026-12-16T17:15:04.000Z",
-   "original": "Ode launches as ambitious new contender in perfume market",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Ode launches as ambitious new contender in perfume market",
-    "en": "Ode launches as ambitious new contender in perfume market"
-   },
-   "summary": {
-    "ar": "Ode launches as ambitious new contender in perfume market",
-    "en": "Ode launches as ambitious new contender in perfume market"
-   }
-  },
-  {
-   "id": "n1az1ugs",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkVvY2RwaUV2cFRUdHhOYkZfaFE1Q2ZoS0ZCZm9YMzVHYWVYdm5ZcWh4c3NRXzZBdWk5SnQxV2ZOOFo5TXhQOW9ZdEdUcnEwME5VSU10aTlSbUR5YVRXbmQ3dkJtZGM1cnBFZk9UV3UyUkZuc01mLXd0UUVqVDU0czBQT2pqYlRDTW4zalk5NEQ2MC0zTzlycWR6RzlXLW8teDJqOHNKVkV4OE5maThwdmhUdkFXQWlT?oc=5",
-   "source": "Daily Beirut",
-   "publishedAt": "2026-12-16T17:14:50.000Z",
-   "original": "Czech Team Recreates Ancient Egyptian Susinum Scent",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Czech Team Recreates Ancient Egyptian Susinum Scent",
-    "en": "Czech Team Recreates Ancient Egyptian Susinum Scent"
-   },
-   "summary": {
-    "ar": "Czech Team Recreates Ancient Egyptian Susinum Scent",
-    "en": "Czech Team Recreates Ancient Egyptian Susinum Scent"
-   }
-  },
-  {
-   "id": "no6lh0v",
-   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQUmpVazdteEwzU3pJNTVqSDRXaGlXMWhMRlNCR1plMDhGSFV4Y3FxaC1mSmZyTGYza2NhUlZUNTktVEFKSDY0SlItdHpZMS15bk1CajZtOEdIY09SbzZrQ0FZOS1WOFdnRkxYdXZyUENBRHFuTFc5UjJKbUpnQVR0LVRNSVFjWEM1VFRFQ09KUG5jQ19ERGZyZ0ZXb3FYeDFDWWFVS3RIN2RHaGQ1X0d3ZndnNHdQVE9HblltVC1TMy1FNTNCaGRQT2pEX0JPYXUzVE45SFBaVUtYZmJCZnhpMGJfU0VjaVNBUk1YMTFlSDFMdktDOTJzaEU4Vks3X2JPQ28zVldfWmdEbDlxX28zcWRRTjJHWlBKREx1dGpHZ05aOEhldHVwdHZfaUEwTGFnTGhhUldNaFl5MHZjTXk2eVFJbWxFRDBoQ2pvelpENl9ZcEg1ckcyMzRzSno2QWhkMlJtSzM3ZWQzaWNDekFhMTlTSjEzY3p5eC1pZFdBdGhjVThNNUtDR20xYlVGY1EyYWNXQ1VRdFk3SHVCNDVLUjNVbGMtTGt6SVZidjJic1pmTDBoMlUxR0Z6U0dhM0ZtTnZXaldKcW9abjYzc0xHZ2hR?oc=5",
-   "source": "Daily Beirut",
-   "publishedAt": "2026-12-16T17:14:38.000Z",
-   "original": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت",
-    "en": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت"
-   },
-   "summary": {
-    "ar": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت",
-    "en": "إعادة إنتاج عطر سوسينوم الفرعوني بعد ألفي عام · دايلي بيروت"
-   }
-  },
-  {
-   "id": "nu4ivqc",
-   "url": "https://nstperfume.com/2026/12/16/costume-national-universal-vanilla-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-16T17:10:04.000Z",
-   "original": "Costume National Universal Vanilla ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Costume National Universal Vanilla ~ new fragrance",
-    "en": "Costume National Universal Vanilla ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance...",
-    "en": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance..."
-   }
-  },
-  {
-   "id": "n1256wqh",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUEzZ3pneDBzWWFaNE1UTHdmZUpmem10RWQ3ajVzN1FFYzZod1FEakZGVGFkWVZpZWREdFBqRVhrUENTWnJNUVdrOVVGN19HMUJrYk1uUFRLZHljcm4zYUVOWFlhSlB2eVRhX0EwQnpJNTItUnBCNnZsSzQ4Z2lUVWRNbnY2SkZOUWc?oc=5",
-   "source": "Magzter",
-   "publishedAt": "2026-12-16T16:35:17.000Z",
-   "original": "When art meets fragrance | Manila Bulletin - newspaper",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "When art meets fragrance | Manila Bulletin - newspaper",
-    "en": "When art meets fragrance | Manila Bulletin - newspaper"
-   },
-   "summary": {
-    "ar": "When art meets fragrance | Manila Bulletin - newspaper",
-    "en": "When art meets fragrance | Manila Bulletin - newspaper"
-   }
-  },
-  {
-   "id": "np0zn6h",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB1SVpkdFJ1WGxwM0pEdS15UGlkRmM1RzkxdmNBcDBSY0dWdExMdUlvVmF4RVRUR0tEQnRCWlhiQWMydXJRZWpKSmstVXlYczI0TURrQXNFX1pvOC1rMmh6SEp0d0lRLURYLVJMN1FjcjBISGxoQzBaZ0pHSkdaMVE2djhuVm5Ka1pGb0ZiVWxKRng2TlAxRVhGLTJHUQ?oc=5",
-   "source": "FashionNetwork France",
-   "publishedAt": "2026-12-16T16:21:58.000Z",
-   "original": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL",
-    "en": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL"
-   },
-   "summary": {
-    "ar": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL",
-    "en": "Parfumerie: Ode, un nouvel acteur aux ambitions XXL"
-   }
-  },
-  {
-   "id": "n1sstp2l",
-   "url": "https://nstperfume.com/2026/12/16/wednesday-scent-of-the-day-12-16-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-16T16:20:37.000Z",
-   "original": "Wednesday scent of the day 12/16",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Wednesday scent of the day 12/16",
-    "en": "Wednesday scent of the day 12/16"
-   },
-   "summary": {
-    "ar": "It's Hump Day and Jane Austen’s birthday . What fragrance are you wearing? I'm wearing Hermès L'Ambre des Merveilles , because Kris wore it yesterday. Reminder: on 12/18, we're doing Best of 2026...",
-    "en": "It's Hump Day and Jane Austen’s birthday . What fragrance are you wearing? I'm wearing Hermès L'Ambre des Merveilles , because Kris wore it yesterday. Reminder: on 12/18, we're doing Best of 2026..."
-   }
-  },
-  {
-   "id": "n17gp2yv",
-   "url": "https://nstperfume.com/2026/12/16/the-scents-dont-always-quite-match-the-art/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-16T16:10:29.000Z",
-   "original": "The scents don’t always quite match the art",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The scents don’t always quite match the art",
-    "en": "The scents don’t always quite match the art"
-   },
-   "summary": {
-    "ar": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]",
-    "en": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]"
-   }
-  },
-  {
-   "id": "nbqrnwc",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYXB3eFpXX0tLRWY4VmZha0RRTXdBcl9qSjBHZ2dIR1JYTFRyNmNqeEI3aFdpSVltVmdMcUQwYTJXNUhjSW5zeU1WY2t0aWNMY092WlVvcERsN2NCMzdxMXpZNUU0Zm9ESmdDanZibVB3Vy1jbHV5WkdqSkY5VGg0V1d4Qi1saXp3ZjRXZGxWdFdjbnYzTFg3ckdjT09aNHZmMlVSZGpiei1DUVpfdlBRQXltclFLTEJBOUlLM2VkdXU3bENmbHVhUjJ3a2RYZk9jVHdXbUNvWHpNdmNiR1FrVDVoSnFGMFU0REl3UmJYUQ?oc=5",
-   "source": "Femme Actuelle",
-   "publishedAt": "2026-12-16T14:06:41.000Z",
-   "original": "Voici le parfum préféré de Shana Mendes (Miss France 2027), un grand classique de la parfumerie qu’elle ne quitte plus",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Voici le parfum préféré de Shana Mendes (Miss France 2027), un grand classique de la parfumerie qu’elle ne quitte plus",
-    "en": "Voici le parfum préféré de Shana Mendes (Miss France 2027), un grand classique de la parfumerie qu’elle ne quitte plus"
-   },
-   "summary": {
-    "ar": "Voici le parfum préféré de Shana Mendes (Miss France 2027), un grand classique de la parfumerie qu’elle ne quitte plus",
-    "en": "Voici le parfum préféré de Shana Mendes (Miss France 2027), un grand classique de la parfumerie qu’elle ne quitte plus"
-   }
-  },
-  {
-   "id": "n1eooo6g",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR215emV2Y0xFay1iZlR3czVVemhhMVQxUTViYWxwNWFESFVDam43VnhWVzdMSUtEX29JLW14ck5DcDh4YlVIY2VEcHpWdjNBaDFPYTR1TnZOaTZSZllXdU1nVDJ0S0dYRUMxOGRqbFF6TmNCTXJ0MFJoNEUtM3B1VjdxOGQtNjE4Y245a0VpVmtRRG9PQlB2WFIwWFJKM3FVWTBmUWN5OGc2UGNzM3NGQmMyS29LZw?oc=5",
-   "source": "Le Point",
-   "publishedAt": "2026-12-16T14:03:22.000Z",
-   "original": "URBANBEAST : le parfum comme rituel de conquête masculine",
-   "lang": "fr",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "URBANBEAST : le parfum comme rituel de conquête masculine",
-    "en": "URBANBEAST : le parfum comme rituel de conquête masculine"
-   },
-   "summary": {
-    "ar": "URBANBEAST : le parfum comme rituel de conquête masculine",
-    "en": "URBANBEAST : le parfum comme rituel de conquête masculine"
-   }
-  },
-  {
-   "id": "nybyucb",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzVPaTVZSGFiSUp1Yko5Qzl0anE5QTEwNHduaEh3RHp4MWdFY1JQc0IySmRNdmNWSUNlQnppaVgxcWhrTkJyTHdHdG5DdUFhOU1EbGYwU1lYeklmYnhyeGx3c09UM2lfY2JLeDdwd3htTW5fOE52N0tpVVRrRE0zUGxPdG9DVUVwNlc5X3B3TDJiR1FJM01seEd2RkpzaXBwZVpZVy1PMVZwcDJYZnF2YUkwNEV6SnhSUWkyWmVra1h5YWFVd0F6N0NXU2w3bzZT?oc=5",
-   "source": "Mashable India",
-   "publishedAt": "2026-12-16T13:03:14.000Z",
-   "original": "‘The Dubai Journey’ Ep 45: Meet Yusuf Bhai, The Man Who Bottles Memories And Dubai’s Signature Scents",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "‘The Dubai Journey’ Ep 45: Meet Yusuf Bhai, The Man Who Bottles Memories And Dubai’s Signature Scents",
-    "en": "‘The Dubai Journey’ Ep 45: Meet Yusuf Bhai, The Man Who Bottles Memories And Dubai’s Signature Scents"
-   },
-   "summary": {
-    "ar": "‘The Dubai Journey’ Ep 45: Meet Yusuf Bhai, The Man Who Bottles Memories And Dubai’s Signature Scents",
-    "en": "‘The Dubai Journey’ Ep 45: Meet Yusuf Bhai, The Man Who Bottles Memories And Dubai’s Signature Scents"
-   }
-  },
-  {
-   "id": "n1wr5goj",
-   "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPTDJzcHQzenFPUjR2U2R1eHBaTl92SzdHYU81QWVBSVZUUVpyOHZpTTgzVVRsbXBZTkJSVkpydGJpYUpKRUp0QkpGYUdpOFFON2FJcGdSbnV0RWViSW9Oa21mX1ZqT05BSjN6bHU2SEVKczhBSVZkLVlqY28wNk5SY0VoSGZVZ1k1Zkk5TDlsR29BTGd6TWRHZElYZ203VllqdllTMHNOWG9CTjJGUHhZci0yWlZVZW1jTTRVSlBySS1wVlBYM1FmRGpKXzRpejBKZkROWXNFVkpfeEtHOXlxOEpnT2N1NGNZOVpvWWlYQWNNTGgzU2tXdEVGQnNRRlVJRThnbzR0c1ViU19YekhsUDdVZk5qQzFaYUp4dndfLWNtc0pKQ1FsaU5rRnFNOVl1SGhMQTBPblg2RnlEdnpUaXBEVV96ZUNYdGZLUnJ0SmQyWG5NaThIdlRvSlFyc1VmODJEN1dpTGxlRThJN2RwYUo0Z3B4RTI3b1g0VzRUbEJWOXd3VjlHaUVmWlowYW5KajJhN3lqNm0yMjdsTkhkUkhOemtoOTYxc3BnSjZPS0gwUV9FOW52MDVsaDlpOXVfVDAwbk5qeEd5YV9TdEFFQ3hxVmZmR0dGWml4UEdJR3Zuc0diNG1rWFVoNVJmb3NpUWx2MW1RZkhlTklKV25IbDZ2ZGFsa0hldmlnSGVvLTlNQ3Fpa1pEa3ExdG9seTE2eUd6ajRZTTlYVENoSHFMa0lqX1lCNXRnZmFiM3VzRGc2OW1DVkR0UHZtMURWUQ?oc=5",
-   "source": "بوابة الفتح",
-   "publishedAt": "2026-12-16T12:38:25.000Z",
-   "original": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
-    "en": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب"
-   },
-   "summary": {
-    "ar": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
-    "en": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب"
-   }
-  },
-  {
-   "id": "nmczo1c",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85cXVVRjA4R1ZaYW9CdkNzSnZ4eHlEQUV3X2dUZzZpbDhDU0E5UlJxejlRb0lORi1VVXBSdXR5YkJrVTJpNTl2N3BOVU54Vld3dUNLbVRpaHVvNEhjdTM0eHA3Z0luSDh3c2NidGdXaV9IMkRtajRhekhB?oc=5",
-   "source": "Who What Wear",
-   "publishedAt": "2026-12-16T12:00:00.000Z",
-   "original": "Warm, Indulgent, and Slightly Spicy—This Unexpected Fragrance Note Is Perfect for Cozy Winter Nights",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Warm, Indulgent, and Slightly Spicy—This Unexpected Fragrance Note Is Perfect for Cozy Winter Nights",
-    "en": "Warm, Indulgent, and Slightly Spicy—This Unexpected Fragrance Note Is Perfect for Cozy Winter Nights"
-   },
-   "summary": {
-    "ar": "Warm, Indulgent, and Slightly Spicy—This Unexpected Fragrance Note Is Perfect for Cozy Winter Nights",
-    "en": "Warm, Indulgent, and Slightly Spicy—This Unexpected Fragrance Note Is Perfect for Cozy Winter Nights"
-   }
-  },
-  {
-   "id": "n1sk2dgv",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQTNaSFJTdGZVQTJ4QkRzTnoyN0QtR3F1MlRHdEU2QmJhaXpPX3BySlZnWjk0TzlURlB1ZFptXzlqOXZ3c01nQm9ZV1VXdjRqbi1VbzFXaElUT3NfaGkyLTkwSmllZUgtT0tKaHI3UVFVVkdIR1A5N0YyT0lyRUc2SkZWa2Fya2NqbDExMkluMG1VSGgzRnRBYXhXdUFiWUtYVHgwZHZ2cWxwNWxYakx3?oc=5",
-   "source": "Daily Mail",
-   "publishedAt": "2026-12-16T11:48:33.000Z",
-   "original": "AFL player Bailey Smith makes career pivot into beauty industry as he launches his own perfume after landing TV gig",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "AFL player Bailey Smith makes career pivot into beauty industry as he launches his own perfume after landing TV gig",
-    "en": "AFL player Bailey Smith makes career pivot into beauty industry as he launches his own perfume after landing TV gig"
-   },
-   "summary": {
-    "ar": "AFL player Bailey Smith makes career pivot into beauty industry as he launches his own perfume after landing TV gig",
-    "en": "AFL player Bailey Smith makes career pivot into beauty industry as he launches his own perfume after landing TV gig"
-   }
-  },
-  {
-   "id": "nwf8owq",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uSDhsMFpTcVFQRXM3aVJWYXVwajhLUTRFS3NHUS1sRFFDcU1GeUgwczMzZzU3UVlsb3lxZnVIdDBYeXRfR1Q3dTItNlNyMmpwcTVoWUVqR0owMkFlRU5tTU9wbUVYdGtZc0Vrc2ItOGUxYXNRNDFF?oc=5",
-   "source": "365 Retail",
-   "publishedAt": "2026-12-16T11:19:13.000Z",
-   "original": "Oriflame Completes Top Scents With Prima Vanilla and Moon Mood",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Oriflame Completes Top Scents With Prima Vanilla and Moon Mood",
-    "en": "Oriflame Completes Top Scents With Prima Vanilla and Moon Mood"
-   },
-   "summary": {
-    "ar": "Oriflame Completes Top Scents With Prima Vanilla and Moon Mood",
-    "en": "Oriflame Completes Top Scents With Prima Vanilla and Moon Mood"
-   }
-  },
-  {
-   "id": "n1sc37oy",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnJXX1BVR1I3UXVaNUlwNm91c3MwVFRLcGpUZE9zSUlxR2lDNGdBOG1WcGVqMHRTZ3BjMGtrNWpYd2I0S1dWV3dJd3Q2RFpBZ3lNaVRHcmhLQkhGVTlHYTlQREFCT1QwYm42T0V4UW5NU1Z3cmFvOS1pLXdwY2QxWmpnZC00TDBqNlZNNnVETXo4ekZ1X0hESE52Z2dNUHJ1ekE?oc=5",
-   "source": "Retail Times",
-   "publishedAt": "2026-12-16T11:15:53.000Z",
-   "original": "The Perfume Shop announces winners of the 15th Annual Love Perfume Awards",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "The Perfume Shop announces winners of the 15th Annual Love Perfume Awards",
-    "en": "The Perfume Shop announces winners of the 15th Annual Love Perfume Awards"
-   },
-   "summary": {
-    "ar": "The Perfume Shop announces winners of the 15th Annual Love Perfume Awards",
-    "en": "The Perfume Shop announces winners of the 15th Annual Love Perfume Awards"
-   }
-  },
-  {
-   "id": "n1xnm86o",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE81RjFoRThMcF9ETEZfWGI2Tjc1V0VTeGhOOTlvelhpMDlSbm5hSnZCamNzUzVtVUY5eThGWHM4VGZtYUJM?oc=5",
-   "source": "جريدة الدستور",
-   "publishedAt": "2026-12-16T11:05:09.000Z",
-   "original": "نصير نصير شمة: بيت العود بالقاهرة أطلق تجربة امتدت لـ 5 دول عربية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "نصير نصير شمة: بيت العود بالقاهرة أطلق تجربة امتدت لـ 5 دول عربية",
-    "en": "نصير نصير شمة: بيت العود بالقاهرة أطلق تجربة امتدت لـ 5 دول عربية"
-   },
-   "summary": {
-    "ar": "نصير نصير شمة: بيت العود بالقاهرة أطلق تجربة امتدت لـ 5 دول عربية",
-    "en": "نصير نصير شمة: بيت العود بالقاهرة أطلق تجربة امتدت لـ 5 دول عربية"
-   }
-  },
-  {
-   "id": "n1pf95yt",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxONFhSVWQyamI0RkpIdkdQV2FFMkdBMG80Y25ldVRFWVdodUxPdXV5ZmJaMDF5RXVXaXB3eEFFNmQtZS1DTVd3Q2pTa1ZsMVkwendDaS1fakdiS1NHRHRienBWaEx4bEJvZDhZNnZlMlpCUF8yY1psRWxKNXdvNDJ2V1ViZlQzUnBMMHNTNVJyeEdoaEloaXM0NFlZVHJoYXJMM2tQU2gwQmkxMlVsUUNNQXNUSWZRZDgtU1d0T1BvQnZlbEszUmhXcXVfZFlLMmdaS3hnSGNjMkZxSGh5QXMzUmU1a3dSMW9WOXEzTWVWcVNxZkVYcndWLUw1TFQ0SV9TRXIwdVViUi05WkpyTzRhM2lOM0VrS2JZNnNWN3lYc0U4bHdsaHpJejJiOTdodnd3U2xkdHhQSUNxR0x5MkJlQXVnZmNwVkk?oc=5",
-   "source": "اليوم السابع",
-   "publishedAt": "2026-12-16T10:55:00.000Z",
-   "original": "احتفالية مرور 28 عامًا على بيت العود",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "احتفالية مرور 28 عامًا على بيت العود",
-    "en": "احتفالية مرور 28 عامًا على بيت العود"
-   },
-   "summary": {
-    "ar": "احتفالية مرور 28 عامًا على بيت العود",
-    "en": "احتفالية مرور 28 عامًا على بيت العود"
    }
   }
  ]
