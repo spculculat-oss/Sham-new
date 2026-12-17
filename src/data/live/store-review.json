@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T19:16:54.891Z",
+ "updatedAt": "2026-12-17T23:52:16.886Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-17T19:16:26.173Z",
+  "at": "2026-12-17T23:51:48.263Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2730,
+   "median": 2725,
    "max": 7970,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 28746
+  "durationMs": 28644
  },
  "items": [
   {
@@ -2186,7 +2186,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/blush-amber-100ml-by-grandeur-185.html"
   },
