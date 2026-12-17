@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T23:14:51.220Z",
+ "updatedAt": "2026-12-17T06:33:35.472Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-16T23:14:19.594Z",
+  "at": "2026-12-17T06:32:58.781Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.978,
+    "rate": 12.9693,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.978,
+  "rate": 12.9693,
   "prices": {
    "count": 1063,
    "min": 515,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 31645
+  "durationMs": 36723
  },
  "items": [
   {
@@ -11264,7 +11264,8 @@
    "name": "Elixir by Rayhaan 100ml Eau de Parfum for Men",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/elixir-by-rayhaan-100ml-eau-de-parfum-for-men-1001.html"
   },
