@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T19:42:26.723Z",
- "nextReviewAt": "2026-12-18T07:42:26.723Z",
+ "updatedAt": "2026-12-18T09:28:03.550Z",
+ "nextReviewAt": "2026-12-18T21:28:03.550Z",
  "intervalHours": 12,
- "summaryAr": "أدوات تحتاج متابعة: نشرة شاهين للأخبار الحقيقية، مستشار التسوق «اسأل شاهين» في المتجر.",
- "overall": 9.2,
+ "summaryAr": "أدوات تحتاج متابعة: نشرة شاهين للأخبار الحقيقية.",
+ "overall": 9.5,
  "tools": {
   "shaheen_chat": {
    "nameAr": "شات الخبير شاهين والوكيل البرمجي",
@@ -12,37 +12,33 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
-     "question": "What fixative works best for a citrus cologne, and at what percentage?",
-     "excerpt": "Citrus colognes evaporate very quickly because top notes are light and volatile. The best fixatives for them are heavy, clean base notes that anchor the citrus without overpowering it, such as **Ambrettolide** (a clean, subtle musk) or **Iso E Super** (which adds soft woods and radiance), and occasi",
-     "ms": 3010,
+     "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
+     "excerpt": "إليك مقترح تجريبي لعطر شرقي بلمسة فخمة من العود والورد بحجم 50 مل وبتركيز ماء عطور (EDP) بنسبة 20 بالمئة:\n\n### نسب التركيبة للزجاجة (50 مل - EDP 20%)\n- كمية الزيت العطري = 10 مل (20 بالمئة)\n- كمية الكحول (96 بالمئة) = 40 مل (80 بالمئة)\n\n### هرم النوتات العطرية (مجموع الزيت 100 بالمئة)\n- الورد الطائف",
+     "ms": 7370,
      "ok": true,
      "findings": []
     },
     {
-     "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-     "excerpt": "حساب التكلفة الإجمالية لـ 100 زجاجة بحجم 50 مل وتركيز 20% بيتم كالتالي:\n\n- كمية الزيت للزجاجة الواحدة = 50 × 20 ÷ 100 = 10 مل\n- تكلفة الزيت للزجاجة الواحدة = 10 × 3 = ‏0.56 US$\n- كمية الكحول للزجاجة الواحدة = 50 - 10 = 40 مل\n- تكلفة الكحول للزجاجة الواحدة = 40 × 0.2 = ‏0.15 US$\n- تكلفة الزجاجة الواح",
-     "ms": 3268,
+     "question": "عايز أخفف كحول 96% إلى 80% وأعمل منه 500 مل، أحط كام مية؟",
+     "excerpt": "تحط 166.6 مل مية تقريباً على 333.4 مل من الكحول.\n\nطريقة الحساب:\nكمية الكحول = 500 × 80 ÷ 96 ≈ 333.4 مل.\nكمية المية = 500 - 333.4 = 166.6 مل.",
+     "ms": 1282,
      "ok": true,
      "findings": []
     },
     {
-     "question": "ايه أفضل خلطة شتوية دافية؟",
-     "excerpt": "أحلى خلطة شتوية دافية تجمع بين فخامة العود ودفء العنبر ولمسة بخور ناعمة تملى المكان هيبة وقعدة حلوة، وده مقترح تجريبي بحجم 50 مل بتركيز 20% يناسب السهرات والأجواء الباردة:\n\n### مقترح عطر \"دفء الشتاء\" (50 مل، EDP 20%)\n\n- كمية الزيت العطري الإجمالية = 10 مل (تتوزع على النوتات تحت)\n- كمية الكحول (96%) ",
-     "ms": 9547,
+     "question": "كم يوم أعتق عطر فيه مسك وعنبر وعود؟",
+     "excerpt": "عطر فيه مسك وعنبر وعود محتاج تعتيق من 4 إلى 6 أسابيع تقريباً علشان المكونات الثقيلة دي تمتزج كويس وتديك الريحة العميقَة المتوازنة.\n\nعشان تظبط الموضوع ده صح، خلّي الزجاجة في مكان مظلم وبارد، وهزها خفيف أول أسبوعين.",
+     "ms": 4111,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -158,6 +154,10 @@
     {
      "at": "2026-12-17T19:42:26.723Z",
      "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
+     "score": 10
     }
    ],
    "guidance": {
@@ -178,37 +178,33 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
-     "question": "عندكم عطور عود؟",
-     "excerpt": "من كتالوج المتجر (بنشحن لأي دولة، والسعر بيظهرلك بعملة بلدك في صفحة الدفع):\n• دهن العود أبييض (Afnan Perfumes) — ‏16.50 US$\n• باريس عود (Afnan Perfumes) — ‏21 US$\n• أبييض مخلط (Afnan Perfumes) — ‏21 US$\n• بديع العود 50 مل (Ard Al Zaafaran) — 50 ml — ‏22 US$\nدوس «افتح الصفحة» تحت تشوف التفاصيل والصور",
-     "ms": 13336,
+     "question": "ايه آخر أخبار العطور؟",
+     "excerpt": "من قاعدة معرفة شام:\n• أخبار العطور: نشرة أخبار وصيحات من عالم العطور بيجمعها «الخبير شاهين» من مصادر عامة مع ذكر المصدر. واجهة مجلة شام بتعرض الخبر الرئيسي وآخر العناوين بروابط لمصادرها. اختَر «آخر العناوين» للبحث في المصادر أو صفّي تقارير شام حسب الموضوع واحفظها على جهازك. افتح تقريرًا لنقل مكوّن ل",
+     "ms": 13299,
      "ok": true,
      "findings": []
     },
     {
-     "question": "ايه الفرق بين EDP و EDT؟",
-     "excerpt": "من قاعدة معرفة شام:\n• فروق تراكيز العطور: البارفان، أو دي بارفان، وتواليت وكولونيا: ثم (Eau de Toilette - EDT) بتركيز بين 5% إلى 15% وثبات يتراوح بين 4 إلى 6 ساعات. وأخيراً (Eau de Cologne - EDC) بتركيز خفيف بين 2% إلى 4% وثبات قصير لا يتعدى ساعتين إلى 3 ساعات. هذه النسب تعتبر مؤشرات معيارية عامة ول",
-     "ms": 12098,
+     "question": "عايز أكلم حد من فريق شام",
+     "excerpt": "حوّلت محادثتك لفريق شام 🙋 هيشوفوها ويردوا هنا في نفس المحادثة. ولو حابب يتواصلوا معاك بالتليفون أو الإيميل، املأ الاستمارة.",
+     "ms": 12199,
      "ok": true,
      "findings": []
     },
     {
-     "question": "How can I track my order?",
-     "excerpt": "From the store catalogue (we ship worldwide; prices show in your currency at checkout):\n• Sacred Order by Bujairami 100ml Extrait de Parfum (Bujairami) — 100 ml — US$130 — out of stock\nPress “Open page” below for details and photos, and to add to the cart.\nBuying and payment happen on the store page",
-     "ms": 12128,
+     "question": "ايه الخدمات اللي عندكم؟",
+     "excerpt": "أهلاً بحضرتك! خدمات منصة شام المتاحة:\n\n1. **المتجر:** عطور جاهزة، زيوت عطرية، مواد خام، وعبوات مع تتبّع الطلبات.\n2. **أدوات المنصة والحاسبات:** حاسبات التركيز، الهرم العطري، تخفيف الكحول، التكاليف، ومحاكي التعتيق والمكتبات.\n3. **تركيب عطر مخصص:** تصميم عطر خاص بذوقك وميزانيتك بعد عرض سعر رسمي.\n4. **",
+     "ms": 8675,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -323,6 +319,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 10
     }
    ],
@@ -344,23 +344,19 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
      "question": "GET /api/news (مقالات اليوم)",
      "excerpt": "## Interparfums ترفع توقعات عام 2026 وتتوقع تسارع النمو في 2027\nأعلنت مجموعة Interparfums المالكة لتراخيص علامات عالمية مثل Jimmy Choo وMontblanc عن تعديل طفيف وزيادة في توقعاتها المالية لعام 2026 مع ترقب نمو قوي وقائمة إطلاقات جديدة في 2027.\nأعلنت مجموعة Interparfums المالكة لتراخيص علامات عالمية م",
-     "ms": 343,
+     "ms": 378,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -475,6 +471,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 10
     }
    ],
@@ -486,7 +486,7 @@
    "autoScore": 6,
    "judged": false,
    "status": "warn",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [
     "آخر نشرة بلا ملخصات شاهين (عناوين فقط)",
@@ -495,7 +495,7 @@
    "samples": [
     {
      "question": "آخر نشرة (30 خبر، منذ 0 ساعة)",
-     "excerpt": "- Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts (Sortir à Paris)\n  Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts\n- Pouchard Paris : une parfumerie insolite qui explore l'histoire du parfum et les métiers ",
+     "excerpt": "- Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway (CaFleureBon)\n  Rania J Bois Toubkal is the first fragrance in Rania Jouaneh's new Fusion Collection and nods to the mountain it shares its name with. The post Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collec",
      "ms": 0,
      "ok": true,
      "findings": [
@@ -505,10 +505,6 @@
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 6
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 9
@@ -623,6 +619,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 6
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 6
     }
    ],
@@ -634,23 +634,19 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
      "question": "أحدث الدروس (22 درس)",
-     "excerpt": "## سلامة العطور: الحساسية ومعايير IFRA\nالسلامة أولاً في صناعة العطور. 1. معايير IFRA (المنظمة الدولية للعطور): تحدد النسب الآمنة للمكونات لتجنب الحساسية والتهيج. 2. اختبار الحساسية: ضع قطرة من العطر المخفف على الكوع الداخلي وانتظر 24 ساعة للتأكد من عدم وجود تفاعل تحسسي. 3. المواد المسببة للتحسس الشا",
+     "excerpt": "## أشهر المواد الخام العطرية واستخداماتها\nإليك أهم المواد الخام في صناعة العطور: 1. الورد الطائفي: يتميز بعبق زهري عميق وفخم، يمنح العطور طابعاً ملكياً شرقياً. 2. الياسمين: زهرة بيضاء غنية، تضفي دفئاً وإثارة في قلب العطور الزهرية. 3. الفانيليا: مستخلص حلاوة دافئة وثابتة تُستخدم كقاعدة تمنح الجاذبية ",
      "ms": 0,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -765,6 +761,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 10
     }
    ],
@@ -776,30 +776,26 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
      "question": "صور: agarwood",
      "excerpt": "Agarwood top grade · Highend Agarwood Kyara · Stamp of India Colnect Agarwood Perfume · Infected Agarwood Aquilaria Malaysia",
-     "ms": 3900,
+     "ms": 775,
      "ok": true,
      "findings": []
     },
     {
      "question": "خريطة: Grasse, France",
      "excerpt": "Grasse, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, France (43.6589, 6.92391)",
-     "ms": 650,
+     "ms": 598,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -914,6 +910,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 10
     }
    ],
@@ -921,42 +921,30 @@
   },
   "store_advisor": {
    "nameAr": "مستشار التسوق «اسأل شاهين» في المتجر",
-   "score": 7,
-   "autoScore": 7.5,
+   "score": 10,
+   "autoScore": 10,
    "judged": false,
-   "status": "warn",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "status": "ok",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
-   "issues": [
-    "لم يرشّح أي منتج",
-    "الرد من الفلتر المحلي فقط (المحركات لم ترد)"
-   ],
+   "issues": [],
    "samples": [
     {
-     "question": "عود ثابت للسهرات تحت 300 جنيه",
-     "excerpt": "مش لاقي تطابق دقيق، دي أعلى العطور تقييماً — شاهين بيدوّر لك…",
-     "ms": 22696,
+     "question": "حاجة شبه سوفاج",
+     "excerpt": "أهلاً بك! إذا كنت تبحث عن طابع ديور سوفاج المنعش والحار المعتمد على الأمبروكسان والحمضيات والتوابل، فهذه أفضل الخيارات المتاحة لدينا التي تدور في نفس الفلك العطري الجذاب.\n- AFN-1137: أقرب بديل مباشر لخط سوفاج بفضل ارتكازه على الأمبروكسان مع نوتات التوابل المنعشة والأخشاب.\n- RAS-087: يقدم نفس الأجواء",
+     "ms": 21352,
      "ok": true,
-     "findings": [
-      "لم يرشّح أي منتج",
-      "الرد من الفلتر المحلي فقط (المحركات لم ترد)"
-     ]
+     "findings": []
     },
     {
-     "question": "عطر منعش للجنسين للاستخدام اليومي",
-     "excerpt": "ترشيحات سريعة من المتجر — شاهين بيراجعها لك…\n- IMP-1181: مناسب لـللجنسين · طابع منعش · مناسب لـيومي\n- ARD-474: مناسب لـللجنسين · طابع منعش · مناسب لـيومي\n- IMP-1207: مناسب لـللجنسين · طابع منعش · مناسب لـيومي\n- IMP-1182: مناسب لـللجنسين · طابع منعش · مناسب لـيومي",
-     "ms": 22324,
+     "question": "A sweet vanilla perfume for winter evenings",
+     "excerpt": "Hello! As Shaheen, your fragrance expert at Sham Store, I used AI to match your preference for sweet vanilla and winter evenings with these cozy top picks based on verified notes and seasonal traits.\n- ALR-108: Choco Musk features rich vanilla and chocolate notes, making it an affordable, sweet choi",
+     "ms": 1950,
      "ok": true,
-     "findings": [
-      "الرد من الفلتر المحلي فقط (المحركات لم ترد)"
-     ]
+     "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 7
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -1072,6 +1060,10 @@
     {
      "at": "2026-12-17T19:42:26.723Z",
      "score": 7
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
+     "score": 10
     }
    ],
    "guidance": {
@@ -1092,7 +1084,7 @@
    "autoScore": 9,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [
     "836 منتج فيها ملاحظات بيانات للتاجر"
@@ -1100,7 +1092,7 @@
    "samples": [
     {
      "question": "كتالوج المتجر (52/1114 راجعها شاهين)",
-     "excerpt": "## SHM-028 عطر خليفة\nعطر يفوح بالفخامة والسيادة بتركيبة عطرية قوية ومميزة. يمنحك حضوراً طاغياً يعكس الشخصية القيادية.\nالعائلة: oriental/oud — النوتات: \n\n## SHM-029 عطر رقم 5\nعطر كلاسيكي يجسد الأناقة والأنوثة في كل رشة. يمنحك شعوراً بالتميز والجاذبية التي تلفت الأنظار.\nالعائلة: floral/powdery — النوت",
+     "excerpt": "## SHM-031 عطر وادي\nعطر يعكس قوة الطبيعة وجمالها في مزيج عطري متناغم. يضفي لمسة من الثقة والتميز على إطلالتك الرجالية.\nالعائلة: woody/fresh — النوتات: \n\n## SHM-032 عطر سما\nعطر يمنحك شعوراً بالانطلاق والحرية مع لمسات عطرية ناعمة. صُمم ليعبر عن شخصيتك المشرقة والمميزة.\nالعائلة: floral/fresh — النوتات:",
      "ms": 0,
      "ok": true,
      "findings": [
@@ -1109,10 +1101,6 @@
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 9
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 9
@@ -1227,6 +1215,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 9
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 9
     }
    ],
@@ -1248,23 +1240,19 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
      "question": "مستورد شاهين ومراجع الصفحات",
-     "excerpt": "1114 منتج (1063 مستورد): 0 سليم، 1114 بملاحظات، 0 مخفي.\nshamperfume: +0 جديد، 25 محدّث، 0 تعذر، 0 قرأها شاهين\nRAS-060 Hawas Nautilus by Rasasi 100ml EDP: وصف المورد قصير، المورد لم ينشر نوتات العطر\nRAS-061 Hawas Private Terra by Rasasi Extrait de Parfum 100ml: وصف المورد قصير، المورد لم ينشر نوتات ا",
+     "excerpt": "1114 منتج (1063 مستورد): 0 سليم، 1114 بملاحظات، 0 مخفي.\nshamperfume: +0 جديد، 25 محدّث، 0 تعذر، 0 قرأها شاهين\nRAS-063 Hawas Private Dulce by Rasasi Extrait de Parfum 100ml: وصف المورد قصير، المورد لم ينشر نوتات العطر، غير متوفر عند المورد\nRAS-064 Hawas Gold Digger by Rasasi 100ml EDP: وصف المورد قصي",
      "ms": 0,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -1380,6 +1368,10 @@
     {
      "at": "2026-12-17T19:42:26.723Z",
      "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
+     "score": 10
     }
    ],
    "lastEvent": "none"
@@ -1390,23 +1382,19 @@
    "autoScore": 10,
    "judged": false,
    "status": "ok",
-   "checkedAt": "2026-12-17T19:42:26.723Z",
+   "checkedAt": "2026-12-18T09:28:03.550Z",
    "strengths": [],
    "issues": [],
    "samples": [
     {
      "question": "GET /api/community/status (جاهزية ذكاء المجتمع)",
      "excerpt": "المجتمع مفعّل (postgres)",
-     "ms": 233,
+     "ms": 193,
      "ok": true,
      "findings": []
     }
    ],
    "history": [
-    {
-     "at": "2026-11-27T12:05:05.997Z",
-     "score": 10
-    },
     {
      "at": "2026-11-27T23:25:02.944Z",
      "score": 10
@@ -1521,6 +1509,10 @@
     },
     {
      "at": "2026-12-17T19:42:26.723Z",
+     "score": 10
+    },
+    {
+     "at": "2026-12-18T09:28:03.550Z",
      "score": 10
     }
    ],
