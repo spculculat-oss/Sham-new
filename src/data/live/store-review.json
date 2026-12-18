@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T23:52:16.886Z",
+ "updatedAt": "2026-12-18T05:52:30.474Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-17T23:51:48.263Z",
+  "at": "2026-12-18T05:51:58.153Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9693,
+    "rate": 12.9391,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9693,
+  "rate": 12.9391,
   "prices": {
    "count": 1063,
    "min": 515,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 28644
+  "durationMs": 32341
  },
  "items": [
   {
@@ -12111,7 +12111,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/one-pendora-scents-for-him-100-ml-for-men-1077.html"
   },
@@ -12155,8 +12156,7 @@
    "name": "Marj Perfume 100ml Lattafa Asdaaf Arabic For Women",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/marj-perfume-100ml-lattafa-asdaaf-arabic-for-women-1081.html"
   },
