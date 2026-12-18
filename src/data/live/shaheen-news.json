@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T09:27:17.471Z",
- "nextUpdateAt": "2026-12-18T21:27:17.471Z",
+ "updatedAt": "2026-12-18T19:42:34.236Z",
+ "nextUpdateAt": "2026-12-19T07:42:34.236Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,71 +14,439 @@
    "count": 7
   },
   {
+   "name": "Vietnam.vn",
+   "count": 4
+  },
+  {
    "name": "CaFleureBon",
-   "count": 6
+   "count": 2
   },
   {
    "name": "Cosmetics Business",
    "count": 2
   },
   {
-   "name": "Sortir à Paris",
-   "count": 2
-  },
-  {
-   "name": "elnabaa elwatany newspaper",
+   "name": "ACROFAN USA",
    "count": 1
   },
   {
-   "name": "الإذاعة الجزائرية |",
+   "name": "Forbes",
    "count": 1
   },
   {
-   "name": "elle.ch",
+   "name": "Lampoon Magazine",
    "count": 1
   },
   {
-   "name": "The Manila Times",
+   "name": "Cosmopolitan",
    "count": 1
   },
   {
-   "name": "Closer",
+   "name": "Howl.link",
    "count": 1
   },
   {
-   "name": "Mayer Brown",
+   "name": "Grazia Daily UK",
    "count": 1
   },
   {
-   "name": "Liverpool Echo",
+   "name": "صحيفة الخليج",
    "count": 1
   },
   {
-   "name": "Presse Agence",
+   "name": "Nez - le mouvement culturel olfactif",
    "count": 1
   },
   {
-   "name": "ELLE",
+   "name": "AOL.com",
    "count": 1
   },
   {
-   "name": "Marie Claire",
+   "name": "Style Rave",
    "count": 1
   },
   {
-   "name": "Global Travel Retail Magazine",
+   "name": "Les Inrockuptibles",
    "count": 1
   },
   {
-   "name": "Numéro Magazine",
+   "name": "Ahraminfo",
    "count": 1
   },
   {
-   "name": "Architectural Digest",
+   "name": "ANI News",
+   "count": 1
+  },
+  {
+   "name": "Bishop's Stortford Independent",
+   "count": 1
+  },
+  {
+   "name": "www.youlyou.com",
    "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1xp23xy",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGMUhSQU9NX29ZNXduNDZ6Tk1selN4RERUcFdhR1dkdTd4SDlSMmhNcUw4Mk5WNllDNWg1amJILVJPbURqUlpqU3k1NDV5QlhqX2g0TTgxMndoeHNP?oc=5",
+   "source": "ACROFAN USA",
+   "publishedAt": "2026-12-18T18:51:50.000Z",
+   "original": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
+    "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
+   },
+   "summary": {
+    "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
+    "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
+   }
+  },
+  {
+   "id": "ntxk0ns",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGJRaGFjQTdiR2QwRTJOSEo2M0V2ZWlaU2ZpQXBTVDg3dzRVVmhhc2FxcENOSlRlWk45dzJES2hVcXI3TDM3RUltc21uQ0xwMkhENkkwSWVUc2xMRXpJdTZTT3FaM3kxWmF1WC1ZeW4yc1ZmMkMyV1RrR01COGhsUzFMamlGOWJxZ04wcHk3VWltVlU4Tl9kc3BFdWpYQVBjX2trNzVOMWR2aXU1WF9Bc0o4bzVlcFk5N0JVZjZHMm5iUm9XaUhNNWtQaw?oc=5",
+   "source": "Forbes",
+   "publishedAt": "2026-12-18T18:46:31.000Z",
+   "original": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
+    "en": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat"
+   },
+   "summary": {
+    "ar": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
+    "en": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat"
+   }
+  },
+  {
+   "id": "nxejtzy",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmY1NnQyc0Zwc0RfbGxtNU9fVU9kTDNXbUFjVWR5TGNuTWxOd2JkcWNFR1MwdVJ5bHYwLXhaZVA2UnhHS1lGcWttZ1Nxcl9TcXdxWnF5cnNRLVFSM2lFZG9mZmg1NEtGUHpSOU5JYTdGdlp3RnZFMlk1cXF2Q0NfR21fZUI1c1ZYalNGYzhGX2E2NlJnb3RTRkJTUFNSbTdqcTcwaE9Id2Z2aklCNENuT0FpMlplZTBxVWhRckctNGZ5QW8?oc=5",
+   "source": "Lampoon Magazine",
+   "publishedAt": "2026-12-18T17:32:24.000Z",
+   "original": "Śasva Parfums, Indian material culture translated into contemporary perfumery",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Śasva Parfums, Indian material culture translated into contemporary perfumery",
+    "en": "Śasva Parfums, Indian material culture translated into contemporary perfumery"
+   },
+   "summary": {
+    "ar": "Śasva Parfums, Indian material culture translated into contemporary perfumery",
+    "en": "Śasva Parfums, Indian material culture translated into contemporary perfumery"
+   }
+  },
+  {
+   "id": "n9vl9ns",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHBLOFQzdWtnUzdmZzlNeU16cWYwSy1sSTdmOER2TGdTSTZCT3o1QjhkcGU4R3duLVBCZWRkd2VvSHNic2s3VTlPOHN0VWJRZGx0RG9mX2xNQUNUUThuUTZ0WllNT0NOS1VLN1A1ZkRYT0NxSXU1clNWT0ZfZHVrQm5DVk5ZVkRDelpwR2lBZzRBNk1QeFRHcU4xdjNRUQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-18T17:32:01.000Z",
+   "original": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال.",
+    "en": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال."
+   },
+   "summary": {
+    "ar": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال.",
+    "en": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال."
+   }
+  },
+  {
+   "id": "n1iele0x",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUJ6dS1aSmRTdXh4bEdUNFhzX2ZkX2lwUWZMYlE5LUd5cENuc3J6NElTMW4xcS1vQzZfWmRJc19mdzI4WXFtbEZkSUdiS3dBX3dELWh0NW9xUW9KQ0NJalh2MzZUWFYtZEZpTndxYnU1ZDUzTURTODZuSlplOGJ6NnJmS1U5YVRD?oc=5",
+   "source": "Cosmopolitan",
+   "publishedAt": "2026-12-18T16:55:03.000Z",
+   "original": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles",
+    "en": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles"
+   },
+   "summary": {
+    "ar": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles",
+    "en": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles"
+   }
+  },
+  {
+   "id": "no4jyad",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80TmZTN3c0N0dMM25wV1o2UTl3LXFzcEVDcW1zZHRFSUhNMkx2bnpaRVZrQjFHQkpQNS1v?oc=5",
+   "source": "Howl.link",
+   "publishedAt": "2026-12-18T16:25:28.000Z",
+   "original": "مهابة العود",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مهابة العود",
+    "en": "مهابة العود"
+   },
+   "summary": {
+    "ar": "مهابة العود",
+    "en": "مهابة العود"
+   }
+  },
+  {
+   "id": "nktmbj7",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUczRVNWSUpYazlneUF1RkV1bDdPTkFYVUl3d0lKYmxvQnI2UTN1QTdMb0R3RjJZZ0JvYkFzUnVHcVoyZmoxMlpVRGkwSC1aVWRPN2tUT1dOWEhoVEJrQ2Y2TlhQRG5COXBIUXdaTk45U2JnQVNzeTRHVE11eGpOdEctbw?oc=5",
+   "source": "Grazia Daily UK",
+   "publishedAt": "2026-12-18T16:01:55.000Z",
+   "original": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter",
+    "en": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter"
+   },
+   "summary": {
+    "ar": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter",
+    "en": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter"
+   }
+  },
+  {
+   "id": "nrf8fl3",
+   "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxONEprSGs0Uk5kcjhvQjJfSGhCcVc1bzVOcF8yRmljNWtQN0pmeUtIVm5wc29XbmZxYnRfdVJtajJBNHg1d0VWNXkyUDdoR1FRSDhodFlGVGo3c0s0WkJjNVFKX0NTLWdJeHpqQTc5Y0xLZHhhMkQ1OGJIajVTdG1aLWNreHA3ZGpfNUFWNTkwNGg3NFZiTzdkYXZ5c3I2M2lPVnNSRnZBdlZqYUJxTmhPQ1NwOHV6VmhrWjRWZHNRa1VucjdiQ0p6M2tLRHQzQmZDTkVZSzhZdXozOTBHa09GOEhDNU5BQ1hxV0FxYzM0SWx4YmwtM0ExSExiN0w2TGRvLXR1Q0tZcXFkRTJVb3pZRkNNeXgwbUMtOFk0TmF3clIwTXRRRmR2YzJLbjRtV0F2Mmk3M2ZsZGloa2xVUFJweHo3a1dna0F2SVVZdUxqNEVyWkFRZ0xVZnpIOHRYOU5MN3lCLVpWYzhtS2ROVnFWZUdyeV9jWHljY1JVUEtaMGZKVXpVQUM1VkxzRzJpelhRTVRQdjE1QnVsRXN0UTdzaXlIZFFtZ2ctanBWWVJNaFlqTW1hTFR5ejNsaFZkdHhfMVJPdU1oeHVzaDhKSjl3ajhxV0VOUm54TlZSOU1WVmVfRjBxaEVBSmI2SkVTSEtVSExfWkpsbmk5R09ieVJhRWRWRmJYWXgtUFhDYk1zY2IyTXBJWHN4ZHVwSlVnNkN4OGdoUUJZbEFHMmFqWEdIbkVTRFUzZHhFSGduYjFMSVo2QTNEZVVyRUVOcUQwY1pKaDFZM19B?oc=5",
+   "source": "صحيفة الخليج",
+   "publishedAt": "2026-12-18T15:36:22.000Z",
+   "original": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين",
+    "en": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين"
+   },
+   "summary": {
+    "ar": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين",
+    "en": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين"
+   }
+  },
+  {
+   "id": "n1esuptj",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KUktpeXVsenFZQXR1RW9sb0hMZmRsdXIwRTlQdGh4RFJPOWNyZnVwdFRlejBlUFRKaW9RQ0l1TGYtbzdReWp5aGlCWjFIVHlPVXRuc0VPbkJ3NnFTVVFoZS1na3I5SWM?oc=5",
+   "source": "Nez - le mouvement culturel olfactif",
+   "publishedAt": "2026-12-18T15:30:04.000Z",
+   "original": "À qui appartient le parfum ?",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "À qui appartient le parfum ?",
+    "en": "À qui appartient le parfum ?"
+   },
+   "summary": {
+    "ar": "À qui appartient le parfum ?",
+    "en": "À qui appartient le parfum ?"
+   }
+  },
+  {
+   "id": "n1ohusia",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GaVJfX3hiNWVrM0FGcjJtYnJNQkx4NHY1Y3pYUFVLUzVRdS1NWkxuM3pLNE1xd1g1MDRkd0lwbWVmV2s2YkY3V0RUejJ5Y28tdHRuTkRwWVFoUFlyb2xEUTEzU0pVNFY3Y0VCNlFJdXk1c1Q0d0Q5UU5TTUdMQQ?oc=5",
+   "source": "AOL.com",
+   "publishedAt": "2026-12-18T15:27:45.000Z",
+   "original": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness",
+    "en": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness"
+   },
+   "summary": {
+    "ar": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness",
+    "en": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness"
+   }
+  },
+  {
+   "id": "n1evg7kd",
+   "url": "https://nstperfume.com/2026/12/18/friday-scent-of-the-day-12-18-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-18T15:21:08.000Z",
+   "original": "Friday scent of the day 12/18",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Friday scent of the day 12/18",
+    "en": "Friday scent of the day 12/18"
+   },
+   "summary": {
+    "ar": "Happy Friday! It’s also World Arabic Language Day and International Migrants Day . Birthdays: Paul Klee , Fletcher Henderson , Ossie Davis , Jacques Pépin . Our community project for today is Best of 2026: wear one of your favorite fragrance releases of this year. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I got nuttin' from 2026. I'm in one of my favorite fragrance releases of 2017 , Guerlain La Petit",
+    "en": "Happy Friday! It’s also World Arabic Language Day and International Migrants Day . Birthdays: Paul Klee , Fletcher Henderson , Ossie Davis , Jacques Pépin . Our community project for today is Best of 2026: wear one of your favorite fragrance releases of this year. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I got nuttin' from 2026. I'm in one of my favorite fragrance releases of 2017 , Guerlain La Petit"
+   }
+  },
+  {
+   "id": "n1twz7v6",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vTE5Tank5ZVJ5dXV1TUduYTB6ejAxeFZjdUF2d1lUdHZDdUVXRWpNcGNvSWJ0a1dWd2psTUxsczBLU0xWTzgtQXIxOXM1aEhHbUlZQzhwRFZnbmlMamxpdHVzUVlVb2x5eVIyU0FB?oc=5",
+   "source": "Style Rave",
+   "publishedAt": "2026-12-18T15:07:11.000Z",
+   "original": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With",
+    "en": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With"
+   },
+   "summary": {
+    "ar": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With",
+    "en": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With"
+   }
+  },
+  {
+   "id": "n17fvyz8",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXVJelZPWklTWGg3UTl4NVRyNjRsWDM2ZFNWRzN3LVlQa1AzUTNTYUNDbXhwTW1sVXJSeWV2Qm5ZMFFySVBlS0JRT0ZxcUVhS1NBRFZlcXBTaVBvQWZYTmcyN09iQWZtNFVUQkltVGdKbUVhTVNybVlYanhRX2VkTmY1TFZ0bmFNVGVYVGU0Y0Iwbld3X2NXeVVOc2NXTE41UUVNRW1tbFZseEdzYVF4TGk4QjBZYVE4dko5bDBoOHRIeWxqeFVPRG5MbEFsa0FRclE?oc=5",
+   "source": "Les Inrockuptibles",
+   "publishedAt": "2026-12-18T15:00:00.000Z",
+   "original": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?",
+   "lang": "fr",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?",
+    "en": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?"
+   },
+   "summary": {
+    "ar": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?",
+    "en": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?"
+   }
+  },
+  {
+   "id": "n175lrt5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzB6QW9iQTRZQXMtWTAxcV9XUnlGMkhFa0k1WEVrWGxJZDdmLU16cU5yTGpBM05oQ3E0bmJ2OUlzbU03djlpVlcxSDdqUURzNmZSZkwxVUJ6elI5UXV2TXpfZnV6WTI1OGVGYlp6ZnRJSW9lT2U1ZXdEbzJoZWhRWFhMV3VKcjY5eE0wXzRURTAwY0ktal9fdmlsejgzUXUyb3l5UWpxcUZ5OWpsdmo3MmtPLTZSTFNzdnRWYklhekpyb1A0dE9Yd2NkRFhTQTY2?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-18T14:14:14.000Z",
+   "original": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
+    "en": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية."
+   },
+   "summary": {
+    "ar": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
+    "en": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية."
+   }
+  },
+  {
+   "id": "n11rfzpt",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82NXg3ZDRwam45bndabmdGRk5sRnAwVFBnSGxpY0ptaWdodGZaWjJLWFg0Uk01b1A5Y2RHdXE1cEI0MktIQXRtUE5VRTc3eGEtV0dXLWZB?oc=5",
+   "source": "Ahraminfo",
+   "publishedAt": "2026-12-18T13:50:41.000Z",
+   "original": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage",
+    "en": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage"
+   },
+   "summary": {
+    "ar": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage",
+    "en": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage"
+   }
+  },
+  {
+   "id": "n1nqxzut",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVZOZW8xVDc2ekg5NDhvVzNtN1ZpeTZCTHVSVjNkMktLeVFWakZfT2RyWFktSVkwcThBR1dXb2FCWHlYQ0NZSFhiTDNBeUQ3VXlubUE0djVJRktHZTB6bnFMa1d4SXJPbTlQNUZqRFF5cGxYTjhzclBlNjNVVjhSTmdHVXl5dXpVWWZnZWJFXy1Tamt2SHZMZWtSYXNwQ1E3bXRQdWctYUc1VkVVMk5UZ2RfYkRhVkhNVlE?oc=5",
+   "source": "ANI News",
+   "publishedAt": "2026-12-18T13:28:49.000Z",
+   "original": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands",
+    "en": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands"
+   },
+   "summary": {
+    "ar": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands",
+    "en": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands"
+   }
+  },
+  {
+   "id": "n1py0iny",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUNWSy1hWDRZTGpNM2k5WWg4bW02Y3lvS3ZIRzZsVmFkZXl4U09Mc0h3d2ZfYjhnOHI5NkpJNm91eEZyQ2xwaWVjdFVaYkxLcEFac0NUY0NpbmNZd2g3T2tya0l2TGJEbWJURWJYQ0pPcGRFVFpWWlRTUjZ6TTJ3TkNSQzNzU3hkTGdKaGVRd19yNmtCOF9PYVROOXZRQzltWE5BYmpSRy0wMXFhX09WNU01dTVIS3dSQTJr?oc=5",
+   "source": "Bishop's Stortford Independent",
+   "publishedAt": "2026-12-18T12:12:00.000Z",
+   "original": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection",
+    "en": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection"
+   },
+   "summary": {
+    "ar": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection",
+    "en": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection"
+   }
+  },
+  {
+   "id": "nyowqw9",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRMXhrTkR0NkNYUWVLb0lYWWZ1OFRTNDJIV2VOc3RjMXVHamlqdXA3aXRFVnV2OTZfcXpzOFcySTBaa21z?oc=5",
+   "source": "www.youlyou.com",
+   "publishedAt": "2026-12-18T11:46:25.000Z",
+   "original": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟",
+    "en": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟"
+   },
+   "summary": {
+    "ar": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟",
+    "en": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟"
+   }
+  },
+  {
+   "id": "n14ug1t7",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDhZTzEwTm1NaVA5VDdDUk9OdjJmSE4wNHZaOHBmS2hqU1l4bmlRRUFsLWdSbW1qempYN0N6cy1fUEE5X0d5MURNWUdjekd4RS02bVVGaWtIRUFoNjQ5b0pIM2JtQjhhcWVxMHl5NzAzMk51ajdWWXdfS1dDQWp4Y1FNSGprVnhBcnlvR0ltQ25xbFlCSHhrZ1FOcEZ2a1VYZXU3VDVhQUhPTVlZa2FhUnBSWVd4WnZqTVIw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-18T11:16:24.000Z",
+   "original": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال.",
+    "en": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال."
+   },
+   "summary": {
+    "ar": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال.",
+    "en": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال."
+   }
+  },
+  {
+   "id": "n17laet3",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2xUX3A0eUo3RE5OVlVDOGY5MWFBZHlaeFV4SVR0Ty1UekZrMXVDaU9VRDJKWFZnT19FZnhVSnd2cEJLaHEwWWx6ekV6WDlubDRUY3haVXdPUDFDQmxlRHZCLXpSOU9ERkdtTV9JaG54MFE4bkNhVFZlcHFPYThPUGZnQ3JpVC03N19EVGpudVc4ODZOTmpUcU9VNXBrQ0FqZFRiR25jNF9SYXRXTGhCV3AxZ08yUQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-18T11:10:45.000Z",
+   "original": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية.",
+    "en": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية."
+   },
+   "summary": {
+    "ar": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية.",
+    "en": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية."
+   }
+  },
   {
    "id": "nsyk980",
    "url": "https://cafleurebon.com/rania-j-bois-toubkal-review-rania-jouaneh-2026-plus-fusion-collection-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=rania-j-bois-toubkal-review-rania-jouaneh-2026-plus-fusion-collection-giveaway",
@@ -149,24 +517,6 @@
    "summary": {
     "ar": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March...",
     "en": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March..."
-   }
-  },
-  {
-   "id": "n58zzjq",
-   "url": "https://nstperfume.com/2026/12/17/thursday-scent-of-the-day-12-17-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T15:59:36.000Z",
-   "original": "Thursday scent of the day 12/17",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Thursday scent of the day 12/17",
-    "en": "Thursday scent of the day 12/17"
-   },
-   "summary": {
-    "ar": "Happy Almost-Friday! It's also Wright Brothers Day and Maple Syrup Day. Birthdays: Ford Madox Ford , Penelope Fitzgerald , Art Neville . What fragrance are you wearing? I went with Narciso by Narciso Rodriguez aka White Cube . Reminder: on 12/18, we're doing Best of 2026...",
-    "en": "Happy Almost-Friday! It's also Wright Brothers Day and Maple Syrup Day. Birthdays: Ford Madox Ford , Penelope Fitzgerald , Art Neville . What fragrance are you wearing? I went with Narciso by Narciso Rodriguez aka White Cube . Reminder: on 12/18, we're doing Best of 2026..."
    }
   },
   {
@@ -275,348 +625,6 @@
    "summary": {
     "ar": "Amid a sea of algorithmic sameness, beauty consumers are searching for surprise. In 2027, beauty will grow unpredictable, from eccentric collaborations to unexpected fragrances",
     "en": "Amid a sea of algorithmic sameness, beauty consumers are searching for surprise. In 2027, beauty will grow unpredictable, from eccentric collaborations to unexpected fragrances"
-   }
-  },
-  {
-   "id": "n16uc7k",
-   "url": "https://cafleurebon.com/cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-15T21:09:35.000Z",
-   "original": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
-    "en": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway"
-   },
-   "summary": {
-    "ar": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nxp88qi",
-   "url": "https://cafleurebon.com/hearthwood-privee-darren-alan-perfumes-winner/?utm_source=rss&utm_medium=rss&utm_campaign=hearthwood-privee-darren-alan-perfumes-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-15T00:26:15.000Z",
-   "original": "Hearthwood Privée Darren Alan Perfumes Winner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Hearthwood Privée Darren Alan Perfumes Winner",
-    "en": "Hearthwood Privée Darren Alan Perfumes Winner"
-   },
-   "summary": {
-    "ar": "However you choose to embrace the coming season, may Darren Alan Perfumes Hearthwood Privée be a source of solace for you. The post Hearthwood Privée Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "However you choose to embrace the coming season, may Darren Alan Perfumes Hearthwood Privée be a source of solace for you. The post Hearthwood Privée Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1c88y5c",
-   "url": "https://cafleurebon.com/kajal-perfumes-v-winner/?utm_source=rss&utm_medium=rss&utm_campaign=kajal-perfumes-v-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-13T21:31:04.000Z",
-   "original": "KAJAL Perfumes V Winner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "KAJAL Perfumes V Winner",
-    "en": "KAJAL Perfumes V Winner"
-   },
-   "summary": {
-    "ar": "The number five is the number of transformations itself. And what better way to tell a story of transformation than through Kajal Perfumes V. The post KAJAL Perfumes V Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "The number five is the number of transformations itself. And what better way to tell a story of transformation than through Kajal Perfumes V. The post KAJAL Perfumes V Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n16lkuw4",
-   "url": "https://cafleurebon.com/profumo-di-firenze-buontalenti-review-lorenzo-orlandi-berti-plus-a-taste-of-florence-draw/?utm_source=rss&utm_medium=rss&utm_campaign=profumo-di-firenze-buontalenti-review-lorenzo-orlandi-berti-plus-a-taste-of-florence-draw",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-12T21:39:18.000Z",
-   "original": "Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw",
-   "lang": "en",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw",
-    "en": "Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw"
-   },
-   "summary": {
-    "ar": "Profumo di Firenze Buontalenti is a fruity gourmand that used banana years before the note became one of perfumery's favorite flavor The post Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Profumo di Firenze Buontalenti is a fruity gourmand that used banana years before the note became one of perfumery's favorite flavor The post Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1vqahrw",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLWdiWk91czVkRzJiLTdiTnJRdUV5b3FZbDdjeng1UUVuOEdDZ3hWT19wZGJqbnFoMlIwLVJqSUg0RXRVSkZWNFY2VWpJM21HUmtuVTF6X1lObFh0S01lbWg1S2JzYWJ1MVJwTExUalM4QzNNb19vT1JOSFRlWXJyRk5wNFp2MHU0M1NXeXhMdVZkRVloenpWeUZ1RTAzY3J1amxIcUp6SC1ubW5zZVBlajcyZC1Lc0Rjb3p6cFQ1RFpRYUZLNW9xcElzdkxweG15ZGo0UHVzYkpVbXpBeDFQVk1mdmRDTlpPQ1RnZ3dpT2tyd2F5eDFuLUg5WTM3bVZQMnp4QVNodzNkdk8zR0V5dlpsYXVIZw?oc=5",
-   "source": "Sortir à Paris",
-   "publishedAt": "2026-12-17T18:50:46.000Z",
-   "original": "Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts",
-    "en": "Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts"
-   },
-   "summary": {
-    "ar": "Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts",
-    "en": "Pouchard Paris: an unusual perfumery exploring the history of perfume and the decorative arts"
-   }
-  },
-  {
-   "id": "n1oyov9u",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbmFuTThDRE5WYWZEcmxIXzdzdjR0cTRXZU5UY2cwLVRrUkVCTGtUN193dHlpZ1g4X1hkWnkzODRpRW9zWjN5Uzg1eU5va1l1YVFDaGpUQmVPVGswLS00NHJxLUFaUWFPVHdDTW1zWUQ1ZmRRYzJwYmpGRkxOT0NUOWc5RTcwOF9MVVZjci0yek5heGVFMWNDcHN6VHctZkx5eHpBU2kwcTU0NHQzN1RQanhYSWNCOHU1VFpyZUVXRmF6dDJyVjhlWkdRNXRVVmxCdFA3WVpIT0VxWFdOV2xEczA2eFp2OHhhRm9LSG9MYUY?oc=5",
-   "source": "Sortir à Paris",
-   "publishedAt": "2026-12-17T18:50:46.000Z",
-   "original": "Pouchard Paris : une parfumerie insolite qui explore l'histoire du parfum et les métiers d'art",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Pouchard Paris : une parfumerie insolite qui explore l'histoire du parfum et les métiers d'art",
-    "en": "Pouchard Paris : une parfumerie insolite qui explore l'histoire du parfum et les métiers d'art"
-   },
-   "summary": {
-    "ar": "Pouchard Paris : une parfumerie insolite qui explore l'histoire du parfum et les métiers d'art",
-    "en": "Pouchard Paris : une parfumerie insolite qui explore l'histoire du parfum et les métiers d'art"
-   }
-  },
-  {
-   "id": "nyihdl5",
-   "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxNOFpybldMQ3BhOEhwMHQxdUFqZzRtd0R3RnlqTU85c002cVQ2blpVMVotSzBwZ0dEX2pkZlpqeWt0eUJqMmxFeEs0cEhJd21aOEx1N3V0TDFqZHhHQy1ySVNmN3NxU1ZOVzFwVElwSDkwU21sdFRGT0V3WVdHazhoWWFOd1czNDhvc3dCNzVlUmVDcjZ2czBFQ1ZnZnppSUlTdU16WTNaRDdVMEsydm9SVnptd25DUWI4clQ5d2tmRUVXM3FzOS1BNk1BcEk3Wl96ZEVoX09SUUUzNEpITjhyODJLN2s0X0ZTSFhhTjhIMU1HMGRWZkJwTkFVUzhoZnRBWWtVeDdxbEVuZEdvQ0x1QXNKcS1lVnFZUUZwTTI3eDNSSG0wNXJHc0U0Nnk2SlpqNFlXTFU4Z0paY3ktdFctQVBVQzkzcjg5NzJOdUUzV2ZaaUMxeFJpY1oySWJSWFpuTHMwdkdqNVhxdmZWd1ZQbWdMSGFJWk5wdjFCb2YzYXotYXF5UE9MSmJMZElXRXRQNHNoRWR4WE45M0JoZTctRWt2dWRaMXJkemtfWmZ6ZnRtX2dwTU93Nlh1dG10WW1Lbzk0Z2hHaWx3SUp6bEhlajlKUHhFSkZqc1Eza1d2bWtpb296Wi1GZmhyaVd3aDBXVFBNY2hDT043UWJadXRfMnA2N05xYVd1SHZKSDROdnhESmt5MEFpSlFHZkE1R2dGNVItOVk1d3JLd3VWNDBEWWhVMXdSS2d1TEZSSWJzcUxMZkFuRTVhSU5vSzlESG11WFI2bjJBRmhrU2M1OU9IREp4ejhaOWtUMkxoWnFnMHVEdFI1LXgwd3RTZDdpc05jdzBsaWNPdEhIZzQ3SE4zR2Y3LS01YkEwZ052eUIxWXVJTkU?oc=5",
-   "source": "elnabaa elwatany newspaper",
-   "publishedAt": "2026-12-17T18:34:00.000Z",
-   "original": "ضبط قائد دراجة نارية بتطبيق نقل ذكي يستولي على ملابس وعطور من صاحبة محل بالسلام",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "ضبط قائد دراجة نارية بتطبيق نقل ذكي يستولي على ملابس وعطور من صاحبة محل بالسلام",
-    "en": "ضبط قائد دراجة نارية بتطبيق نقل ذكي يستولي على ملابس وعطور من صاحبة محل بالسلام"
-   },
-   "summary": {
-    "ar": "ضبط قائد دراجة نارية بتطبيق نقل ذكي يستولي على ملابس وعطور من صاحبة محل بالسلام",
-    "en": "ضبط قائد دراجة نارية بتطبيق نقل ذكي يستولي على ملابس وعطور من صاحبة محل بالسلام"
-   }
-  },
-  {
-   "id": "n1kabnrg",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZU15TWx2RGt0UGpHU2NOOFpSYm9kRkVobWZRc0dLc0pJUFAzbHpwX2ZZcXROd1d6UHJBMXdjckg1bFhFRzJZNU1FRjh4RC00ellZWlJR?oc=5",
-   "source": "الإذاعة الجزائرية |",
-   "publishedAt": "2026-12-17T17:28:25.000Z",
-   "original": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية",
-    "en": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية"
-   },
-   "summary": {
-    "ar": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية",
-    "en": "اليونسكو: الجزائر تسجل ملفا مشتركا حول آلة \"العود\" ضمن قائمة التراث الثقافي غير المادي للإنسانية"
-   }
-  },
-  {
-   "id": "ni1y5fi",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXl6WFFNMEI3RFRLYm8yV3RmdXpPcFhoemJMWVpCbGVmNV9IaXFzVlFQMzR3Y2ZuQzlLTWtOWlpHdHAwSmtJelRZS295akRhUno4XzVsSk9BUHhzaUpZQUx4LUJhZUtFWTlta0Z0MWNpdFlIcGN2eUF5ZzZoWWZCRUtXRUswQQ?oc=5",
-   "source": "elle.ch",
-   "publishedAt": "2026-12-17T16:55:52.000Z",
-   "original": "Les Cerisiers en Fleurs : le parfum des émotions",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Les Cerisiers en Fleurs : le parfum des émotions",
-    "en": "Les Cerisiers en Fleurs : le parfum des émotions"
-   },
-   "summary": {
-    "ar": "Les Cerisiers en Fleurs : le parfum des émotions",
-    "en": "Les Cerisiers en Fleurs : le parfum des émotions"
-   }
-  },
-  {
-   "id": "n157uhf1",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLXhaQTBCZTEtTEEtTWlYb1Z3RFlhcmlER2ozdUJYZWR2T1JEM1JQVlJqdGpHeUs5ekpJdG9XbHdLS3NLdWNZVV9GQ2tQRl8xLW4tVHNUaUE5YUNVa0Z4NFAzQjA3MUVxc3c2MWJhMUhGRVJpTnQ3Ry1ZM2lMVW9rUlllbmFQazEwbmNyNjZzZ0ZuNVlxRlZKUFltZmUxdWVYWVNjN1dBM2lWSmVsZER0U2k2QmlSU3FfalczbHJ4aFE3TFJzeVpVQy1vREtPbGdHcmMwblJsc3hZanZRcDRPTjhlTHExYWRlNG5CanZn0gHzAUFVX3lxTE53R0JKaWNLM3FPajhrU0lLMERudWYzeUlRblpkVmQwRVhoQjNqZ2tHYTU0Vk5DZ09oVFA2azNtcnZRVjZfb25ueWl3Zm4yLVRSUDZISHNDUGRQclgwaW1GOFRGdG9rOXVHMjlaVm9pS084enpFV0kyRTJKRlhqX1hTaVpsLVRSVnNYaDcwWERzRWkwUEZkaU1QdW1hQm8wbnF0eTN2d0pBM204aUZlUG9oVWpGaE11c21Fbmx5UnF5T2NCX1VRNFVrcVA4QVVFM0lxaXNueGl1WHNianZHQ2k5OFdwZ3V2SWtCaVd1SllsSndwdw?oc=5",
-   "source": "The Manila Times",
-   "publishedAt": "2026-12-17T16:39:37.000Z",
-   "original": "Fragrance Foundation Experts Share the Season’s Most Giftable Scents on YourUpdateTV",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Foundation Experts Share the Season’s Most Giftable Scents on YourUpdateTV",
-    "en": "Fragrance Foundation Experts Share the Season’s Most Giftable Scents on YourUpdateTV"
-   },
-   "summary": {
-    "ar": "Fragrance Foundation Experts Share the Season’s Most Giftable Scents on YourUpdateTV",
-    "en": "Fragrance Foundation Experts Share the Season’s Most Giftable Scents on YourUpdateTV"
-   }
-  },
-  {
-   "id": "n1d3ka4q",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjBFTmlXU1BobENRZ2g2MFZjNXRTb2hXTGc5ZTh5ek5PUHVRVkpPRERkMFE5cWVPTjBGNWpBLXVJd083QXl4cmdTZTgzN3QxclpaSUNJTzYteUZDN1RjNGVxMlRtRmpQM1dYbFNsMmR5M0RpcUlORDBWMWRjR0RQN0xwMmRZMXc3UlJNWEVzaG5faDI1VkpfN1daVlBudU5nV3NidXN3?oc=5",
-   "source": "Closer",
-   "publishedAt": "2026-12-17T16:24:57.000Z",
-   "original": "Choose a Perfume for Him Based on His Personality",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Choose a Perfume for Him Based on His Personality",
-    "en": "Choose a Perfume for Him Based on His Personality"
-   },
-   "summary": {
-    "ar": "Choose a Perfume for Him Based on His Personality",
-    "en": "Choose a Perfume for Him Based on His Personality"
-   }
-  },
-  {
-   "id": "n1ej4e97",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1UyUThJLVRnLXdGZUVIcVRKSGZjQmVwVXBWYUJNVV9vYkx0YUxFS2c3M1J5d1BYUEJneVRnRHVoLUVwY0xHWGk2OTJ1cE9vNU0yNlFodEZzcmJUendrWWtncTRCd0lGNHNxWUx4YkFwSTdCMmJ3cXB2aE55Vkw1R0l1OHZZd1JjcjNWSjB3TXhUdVdpNjZ6Mnp3SVJELVhyeXRQWWtIV3JCV2JVNDJUMWFEMk9VRTBJbFlWTnFZY01PV2s0?oc=5",
-   "source": "Mayer Brown",
-   "publishedAt": "2026-12-17T16:14:37.000Z",
-   "original": "Mayer Brown advises IFRA in the European Commission's fragrance sector investigation",
-   "lang": "en",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "Mayer Brown advises IFRA in the European Commission's fragrance sector investigation",
-    "en": "Mayer Brown advises IFRA in the European Commission's fragrance sector investigation"
-   },
-   "summary": {
-    "ar": "Mayer Brown advises IFRA in the European Commission's fragrance sector investigation",
-    "en": "Mayer Brown advises IFRA in the European Commission's fragrance sector investigation"
-   }
-  },
-  {
-   "id": "n1ueemcd",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1hYYUN3RVZDM0VzWTFxRC1kZ0dhQk43Unh2b3l1V3pCTU5yT1k1SXA2WWZ1VHd2VUtobXZoTTBjMUFtZ2ZvMnV1R1pFdElnbmZEMVg5VDk1Q2k3LVNzcWc5c1lGSmdwWVlmbWtyVkVVQTlsbEctZjhUWG4tTWFIWThCcHBPVWMwdkdnUmZPWmFvODjSAZgBQVVfeXFMT1FGb2NRZG1ZeHNlZndfUFhZZ25nVDQ5cWstWGxBcHBpdHV1X3FnYnY0dUJfbDVYRkc1dVJ6Qk5XT2JkVDhzS2VhYkk1UmtnVk9na1VrckhzR2ZqUDZKYzFONkpXdmQxU2ktTW9tUl9EYlIwRGV5d2JDaDYxR2ozRmpOUGNILWVPN2h1Smx6bTUxZENuOXR5eXA?oc=5",
-   "source": "Liverpool Echo",
-   "publishedAt": "2026-12-17T16:00:00.000Z",
-   "original": "P.Louise launches first ever £40 perfume just in time for Christmas",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "P.Louise launches first ever £40 perfume just in time for Christmas",
-    "en": "P.Louise launches first ever £40 perfume just in time for Christmas"
-   },
-   "summary": {
-    "ar": "P.Louise launches first ever £40 perfume just in time for Christmas",
-    "en": "P.Louise launches first ever £40 perfume just in time for Christmas"
-   }
-  },
-  {
-   "id": "n18seci4",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmY2TUdnU1NkTkFzUzlPekNsRGVIY2xnRkFsVC0tS0FPZGY1WjJmd3RpTW9Ba05renp2dXY4cVBHdGxidmpEeE5aUDNJWVN5Uld3U3JXeU0ycUpscUY4UHdzM05EVnFaZGdDRkNXOWtrVEVPQ2lFTERTdjZLeWROX1p1VVNQSjBoWGxVMm4yLTNLY2N0Tm05RHdnUHFKNVNIYW1Ucm5xa25aZ0M0OVNPcnV3?oc=5",
-   "source": "Presse Agence",
-   "publishedAt": "2026-12-17T16:00:00.000Z",
-   "original": "PARIS : Parfumerie - Synfonie dévoile Cadence, une création olfactive inspirée de La Réunion",
-   "lang": "fr",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "PARIS : Parfumerie - Synfonie dévoile Cadence, une création olfactive inspirée de La Réunion",
-    "en": "PARIS : Parfumerie - Synfonie dévoile Cadence, une création olfactive inspirée de La Réunion"
-   },
-   "summary": {
-    "ar": "PARIS : Parfumerie - Synfonie dévoile Cadence, une création olfactive inspirée de La Réunion",
-    "en": "PARIS : Parfumerie - Synfonie dévoile Cadence, une création olfactive inspirée de La Réunion"
-   }
-  },
-  {
-   "id": "npyoepq",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTUtSWFdrTllSMnc4dXlYbUhhSGdUaWV0VFFPM2U2V0JjdHpTT1F1WGZXNkpLVTAxMmpIeWs2MHZ1VGVMenA1akpDN1RHNmh5czlVaGV3OEdqTWZiQ0RlRTJsSXpFME43Rlk3NTh5a1BlZWU5RDZDaGF0TnprbjVYaXFoVzUxSVM5SVZhXzh6c04xMWpsT2RJRXFFT3Ayb3cxMWhlTUY5UUxvVU9YR00xTW5CdnNIYmxyOEpTTGRoM1dQVXhON0o4NmEta015emFzSENBVjhSNFM4NjJZODNuQng1OGQ?oc=5",
-   "source": "ELLE",
-   "publishedAt": "2026-12-17T15:42:00.000Z",
-   "original": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir",
-   "lang": "fr",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir",
-    "en": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir"
-   },
-   "summary": {
-    "ar": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir",
-    "en": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir"
-   }
-  },
-  {
-   "id": "nd14vpz",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWJnYVZNTzl5UWlhNmk1V0t0NDcydEgxZ2FuZThycUN6ay04ZFhtM2MzMm9aa1pEcTdOMTVPS1ZBWGVyV1FQMWk0TjVlaDBrMDNmRFlVN3dQbnJ4c080ckhCT0NlNGF4NHZDTm95SGEwakcxRjA0M1IzTDVrVnJFeUlVcWZpaFZaM2szVTVIbDE?oc=5",
-   "source": "Marie Claire",
-   "publishedAt": "2026-12-17T15:24:47.000Z",
-   "original": "My Favorite Clean-Smelling Perfume Is Never On Sale—Until Now",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "My Favorite Clean-Smelling Perfume Is Never On Sale—Until Now",
-    "en": "My Favorite Clean-Smelling Perfume Is Never On Sale—Until Now"
-   },
-   "summary": {
-    "ar": "My Favorite Clean-Smelling Perfume Is Never On Sale—Until Now",
-    "en": "My Favorite Clean-Smelling Perfume Is Never On Sale—Until Now"
-   }
-  },
-  {
-   "id": "ngbj0sp",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHRfRWQyWHhRUGk5M2o1X3dtR2ZTMF9RZG1ZWVROQXNjaTh2VTR5WmJYSV9NZTZVNGhnZUdTVmQyNE5ObjREREFNTXdlbWE3SVJZZ0wzYzZ0eFR1Q3h3b19vOUFwUjd5U3pHbkd3cmRtOXgyMkJoR29JQzRpUlhEaUkzNnpwTk5ILTIwYjJER1BuWUpVUUEzc1duUkhQNFdkcFNYNW04LWp1SzRuWWJ2b05VQmpsZzVzMGxvM3NqWTZ5clB4eTk4?oc=5",
-   "source": "Global Travel Retail Magazine",
-   "publishedAt": "2026-12-17T14:48:16.000Z",
-   "original": "The essence of Africa: Scent of Africa introduces The Akua’ba Collection as it expands internationally",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "The essence of Africa: Scent of Africa introduces The Akua’ba Collection as it expands internationally",
-    "en": "The essence of Africa: Scent of Africa introduces The Akua’ba Collection as it expands internationally"
-   },
-   "summary": {
-    "ar": "The essence of Africa: Scent of Africa introduces The Akua’ba Collection as it expands internationally",
-    "en": "The essence of Africa: Scent of Africa introduces The Akua’ba Collection as it expands internationally"
-   }
-  },
-  {
-   "id": "n1lxbp1t",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcldyZ0YxNjFBekI5R2Q5TmlnUk1ISVU1X0d2NjVUVmxSNjBUbHNPTVZCV0tBOWs1OU94bGoxUVE5Mnd2bjlPUmFPNUlkc2NlaEdXSllqUHpnTWRmQkRSQVpheEtNUmp6S0dZZzNXeE5mTFBnU1JrdFM4UHIxNllUVTlURQ?oc=5",
-   "source": "Numéro Magazine",
-   "publishedAt": "2026-12-17T14:43:21.000Z",
-   "original": "Les flacons de parfum les plus fous de l’année entre diamants, perles, or 24 carats",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Les flacons de parfum les plus fous de l’année entre diamants, perles, or 24 carats",
-    "en": "Les flacons de parfum les plus fous de l’année entre diamants, perles, or 24 carats"
-   },
-   "summary": {
-    "ar": "Les flacons de parfum les plus fous de l’année entre diamants, perles, or 24 carats",
-    "en": "Les flacons de parfum les plus fous de l’année entre diamants, perles, or 24 carats"
-   }
-  },
-  {
-   "id": "n3cjaa0",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjJvUktmSTBueVdKT2pPWWY1VEdUWXJBOFRGdUZkMEVsWjVCekFCU3U1RWtwcGFCMHJCaUZpQ3FQTTd4SXZmY2NHLV95amlVdTNzdERZMzBDLVpPd2dSWE16cGlMbklNS2ZEYUVxbHNOcWJleDBORFlTVXNpaktXeV92OXRnanNUcm5iMFl4TVcxVUxwcGtDWi1jTmRkZ0poNVdjT21sQWs5bF9Yd2xEOEFvODF1YWVwWlRlUkNUQ0xhVUxiZThtWFpBSEpFVFRkRldlZg?oc=5",
-   "source": "Architectural Digest",
-   "publishedAt": "2026-12-17T14:01:58.000Z",
-   "original": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience",
-    "en": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience"
-   },
-   "summary": {
-    "ar": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience",
-    "en": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience"
    }
   }
  ]
