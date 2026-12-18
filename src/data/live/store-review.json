@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T19:14:41.925Z",
+ "updatedAt": "2026-12-18T23:53:13.494Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-18T19:14:09.816Z",
+  "at": "2026-12-18T23:52:38.050Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 32138
+  "durationMs": 35535
  },
  "items": [
   {
@@ -2822,7 +2822,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/najdia-by-lattafa-100-ml-for-men-242.html"
   },
