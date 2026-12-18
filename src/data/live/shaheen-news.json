@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T19:41:37.124Z",
- "nextUpdateAt": "2026-12-18T07:41:37.124Z",
+ "updatedAt": "2026-12-18T09:27:17.471Z",
+ "nextUpdateAt": "2026-12-18T21:27:17.471Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,14 +11,18 @@
  "sources": [
   {
    "name": "Now Smell This",
-   "count": 4
+   "count": 7
   },
   {
-   "name": "Sortir à Paris",
+   "name": "CaFleureBon",
+   "count": 6
+  },
+  {
+   "name": "Cosmetics Business",
    "count": 2
   },
   {
-   "name": "ANI News",
+   "name": "Sortir à Paris",
    "count": 2
   },
   {
@@ -72,45 +76,279 @@
   {
    "name": "Architectural Digest",
    "count": 1
-  },
-  {
-   "name": "Agência de Notícias Brasil-Árabe - ANBA",
-   "count": 1
-  },
-  {
-   "name": "بوابة الفتح",
-   "count": 1
-  },
-  {
-   "name": "فيتو",
-   "count": 1
-  },
-  {
-   "name": "جريدة الدستور",
-   "count": 1
-  },
-  {
-   "name": "Ethiopian Business Review",
-   "count": 1
-  },
-  {
-   "name": "Grazia Singapore",
-   "count": 1
-  },
-  {
-   "name": "Glamour South Africa",
-   "count": 1
-  },
-  {
-   "name": "EIN News",
-   "count": 1
-  },
-  {
-   "name": "openPR.com",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nsyk980",
+   "url": "https://cafleurebon.com/rania-j-bois-toubkal-review-rania-jouaneh-2026-plus-fusion-collection-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=rania-j-bois-toubkal-review-rania-jouaneh-2026-plus-fusion-collection-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-17T21:03:49.000Z",
+   "original": "Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway",
+    "en": "Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway"
+   },
+   "summary": {
+    "ar": "Rania J Bois Toubkal is the first fragrance in Rania Jouaneh's new Fusion Collection and nods to the mountain it shares its name with. The post Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Rania J Bois Toubkal is the first fragrance in Rania Jouaneh's new Fusion Collection and nods to the mountain it shares its name with. The post Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n10ix7fx",
+   "url": "https://nstperfume.com/2026/12/17/guerlain-la-petite-robe-noire-cherry-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-17T20:25:41.000Z",
+   "original": "Guerlain La Petite Robe Noire Cherry ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Guerlain La Petite Robe Noire Cherry ~ new fragrance",
+    "en": "Guerlain La Petite Robe Noire Cherry ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Guerlain has introduced La Petite Robe Noire Cherry, a new limited edition fragrance for women. La Petite Robe Noire Cherry is a flanker to the 2012 version of La Petite Robe Noire ...",
+    "en": "Guerlain has introduced La Petite Robe Noire Cherry, a new limited edition fragrance for women. La Petite Robe Noire Cherry is a flanker to the 2012 version of La Petite Robe Noire ..."
+   }
+  },
+  {
+   "id": "ns03uk6",
+   "url": "https://nstperfume.com/2026/12/17/the-daily-lemming-1985/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-17T17:02:18.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "A limited edition holiday counter spray: Mrs. Meyer's Clean Day All Purpose Cleaner in Peppermint: \"Cool Peppermint touched with a hint of vanilla smells perfectly heartwarming. Imagine the sweet pleasure of a candy cane in a cup of hot cocoa. With scent notes of: spearmint, vanilla, and peppermint\", $5.29 for 473 ml at Target. (Also […]",
+    "en": "A limited edition holiday counter spray: Mrs. Meyer's Clean Day All Purpose Cleaner in Peppermint: \"Cool Peppermint touched with a hint of vanilla smells perfectly heartwarming. Imagine the sweet pleasure of a candy cane in a cup of hot cocoa. With scent notes of: spearmint, vanilla, and peppermint\", $5.29 for 473 ml at Target. (Also […]"
+   }
+  },
+  {
+   "id": "n7gmbpw",
+   "url": "https://nstperfume.com/2026/12/17/scent-an-illustrated-anthology-of-perfume-botanicals-by-jessica-murphy-new-perfume-book/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-17T16:43:47.000Z",
+   "original": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book",
+    "en": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book"
+   },
+   "summary": {
+    "ar": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March...",
+    "en": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March..."
+   }
+  },
+  {
+   "id": "n58zzjq",
+   "url": "https://nstperfume.com/2026/12/17/thursday-scent-of-the-day-12-17-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-17T15:59:36.000Z",
+   "original": "Thursday scent of the day 12/17",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Thursday scent of the day 12/17",
+    "en": "Thursday scent of the day 12/17"
+   },
+   "summary": {
+    "ar": "Happy Almost-Friday! It's also Wright Brothers Day and Maple Syrup Day. Birthdays: Ford Madox Ford , Penelope Fitzgerald , Art Neville . What fragrance are you wearing? I went with Narciso by Narciso Rodriguez aka White Cube . Reminder: on 12/18, we're doing Best of 2026...",
+    "en": "Happy Almost-Friday! It's also Wright Brothers Day and Maple Syrup Day. Birthdays: Ford Madox Ford , Penelope Fitzgerald , Art Neville . What fragrance are you wearing? I went with Narciso by Narciso Rodriguez aka White Cube . Reminder: on 12/18, we're doing Best of 2026..."
+   }
+  },
+  {
+   "id": "n10fwal6",
+   "url": "https://nstperfume.com/2026/12/17/a-brick-and-mortar-opportunity/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-17T15:41:59.000Z",
+   "original": "A brick-and-mortar opportunity",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A brick-and-mortar opportunity",
+    "en": "A brick-and-mortar opportunity"
+   },
+   "summary": {
+    "ar": "With the lowest e-commerce penetration of any prestige beauty category in the United States at roughly 25%, fragrance is often said to have an online shopping problem. But a growing number of retailers and brands see that problem as a brick-and-mortar opportunity they’re rushing to capitalize on. — Read more in The Great American Perfumery […]",
+    "en": "With the lowest e-commerce penetration of any prestige beauty category in the United States at roughly 25%, fragrance is often said to have an online shopping problem. But a growing number of retailers and brands see that problem as a brick-and-mortar opportunity they’re rushing to capitalize on. — Read more in The Great American Perfumery […]"
+   }
+  },
+  {
+   "id": "nbgv7g5",
+   "url": "https://cosmeticsbusiness.com/fragrance-in-2027-the-rise-of-perfume-as",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-17T06:34:00.000Z",
+   "original": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
+    "en": "Fragrance in 2027: the rise of perfume as skin care and jewellery"
+   },
+   "summary": {
+    "ar": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread",
+    "en": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread"
+   }
+  },
+  {
+   "id": "ngt1x8n",
+   "url": "https://cafleurebon.com/holiday-fragrances-winners/?utm_source=rss&utm_medium=rss&utm_campaign=holiday-fragrances-winners",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-16T20:49:38.000Z",
+   "original": "Holiday Fragrances Winners",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Holiday Fragrances Winners",
+    "en": "Holiday Fragrances Winners"
+   },
+   "summary": {
+    "ar": "The ÇaFleureBon 2026 Holiday Fragrances Gift Guide is filled with six scented ideas that will please even the pickiest perfume lovers The post Holiday Fragrances Winners appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The ÇaFleureBon 2026 Holiday Fragrances Gift Guide is filled with six scented ideas that will please even the pickiest perfume lovers The post Holiday Fragrances Winners appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nu4ivqc",
+   "url": "https://nstperfume.com/2026/12/16/costume-national-universal-vanilla-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-16T17:10:04.000Z",
+   "original": "Costume National Universal Vanilla ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Costume National Universal Vanilla ~ new fragrance",
+    "en": "Costume National Universal Vanilla ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance...",
+    "en": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance..."
+   }
+  },
+  {
+   "id": "n17gp2yv",
+   "url": "https://nstperfume.com/2026/12/16/the-scents-dont-always-quite-match-the-art/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-16T16:10:29.000Z",
+   "original": "The scents don’t always quite match the art",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The scents don’t always quite match the art",
+    "en": "The scents don’t always quite match the art"
+   },
+   "summary": {
+    "ar": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]",
+    "en": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]"
+   }
+  },
+  {
+   "id": "nptzhpl",
+   "url": "https://cosmeticsbusiness.com/plot-twist-unpredictable-beauty-drops-will-be-the",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-15T21:29:00.000Z",
+   "original": "Plot twist: Unpredictable beauty drops will be the new normal for brands in 2027",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Plot twist: Unpredictable beauty drops will be the new normal for brands in 2027",
+    "en": "Plot twist: Unpredictable beauty drops will be the new normal for brands in 2027"
+   },
+   "summary": {
+    "ar": "Amid a sea of algorithmic sameness, beauty consumers are searching for surprise. In 2027, beauty will grow unpredictable, from eccentric collaborations to unexpected fragrances",
+    "en": "Amid a sea of algorithmic sameness, beauty consumers are searching for surprise. In 2027, beauty will grow unpredictable, from eccentric collaborations to unexpected fragrances"
+   }
+  },
+  {
+   "id": "n16uc7k",
+   "url": "https://cafleurebon.com/cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=cafleurebon-guide-to-perfume-shopping-in-new-york-city-2026-plus-aedes-de-venustas-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-15T21:09:35.000Z",
+   "original": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway",
+    "en": "ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway"
+   },
+   "summary": {
+    "ar": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "New York City has incredible fragrance destinations. Several major new arrivals in 2026 provide exceptional retail environments. The post ÇaFleureBon Guide to Perfume Shopping in New York City 2026 + Aedes de Venustas Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nxp88qi",
+   "url": "https://cafleurebon.com/hearthwood-privee-darren-alan-perfumes-winner/?utm_source=rss&utm_medium=rss&utm_campaign=hearthwood-privee-darren-alan-perfumes-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-15T00:26:15.000Z",
+   "original": "Hearthwood Privée Darren Alan Perfumes Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Hearthwood Privée Darren Alan Perfumes Winner",
+    "en": "Hearthwood Privée Darren Alan Perfumes Winner"
+   },
+   "summary": {
+    "ar": "However you choose to embrace the coming season, may Darren Alan Perfumes Hearthwood Privée be a source of solace for you. The post Hearthwood Privée Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "However you choose to embrace the coming season, may Darren Alan Perfumes Hearthwood Privée be a source of solace for you. The post Hearthwood Privée Darren Alan Perfumes Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n1c88y5c",
+   "url": "https://cafleurebon.com/kajal-perfumes-v-winner/?utm_source=rss&utm_medium=rss&utm_campaign=kajal-perfumes-v-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-13T21:31:04.000Z",
+   "original": "KAJAL Perfumes V Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "KAJAL Perfumes V Winner",
+    "en": "KAJAL Perfumes V Winner"
+   },
+   "summary": {
+    "ar": "The number five is the number of transformations itself. And what better way to tell a story of transformation than through Kajal Perfumes V. The post KAJAL Perfumes V Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The number five is the number of transformations itself. And what better way to tell a story of transformation than through Kajal Perfumes V. The post KAJAL Perfumes V Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n16lkuw4",
+   "url": "https://cafleurebon.com/profumo-di-firenze-buontalenti-review-lorenzo-orlandi-berti-plus-a-taste-of-florence-draw/?utm_source=rss&utm_medium=rss&utm_campaign=profumo-di-firenze-buontalenti-review-lorenzo-orlandi-berti-plus-a-taste-of-florence-draw",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-12T21:39:18.000Z",
+   "original": "Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw",
+   "lang": "en",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw",
+    "en": "Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw"
+   },
+   "summary": {
+    "ar": "Profumo di Firenze Buontalenti is a fruity gourmand that used banana years before the note became one of perfumery's favorite flavor The post Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Profumo di Firenze Buontalenti is a fruity gourmand that used banana years before the note became one of perfumery's favorite flavor The post Profumo di Firenze Buontalenti Review (Lorenzo Orlandi Berti) + A Taste of Florence Draw appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
   {
    "id": "n1vqahrw",
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLWdiWk91czVkRzJiLTdiTnJRdUV5b3FZbDdjeng1UUVuOEdDZ3hWT19wZGJqbnFoMlIwLVJqSUg0RXRVSkZWNFY2VWpJM21HUmtuVTF6X1lObFh0S01lbWg1S2JzYWJ1MVJwTExUalM4QzNNb19vT1JOSFRlWXJyRk5wNFp2MHU0M1NXeXhMdVZkRVloenpWeUZ1RTAzY3J1amxIcUp6SC1ubW5zZVBlajcyZC1Lc0Rjb3p6cFQ1RFpRYUZLNW9xcElzdkxweG15ZGo0UHVzYkpVbXpBeDFQVk1mdmRDTlpPQ1RnZ3dpT2tyd2F5eDFuLUg5WTM3bVZQMnp4QVNodzNkdk8zR0V5dlpsYXVIZw?oc=5",
@@ -184,24 +422,6 @@
    }
   },
   {
-   "id": "ns03uk6",
-   "url": "https://nstperfume.com/2026/12/17/the-daily-lemming-1985/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T17:02:18.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "A limited edition holiday counter spray: Mrs. Meyer's Clean Day All Purpose Cleaner in Peppermint: \"Cool Peppermint touched with a hint of vanilla smells perfectly heartwarming. Imagine the sweet pleasure of a candy cane in a cup of hot cocoa. With scent notes of: spearmint, vanilla, and peppermint\", $5.29 for 473 ml at Target. (Also […]",
-    "en": "A limited edition holiday counter spray: Mrs. Meyer's Clean Day All Purpose Cleaner in Peppermint: \"Cool Peppermint touched with a hint of vanilla smells perfectly heartwarming. Imagine the sweet pleasure of a candy cane in a cup of hot cocoa. With scent notes of: spearmint, vanilla, and peppermint\", $5.29 for 473 ml at Target. (Also […]"
-   }
-  },
-  {
    "id": "ni1y5fi",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXl6WFFNMEI3RFRLYm8yV3RmdXpPcFhoemJMWVpCbGVmNV9IaXFzVlFQMzR3Y2ZuQzlLTWtOWlpHdHAwSmtJelRZS295akRhUno4XzVsSk9BUHhzaUpZQUx4LUJhZUtFWTlta0Z0MWNpdFlIcGN2eUF5ZzZoWWZCRUtXRUswQQ?oc=5",
    "source": "elle.ch",
@@ -217,24 +437,6 @@
    "summary": {
     "ar": "Les Cerisiers en Fleurs : le parfum des émotions",
     "en": "Les Cerisiers en Fleurs : le parfum des émotions"
-   }
-  },
-  {
-   "id": "n7gmbpw",
-   "url": "https://nstperfume.com/2026/12/17/scent-an-illustrated-anthology-of-perfume-botanicals-by-jessica-murphy-new-perfume-book/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T16:43:47.000Z",
-   "original": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book",
-    "en": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book"
-   },
-   "summary": {
-    "ar": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March...",
-    "en": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March..."
    }
   },
   {
@@ -328,24 +530,6 @@
    }
   },
   {
-   "id": "n58zzjq",
-   "url": "https://nstperfume.com/2026/12/17/thursday-scent-of-the-day-12-17-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T15:59:36.000Z",
-   "original": "Thursday scent of the day 12/17",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Thursday scent of the day 12/17",
-    "en": "Thursday scent of the day 12/17"
-   },
-   "summary": {
-    "ar": "Happy Almost-Friday! It's also Wright Brothers Day and Maple Syrup Day. Birthdays: Ford Madox Ford , Penelope Fitzgerald , Art Neville . What fragrance are you wearing? I went with Narciso by Narciso Rodriguez aka White Cube . Reminder: on 12/18, we're doing Best of 2026...",
-    "en": "Happy Almost-Friday! It's also Wright Brothers Day and Maple Syrup Day. Birthdays: Ford Madox Ford , Penelope Fitzgerald , Art Neville . What fragrance are you wearing? I went with Narciso by Narciso Rodriguez aka White Cube . Reminder: on 12/18, we're doing Best of 2026..."
-   }
-  },
-  {
    "id": "npyoepq",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTUtSWFdrTllSMnc4dXlYbUhhSGdUaWV0VFFPM2U2V0JjdHpTT1F1WGZXNkpLVTAxMmpIeWs2MHZ1VGVMenA1akpDN1RHNmh5czlVaGV3OEdqTWZiQ0RlRTJsSXpFME43Rlk3NTh5a1BlZWU5RDZDaGF0TnprbjVYaXFoVzUxSVM5SVZhXzh6c04xMWpsT2RJRXFFT3Ayb3cxMWhlTUY5UUxvVU9YR00xTW5CdnNIYmxyOEpTTGRoM1dQVXhON0o4NmEta015emFzSENBVjhSNFM4NjJZODNuQng1OGQ?oc=5",
    "source": "ELLE",
@@ -361,24 +545,6 @@
    "summary": {
     "ar": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir",
     "en": "« Le Nez » : comment cette émission sur le parfum réussit à nous captiver sans rien nous faire sentir"
-   }
-  },
-  {
-   "id": "n10fwal6",
-   "url": "https://nstperfume.com/2026/12/17/a-brick-and-mortar-opportunity/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T15:41:59.000Z",
-   "original": "A brick-and-mortar opportunity",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A brick-and-mortar opportunity",
-    "en": "A brick-and-mortar opportunity"
-   },
-   "summary": {
-    "ar": "With the lowest e-commerce penetration of any prestige beauty category in the United States at roughly 25%, fragrance is often said to have an online shopping problem. But a growing number of retailers and brands see that problem as a brick-and-mortar opportunity they’re rushing to capitalize on. — Read more in The Great American Perfumery […]",
-    "en": "With the lowest e-commerce penetration of any prestige beauty category in the United States at roughly 25%, fragrance is often said to have an online shopping problem. But a growing number of retailers and brands see that problem as a brick-and-mortar opportunity they’re rushing to capitalize on. — Read more in The Great American Perfumery […]"
    }
   },
   {
@@ -451,204 +617,6 @@
    "summary": {
     "ar": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience",
     "en": "The Omani Fragrance House Reimagines Perfumery as a Design-Led Cultural Experience"
-   }
-  },
-  {
-   "id": "n8ia0hd",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOUXRvNWlCMkI3WGtmN0ZzTTNXWEVQOTFSQXc0RkhrenBHM3R3V3VIdW5aOWp2MXpEM2dGYWQzbmhJQVhuR2FKQVlhRUVMUXJvcFdRczZ3MEpCWGduMkhiMzlvQWRaTHlVZk1ESnNpMUx3UjZkMzRycXRwWTl3Zlgway1IZnlKUzNhbjNhY2E4N280UnNjRW9pT0dQbVdhMG5zaWVTbkhfcE9ZSlRKN3NzN0M4ODJ5VDBsRzVPbUhoREZnT3F6eWVWY2dSWEcyZHJVM05NQ2NUZk5oU1hiUmFWZFhENkdUZTBfRmFiQ0xqTUVHS2x5amV6Szk4ZWJNaHpNQVdKZXFYeDNwTTNFWHM5YTJ6dVdQWGtlQmIxTGVXbTRKM2dWZFBRVWo3eDB2QlJiaXg0czF5MmxLUExlLW92T2ZnNzE?oc=5",
-   "source": "Agência de Notícias Brasil-Árabe - ANBA",
-   "publishedAt": "2026-12-17T14:00:20.000Z",
-   "original": "الإمارات رابع أكبر موردي العطور إلى البرازيل",
-   "lang": "ar",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "الإمارات رابع أكبر موردي العطور إلى البرازيل",
-    "en": "الإمارات رابع أكبر موردي العطور إلى البرازيل"
-   },
-   "summary": {
-    "ar": "الإمارات رابع أكبر موردي العطور إلى البرازيل",
-    "en": "الإمارات رابع أكبر موردي العطور إلى البرازيل"
-   }
-  },
-  {
-   "id": "naxzwxy",
-   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOa25VeHpJbkpZbm5WVnVacHQxbTdja2dvYlp5ekNuQ3MxMWgzdHlOMGUtank4WkY1NVpkeTUzQXBrNDc4bGZXZmRHdkJya0dRN3ZELXBfR3d3U0I3Z3A1cVdfbHNqT2ZxODNvT0ZfOFc0STRBLU9SVVVoRTlXdGZBTVhfMkJNUFRvRVlXZEFfNmRNRTdVNXFCaTZMZWtPS0FjZVZ2WG5FYUEyRVVJY3l6ZkIySlREaTNNbmRqTUltQVIzTllFSFZ0cnJGU1UydkkwRDl1RW1TZU40dDIxRm11R204bklJWGNRcEh5MFktVDlZdWZ5T09jNVg3SVJKeGJlQ1g3d0tNRG5yOE5vbV9nQlBhYmtKSHJnejJQQ2FzS0htNnZ5bWRBNTdxRGVPdndDV2R1cDliMmNuT3VvQ2YzM09RT2tRTnRMOEhYaVVCdU84UGd6?oc=5",
-   "source": "بوابة الفتح",
-   "publishedAt": "2026-12-17T09:25:36.000Z",
-   "original": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
-    "en": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب"
-   },
-   "summary": {
-    "ar": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب",
-    "en": "وزارة الصحة تحذر من مهيجات حساسية الأنف: العطور القوية والدخان أبرز الأسباب"
-   }
-  },
-  {
-   "id": "n158pfpt",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96VUFlQzZfczBRNkk4NUlDcnA5bkpET0hyWGN2VWlualRJbVFmbmJUWFZPQ1dkVEtjTXNDcjh3SkVtSG1WY3Jj?oc=5",
-   "source": "فيتو",
-   "publishedAt": "2026-12-17T09:18:00.000Z",
-   "original": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي",
-    "en": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي"
-   },
-   "summary": {
-    "ar": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي",
-    "en": "مسرح الجمهورية يشهد ختام أسبوع الاحتفال بمرور 27 عامًا على تأسيس بيت العود العربي"
-   }
-  },
-  {
-   "id": "n1e585ob",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGNkJSZUZEZ2lSemZLLU9IWmNrY0JmUkpZMGRjY0h6dnlHc0NFZGFsYUliNUV4cHg4bDVNVEpXRkRnVUJt?oc=5",
-   "source": "جريدة الدستور",
-   "publishedAt": "2026-12-17T08:57:31.000Z",
-   "original": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي",
-    "en": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي"
-   },
-   "summary": {
-    "ar": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي",
-    "en": "جوزيف تواضروس: العود رمز للموسيقى الشرقية.. وتربينا على ألحان عبدالوهاب والموجي"
-   }
-  },
-  {
-   "id": "n13nwob7",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzhGQzlOZnZib2F2a0xmaFlyUFN2dW01ZnJPVXlBN0RSZTl5cE5LVlJLdmVrb1FCMHUtY1dvZkx3Uzg4cWI5bG9oTndQMkdyOXd3enBKX2VlbWpiWkU3aGpXMmhUMXVwV2N0MkhUcEdfWXQwWGxnR0RNR0g4WWpvaVV2ZEl6cUNCTmQwQmdOY2lSMWZab2FmaEVac1B3b0VLVVpYR290T0ZPNkZ2RV9NNWwxZkc2OGt0?oc=5",
-   "source": "Ethiopian Business Review",
-   "publishedAt": "2026-12-17T08:56:04.000Z",
-   "original": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
-    "en": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia"
-   },
-   "summary": {
-    "ar": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia",
-    "en": "Liquid Gold: The Rise of Oud in Arabic Culture and Its Growing Market in Ethiopia"
-   }
-  },
-  {
-   "id": "n19mlinc",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblRnN3JsTmV3dmJrZGpQR3pBa1BnVm1mNUJFcldPdEtuQWJFM0NMU2lQYkg0TEE1SHZBbkdISVZuWi1BUGRuTXkwbWViXzl3cERacElTLXhsOEhuQVhRRGNBUGNwRkFPTkE1UXRGWUl1a1otNDRTd0lZZThyRGh4cEdsU2lPUQ?oc=5",
-   "source": "Grazia Singapore",
-   "publishedAt": "2026-12-17T08:54:58.000Z",
-   "original": "UK-Exclusive Perfumes: The Fragrances Worth The Flight",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "UK-Exclusive Perfumes: The Fragrances Worth The Flight",
-    "en": "UK-Exclusive Perfumes: The Fragrances Worth The Flight"
-   },
-   "summary": {
-    "ar": "UK-Exclusive Perfumes: The Fragrances Worth The Flight",
-    "en": "UK-Exclusive Perfumes: The Fragrances Worth The Flight"
-   }
-  },
-  {
-   "id": "n1fe8q9z",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaXhSdzRseGtDTDh0cENla1hQaXVTNWIyOVJqU1RiWXlSOXJCbjRMbUg4WDhHWnNoTFc2aFdJM1Z6ODJCLS1tRWEzYndOam1idTNUdnRCNzU2Y1dCYmsxUmFCdTI0VzRPMy1hNzhiUzVaOXpLd2tfQlJBZEowUnIwZVQ3MzJtRnp0WE5uRzBLSTZCZ0Myc2NpUlhzQ0JLdk4yQ3hCUjk3VmxrbFJpN0o5N3Z3UHN3ZU9fd3UwQ1B4Z1ZyZzQwenNYQnFmd1JUZEZnRXhXaDQ1OXlSUm9NQll0QnBrT0Z1WG94LUc5R3k2dVNHdGZ3czVScWQyaDl3QzF2THlTbWRVTQ?oc=5",
-   "source": "Glamour South Africa",
-   "publishedAt": "2026-12-17T08:31:20.000Z",
-   "original": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy",
-    "en": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy"
-   },
-   "summary": {
-    "ar": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy",
-    "en": "GLAMOUR Exclusive: Gert-Johan Coetzee on fashion, fame, fragrance and building a South African luxury legacy"
-   }
-  },
-  {
-   "id": "nluezwe",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHBQMTg3QjdRQnFjUktYZnpqZ3Zral8yaTFzUjhmYURaeEFDdlk5c3hab0o1SzBVcFNod1JTZmxDVHdzV0NqMnpwTVpEQkY5STBtWjdEelhNUkdCeS15MUxqLUVZYTU1Y0wtSjMwR3RYQXREaW5VR19PSEFoM2lfanJrSllnbWVDTW10R0Y4SkxwWnpLUWFXazR6bmU2ZFRMOVJXcUdkTGUyaHZsZF95TVJTLVREbk9FS2pCS2pXWmVHNVJ4eGFzOHhvQXFxLVh6UUhfajVVaThwU3hCVHBTZ0dWWVlYeE95bjNTNFJEczAyUQ?oc=5",
-   "source": "EIN News",
-   "publishedAt": "2026-12-17T08:13:00.000Z",
-   "original": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients",
-    "en": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients"
-   },
-   "summary": {
-    "ar": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients",
-    "en": "Ethyl Linalyl Acetate Market to Reach USD 258.5 Million by 2036 at 4.0% CAGR, Driven by Demand for Fragrance Ingredients"
-   }
-  },
-  {
-   "id": "n7rlfst",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0xWa1BzOHlwWmRiZW44bFlEZmVCVFY1V1NJeEwxbjlUdFhncmRPbGgyRWJpWVRsOXY5a1E1MGJNOTRqRkRWcWRxQXdhTnVMZlROTk1ldFVaQjB2Y2RxVEdzdXVxbk04V0YxWERLUVRtRzRJUWFHWWdxS2tiSWQteVQ2WHJscjVqSjBLbGNiajhyLVNfdWVvZUpvaHdpS3R0YVdPT2xwTU9MdEcydl84TEtGbHFVOXdIZWpycHhLX1psWlFhUWpvYjFfdUhqZ2wtYlFqZg?oc=5",
-   "source": "ANI News",
-   "publishedAt": "2026-12-17T07:51:58.000Z",
-   "original": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
-    "en": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury"
-   },
-   "summary": {
-    "ar": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
-    "en": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury"
-   }
-  },
-  {
-   "id": "nrvhe26",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ09DMW11VS1VbGRVcERBNHlrYW9fUGFWLXNxR244ei1lYWhuVVZFMElWLTRnUmJSQ2h6dTI1Z2NvYmZvV3hCdjJkckxkcHdqSUtXQmZJRkVEbTZFRXdVcURiVmNxeFVza2xEVmt6bGxfRFp0UllDdDJYb0JUbEhobmQzMG5sUHBQcW5sN2dGYXJ0dmM1Vy1JUXdVSjU2elh1SDVRUDVQa20zdC0xcEtjVHpKYVIzbk92bGZyZ0RWRmNfWExmTnNWQ3o3SE1HajFaWkZBdHl3SGJIZzNiMnc?oc=5",
-   "source": "ANI News",
-   "publishedAt": "2026-12-17T07:51:48.000Z",
-   "original": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients",
-    "en": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients"
-   },
-   "summary": {
-    "ar": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients",
-    "en": "VedaOils Launches Mobile App to Simplify Access to 500+ Essential Oils and Cosmetic Ingredients"
-   }
-  },
-  {
-   "id": "n63x6q1",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3RDVGFVNElyYkJvc2s5dkFCTGdzajMzSHdILWY1Rl9qVWoyZnk0d2VobXh4VzhIQVdBdjRWWkdnXzh6RDJ5OGFTeWhCeHV2UHJmdUVCamxoU0RMbnBxVXdzVzFlTUhhMEw0OTdRdG5Uazk4LVlQVnFSUnl4SElvYm1YanUyREtxOEx3VGdRUVlORy1wakF6emZteGRMN3QwbEE?oc=5",
-   "source": "openPR.com",
-   "publishedAt": "2026-12-17T07:36:49.000Z",
-   "original": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036",
-    "en": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036"
-   },
-   "summary": {
-    "ar": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036",
-    "en": "Home Fragrance Products Market to Reach USD 38.6 Billion by 2036"
    }
   }
  ]
