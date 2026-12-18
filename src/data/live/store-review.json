@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T05:52:30.474Z",
+ "updatedAt": "2026-12-18T13:19:13.627Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-18T05:51:58.153Z",
+  "at": "2026-12-18T13:18:39.426Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -42,20 +42,20 @@
    "count": 1063,
    "min": 515,
    "median": 2725,
-   "max": 7970,
+   "max": 7795,
    "top": [
-    {
-     "sku": "AFN-214",
-     "name": "Lynked Freedom by Afnan 100ml Eau De Parfum",
-     "price": 7970,
-     "supplierEgp": 5312.09,
-     "sizeMl": 100
-    },
     {
      "sku": "AFN-879",
      "name": "Lynked Forever by Afnan 100ml Eau De Parfum",
      "price": 7795,
      "supplierEgp": 5193.82,
+     "sizeMl": 100
+    },
+    {
+     "sku": "AFN-214",
+     "name": "Lynked Freedom by Afnan 100ml Eau De Parfum",
+     "price": 7745,
+     "supplierEgp": 5162.7,
      "sizeMl": 100
     },
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 32341
+  "durationMs": 34242
  },
  "items": [
   {
@@ -2529,8 +2529,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/supremacy-collector-s-edition-by-afnan-100ml-men-216.html"
   },
@@ -12491,7 +12490,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/oud-al-khalifah-by-mahabub-perfumes-100-ml-1110.html"
   },
