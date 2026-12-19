@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T19:42:34.236Z",
- "nextUpdateAt": "2026-12-19T07:42:34.236Z",
+ "updatedAt": "2026-12-19T09:03:16.830Z",
+ "nextUpdateAt": "2026-12-19T21:03:16.830Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,26 +11,78 @@
  "sources": [
   {
    "name": "Now Smell This",
-   "count": 7
+   "count": 2
+  },
+  {
+   "name": "صحيفة الخليج",
+   "count": 2
   },
   {
    "name": "Vietnam.vn",
-   "count": 4
-  },
-  {
-   "name": "CaFleureBon",
    "count": 2
   },
   {
-   "name": "Cosmetics Business",
-   "count": 2
+   "name": "Doctissimo",
+   "count": 1
+  },
+  {
+   "name": "Femme Actuelle",
+   "count": 1
+  },
+  {
+   "name": "rudawarabia.net",
+   "count": 1
+  },
+  {
+   "name": "The Observer",
+   "count": 1
+  },
+  {
+   "name": "LiveChennai",
+   "count": 1
+  },
+  {
+   "name": "ArcInfo",
+   "count": 1
+  },
+  {
+   "name": "HelloBeautiful",
+   "count": 1
   },
   {
    "name": "ACROFAN USA",
    "count": 1
   },
   {
+   "name": "Azzaman",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "https://www.youlyou.com/",
+   "count": 1
+  },
+  {
+   "name": "صحيفة المرصد",
+   "count": 1
+  },
+  {
+   "name": "Deccan Herald",
+   "count": 1
+  },
+  {
+   "name": "vijesti.me",
+   "count": 1
+  },
+  {
    "name": "Forbes",
+   "count": 1
+  },
+  {
+   "name": "Programme TV Ouest-France",
    "count": 1
   },
   {
@@ -50,10 +102,6 @@
    "count": 1
   },
   {
-   "name": "صحيفة الخليج",
-   "count": 1
-  },
-  {
    "name": "Nez - le mouvement culturel olfactif",
    "count": 1
   },
@@ -68,30 +116,158 @@
   {
    "name": "Les Inrockuptibles",
    "count": 1
-  },
-  {
-   "name": "Ahraminfo",
-   "count": 1
-  },
-  {
-   "name": "ANI News",
-   "count": 1
-  },
-  {
-   "name": "Bishop's Stortford Independent",
-   "count": 1
-  },
-  {
-   "name": "www.youlyou.com",
-   "count": 1
   }
  ],
  "items": [
   {
+   "id": "n7b824y",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclNBcHRBb2dvZzhKUWdIT29Md19YZ3BmanNVZkVwQ2dXOW5LRTlHZjg3VGs1WVNBTFEzUmZSTTkwcVRkckR4WmFyZndRS0g0a2pSZGV6bURscW9xbGszR3ZHRnluTWx2SGgyWmNNeXBSSlBHSEx3LWFobktDUG9CMk9VY1gwQmsyLW5CVVZqOFl2ZVFyY0JCR2RVVkEtZzdPUlJyTEtFTHVqX2FacmlnTnNvWm1hSnAzWmJBMDVfSzlhcTUzeDlVc1hOeFRhOEJaTU5Oc0ExOHdkclNmUVdF?oc=5",
+   "source": "Doctissimo",
+   "publishedAt": "2026-12-19T07:31:55.000Z",
+   "original": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora",
+    "en": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora"
+   },
+   "summary": {
+    "ar": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora",
+    "en": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora"
+   }
+  },
+  {
+   "id": "nflke4h",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1kxMEFoWk9Gb2xQNl9vX05MRnhKQ0d6STl6ek5QZmtNWHJBUDVmWlUza1g2ckJWZ2lOOEZnZFZVRGRMY3FkZWhHLU5lZ1VQSl8tdjRvclB2Y3VoODlmRVJvSU92V2dZRm1TcEYtX1VIUUU5NDFMcUtldGRmbnVOSlRTUzRHZmNqVThPcUczX3hrVGQ5eGhCX19Cd3BSNTFtRXI2dm5xM24yRF9OTXBJbFFZT1k4Y1VUNEU2U0NfZjBUUTR1aGJ2eEl3?oc=5",
+   "source": "Femme Actuelle",
+   "publishedAt": "2026-12-19T06:56:00.000Z",
+   "original": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand",
+    "en": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand"
+   },
+   "summary": {
+    "ar": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand",
+    "en": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand"
+   }
+  },
+  {
+   "id": "n124tosu",
+   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNZzhKd2tvTTJtTjJDeXdydDV4Q0pXY3ZtcUNHRjgyWm5kRXFObkVvZmxDS1YwbWduT3QwSnlVcm1XY0JaSHd2Q1pia01Cc3AxcnRuUXk1SmRsZDlzQS1GajlLR1RyZFdqbmZyci0wYVFiUFAwQ1laUmkySE9GVDlWUUtSTTNpV2VLVExPZmk4QXRmVExjRHhzdkNmVG92cWNhcnpoLU4tVlpYX0U1clZTRGRvRG1hTDJMUHFhTmJ5cENfTmhKSDBrM0xGTzUxdlZmdHEwUndhMFBjR2RORS1CRExNZnRFckdFVGVvOU1nVmIyRDU1c250eW0tZEt6RlJpWktPdGhIRTY4cTVYTEx5OThfM052YXpvQTQ5TVh2Q291M1Nvb1lDNklqb2JqNUdoSTNDWWJqSl94MXNsSDJpUkFCV3I4dkxPRkl1bTBTckFfNDR6ZS14MUNqYlVpNHZGY0ZGOEREaF83YjlJOHNVTnNucm00NWI1eHJWQm81UVJNX3d1ajFCcHAwWnBaaVZwdG5GNkdCdGgtZktYM0FNUHZoYzRnMEVQSFdsWFBnekRGeUg4UUFKUmc3MlJISHZlUFd5N0loSTZYdld0TmQ5aWRSWnE3SnM3c3l3eUYzNFNZWWR0Q3VUNU1fY0tyNkx6WW5veA?oc=5",
+   "source": "rudawarabia.net",
+   "publishedAt": "2026-12-19T05:22:28.000Z",
+   "original": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو",
+    "en": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو"
+   },
+   "summary": {
+    "ar": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو",
+    "en": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو"
+   }
+  },
+  {
+   "id": "n5jzw7z",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1ZFUU1HM1RXSUswdGVHbm5Ybjl3Rk1VbjFmb1g4VXpjWHhUNl9KYlJuYWN0UkluN2JSa3o2cGJIQU02V3BxNEVFbGdUeGZORFQzS3M1Y1I4YXVuYVpQRVJoNmVaUkpVaDJRakliSnJVcGViTjBOM1B1bVNiNl8tZXlHeUxnM0VwQjR3OTRQUmtFbUFuemtiX2RlRU4zNHpYMlBMLWM4aDc4VmxoalV5U3hwUk0?oc=5",
+   "source": "The Observer",
+   "publishedAt": "2026-12-19T05:18:05.000Z",
+   "original": "Parfum de corpse: why perfumes with a scent of death have become a hit",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfum de corpse: why perfumes with a scent of death have become a hit",
+    "en": "Parfum de corpse: why perfumes with a scent of death have become a hit"
+   },
+   "summary": {
+    "ar": "Parfum de corpse: why perfumes with a scent of death have become a hit",
+    "en": "Parfum de corpse: why perfumes with a scent of death have become a hit"
+   }
+  },
+  {
+   "id": "nqofnbi",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lSnpzTGNaOEVfQW5sdW5NZExIZ01xZDhnRU1BWnFjR3pxa3AwMHB0OXVqdHpsY0VwZTV3YngyUDRDUEJ1Y2VyWEJXVkp4YXVSdXdremUtbHZ0WTkydFFacWNnQ01vdkQ5Y1FuMWV6LW5UVlBDc3dUSHNmRQ?oc=5",
+   "source": "LiveChennai",
+   "publishedAt": "2026-12-19T04:22:01.000Z",
+   "original": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance",
+    "en": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance"
+   },
+   "summary": {
+    "ar": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance",
+    "en": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance"
+   }
+  },
+  {
+   "id": "n5yj17v",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS1JDaWZySkFvQlBLQjRxcVRFWFJHV3NvTFBka3AxeEhoZUtfY2o2OUFWbEFaRTRyMjllNDZCZ1RIc2FyQUhwRWxvOFdMUnJNd2pub2FZQ0o2TzFBMXRtcGFqaDNJTXJNd3hpUUQzazRQSUJpTkpEUVNiOGtJV01uYzdaTDQyb25ZX1hkaV9nUFdzR0lNUnZNTk95aWkybGs1YVgyellPbnh1Wjh1SUFiMVBiTEItak8yUkFIVXY2eVU0Z2Fwa3dMYjc4NWtvY1U?oc=5",
+   "source": "ArcInfo",
+   "publishedAt": "2026-12-19T04:00:00.000Z",
+   "original": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances",
+    "en": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances"
+   },
+   "summary": {
+    "ar": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances",
+    "en": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances"
+   }
+  },
+  {
+   "id": "n1uo3ipi",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTNBczQxMXNpMzFid3RtZ2pkVWZIMHpGZS1VOV9ZWFJ4R3B6QURWLWIyQUtSNDlybFowcHhsX1c2Wnd0ZEtmWm5nakxualBRR21PVnV5WjlOZlg0MFhsWXpOY2RvN3ZMNmJRdW1WUkxlb2JhTXpvNEZXV05nYnJxdkNlU3k3WnNI?oc=5",
+   "source": "HelloBeautiful",
+   "publishedAt": "2026-12-19T03:50:22.000Z",
+   "original": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’",
+    "en": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’"
+   },
+   "summary": {
+    "ar": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’",
+    "en": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’"
+   }
+  },
+  {
+   "id": "n6kusw0",
+   "url": "https://nstperfume.com/2026/12/18/the-daily-lemming-1986/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-19T01:56:19.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "From Native, a trio from the Peanuts collaboration, in Peppermint Patty: \"Your everyday routine — perfectly layered. The Daily Body Trio pairs a gentle clean, lightweight hydration, and long-lasting odor protection in the same craveable scent. Start fresh in the shower, lock in softness, and finish with confidence that lasts.\" With peppermint, vanilla bark and […]",
+    "en": "From Native, a trio from the Peanuts collaboration, in Peppermint Patty: \"Your everyday routine — perfectly layered. The Daily Body Trio pairs a gentle clean, lightweight hydration, and long-lasting odor protection in the same craveable scent. Start fresh in the shower, lock in softness, and finish with confidence that lasts.\" With peppermint, vanilla bark and […]"
+   }
+  },
+  {
    "id": "n1xp23xy",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGMUhSQU9NX29ZNXduNDZ6Tk1selN4RERUcFdhR1dkdTd4SDlSMmhNcUw4Mk5WNllDNWg1amJILVJPbURqUlpqU3k1NDV5QlhqX2g0TTgxMndoeHNP?oc=5",
    "source": "ACROFAN USA",
-   "publishedAt": "2026-12-18T18:51:50.000Z",
+   "publishedAt": "2026-12-19T00:51:50.000Z",
    "original": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
    "lang": "en",
    "category": "culture",
@@ -103,6 +279,132 @@
    "summary": {
     "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
     "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
+   }
+  },
+  {
+   "id": "n196ueh7",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdUs2SEc4aEFPWjc5LXhZMm1sZzUyQ1EwMUlVaUNza3lmR3VmMmxFbHp4T3hWaFlZakt4SGIzUWNQR19MeUcwc2xUbkc1dTVBYnEybVlFTXZaMnJTTkR6ZXhqeVJYSllsODVucHQ5MzVEb0RNT0x3blk1S1BkY2JDVlk4dEo2bW55TVhDRkt4V01WejNJUU5tYXl2VGl0b09UYWhoTjc3VXk5SWhjMlA3SF9zSDd3anM2cjM4Mk12V0NoanhHa3ZGeWV0WFhnYjU2aU9kdjhtVldhRHUwU1hXWjJ4TmhEVzhIN2trOWlMaUtjQmV1aF9GZGZ4SEwwc0xGMHR5RnNKanRYOWRkU0ZtSWxMWDRMTGFlNHdqelNLTlBVSGJKN09HdVBVR19PYWp6N2RCQlRheXRic3JqRXExN1ZHSVk?oc=5",
+   "source": "Azzaman",
+   "publishedAt": "2026-12-18T22:45:12.000Z",
+   "original": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
+    "en": "منزل أثري بالقاهرة..حاضنة لعازفي العود"
+   },
+   "summary": {
+    "ar": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
+    "en": "منزل أثري بالقاهرة..حاضنة لعازفي العود"
+   }
+  },
+  {
+   "id": "n14ssiz2",
+   "url": "https://cafleurebon.com/profiles-in-american-perfumery-lynn-king-of-fleurit-parfums-plus-bottled-memories-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=profiles-in-american-perfumery-lynn-king-of-fleurit-parfums-plus-bottled-memories-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-18T21:32:40.000Z",
+   "original": "Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway",
+    "en": "Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway"
+   },
+   "summary": {
+    "ar": "As an American creative director, I bring the life I have lived to my perfumes. My briefs begin with memories.-Lynn King of FLEURIT PARFUMS The post Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "As an American creative director, I bring the life I have lived to my perfumes. My briefs begin with memories.-Lynn King of FLEURIT PARFUMS The post Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nza2sjd",
+   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQNVJLSm9LRnQ3VWJxOWtaT1A2MDZucjNXMVZKbFZPUnN4MURQcVVfbF9nTmt3d3BzYm9DTkVKVTV4R3JKc2dqVHdKWUh2dGNaM2pfLUtrcDZVdjBkWWdlWEppZnR4OU1pdllmalM3YnBIM25Ec0JHSlU0V2c0UVVpNEM4eE5XNDM3b1dCT3E2Rk8tTzM0MklsOVhMUHVIeTlQRXJmSGNCTVFYYkJZanRVc0Ruc09QMTZfU2k3OHJ6ZEN6U2dHQjhzMGM0RklPV0QxSHJuWXBpYjJuY1VkZl9NaVBmV3EzcW9XYjBRbzZOUHpkTnVTUlNqODlFTE9zQlliaWFiMDBKQlFVWXcyc25BZzdBc01jSWQ5VWo4ZWVLblNxVUx2dGhLNkI4V1ViNEJyVmpBN1p6LXRzczdlSDluRTNuUmFvYUhtLTBjekp1UGhaYnBaUTVoV1l2c2dCc2VaMS1GQVB2ZkNIUUt0TGNfQmhXNE1CWkZ4RTBlRlJCQWh1NUZWZ0FONEtWYVpGYXNwNVhrcnlCWmhvUi12UGFSSjdhSUZSZ3Q5YlRDNFU5NGoyX0VYMEplOHhvbU5BRHF6TkRpUUtnRUVnNS02UWtvdTNXUjA5Yi1hLUYwYzlqM3Y4ZVhfVTdycWVYclVqNEpJZFVVa21WcFV5a0tFR2dlMEJtR1E4M2lEUjExTDZrQVA1M2R4UXdTVnhuMUg?oc=5",
+   "source": "صحيفة الخليج",
+   "publishedAt": "2026-12-18T21:30:45.000Z",
+   "original": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟",
+    "en": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟"
+   },
+   "summary": {
+    "ar": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟",
+    "en": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟"
+   }
+  },
+  {
+   "id": "n1iqr465",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1QZlVJek9fYjM5ajY4ZWpiUTlNenpEbTVpZ1NCb2ZwaU5JVUFiNFhrRTZiUkliX3BScHRlQ0hILS1lYVdt?oc=5",
+   "source": "https://www.youlyou.com/",
+   "publishedAt": "2026-12-18T21:00:00.000Z",
+   "original": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟",
+    "en": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟"
+   },
+   "summary": {
+    "ar": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟",
+    "en": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟"
+   }
+  },
+  {
+   "id": "ng391hj",
+   "url": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxQSXBvS0Fsb0dvbHNINS1ST3VFbk03OEVDUTFTeFU1X0hfY1RBYkttN0FBV3l2YVJqelB0ZmVReGNUZVB1T2ZhUmp5QjZMSXlGNTVfcUtudndDaFZrY25vcDlyekNQeVNnOVoyX3o3RXg4MEVNTXhDd1VXMHB6ZlBZSUprVkRfcmlMZlBDMVVZSGJtdE5jcm9DcjZlRXF2c2U0dks5RGFYMUREOTRFcVZpZFlGX01GcWFaRGRwa192ZUlZcVZzczY0ZlVVNi1XbGd6aXVDMXJBT1lZc2ZoeGtnVXNoazNUekFvRHF0TEU3VkZlRnpEaXpqSzJqX253VjFCWlZRNm5SM2dYUDNqcFk1Njlad1NLQVJ0VTBrVWVfellabUN3MTd2ZzFFcVVEQVg3a2ljTFJMSmpJdjRYZnFmclc0WGNTMFJFTHN3TGc5WnpvLWZTZzJxREtIaWpwSnlIS0h6Z01wZkRVOGdoX1Q4MDhlTlJxSDNFSXJRTEtMTUY0dUVUcWQ1SjB2OXpQUzRmU1lWUDBRQml5ZkVQbXhySDctMnJzUTBPSENGOW1NVG5zVVNVUVk5bHExeTBxN3B5NUhHRG9OYzZ1bk9jbjFjUEMzS1F5bW1PbXJXaWV2a056TGlOd0hHb2k5dEI3eUhjRHBJd0w3MGRWTkxVeXJVT2xJbWFlbGxNbGNsWVdSbGxHMWRnbkJRTW5Ocm1VRndWdnV3ZGFPY0Y4TXg1X2x6emM1bXlKdlhfaWEwdTBaMlN0QV85RW40M241MVRlOHpoOHJQMEpsVS1heWRTWXJtV0ZGbW84ZUFad21KTlQ0Qm5IRDJ1enptb1VPNkwxMW1IU3Njdk5fU2RubzVzaktFMU5qRWhHUjNvVWpnVGhlcjZMbXdMZHBLQkUzRllscXliNlBfUTg2bElCTTNROFhidnBnc1NwQ2RVNFA5ejZ6S3U2VXRFa1hlZVgtTlp5dnBiV3RUTWkybXowUjZQNTh3cGpNNA?oc=5",
+   "source": "صحيفة المرصد",
+   "publishedAt": "2026-12-18T20:17:09.000Z",
+   "original": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال",
+    "en": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال"
+   },
+   "summary": {
+    "ar": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال",
+    "en": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال"
+   }
+  },
+  {
+   "id": "n6lhw7e",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkdkN1VZdUkwVXhPUlFfYUVVNUtRQlNOR2xMU1RjYS1NMTJ3eXZNOEJwR1c5NUlVTnpZUnNYNEkzU0Q1NjN5S1FTMVdjTXpPUDRMaGdFSFRNWk9vMjduTUFLNmJjVHJzWi1KRVpTbjZLdEtJcGRfMWYtQlF5c0NtY1hqaE0xS0FucDdScVY4UzQxTl9kVm5haGt3RHEyc2RtYU5BZUF6aUVoMkhHcWptbGdjQm44aE1xX3VLYXhn?oc=5",
+   "source": "Deccan Herald",
+   "publishedAt": "2026-12-18T20:06:05.000Z",
+   "original": "Home fragrance market: IRIS Home Fragrances targets wellness space",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Home fragrance market: IRIS Home Fragrances targets wellness space",
+    "en": "Home fragrance market: IRIS Home Fragrances targets wellness space"
+   },
+   "summary": {
+    "ar": "Home fragrance market: IRIS Home Fragrances targets wellness space",
+    "en": "Home fragrance market: IRIS Home Fragrances targets wellness space"
+   }
+  },
+  {
+   "id": "n1jz3hkt",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdkZRa1F2cmlMN1E0amp3VXFpUUFCdmhEQ0ZUUW45QnJBX0tteDdTelo5UGx1REUtcnB2Vm5qRHhhSDZnSkxIQVhEWXdPbVFDUTMtY3RDcUUxekc4cW5qOGc1VzFhYzd3cEpKUklJNE16eVZQZHAxSlVzUmN6dzJPcmxob0NaS3Rpekd1U1d4OHdVZk1jNnNPTVd3NlJrYlNsdnFmOVM0ZXlpN2ZhZE81TUFBWHVkMFNEVkJnQ19iUjJkWVJsOEQzeHRLNGozMGgyYXRtZGpjOTRRcUJrUVk5MXdMelJXcWRmUzBpc0lxc0RvZXF5dS00aHp2aWxyVjJhNm9ZQ1hUOGtMUdIB6AFBVV95cUxORlBUSlV1ZEl1X3E2VjBpb19CQm80aHFYbWo4SklrSFh2eDZOM28xRUlrZ01EUnRjb2Zfc2pWem04Y2kwS1RYN3hGQ3I4TU9IQmFGTFNBQW1meTl6THVnRHV2WDZSdUp0YU5jNWtqZG50M3pLanBlbXVhZV9YX3dyUm1lYXVfSWM3VHNPRkhSc0N5M1NuTXVJLTNDQ2NsbEJwTWp0RjcwcDN6c0toU3UzZ3I5UTZNNkpsU3dSNTJHVTQxMXVJNE1wWHFuS0dmR2s3RlZlc00wek13Y254TzdxV2Y0MkstdnRK?oc=5",
+   "source": "vijesti.me",
+   "publishedAt": "2026-12-18T19:14:59.000Z",
+   "original": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden",
+    "en": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden"
+   },
+   "summary": {
+    "ar": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden",
+    "en": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden"
    }
   },
   {
@@ -121,6 +423,24 @@
    "summary": {
     "ar": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
     "en": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat"
+   }
+  },
+  {
+   "id": "nniwci2",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0dFU2k1OE16OXEyOVJIQWJEeVRhTTZPWU84cS1jRHNZZmx5NXFYWGtYbTU3LThULTdGczhDQUMySEJ0Q0lRSVhzWW9iTlQ2N3JydUNhbFVRTUZjWkNlSjE0T0RuTGlYNlVxbGhFMnY3Z1Z4MGs1dUswVnMtSXNBalJjRmJBSmxQWUJPMnVqVHJ6Q2JTdzJqUTM4R1dMRjV2THNOYW9xMk5BMElDRkRNNDA0cjRpbDRIMlo5YVpwb1p4N3ZHYTBSN0s3aUxPaUR6cEV4RHQ4aEV4dw?oc=5",
+   "source": "Programme TV Ouest-France",
+   "publishedAt": "2026-12-18T17:42:51.000Z",
+   "original": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé",
+    "en": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé"
+   },
+   "summary": {
+    "ar": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé",
+    "en": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé"
    }
   },
   {
@@ -337,294 +657,6 @@
    "summary": {
     "ar": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
     "en": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية."
-   }
-  },
-  {
-   "id": "n11rfzpt",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82NXg3ZDRwam45bndabmdGRk5sRnAwVFBnSGxpY0ptaWdodGZaWjJLWFg0Uk01b1A5Y2RHdXE1cEI0MktIQXRtUE5VRTc3eGEtV0dXLWZB?oc=5",
-   "source": "Ahraminfo",
-   "publishedAt": "2026-12-18T13:50:41.000Z",
-   "original": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage",
-    "en": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage"
-   },
-   "summary": {
-    "ar": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage",
-    "en": "Un parfum de l’Egypte antique reconstitué après plus de 2 000 ans - Archéologie - Héritage"
-   }
-  },
-  {
-   "id": "n1nqxzut",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVZOZW8xVDc2ekg5NDhvVzNtN1ZpeTZCTHVSVjNkMktLeVFWakZfT2RyWFktSVkwcThBR1dXb2FCWHlYQ0NZSFhiTDNBeUQ3VXlubUE0djVJRktHZTB6bnFMa1d4SXJPbTlQNUZqRFF5cGxYTjhzclBlNjNVVjhSTmdHVXl5dXpVWWZnZWJFXy1Tamt2SHZMZWtSYXNwQ1E3bXRQdWctYUc1VkVVMk5UZ2RfYkRhVkhNVlE?oc=5",
-   "source": "ANI News",
-   "publishedAt": "2026-12-18T13:28:49.000Z",
-   "original": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands",
-    "en": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands"
-   },
-   "summary": {
-    "ar": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands",
-    "en": "JustMerchantThings becomes One of India's Leading 10 Perfume Brands"
-   }
-  },
-  {
-   "id": "n1py0iny",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUNWSy1hWDRZTGpNM2k5WWg4bW02Y3lvS3ZIRzZsVmFkZXl4U09Mc0h3d2ZfYjhnOHI5NkpJNm91eEZyQ2xwaWVjdFVaYkxLcEFac0NUY0NpbmNZd2g3T2tya0l2TGJEbWJURWJYQ0pPcGRFVFpWWlRTUjZ6TTJ3TkNSQzNzU3hkTGdKaGVRd19yNmtCOF9PYVROOXZRQzltWE5BYmpSRy0wMXFhX09WNU01dTVIS3dSQTJr?oc=5",
-   "source": "Bishop's Stortford Independent",
-   "publishedAt": "2026-12-18T12:12:00.000Z",
-   "original": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection",
-    "en": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection"
-   },
-   "summary": {
-    "ar": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection",
-    "en": "Perfumers at Bishop's Stortford fragrance giant evoke childhood memories for quirky collection"
-   }
-  },
-  {
-   "id": "nyowqw9",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRMXhrTkR0NkNYUWVLb0lYWWZ1OFRTNDJIV2VOc3RjMXVHamlqdXA3aXRFVnV2OTZfcXpzOFcySTBaa21z?oc=5",
-   "source": "www.youlyou.com",
-   "publishedAt": "2026-12-18T11:46:25.000Z",
-   "original": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟",
-    "en": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟"
-   },
-   "summary": {
-    "ar": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟",
-    "en": "عطر سوسينوم الفرعوني يعود للحياة بعد ألفي عام.. ما سر تركيبته؟"
-   }
-  },
-  {
-   "id": "n14ug1t7",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDhZTzEwTm1NaVA5VDdDUk9OdjJmSE4wNHZaOHBmS2hqU1l4bmlRRUFsLWdSbW1qempYN0N6cy1fUEE5X0d5MURNWUdjekd4RS02bVVGaWtIRUFoNjQ5b0pIM2JtQjhhcWVxMHl5NzAzMk51ajdWWXdfS1dDQWp4Y1FNSGprVnhBcnlvR0ltQ25xbFlCSHhrZ1FOcEZ2a1VYZXU3VDVhQUhPTVlZa2FhUnBSWVd4WnZqTVIw?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-18T11:16:24.000Z",
-   "original": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال.",
-    "en": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال."
-   },
-   "summary": {
-    "ar": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال.",
-    "en": "قدّم قادة المقاطعات البخور لإحياء ذكرى الرئيس هو تشي منه والشهداء الأبطال."
-   }
-  },
-  {
-   "id": "n17laet3",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2xUX3A0eUo3RE5OVlVDOGY5MWFBZHlaeFV4SVR0Ty1UekZrMXVDaU9VRDJKWFZnT19FZnhVSnd2cEJLaHEwWWx6ekV6WDlubDRUY3haVXdPUDFDQmxlRHZCLXpSOU9ERkdtTV9JaG54MFE4bkNhVFZlcHFPYThPUGZnQ3JpVC03N19EVGpudVc4ODZOTmpUcU9VNXBrQ0FqZFRiR25jNF9SYXRXTGhCV3AxZ08yUQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-18T11:10:45.000Z",
-   "original": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية.",
-    "en": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية."
-   },
-   "summary": {
-    "ar": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية.",
-    "en": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في الذكرى الثمانين ليوم المقاومة الوطنية."
-   }
-  },
-  {
-   "id": "nsyk980",
-   "url": "https://cafleurebon.com/rania-j-bois-toubkal-review-rania-jouaneh-2026-plus-fusion-collection-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=rania-j-bois-toubkal-review-rania-jouaneh-2026-plus-fusion-collection-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-17T21:03:49.000Z",
-   "original": "Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway",
-    "en": "Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway"
-   },
-   "summary": {
-    "ar": "Rania J Bois Toubkal is the first fragrance in Rania Jouaneh's new Fusion Collection and nods to the mountain it shares its name with. The post Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Rania J Bois Toubkal is the first fragrance in Rania Jouaneh's new Fusion Collection and nods to the mountain it shares its name with. The post Rania J Bois Toubkal Review (Rania Jouaneh) 2026+Fusion Collection Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n10ix7fx",
-   "url": "https://nstperfume.com/2026/12/17/guerlain-la-petite-robe-noire-cherry-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T20:25:41.000Z",
-   "original": "Guerlain La Petite Robe Noire Cherry ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Guerlain La Petite Robe Noire Cherry ~ new fragrance",
-    "en": "Guerlain La Petite Robe Noire Cherry ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Guerlain has introduced La Petite Robe Noire Cherry, a new limited edition fragrance for women. La Petite Robe Noire Cherry is a flanker to the 2012 version of La Petite Robe Noire ...",
-    "en": "Guerlain has introduced La Petite Robe Noire Cherry, a new limited edition fragrance for women. La Petite Robe Noire Cherry is a flanker to the 2012 version of La Petite Robe Noire ..."
-   }
-  },
-  {
-   "id": "ns03uk6",
-   "url": "https://nstperfume.com/2026/12/17/the-daily-lemming-1985/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T17:02:18.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "A limited edition holiday counter spray: Mrs. Meyer's Clean Day All Purpose Cleaner in Peppermint: \"Cool Peppermint touched with a hint of vanilla smells perfectly heartwarming. Imagine the sweet pleasure of a candy cane in a cup of hot cocoa. With scent notes of: spearmint, vanilla, and peppermint\", $5.29 for 473 ml at Target. (Also […]",
-    "en": "A limited edition holiday counter spray: Mrs. Meyer's Clean Day All Purpose Cleaner in Peppermint: \"Cool Peppermint touched with a hint of vanilla smells perfectly heartwarming. Imagine the sweet pleasure of a candy cane in a cup of hot cocoa. With scent notes of: spearmint, vanilla, and peppermint\", $5.29 for 473 ml at Target. (Also […]"
-   }
-  },
-  {
-   "id": "n7gmbpw",
-   "url": "https://nstperfume.com/2026/12/17/scent-an-illustrated-anthology-of-perfume-botanicals-by-jessica-murphy-new-perfume-book/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T16:43:47.000Z",
-   "original": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book",
-    "en": "Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy ~ new perfume book"
-   },
-   "summary": {
-    "ar": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March...",
-    "en": "Hardie Grant will publish Scent: An Illustrated Anthology of Perfume Botanicals by Jessica Murphy (our own Dr. Jessica! ) in March..."
-   }
-  },
-  {
-   "id": "n10fwal6",
-   "url": "https://nstperfume.com/2026/12/17/a-brick-and-mortar-opportunity/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-17T15:41:59.000Z",
-   "original": "A brick-and-mortar opportunity",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A brick-and-mortar opportunity",
-    "en": "A brick-and-mortar opportunity"
-   },
-   "summary": {
-    "ar": "With the lowest e-commerce penetration of any prestige beauty category in the United States at roughly 25%, fragrance is often said to have an online shopping problem. But a growing number of retailers and brands see that problem as a brick-and-mortar opportunity they’re rushing to capitalize on. — Read more in The Great American Perfumery […]",
-    "en": "With the lowest e-commerce penetration of any prestige beauty category in the United States at roughly 25%, fragrance is often said to have an online shopping problem. But a growing number of retailers and brands see that problem as a brick-and-mortar opportunity they’re rushing to capitalize on. — Read more in The Great American Perfumery […]"
-   }
-  },
-  {
-   "id": "nbgv7g5",
-   "url": "https://cosmeticsbusiness.com/fragrance-in-2027-the-rise-of-perfume-as",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-17T06:34:00.000Z",
-   "original": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
-    "en": "Fragrance in 2027: the rise of perfume as skin care and jewellery"
-   },
-   "summary": {
-    "ar": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread",
-    "en": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread"
-   }
-  },
-  {
-   "id": "ngt1x8n",
-   "url": "https://cafleurebon.com/holiday-fragrances-winners/?utm_source=rss&utm_medium=rss&utm_campaign=holiday-fragrances-winners",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-16T20:49:38.000Z",
-   "original": "Holiday Fragrances Winners",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Holiday Fragrances Winners",
-    "en": "Holiday Fragrances Winners"
-   },
-   "summary": {
-    "ar": "The ÇaFleureBon 2026 Holiday Fragrances Gift Guide is filled with six scented ideas that will please even the pickiest perfume lovers The post Holiday Fragrances Winners appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "The ÇaFleureBon 2026 Holiday Fragrances Gift Guide is filled with six scented ideas that will please even the pickiest perfume lovers The post Holiday Fragrances Winners appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nu4ivqc",
-   "url": "https://nstperfume.com/2026/12/16/costume-national-universal-vanilla-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-16T17:10:04.000Z",
-   "original": "Costume National Universal Vanilla ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Costume National Universal Vanilla ~ new fragrance",
-    "en": "Costume National Universal Vanilla ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance...",
-    "en": "Italian house Costume National has launched Universal Vanilla, a new unisex fragrance..."
-   }
-  },
-  {
-   "id": "n17gp2yv",
-   "url": "https://nstperfume.com/2026/12/16/the-scents-dont-always-quite-match-the-art/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-16T16:10:29.000Z",
-   "original": "The scents don’t always quite match the art",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The scents don’t always quite match the art",
-    "en": "The scents don’t always quite match the art"
-   },
-   "summary": {
-    "ar": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]",
-    "en": "The scents don’t always quite match the art, though. Alexis Hyde, executive director of the Quinn Emanuel Arts Foundation, remembers going to see a Bruce LaBruce work in a hotel room in 2007. The installation was supposed to look like a murder scene, but the fake blood was all made out of corn syrup, leaving […]"
-   }
-  },
-  {
-   "id": "nptzhpl",
-   "url": "https://cosmeticsbusiness.com/plot-twist-unpredictable-beauty-drops-will-be-the",
-   "source": "Cosmetics Business",
-   "publishedAt": "2026-12-15T21:29:00.000Z",
-   "original": "Plot twist: Unpredictable beauty drops will be the new normal for brands in 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Plot twist: Unpredictable beauty drops will be the new normal for brands in 2027",
-    "en": "Plot twist: Unpredictable beauty drops will be the new normal for brands in 2027"
-   },
-   "summary": {
-    "ar": "Amid a sea of algorithmic sameness, beauty consumers are searching for surprise. In 2027, beauty will grow unpredictable, from eccentric collaborations to unexpected fragrances",
-    "en": "Amid a sea of algorithmic sameness, beauty consumers are searching for surprise. In 2027, beauty will grow unpredictable, from eccentric collaborations to unexpected fragrances"
    }
   }
  ]
