@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T12:44:32.187Z",
+ "updatedAt": "2026-12-19T18:46:52.975Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-19T12:44:01.073Z",
+  "at": "2026-12-19T18:46:17.782Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2725,
+   "median": 2720,
    "max": 7795,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 31136
+  "durationMs": 35215
  },
  "items": [
   {
@@ -1372,8 +1372,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/khamrah-qahwa-by-lattafa-100ml-edp-unisex-112.html"
   },
@@ -1405,8 +1404,7 @@
    "name": "Sutoor 100ml EDP for Women by Lattafa Perfumes",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/sutoor-100ml-edp-for-women-by-lattafa-perfumes-115.html"
   },
