@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T18:46:52.975Z",
+ "updatedAt": "2026-12-19T23:28:48.533Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-19T18:46:17.782Z",
+  "at": "2026-12-19T23:28:12.611Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35215
+  "durationMs": 35957
  },
  "items": [
   {
@@ -1526,8 +1526,7 @@
    "name": "Asad Bourbon Lattafa 100ml for Men",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/asad-bourbon-lattafa-100ml-for-men-126.html"
   },
@@ -3851,7 +3850,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/stardust-by-afnan-100ml-extrait-unisex-335.html"
   },
