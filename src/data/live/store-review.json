@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T05:42:21.263Z",
+ "updatedAt": "2026-12-19T12:44:32.187Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-19T05:41:46.822Z",
+  "at": "2026-12-19T12:44:01.073Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2720,
+   "median": 2725,
    "max": 7795,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 34465
+  "durationMs": 31136
  },
  "items": [
   {
@@ -3401,7 +3401,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/fakhar-rose-gold-by-lattafa-100ml-women-294.html"
   },
@@ -3557,7 +3558,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/haya-by-lattafa-perfumes-100-ml-for-women-308.html"
   },
@@ -3567,7 +3569,8 @@
    "name": "Reve Rose VURV By Lattafa 100ml EDP",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/reve-rose-vurv-by-lattafa-100ml-edp-309.html"
   },
@@ -3578,7 +3581,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/hayaati-florence-by-lattafa-100ml-edp-women-310.html"
   },
