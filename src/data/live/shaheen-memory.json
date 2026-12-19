@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T19:43:27.459Z",
+ "updatedAt": "2026-12-19T09:03:53.770Z",
  "entries": [
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "For a citrus cologne, Hedione or Ambroxan work best as fixatives. They extend the lifespan of volatile citrus notes without altering the bright, fresh character.\n\nUse them at a percentage of 1% to 3% of the total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 60\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```\n\nI need to double-check this before I can treat it as settled.",
+   "at": "2026-12-19T09:03:53.770Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "أهلاً بيك — طلبات الجملة والتجار ليها طريق خاص عندنا بعرض سعر مكتوب، مش أسعار المتجر العادية.\n\nسجّلت عندي: **100 زجاجة**.\n\n**عشان العرض يطلع دقيق، جهّز:**\n- المنتجات أو الطابع اللي عايزه\n- الكمية التقريبية لكل منتج\n- البلد والمدينة\n- هتبيعها في محل ولا أونلاين ولا للاستخدام\n\n**إزاي تطلب العرض:** افتح «مساعد شام للخدمات» واختار «محتاج عرض سعر جملة» — الطلب بيوصل الفريق ويردوا عليك بعرض مكتوب.\nأو ابعت التفاصيل على s.p.culculat@gmail.com وفي العنوان «[شام | الطلبات]».\n\n_أسعار الكميات بتتحدد في العرض الرسمي حسب الكمية والشحن — مش هقولك رقم في الشات مش متأكد منه._",
+   "at": "2026-12-19T09:03:53.770Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
    "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
@@ -63,31 +83,11 @@
    "source": "probe"
   },
   {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "Citrus colognes evaporate very quickly because top notes are light and volatile. The best fixatives for them are heavy, clean base notes that anchor the citrus without overpowering it, such as **Ambrettolide** (a clean, subtle musk) or **Iso E Super** (which adds soft woods and radiance), and occasionally tiny touches of **Benzoin** if you want a softer, slightly resinous warmth.\n\nFor a fresh citrus cologne, you generally want to keep fixatives between **1% to 3%** of the total formula so they extend the longevity without muddying the bright opening.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Base\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 50\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبريتوليد\",\n      \"nameEn\": \"Ambrettolide\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\n```sham-tool\n{\n  \"tools\": [\n    {\n      \"tool\": \"concentration\",\n      \"bottleVolumeMl\": 50,\n      \"concentrationPercent\": 15,\n      \"concentrationType\": \"edc\",\n      \"alcoholPercentage\": 96,\n      \"waterPercent\": 0,\n      \"fixativePercent\": 2\n    },\n    {\n      \"tool\": \"maceration\",\n      \"macerationDays\": 14\n    }\n  ]\n}\n```",
-   "at": "2026-12-17T19:42:26.723Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|ايه افضل خلطة شتوية دافية",
    "question": "ايه أفضل خلطة شتوية دافية؟",
    "lang": "ar",
    "style": "auto",
    "answer": "أحلى خلطة شتوية دافية تجمع بين فخامة العود ودفء العنبر ولمسة بخور ناعمة تملى المكان هيبة وقعدة حلوة، وده مقترح تجريبي بحجم 50 مل بتركيز 20% يناسب السهرات والأجواء الباردة:\n\n### مقترح عطر \"دفء الشتاء\" (50 مل، EDP 20%)\n\n- كمية الزيت العطري الإجمالية = 10 مل (تتوزع على النوتات تحت)\n- كمية الكحول (96%) = 39.5 مل\n- قطرات ماء مقطر = 0.5 مل\n\n| النوتة | المادة | نسبة من الزيت | الكمية بالمللي |\n|:--- |:--- |:--- |:--- |\n| **القمة** | هيل وقرفة | 20% | 2 مل |\n| **القلب** | روز وخشبيات ناعمة | 30% | 3 مل |\n| **القاعدة** | عود هندي، عنبر، مسك | 50% | 5 مل |\n\n> التركيبة تجريبية وتحتاج تراجع السلامة والتوافق وتعمل اختبار صغير الأول.\n\n```sham-formula\n{\n  \"title\": \"دفء الشتاء\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 1,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح شتوي دافئ يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"هيل وقرفة\",\n      \"nameEn\": \"Cardamom and Cinnamon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"روز وخشبيات\",\n      \"nameEn\": \"Rose and Woods\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"عود وعنبر ومسك\",\n      \"nameEn\": \"Oud, Amber and Musk\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 50\n    }\n  ]\n}\n```\n\nحبّك لجانب يكون بارز أكتر في الخلطة، العود الخشبي الواضح والا العنبر السكري الدافي؟",
-   "at": "2026-12-17T19:42:26.723Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "حساب التكلفة الإجمالية لـ 100 زجاجة بحجم 50 مل وتركيز 20% بيتم كالتالي:\n\n- كمية الزيت للزجاجة الواحدة = 50 × 20 ÷ 100 = 10 مل\n- تكلفة الزيت للزجاجة الواحدة = 10 × 3 = ‏0.56 US$\n- كمية الكحول للزجاجة الواحدة = 50 - 10 = 40 مل\n- تكلفة الكحول للزجاجة الواحدة = 40 × 0.2 = ‏0.15 US$\n- تكلفة الزجاجة الواحدة بالكامل = 30 + 8 = ‏0.71 US$\n- التكلفة الإجمالية لـ 100 زجاجة = 38 × 100 = ‏71.50 US$\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"quantity\":100,\"oilCostPerMl\":3,\"alcoholCostPerMl\":0.2}]}\n```",
    "at": "2026-12-17T19:42:26.723Z",
    "hits": 0,
    "source": "probe"
