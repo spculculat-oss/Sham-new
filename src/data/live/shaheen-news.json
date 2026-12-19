@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T09:03:16.830Z",
- "nextUpdateAt": "2026-12-19T21:03:16.830Z",
+ "updatedAt": "2026-12-19T19:04:10.532Z",
+ "nextUpdateAt": "2026-12-20T07:04:10.532Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,16 +10,56 @@
  },
  "sources": [
   {
-   "name": "Now Smell This",
-   "count": 2
-  },
-  {
-   "name": "صحيفة الخليج",
-   "count": 2
-  },
-  {
    "name": "Vietnam.vn",
+   "count": 6
+  },
+  {
+   "name": "Now Smell This",
+   "count": 3
+  },
+  {
+   "name": "الوطن",
    "count": 2
+  },
+  {
+   "name": "Sud Ouest",
+   "count": 1
+  },
+  {
+   "name": "Irish Country Magazine",
+   "count": 1
+  },
+  {
+   "name": "InStyle",
+   "count": 1
+  },
+  {
+   "name": "جريدة الجريدة الكويتية",
+   "count": 1
+  },
+  {
+   "name": "Howl.link",
+   "count": 1
+  },
+  {
+   "name": "إرم نيوز",
+   "count": 1
+  },
+  {
+   "name": "Newswav",
+   "count": 1
+  },
+  {
+   "name": "Ahram Online",
+   "count": 1
+  },
+  {
+   "name": "Watson",
+   "count": 1
+  },
+  {
+   "name": "Unidivers",
+   "count": 1
   },
   {
    "name": "Doctissimo",
@@ -56,69 +96,369 @@
   {
    "name": "Azzaman",
    "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "https://www.youlyou.com/",
-   "count": 1
-  },
-  {
-   "name": "صحيفة المرصد",
-   "count": 1
-  },
-  {
-   "name": "Deccan Herald",
-   "count": 1
-  },
-  {
-   "name": "vijesti.me",
-   "count": 1
-  },
-  {
-   "name": "Forbes",
-   "count": 1
-  },
-  {
-   "name": "Programme TV Ouest-France",
-   "count": 1
-  },
-  {
-   "name": "Lampoon Magazine",
-   "count": 1
-  },
-  {
-   "name": "Cosmopolitan",
-   "count": 1
-  },
-  {
-   "name": "Howl.link",
-   "count": 1
-  },
-  {
-   "name": "Grazia Daily UK",
-   "count": 1
-  },
-  {
-   "name": "Nez - le mouvement culturel olfactif",
-   "count": 1
-  },
-  {
-   "name": "AOL.com",
-   "count": 1
-  },
-  {
-   "name": "Style Rave",
-   "count": 1
-  },
-  {
-   "name": "Les Inrockuptibles",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1ybsxuc",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR1pFcl9kN0EtTzVjaG1hSXpPaEZXWlZFWVdxZW1MSHMzZUJXTGxSLXhwVHc4QmxvSGE5S2RiU2lnVHo0YjRrLXNoYWtaNHNLNFBsOHM0Z0RGVU5rbjhUUEMtZk15RGRpSGJtTXpKSmdVZkVUXzFlX1FSWjZSVHBNRGl0NnVWNE9INmNhNFl2Mkt5b0FQQWZIcENUOFdxbUFka2tJNktES2pPTC1QZG96a0dQLWtBT0c1SXZRSzlLOUc3QXdOOUlCclFLTVRZdw?oc=5",
+   "source": "Sud Ouest",
+   "publishedAt": "2026-12-19T16:47:24.000Z",
+   "original": "Le prochain parfum de la maison Chanel portera le nom d’un village de Nouvelle-Aquitaine",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Le prochain parfum de la maison Chanel portera le nom d’un village de Nouvelle-Aquitaine",
+    "en": "Le prochain parfum de la maison Chanel portera le nom d’un village de Nouvelle-Aquitaine"
+   },
+   "summary": {
+    "ar": "Le prochain parfum de la maison Chanel portera le nom d’un village de Nouvelle-Aquitaine",
+    "en": "Le prochain parfum de la maison Chanel portera le nom d’un village de Nouvelle-Aquitaine"
+   }
+  },
+  {
+   "id": "n1eegocr",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtMmhFbVJfVFdEc0dFTUllWjdTaHE4VzVDU3NDR0JGVndiVlZJYTlQdFNLR3FJd2xwdjRKSEtoYUlTQ1pZT2pBXzNZbHZFTjlYRHRxbzJ5djhmdTly?oc=5",
+   "source": "الوطن",
+   "publishedAt": "2026-12-19T16:22:14.000Z",
+   "original": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر",
+    "en": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر"
+   },
+   "summary": {
+    "ar": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر",
+    "en": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر"
+   }
+  },
+  {
+   "id": "n1j01qg2",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuSFNiS1dKZTZxN09IS3hMNzh2TElJeEhKWGE2TTNBVjVXbDZWU2pveDN5UUw4N3hnNjBkRlVuWjd1cWhYV05yWERSOUVxTklyRHFNaXBmbEF4V0djM011RjhxbE9nS0hOZGsxTXd2THFkSXV4LTFfcXRmdjJNZHc?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T16:20:26.000Z",
+   "original": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد.",
+    "en": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد."
+   },
+   "summary": {
+    "ar": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد.",
+    "en": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد."
+   }
+  },
+  {
+   "id": "nymi0yw",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbmZWLTFGM1diQXVVUmdnMVZqOV9uazJRTFprZV83cDA4NlhoOVBDQmtFYUtpMVVVRmMxbHdnek90YmptZVVLNFJaaUFSaDFzejlhMXN4alRFaXNkWUxxcVJ1Vk8tVm9IUEJEUU5uZG5WTTRnaUZES2h6U0IxcUxyVW41TzJQclpGVVFhdjcwdGt6MWJqY3dlTVRR?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T15:43:56.000Z",
+   "original": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال.",
+    "en": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال."
+   },
+   "summary": {
+    "ar": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال.",
+    "en": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال."
+   }
+  },
+  {
+   "id": "n1mwnam",
+   "url": "https://nstperfume.com/2026/12/19/lazy-3-day-weekend-poll-open-thread-mid-december-2026/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-19T15:29:18.000Z",
+   "original": "Lazy 3-day weekend poll ~ open thread, mid December 2026",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lazy 3-day weekend poll ~ open thread, mid December 2026",
+    "en": "Lazy 3-day weekend poll ~ open thread, mid December 2026"
+   },
+   "summary": {
+    "ar": "It's our last-weekend-before-the-holidays edition of the open thread poll. If you're reading this on Saturday, there are 12 more days to go in the year. Talk about anything you like — the fragrance you’re wearing today, what you’re hoping to see on fragrance counters in 2027, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…",
+    "en": "It's our last-weekend-before-the-holidays edition of the open thread poll. If you're reading this on Saturday, there are 12 more days to go in the year. Talk about anything you like — the fragrance you’re wearing today, what you’re hoping to see on fragrance counters in 2027, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…"
+   }
+  },
+  {
+   "id": "nrvb6h",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWRnR0trZmFNaE1Xd1ZHenl5dmp5cGdxSko5a0xjLXdPbXE0ZlNuRzNkY0l5YXQtbkdNcmxKVkZfYW9vTU56aGZkWXdBTXhJN2RSSGJoX3JfeWhOczN6VTE0RGxfRFQ4LVFVNEsydm9ZcWthZm9UQmxtTXpNMllzZU9xMjhmMmVHTWdWYXJJemxMS1pvdnRtYk9OLWtRTjFRLTY3TFNTR1QzMVNESGVUUFh3WXM?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T15:20:24.000Z",
+   "original": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
+    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
+   },
+   "summary": {
+    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
+    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
+   }
+  },
+  {
+   "id": "n1w7bc1w",
+   "url": "https://nstperfume.com/2026/12/19/acqua-di-parma-vaniglia-ambrosia-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-19T15:15:06.000Z",
+   "original": "Acqua di Parma Vaniglia Ambrosia ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Acqua di Parma Vaniglia Ambrosia ~ new fragrance",
+    "en": "Acqua di Parma Vaniglia Ambrosia ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Italian niche line Acqua di Parma has introduced Vaniglia Ambrosia, a new Extrait de Parfum of Vaniglia . (And see also: Gelsomino a Freddo Ambrosia, Zafferano Ambrosia and Oud Ambrosia ...)",
+    "en": "Italian niche line Acqua di Parma has introduced Vaniglia Ambrosia, a new Extrait de Parfum of Vaniglia . (And see also: Gelsomino a Freddo Ambrosia, Zafferano Ambrosia and Oud Ambrosia ...)"
+   }
+  },
+  {
+   "id": "n1nkaphd",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHh2TGFLQTlpX0Uwbm5BNU5hZXZDdHhBTU0wcGliU1hqQkR1SjZnSHpiRlYwNXlsV0kxUUVhXzZ3d3VLQ3dwOUx0bDZFNGNaR2NtQWlEcHNaUWJ2Wjh6QUwxdXFHUUFrTUZ1ZDdVZEZVcFF6OTk5SGNLZkdIQm53X1h2VmJCTzVRcmM4ZTRnNWlYVWxf?oc=5",
+   "source": "Irish Country Magazine",
+   "publishedAt": "2026-12-19T15:09:07.000Z",
+   "original": "Editor’s picks: Irish scents to set the scene for Christmas",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Editor’s picks: Irish scents to set the scene for Christmas",
+    "en": "Editor’s picks: Irish scents to set the scene for Christmas"
+   },
+   "summary": {
+    "ar": "Editor’s picks: Irish scents to set the scene for Christmas",
+    "en": "Editor’s picks: Irish scents to set the scene for Christmas"
+   }
+  },
+  {
+   "id": "nkvp1g8",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYT2dOLUVDcXVDWVl4R0lZcmZySWM1QU5udDZxNFlYeFJTMEJKLTBsaVZhaWVrR2RIV3lieEozT2Y0TEo5Mk56aE1PdW5Ca3U3RGRSLUpBZjJvN0Fic0tTVE5iLTU?oc=5",
+   "source": "InStyle",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "original": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends",
+    "en": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends"
+   },
+   "summary": {
+    "ar": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends",
+    "en": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends"
+   }
+  },
+  {
+   "id": "ntxqn22",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVlRnWnlBZUR5NkJ1Q0IwOXJXeWpfc1hpZllvaFNsYktuRGNsOUIwclBwZkRZN3VqNGxXRHlqYVJsUWZwb1VXbndnbURqYjFOMmlLeVpTYVJiUjJpS2ZvNlJyMWtXMVFrdE9HVHFGMW9HOUlubHRtUWJuNm83Nk5KZG9yVEhuMlRpOFVqa0Q4WDdkS3F2TWcwbUxWY3pwNUZvZ3ZITFZFd2ppOEU0Nzd4Zk53bVc5Vnp5YnE4?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T14:56:07.000Z",
+   "original": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية.",
+    "en": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية."
+   },
+   "summary": {
+    "ar": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية.",
+    "en": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية."
+   }
+  },
+  {
+   "id": "n1n7oych",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jSk5WblR3bW1NY2tReXMtVEJxVWF4OUFqcmVKeHNnQnY1TzdVeHBSeHh6M3BrSElnRlRKdUN6TEVVRlNGVEQ4d0lXUVB0LWRJ0gFWQVVfeXFMUGJLZ2RWSTJ1UnF3NXBXMTA5LXdZSy12aVY0TFJTQzNlZUVFM2hmdHNFbUp1T3RWdUlUd0txbXU2SXZUd241REJ1YjBqclZBbE15VU12SUE?oc=5",
+   "source": "جريدة الجريدة الكويتية",
+   "publishedAt": "2026-12-19T14:23:00.000Z",
+   "original": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»",
+    "en": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»"
+   },
+   "summary": {
+    "ar": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»",
+    "en": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»"
+   }
+  },
+  {
+   "id": "n1mcpc6f",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sbFVVb3BsQ1hTUGR3T0xGeU9BTG5jMFU0dHZ1SkpNMjgta09YQlVFV1A0cTJVVm5mU0g4?oc=5",
+   "source": "Howl.link",
+   "publishedAt": "2026-12-19T13:59:01.000Z",
+   "original": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت",
+    "en": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت"
+   },
+   "summary": {
+    "ar": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت",
+    "en": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت"
+   }
+  },
+  {
+   "id": "n1y56a8r",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzhONVlXRnI2YWo2NEV1b1FndEJHRFFOTEVQS3d3c1VlaFM5WGJhanJuYnN3QWZYMjNRcExUVmdaUjlmM0VSZ21VTzVFV2NMM1ZMa0t3dXhmOVBKYUVCblVhUEdfSzI0TTZlSXo5UEVRSmUxbmhZR0xwRlJWNWlvZmVoM2RqMTEtMXJPSFgxaDRrZmpHMXZqalA4NFFnMjMwMExyOFJCb240X2pDRi1jeHlPQUFCSmZtQlJWMGdnbEh0RGM?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T13:40:08.000Z",
+   "original": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي.",
+    "en": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي."
+   },
+   "summary": {
+    "ar": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي.",
+    "en": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي."
+   }
+  },
+  {
+   "id": "n4g3j69",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzFJSV9hd1RlZVVGMGkwMEdydVE4dWh4QmxjelRzY29EVHZ2OXBlS2JYS2t2Rjh6MFRLdlEteUV3MWR4RXVFV2J3M1pFbS1oWjRpRzl2T2F3anF2aGVxZElOUkZJbHh6REVqcnF6ZDFFOWVKNERRQkFxOE1ybVBIX1VGeWZ2cEp6U0NGdFh0QlpyYzduMUtuNlBTTkZMN3ZJVmZnRHFsQXlZbU50R05aVEs3OTBUSWJmdWZwYmRwb0xfbDFzR1owWGREZmNxTjB0bmJpWQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T13:40:08.000Z",
+   "original": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ.",
+    "en": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ."
+   },
+   "summary": {
+    "ar": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ.",
+    "en": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ."
+   }
+  },
+  {
+   "id": "nqw6q8e",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XNnlKVUU1cXlEaUw5dmFhY3dXYk1FZWQ0aFRXREIxNkw4WHYzUkRpWkNPRG8zcUkyMlplRktDQjl1eTU0ZW5ydXVrb3NBdzB5UEpGcEhEdS1mbkQ4?oc=5",
+   "source": "الوطن",
+   "publishedAt": "2026-12-19T13:10:10.000Z",
+   "original": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت",
+    "en": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت"
+   },
+   "summary": {
+    "ar": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت",
+    "en": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت"
+   }
+  },
+  {
+   "id": "nff9sjb",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wb0dnbkZ1UDdKNWZSc3d1SGlOMnIyNGUtbTI3NW5UQUd2M1FHcHpRT3NVUDJ6N3E2bjBDY051VklwZjRfQnkzLWltSUJ0RDdQRFJ1LUFBbEdoZw?oc=5",
+   "source": "إرم نيوز",
+   "publishedAt": "2026-12-19T13:07:26.000Z",
+   "original": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
+    "en": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر"
+   },
+   "summary": {
+    "ar": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
+    "en": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر"
+   }
+  },
+  {
+   "id": "n1fuwn8b",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzZUTkJrbVAwRU0xb2dIN25NVHF5bFA4bm1oYUtoWVcxclJMT0daTkpLTGxiM2ozd3l5aDFHU19WME5sdnNkWkpqZEl4WG95N1NwYW44YVdxTVFMOU5KeEY3MVktaHZhQU10QzVXaVBLenZIb1dNWlQ1S0pfNEdfcnFhR0U3X3U0NW5VT1BTSWhZazdNejlTZV9jQ216di1HdW54UEtjYzZyN216Zm1hNDRQa2JEQQ?oc=5",
+   "source": "Newswav",
+   "publishedAt": "2026-12-19T12:51:00.000Z",
+   "original": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January",
+    "en": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January"
+   },
+   "summary": {
+    "ar": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January",
+    "en": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January"
+   }
+  },
+  {
+   "id": "n8tuaye",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DQ0VvS3JZVGI0clk4T2IwUjdrM1pnQjRaOXE3dXBiVHl1Q19KelpVanlzb2IzalhXQkxlV2xRY1dOcnFGSWZWYzJJZXFtS0xzdlVDeTZlNjc?oc=5",
+   "source": "Ahram Online",
+   "publishedAt": "2026-12-19T11:14:07.000Z",
+   "original": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style",
+    "en": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style"
+   },
+   "summary": {
+    "ar": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style",
+    "en": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style"
+   }
+  },
+  {
+   "id": "n1dfcm4o",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHhoT0kwb0dKZ29oN3ZmQWkwRkkzdWRQOUp2NElaUDVCem4tQjdHanYxYXB4VU5aT09SM2JHYzR5RnhNMGpMRzBpZzZpdmMyQ1VFc3E4RzFHZG1RNUkycGh3MUFiSkdpTEgzNDZaWGVOU3JBb1BmbTREZENibzNXTnJ5VmFwYnJYWmNzXzc1Mm1oQWdLQmFJWDdra0FJZUQ4TVpvcUxSakE?oc=5",
+   "source": "Watson",
+   "publishedAt": "2026-12-19T10:58:00.000Z",
+   "original": "Voici les parfums préférés des Suisses pour Noël",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Voici les parfums préférés des Suisses pour Noël",
+    "en": "Voici les parfums préférés des Suisses pour Noël"
+   },
+   "summary": {
+    "ar": "Voici les parfums préférés des Suisses pour Noël",
+    "en": "Voici les parfums préférés des Suisses pour Noël"
+   }
+  },
+  {
+   "id": "n1y07a5i",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNem9UbDRBc2o5ejBxR3NvTVlmTXo0d0l6RUsyUVlpTFVZMk9xUGlhYVhxYnI0UDFwY2poT25mZVN5MkpTc0JrWFFtQk5WaUdaV0Z3a3NIZ0FlZ0pTSTBmTldDanBXTTgzV3pyRjRxZ2xFOWtkRHNILXA5ZUpUcWJKeDVxb1EwMnE3RGxQbUJoSFFGMlAtQ2g0RWY3TzVTcmVSakloa2xURlFhb3RqcllRMTBJN1N6SnFDZGc?oc=5",
+   "source": "Unidivers",
+   "publishedAt": "2026-12-19T10:31:51.000Z",
+   "original": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026",
+    "en": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026"
+   },
+   "summary": {
+    "ar": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026",
+    "en": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026"
+   }
+  },
   {
    "id": "n7b824y",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclNBcHRBb2dvZzhKUWdIT29Md19YZ3BmanNVZkVwQ2dXOW5LRTlHZjg3VGs1WVNBTFEzUmZSTTkwcVRkckR4WmFyZndRS0g0a2pSZGV6bURscW9xbGszR3ZHRnluTWx2SGgyWmNNeXBSSlBHSEx3LWFobktDUG9CMk9VY1gwQmsyLW5CVVZqOFl2ZVFyY0JCR2RVVkEtZzdPUlJyTEtFTHVqX2FacmlnTnNvWm1hSnAzWmJBMDVfSzlhcTUzeDlVc1hOeFRhOEJaTU5Oc0ExOHdkclNmUVdF?oc=5",
@@ -297,366 +637,6 @@
    "summary": {
     "ar": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
     "en": "منزل أثري بالقاهرة..حاضنة لعازفي العود"
-   }
-  },
-  {
-   "id": "n14ssiz2",
-   "url": "https://cafleurebon.com/profiles-in-american-perfumery-lynn-king-of-fleurit-parfums-plus-bottled-memories-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=profiles-in-american-perfumery-lynn-king-of-fleurit-parfums-plus-bottled-memories-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-18T21:32:40.000Z",
-   "original": "Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway",
-    "en": "Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway"
-   },
-   "summary": {
-    "ar": "As an American creative director, I bring the life I have lived to my perfumes. My briefs begin with memories.-Lynn King of FLEURIT PARFUMS The post Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "As an American creative director, I bring the life I have lived to my perfumes. My briefs begin with memories.-Lynn King of FLEURIT PARFUMS The post Profiles in American Perfumery: Lynn King of FLEURIT PARFUMS + Bottled Memories Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nza2sjd",
-   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQNVJLSm9LRnQ3VWJxOWtaT1A2MDZucjNXMVZKbFZPUnN4MURQcVVfbF9nTmt3d3BzYm9DTkVKVTV4R3JKc2dqVHdKWUh2dGNaM2pfLUtrcDZVdjBkWWdlWEppZnR4OU1pdllmalM3YnBIM25Ec0JHSlU0V2c0UVVpNEM4eE5XNDM3b1dCT3E2Rk8tTzM0MklsOVhMUHVIeTlQRXJmSGNCTVFYYkJZanRVc0Ruc09QMTZfU2k3OHJ6ZEN6U2dHQjhzMGM0RklPV0QxSHJuWXBpYjJuY1VkZl9NaVBmV3EzcW9XYjBRbzZOUHpkTnVTUlNqODlFTE9zQlliaWFiMDBKQlFVWXcyc25BZzdBc01jSWQ5VWo4ZWVLblNxVUx2dGhLNkI4V1ViNEJyVmpBN1p6LXRzczdlSDluRTNuUmFvYUhtLTBjekp1UGhaYnBaUTVoV1l2c2dCc2VaMS1GQVB2ZkNIUUt0TGNfQmhXNE1CWkZ4RTBlRlJCQWh1NUZWZ0FONEtWYVpGYXNwNVhrcnlCWmhvUi12UGFSSjdhSUZSZ3Q5YlRDNFU5NGoyX0VYMEplOHhvbU5BRHF6TkRpUUtnRUVnNS02UWtvdTNXUjA5Yi1hLUYwYzlqM3Y4ZVhfVTdycWVYclVqNEpJZFVVa21WcFV5a0tFR2dlMEJtR1E4M2lEUjExTDZrQVA1M2R4UXdTVnhuMUg?oc=5",
-   "source": "صحيفة الخليج",
-   "publishedAt": "2026-12-18T21:30:45.000Z",
-   "original": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟",
-    "en": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟"
-   },
-   "summary": {
-    "ar": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟",
-    "en": "دخان ينهي حياة مصري وطفله.. متى يتحول البخور إلى خطر قاتل؟"
-   }
-  },
-  {
-   "id": "n1iqr465",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1QZlVJek9fYjM5ajY4ZWpiUTlNenpEbTVpZ1NCb2ZwaU5JVUFiNFhrRTZiUkliX3BScHRlQ0hILS1lYVdt?oc=5",
-   "source": "https://www.youlyou.com/",
-   "publishedAt": "2026-12-18T21:00:00.000Z",
-   "original": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟",
-    "en": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟"
-   },
-   "summary": {
-    "ar": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟",
-    "en": "عطر برائحة الموز.. هل أصبحت الروائح الغريبة موضة؟"
-   }
-  },
-  {
-   "id": "ng391hj",
-   "url": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxQSXBvS0Fsb0dvbHNINS1ST3VFbk03OEVDUTFTeFU1X0hfY1RBYkttN0FBV3l2YVJqelB0ZmVReGNUZVB1T2ZhUmp5QjZMSXlGNTVfcUtudndDaFZrY25vcDlyekNQeVNnOVoyX3o3RXg4MEVNTXhDd1VXMHB6ZlBZSUprVkRfcmlMZlBDMVVZSGJtdE5jcm9DcjZlRXF2c2U0dks5RGFYMUREOTRFcVZpZFlGX01GcWFaRGRwa192ZUlZcVZzczY0ZlVVNi1XbGd6aXVDMXJBT1lZc2ZoeGtnVXNoazNUekFvRHF0TEU3VkZlRnpEaXpqSzJqX253VjFCWlZRNm5SM2dYUDNqcFk1Njlad1NLQVJ0VTBrVWVfellabUN3MTd2ZzFFcVVEQVg3a2ljTFJMSmpJdjRYZnFmclc0WGNTMFJFTHN3TGc5WnpvLWZTZzJxREtIaWpwSnlIS0h6Z01wZkRVOGdoX1Q4MDhlTlJxSDNFSXJRTEtMTUY0dUVUcWQ1SjB2OXpQUzRmU1lWUDBRQml5ZkVQbXhySDctMnJzUTBPSENGOW1NVG5zVVNVUVk5bHExeTBxN3B5NUhHRG9OYzZ1bk9jbjFjUEMzS1F5bW1PbXJXaWV2a056TGlOd0hHb2k5dEI3eUhjRHBJd0w3MGRWTkxVeXJVT2xJbWFlbGxNbGNsWVdSbGxHMWRnbkJRTW5Ocm1VRndWdnV3ZGFPY0Y4TXg1X2x6emM1bXlKdlhfaWEwdTBaMlN0QV85RW40M241MVRlOHpoOHJQMEpsVS1heWRTWXJtV0ZGbW84ZUFad21KTlQ0Qm5IRDJ1enptb1VPNkwxMW1IU3Njdk5fU2RubzVzaktFMU5qRWhHUjNvVWpnVGhlcjZMbXdMZHBLQkUzRllscXliNlBfUTg2bElCTTNROFhidnBnc1NwQ2RVNFA5ejZ6S3U2VXRFa1hlZVgtTlp5dnBiV3RUTWkybXowUjZQNTh3cGpNNA?oc=5",
-   "source": "صحيفة المرصد",
-   "publishedAt": "2026-12-18T20:17:09.000Z",
-   "original": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال",
-    "en": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال"
-   },
-   "summary": {
-    "ar": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال",
-    "en": "أغلى من الذهب … بالفيديو: مختص يكشف عن أنواع من العود النادر تتجاوز أسعارها مليون ريال"
-   }
-  },
-  {
-   "id": "n6lhw7e",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkdkN1VZdUkwVXhPUlFfYUVVNUtRQlNOR2xMU1RjYS1NMTJ3eXZNOEJwR1c5NUlVTnpZUnNYNEkzU0Q1NjN5S1FTMVdjTXpPUDRMaGdFSFRNWk9vMjduTUFLNmJjVHJzWi1KRVpTbjZLdEtJcGRfMWYtQlF5c0NtY1hqaE0xS0FucDdScVY4UzQxTl9kVm5haGt3RHEyc2RtYU5BZUF6aUVoMkhHcWptbGdjQm44aE1xX3VLYXhn?oc=5",
-   "source": "Deccan Herald",
-   "publishedAt": "2026-12-18T20:06:05.000Z",
-   "original": "Home fragrance market: IRIS Home Fragrances targets wellness space",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Home fragrance market: IRIS Home Fragrances targets wellness space",
-    "en": "Home fragrance market: IRIS Home Fragrances targets wellness space"
-   },
-   "summary": {
-    "ar": "Home fragrance market: IRIS Home Fragrances targets wellness space",
-    "en": "Home fragrance market: IRIS Home Fragrances targets wellness space"
-   }
-  },
-  {
-   "id": "n1jz3hkt",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdkZRa1F2cmlMN1E0amp3VXFpUUFCdmhEQ0ZUUW45QnJBX0tteDdTelo5UGx1REUtcnB2Vm5qRHhhSDZnSkxIQVhEWXdPbVFDUTMtY3RDcUUxekc4cW5qOGc1VzFhYzd3cEpKUklJNE16eVZQZHAxSlVzUmN6dzJPcmxob0NaS3Rpekd1U1d4OHdVZk1jNnNPTVd3NlJrYlNsdnFmOVM0ZXlpN2ZhZE81TUFBWHVkMFNEVkJnQ19iUjJkWVJsOEQzeHRLNGozMGgyYXRtZGpjOTRRcUJrUVk5MXdMelJXcWRmUzBpc0lxc0RvZXF5dS00aHp2aWxyVjJhNm9ZQ1hUOGtMUdIB6AFBVV95cUxORlBUSlV1ZEl1X3E2VjBpb19CQm80aHFYbWo4SklrSFh2eDZOM28xRUlrZ01EUnRjb2Zfc2pWem04Y2kwS1RYN3hGQ3I4TU9IQmFGTFNBQW1meTl6THVnRHV2WDZSdUp0YU5jNWtqZG50M3pLanBlbXVhZV9YX3dyUm1lYXVfSWM3VHNPRkhSc0N5M1NuTXVJLTNDQ2NsbEJwTWp0RjcwcDN6c0toU3UzZ3I5UTZNNkpsU3dSNTJHVTQxMXVJNE1wWHFuS0dmR2s3RlZlc00wek13Y254TzdxV2Y0MkstdnRK?oc=5",
-   "source": "vijesti.me",
-   "publishedAt": "2026-12-18T19:14:59.000Z",
-   "original": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden",
-    "en": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden"
-   },
-   "summary": {
-    "ar": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden",
-    "en": "A kilogram costs more than 50.000 euros - one of the most expensive perfume ingredients may be growing in your garden"
-   }
-  },
-  {
-   "id": "ntxk0ns",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGJRaGFjQTdiR2QwRTJOSEo2M0V2ZWlaU2ZpQXBTVDg3dzRVVmhhc2FxcENOSlRlWk45dzJES2hVcXI3TDM3RUltc21uQ0xwMkhENkkwSWVUc2xMRXpJdTZTT3FaM3kxWmF1WC1ZeW4yc1ZmMkMyV1RrR01COGhsUzFMamlGOWJxZ04wcHk3VWltVlU4Tl9kc3BFdWpYQVBjX2trNzVOMWR2aXU1WF9Bc0o4bzVlcFk5N0JVZjZHMm5iUm9XaUhNNWtQaw?oc=5",
-   "source": "Forbes",
-   "publishedAt": "2026-12-18T18:46:31.000Z",
-   "original": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
-    "en": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat"
-   },
-   "summary": {
-    "ar": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat",
-    "en": "The Gym Is Fragrance's Newest Frontier, And Brands Are Formulating For Sweat"
-   }
-  },
-  {
-   "id": "nniwci2",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0dFU2k1OE16OXEyOVJIQWJEeVRhTTZPWU84cS1jRHNZZmx5NXFYWGtYbTU3LThULTdGczhDQUMySEJ0Q0lRSVhzWW9iTlQ2N3JydUNhbFVRTUZjWkNlSjE0T0RuTGlYNlVxbGhFMnY3Z1Z4MGs1dUswVnMtSXNBalJjRmJBSmxQWUJPMnVqVHJ6Q2JTdzJqUTM4R1dMRjV2THNOYW9xMk5BMElDRkRNNDA0cjRpbDRIMlo5YVpwb1p4N3ZHYTBSN0s3aUxPaUR6cEV4RHQ4aEV4dw?oc=5",
-   "source": "Programme TV Ouest-France",
-   "publishedAt": "2026-12-18T17:42:51.000Z",
-   "original": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé",
-    "en": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé"
-   },
-   "summary": {
-    "ar": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé",
-    "en": "Le Nez : qui sera le meilleur Artisan Parfumeur ?, La sélection S01 : résumé"
-   }
-  },
-  {
-   "id": "nxejtzy",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmY1NnQyc0Zwc0RfbGxtNU9fVU9kTDNXbUFjVWR5TGNuTWxOd2JkcWNFR1MwdVJ5bHYwLXhaZVA2UnhHS1lGcWttZ1Nxcl9TcXdxWnF5cnNRLVFSM2lFZG9mZmg1NEtGUHpSOU5JYTdGdlp3RnZFMlk1cXF2Q0NfR21fZUI1c1ZYalNGYzhGX2E2NlJnb3RTRkJTUFNSbTdqcTcwaE9Id2Z2aklCNENuT0FpMlplZTBxVWhRckctNGZ5QW8?oc=5",
-   "source": "Lampoon Magazine",
-   "publishedAt": "2026-12-18T17:32:24.000Z",
-   "original": "Śasva Parfums, Indian material culture translated into contemporary perfumery",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Śasva Parfums, Indian material culture translated into contemporary perfumery",
-    "en": "Śasva Parfums, Indian material culture translated into contemporary perfumery"
-   },
-   "summary": {
-    "ar": "Śasva Parfums, Indian material culture translated into contemporary perfumery",
-    "en": "Śasva Parfums, Indian material culture translated into contemporary perfumery"
-   }
-  },
-  {
-   "id": "n9vl9ns",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHBLOFQzdWtnUzdmZzlNeU16cWYwSy1sSTdmOER2TGdTSTZCT3o1QjhkcGU4R3duLVBCZWRkd2VvSHNic2s3VTlPOHN0VWJRZGx0RG9mX2xNQUNUUThuUTZ0WllNT0NOS1VLN1A1ZkRYT0NxSXU1clNWT0ZfZHVrQm5DVk5ZVkRDelpwR2lBZzRBNk1QeFRHcU4xdjNRUQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-18T17:32:01.000Z",
-   "original": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال.",
-    "en": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال."
-   },
-   "summary": {
-    "ar": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال.",
-    "en": "قدمت القيادة العسكرية لمدينة كوانغ نينه البخور لإحياء ذكرى الشهداء الأبطال."
-   }
-  },
-  {
-   "id": "n1iele0x",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUJ6dS1aSmRTdXh4bEdUNFhzX2ZkX2lwUWZMYlE5LUd5cENuc3J6NElTMW4xcS1vQzZfWmRJc19mdzI4WXFtbEZkSUdiS3dBX3dELWh0NW9xUW9KQ0NJalh2MzZUWFYtZEZpTndxYnU1ZDUzTURTODZuSlplOGJ6NnJmS1U5YVRD?oc=5",
-   "source": "Cosmopolitan",
-   "publishedAt": "2026-12-18T16:55:03.000Z",
-   "original": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles",
-    "en": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles"
-   },
-   "summary": {
-    "ar": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles",
-    "en": "Is Where You Store Your Perfumes Secretly Ruining Them? Experts Share the Best Places to Keep Your Bottles"
-   }
-  },
-  {
-   "id": "no4jyad",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80TmZTN3c0N0dMM25wV1o2UTl3LXFzcEVDcW1zZHRFSUhNMkx2bnpaRVZrQjFHQkpQNS1v?oc=5",
-   "source": "Howl.link",
-   "publishedAt": "2026-12-18T16:25:28.000Z",
-   "original": "مهابة العود",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "مهابة العود",
-    "en": "مهابة العود"
-   },
-   "summary": {
-    "ar": "مهابة العود",
-    "en": "مهابة العود"
-   }
-  },
-  {
-   "id": "nktmbj7",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUczRVNWSUpYazlneUF1RkV1bDdPTkFYVUl3d0lKYmxvQnI2UTN1QTdMb0R3RjJZZ0JvYkFzUnVHcVoyZmoxMlpVRGkwSC1aVWRPN2tUT1dOWEhoVEJrQ2Y2TlhQRG5COXBIUXdaTk45U2JnQVNzeTRHVE11eGpOdEctbw?oc=5",
-   "source": "Grazia Daily UK",
-   "publishedAt": "2026-12-18T16:01:55.000Z",
-   "original": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter",
-    "en": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter"
-   },
-   "summary": {
-    "ar": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter",
-    "en": "These 15 M&S perfume dupes smell just like designer scents – and they are perfect for winter"
-   }
-  },
-  {
-   "id": "nrf8fl3",
-   "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxONEprSGs0Uk5kcjhvQjJfSGhCcVc1bzVOcF8yRmljNWtQN0pmeUtIVm5wc29XbmZxYnRfdVJtajJBNHg1d0VWNXkyUDdoR1FRSDhodFlGVGo3c0s0WkJjNVFKX0NTLWdJeHpqQTc5Y0xLZHhhMkQ1OGJIajVTdG1aLWNreHA3ZGpfNUFWNTkwNGg3NFZiTzdkYXZ5c3I2M2lPVnNSRnZBdlZqYUJxTmhPQ1NwOHV6VmhrWjRWZHNRa1VucjdiQ0p6M2tLRHQzQmZDTkVZSzhZdXozOTBHa09GOEhDNU5BQ1hxV0FxYzM0SWx4YmwtM0ExSExiN0w2TGRvLXR1Q0tZcXFkRTJVb3pZRkNNeXgwbUMtOFk0TmF3clIwTXRRRmR2YzJLbjRtV0F2Mmk3M2ZsZGloa2xVUFJweHo3a1dna0F2SVVZdUxqNEVyWkFRZ0xVZnpIOHRYOU5MN3lCLVpWYzhtS2ROVnFWZUdyeV9jWHljY1JVUEtaMGZKVXpVQUM1VkxzRzJpelhRTVRQdjE1QnVsRXN0UTdzaXlIZFFtZ2ctanBWWVJNaFlqTW1hTFR5ejNsaFZkdHhfMVJPdU1oeHVzaDhKSjl3ajhxV0VOUm54TlZSOU1WVmVfRjBxaEVBSmI2SkVTSEtVSExfWkpsbmk5R09ieVJhRWRWRmJYWXgtUFhDYk1zY2IyTXBJWHN4ZHVwSlVnNkN4OGdoUUJZbEFHMmFqWEdIbkVTRFUzZHhFSGduYjFMSVo2QTNEZVVyRUVOcUQwY1pKaDFZM19B?oc=5",
-   "source": "صحيفة الخليج",
-   "publishedAt": "2026-12-18T15:36:22.000Z",
-   "original": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين",
-    "en": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين"
-   },
-   "summary": {
-    "ar": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين",
-    "en": "نصير شمة: تجربة بيت العود أسهمت في تخريج أجيال من العازفين"
-   }
-  },
-  {
-   "id": "n1esuptj",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KUktpeXVsenFZQXR1RW9sb0hMZmRsdXIwRTlQdGh4RFJPOWNyZnVwdFRlejBlUFRKaW9RQ0l1TGYtbzdReWp5aGlCWjFIVHlPVXRuc0VPbkJ3NnFTVVFoZS1na3I5SWM?oc=5",
-   "source": "Nez - le mouvement culturel olfactif",
-   "publishedAt": "2026-12-18T15:30:04.000Z",
-   "original": "À qui appartient le parfum ?",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "À qui appartient le parfum ?",
-    "en": "À qui appartient le parfum ?"
-   },
-   "summary": {
-    "ar": "À qui appartient le parfum ?",
-    "en": "À qui appartient le parfum ?"
-   }
-  },
-  {
-   "id": "n1ohusia",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GaVJfX3hiNWVrM0FGcjJtYnJNQkx4NHY1Y3pYUFVLUzVRdS1NWkxuM3pLNE1xd1g1MDRkd0lwbWVmV2s2YkY3V0RUejJ5Y28tdHRuTkRwWVFoUFlyb2xEUTEzU0pVNFY3Y0VCNlFJdXk1c1Q0d0Q5UU5TTUdMQQ?oc=5",
-   "source": "AOL.com",
-   "publishedAt": "2026-12-18T15:27:45.000Z",
-   "original": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness",
-    "en": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness"
-   },
-   "summary": {
-    "ar": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness",
-    "en": "The 6 Best Chestnut Colognes for Peak Wintertime Coziness"
-   }
-  },
-  {
-   "id": "n1evg7kd",
-   "url": "https://nstperfume.com/2026/12/18/friday-scent-of-the-day-12-18-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-18T15:21:08.000Z",
-   "original": "Friday scent of the day 12/18",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Friday scent of the day 12/18",
-    "en": "Friday scent of the day 12/18"
-   },
-   "summary": {
-    "ar": "Happy Friday! It’s also World Arabic Language Day and International Migrants Day . Birthdays: Paul Klee , Fletcher Henderson , Ossie Davis , Jacques Pépin . Our community project for today is Best of 2026: wear one of your favorite fragrance releases of this year. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I got nuttin' from 2026. I'm in one of my favorite fragrance releases of 2017 , Guerlain La Petit",
-    "en": "Happy Friday! It’s also World Arabic Language Day and International Migrants Day . Birthdays: Paul Klee , Fletcher Henderson , Ossie Davis , Jacques Pépin . Our community project for today is Best of 2026: wear one of your favorite fragrance releases of this year. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I got nuttin' from 2026. I'm in one of my favorite fragrance releases of 2017 , Guerlain La Petit"
-   }
-  },
-  {
-   "id": "n1twz7v6",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vTE5Tank5ZVJ5dXV1TUduYTB6ejAxeFZjdUF2d1lUdHZDdUVXRWpNcGNvSWJ0a1dWd2psTUxsczBLU0xWTzgtQXIxOXM1aEhHbUlZQzhwRFZnbmlMamxpdHVzUVlVb2x5eVIyU0FB?oc=5",
-   "source": "Style Rave",
-   "publishedAt": "2026-12-18T15:07:11.000Z",
-   "original": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With",
-    "en": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With"
-   },
-   "summary": {
-    "ar": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With",
-    "en": "Aesop Unforeseen Aer Eau de Parfum Is the Fragrance to Start the New Year With"
-   }
-  },
-  {
-   "id": "n17fvyz8",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXVJelZPWklTWGg3UTl4NVRyNjRsWDM2ZFNWRzN3LVlQa1AzUTNTYUNDbXhwTW1sVXJSeWV2Qm5ZMFFySVBlS0JRT0ZxcUVhS1NBRFZlcXBTaVBvQWZYTmcyN09iQWZtNFVUQkltVGdKbUVhTVNybVlYanhRX2VkTmY1TFZ0bmFNVGVYVGU0Y0Iwbld3X2NXeVVOc2NXTE41UUVNRW1tbFZseEdzYVF4TGk4QjBZYVE4dko5bDBoOHRIeWxqeFVPRG5MbEFsa0FRclE?oc=5",
-   "source": "Les Inrockuptibles",
-   "publishedAt": "2026-12-18T15:00:00.000Z",
-   "original": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?",
-   "lang": "fr",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?",
-    "en": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?"
-   },
-   "summary": {
-    "ar": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?",
-    "en": "Le parfum de Jul, des doudounes, Venise et Oklou… où est le cool cette semaine ?"
-   }
-  },
-  {
-   "id": "n175lrt5",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzB6QW9iQTRZQXMtWTAxcV9XUnlGMkhFa0k1WEVrWGxJZDdmLU16cU5yTGpBM05oQ3E0bmJ2OUlzbU03djlpVlcxSDdqUURzNmZSZkwxVUJ6elI5UXV2TXpfZnV6WTI1OGVGYlp6ZnRJSW9lT2U1ZXdEbzJoZWhRWFhMV3VKcjY5eE0wXzRURTAwY0ktal9fdmlsejgzUXUyb3l5UWpxcUZ5OWpsdmo3MmtPLTZSTFNzdnRWYklhekpyb1A0dE9Yd2NkRFhTQTY2?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-18T14:14:14.000Z",
-   "original": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
-    "en": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية."
-   },
-   "summary": {
-    "ar": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية.",
-    "en": "قامت كل من كومونة خان سون وكومونة تاي خان سون بزيارة مقبرة الشهداء وقدمتا البخور في دار القوات المسلحة التقليدية."
    }
   }
  ]
