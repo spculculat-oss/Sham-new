@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T05:37:14.843Z",
+ "updatedAt": "2026-12-20T12:50:13.616Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-20T05:36:46.872Z",
+  "at": "2026-12-20T12:49:36.684Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2710,
+   "median": 2705,
    "max": 7795,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 28013
+  "durationMs": 36960
  },
  "items": [
   {
@@ -4302,8 +4302,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/leonie-intense-by-maison-alhambra-100ml-375.html"
   },
@@ -4441,8 +4440,7 @@
    "name": "Deep Black Sport X Volare 100ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/deep-black-sport-x-volare-100ml-387.html"
   },
@@ -4453,8 +4451,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/hooked-azure-by-rue-broca-100ml-edp-men-388.html"
   },
