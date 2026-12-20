@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T12:50:13.616Z",
+ "updatedAt": "2026-12-20T18:48:33.679Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-20T12:49:36.684Z",
+  "at": "2026-12-20T18:48:05.288Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -40,7 +40,7 @@
   "rate": 12.9324,
   "prices": {
    "count": 1063,
-   "min": 515,
+   "min": 505,
    "median": 2705,
    "max": 7795,
    "top": [
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 36960
+  "durationMs": 28413
  },
  "items": [
   {
@@ -4506,8 +4506,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/mousuf-wardi-by-ard-al-zaafaran-100-ml-for-women-393.html"
   },
