@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T19:04:10.532Z",
- "nextUpdateAt": "2026-12-20T07:04:10.532Z",
+ "updatedAt": "2026-12-20T09:14:35.064Z",
+ "nextUpdateAt": "2026-12-20T21:14:35.064Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,15 +11,59 @@
  "sources": [
   {
    "name": "Vietnam.vn",
-   "count": 6
+   "count": 8
   },
   {
-   "name": "Now Smell This",
-   "count": 3
+   "name": "Grazia",
+   "count": 2
   },
   {
    "name": "الوطن",
    "count": 2
+  },
+  {
+   "name": "Now Smell This",
+   "count": 2
+  },
+  {
+   "name": "Informateur judiciaire",
+   "count": 1
+  },
+  {
+   "name": "Reda KOHEN",
+   "count": 1
+  },
+  {
+   "name": "Business Upturn",
+   "count": 1
+  },
+  {
+   "name": "مجلة لها",
+   "count": 1
+  },
+  {
+   "name": "الإمارات اليوم",
+   "count": 1
+  },
+  {
+   "name": "مجلة هي",
+   "count": 1
+  },
+  {
+   "name": "Robinhood",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "Indulge Express",
+   "count": 1
+  },
+  {
+   "name": "جريدة الأنباء الكويتية",
+   "count": 1
   },
   {
    "name": "Sud Ouest",
@@ -44,61 +88,261 @@
   {
    "name": "إرم نيوز",
    "count": 1
-  },
-  {
-   "name": "Newswav",
-   "count": 1
-  },
-  {
-   "name": "Ahram Online",
-   "count": 1
-  },
-  {
-   "name": "Watson",
-   "count": 1
-  },
-  {
-   "name": "Unidivers",
-   "count": 1
-  },
-  {
-   "name": "Doctissimo",
-   "count": 1
-  },
-  {
-   "name": "Femme Actuelle",
-   "count": 1
-  },
-  {
-   "name": "rudawarabia.net",
-   "count": 1
-  },
-  {
-   "name": "The Observer",
-   "count": 1
-  },
-  {
-   "name": "LiveChennai",
-   "count": 1
-  },
-  {
-   "name": "ArcInfo",
-   "count": 1
-  },
-  {
-   "name": "HelloBeautiful",
-   "count": 1
-  },
-  {
-   "name": "ACROFAN USA",
-   "count": 1
-  },
-  {
-   "name": "Azzaman",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n6ca1fa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEhlaEtlQkZEeDVuQ2lEajRrblZYcEdHb19MT054VElqY1NtLUN6OHFVMlpZd1hsWEpBdUVHTnhnUHBrOUNGdl9tRHo1Qjd1dmdoU3ZBYUktaHZrZFBqZ054Z2RIRzhVamlvSDFVYnVDTEFjdnpVQVRFalUtYzQ3RUdmcUQ4R2ZMaWNOMmlvSlJrNnRNUXNvVVdQek00MV9GQXV5c0djbTVGR0FSazFMaG5MLXlQellNQzljLQ?oc=5",
+   "source": "Informateur judiciaire",
+   "publishedAt": "2026-12-20T09:00:00.000Z",
+   "original": "Maison Sarradin : la parfumerie nantaise fondée en 1781 renaît après 70 ans",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Maison Sarradin : la parfumerie nantaise fondée en 1781 renaît après 70 ans",
+    "en": "Maison Sarradin : la parfumerie nantaise fondée en 1781 renaît après 70 ans"
+   },
+   "summary": {
+    "ar": "Maison Sarradin : la parfumerie nantaise fondée en 1781 renaît après 70 ans",
+    "en": "Maison Sarradin : la parfumerie nantaise fondée en 1781 renaît après 70 ans"
+   }
+  },
+  {
+   "id": "n9wb5ls",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlZWZ1NaRGxTT1FLTURTYTFSS1NVcldNeVl1UmtPa0J6blprNGxBLXA4NUppRVFEWFVzenVwSWVwX1lnRkJ4QjJudzlzVFVWSzhZdE81aGVkTFVVTjROS1VRRnB2SjJZMUJJUHFjeDczcXFaaElIZGhWcURmLWxFNFJvQ28teFF5ekdJbU43SUF6elh6WDM5c1lVUVY5N2JrcVBHOTBCV1AyaUJkTS00aFNFWFBxQQ?oc=5",
+   "source": "Reda KOHEN",
+   "publishedAt": "2026-12-20T08:22:00.000Z",
+   "original": "Ouvrir une parfumerie ou racheter un fonds de parfumerie : soins de beauté, cosmétiques et loyer, que vérifier dans le bail commercial",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Ouvrir une parfumerie ou racheter un fonds de parfumerie : soins de beauté, cosmétiques et loyer, que vérifier dans le bail commercial",
+    "en": "Ouvrir une parfumerie ou racheter un fonds de parfumerie : soins de beauté, cosmétiques et loyer, que vérifier dans le bail commercial"
+   },
+   "summary": {
+    "ar": "Ouvrir une parfumerie ou racheter un fonds de parfumerie : soins de beauté, cosmétiques et loyer, que vérifier dans le bail commercial",
+    "en": "Ouvrir une parfumerie ou racheter un fonds de parfumerie : soins de beauté, cosmétiques et loyer, que vérifier dans le bail commercial"
+   }
+  },
+  {
+   "id": "n1ewumj3",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdnE4ZlBVT0U1dmJ2ZFdEUGtVRDl0UGxWRXE4ejhNRmJBTzdJVHhwS2ViUHA3bjNPbGx4ZnhtMExGdmNwWENWOVpzYTdmMzg4clZjTGNSbEFTZWR2V2sxaUJQVDJqTkUyTW1KZ19kSUFJYk9iRUlER2l2ZFZYXzlXeWRjcDdZNUMtXzZkLV9IeWpmRXZaTG9ab2FyZ21ZOF8tMTBZcy02RG04SlhYakZfN3ZOUzBRXzZoMzY3U2VtUDd3cnczcDE1TGdKVmxLdUJZT016RUhMT3FMYzVKZlg5QjRBS0pEbWx3MkE?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-20T08:00:35.000Z",
+   "original": "Kylian Mbappé : ce parfum français est son préféré, il se vend toutes les 3 secondes dans le monde entier",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Kylian Mbappé : ce parfum français est son préféré, il se vend toutes les 3 secondes dans le monde entier",
+    "en": "Kylian Mbappé : ce parfum français est son préféré, il se vend toutes les 3 secondes dans le monde entier"
+   },
+   "summary": {
+    "ar": "Kylian Mbappé : ce parfum français est son préféré, il se vend toutes les 3 secondes dans le monde entier",
+    "en": "Kylian Mbappé : ce parfum français est son préféré, il se vend toutes les 3 secondes dans le monde entier"
+   }
+  },
+  {
+   "id": "n1vt4i88",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRzdXN21KS2hhYndQVi1kSElUWl9QQ0hXX2M5Y1REM29TUm5wWG8yOENMbGM4MUpNNVpOUFZrTThISGYtQUJ6T3pKZkFnUWc2NGwyZElfNUJmRmhsUU9xSzA3VTI4MVR3bFZkVjdGbXhyc043Wno1VlhMYlM3alFnMUpjeE5FRnQxMVduNHgzRzNSdlAzMFdhcUJwa2hCNlpqRGRVTjFTMWNxbVJqNkRnRzVyMXZtc3RuQWlMNzZpOWt1dlBzT2xWUjlxNA?oc=5",
+   "source": "Business Upturn",
+   "publishedAt": "2026-12-20T07:49:05.000Z",
+   "original": "From Scientific Research to Fine Fragrance: Dr. Smiley Gulati Kanwar's Journey with THE SAANCHÉ",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "From Scientific Research to Fine Fragrance: Dr. Smiley Gulati Kanwar's Journey with THE SAANCHÉ",
+    "en": "From Scientific Research to Fine Fragrance: Dr. Smiley Gulati Kanwar's Journey with THE SAANCHÉ"
+   },
+   "summary": {
+    "ar": "From Scientific Research to Fine Fragrance: Dr. Smiley Gulati Kanwar's Journey with THE SAANCHÉ",
+    "en": "From Scientific Research to Fine Fragrance: Dr. Smiley Gulati Kanwar's Journey with THE SAANCHÉ"
+   }
+  },
+  {
+   "id": "n1tej87d",
+   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPWWl0bXRIWUpTdGRsREVEcEYyTS05X1d4Wm1JUEdmZkJVOFNUek51TVVST0JiTnhKWG9JWEVVc0sxaTBrQ3NGbWJKYjd1Zlh1dUYyYW9NUzJfam1tc05RdGZQY2RZQXJoTklJdE9URkItaHlKYW9uc1dWTTBMUFlYcVZmRWZSZ19LQ2JUbzVRbUU2LUUtWDRKVkc1V0Z2ellnNkl2dGdhX2pJNGFZUlBNazhnYWhhZnZCX0UxZnVvd1Z6SGlTTUE0V1NyN2k5bkZ4aHJvNTRNZk52UEdOem1OajdsVmZ1NkFqbExLSDhWanN3NWJ5eUlYMF91d09ma1F4M0R5VnZpZWpHLUtyZ3lsU0Z6czBrZmdjcmdDU1ViR2xjQmRMYUI5ODhEaUZiSlB1aVlJeGxiLWpOMWFRX3pvQUtHTlR0MS1QNllQU1BrclBOQm1mb01lSk9JQlNncmMweTVKTTliMGRxV0luZ0lWVkp5MDM2bnFyT2FaeGRQb1hZZ0RteEZDQk96NE1sb0I1VEUxVzBpdTRNMVQzc09wSWlPaDBqTXdJNEE4MTZBZEhDaVJTOE9NaExyN29hT2lnTjNBWGZVNVl3Z1VURHMwb0wxOGNha0xXWXVSVzJpVjhYbTV2?oc=5",
+   "source": "مجلة لها",
+   "publishedAt": "2026-12-20T06:41:35.000Z",
+   "original": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+   },
+   "summary": {
+    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+   }
+  },
+  {
+   "id": "nd74a1t",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNam9IaXN6c2tTUDBhemxDcWJpcTNnR1drN1UzN0FxNXM5M0YxNXI4UjZ6ejFEZDZCZHpURmJ5M1J6OXk0UDRIb0R5YlhncWVLOGlMYk9VNkY0LWYwTVZBS29mSnZNWEJZM0JrLXpmSnFIWUlFQ3VIMElVZGI1amphQWdQNkJhRDRxZHROYkZBeU9BNHpVRFdGRTRwazh0bWNJTlNHdTFJZkVUa1ZRcDBLZ1ZNc2huNy1leFE?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-20T00:46:15.000Z",
+   "original": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ.",
+    "en": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ."
+   },
+   "summary": {
+    "ar": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ.",
+    "en": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ."
+   }
+  },
+  {
+   "id": "ngg9c2",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIal9pdncxUW40Mk5TRjh6SHE1QzVVSXNKZUc5VDZZbS1BLUpzcmxzSnphTVZpQ0JrTnFOSC1WQ1ZybjFhamZkbGozYURHQXI3dG9OYVpPbjFkVUgtWGMtYklnWWctREM1cGNvcnhhRW9rbGluUEY1NWFtcnM?oc=5",
+   "source": "الإمارات اليوم",
+   "publishedAt": "2026-12-20T00:00:00.000Z",
+   "original": "وداعاً للرش.. العطور الصلبة تشهد رواجاً",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "وداعاً للرش.. العطور الصلبة تشهد رواجاً",
+    "en": "وداعاً للرش.. العطور الصلبة تشهد رواجاً"
+   },
+   "summary": {
+    "ar": "وداعاً للرش.. العطور الصلبة تشهد رواجاً",
+    "en": "وداعاً للرش.. العطور الصلبة تشهد رواجاً"
+   }
+  },
+  {
+   "id": "n1j84sr8",
+   "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxNQkNKZHpKZkZ2UzlQVGlNX0FYNUZsRnJQQlNVYmhEclJsaHRualB6T1J3OGFwNnl2UWhLYnRTY0RUX3J2U2VfMHhQSnVSUS1PQlZqZ2laaXJxZVROdjVDOTBJTzMxX2JLNUdDQTlucGFueUowZEt4LUZHU0V4cDBoaXg3eUJBZE1SV2hHeFFSRW1QcUFVZU9qY0dsMGswcDlJRXZzWGpqeF90d2J4cmlpaTNBMXFyc1VVQV9KYjBrN0hqdWFLWmVaU0p6eU5YWGo1eU1Gdm50TnU2Yy1QZzFnaWxvbG0yZTFiS3lSc3FRNmJBRC1jcFdjMXlJb0lWd29HOHpUeGlnMTJlbnVUeFFXYWRJMFRrMHhqZGVSMDFlYVhEdUVuM19jR3hLVWhQN1JNOVlMN29Qc2d1YWlKUGJ4akx1aGxMWjEzZnNMd2oyZ0tBaEVYUHAxWGd0MXhVT1o3YjdRWGkzNDN5ZlJySWtnb1ZLVEhGbk5mSVFXaFJMdzh2TzdjSGxZek1HS05wWExfVnUxZ01HOEczUk40RWhidEljNURHUnFlVGg1Q3ZSNDhSUkFQMDFRN3p5QTVJSm9NTmhTbnQ0Zy0taVFlcUJ4bUxYa1dubWlzMnlON1NmRXJiSTlScmgyNlNOdzVtWUpEU2V6RUpOZnRDUzZUZ25BazNYMEhIbjBjZHVTTUdTUjZaM0JtSUp6R2U0WHJZQkJKa19zbnRHYmJPMVRSM20wNl9aUXJUVFEwOU1EbEw5VjU0N3F1UThFMVJscEVzMzUyVEl5Mk1PSmJGZDJlOWlmeFYzNzBTX2tTM2NscW1B?oc=5",
+   "source": "مجلة هي",
+   "publishedAt": "2026-12-19T22:05:11.000Z",
+   "original": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار",
+    "en": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار"
+   },
+   "summary": {
+    "ar": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار",
+    "en": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار"
+   }
+  },
+  {
+   "id": "n7j1l5a",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFRRT0d6QUVTWDlFRTd2U3NOTl93dDlHaVM1eTFkNDdIanM1RXJTQTExWVBJck9TaU1wM1o1ZmZDZTFGX3Ayb0xlS3plTU05RjdFNkNQZ3ZBd0R1SWFoNHVnU2puZk5HOGFaWmRYLTVIT09tRjl0ZnBsV2drejNUVENGN1o4ZWhjTWszNWV1d3REZGVad3A1b3B6X2sxenRyZ005bnEzak5aSmh5RDJHajFLYnI0UXVteFVieFFBaG1qYm41?oc=5",
+   "source": "Robinhood",
+   "publishedAt": "2026-12-19T21:32:13.000Z",
+   "original": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
+    "en": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market"
+   },
+   "summary": {
+    "ar": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
+    "en": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market"
+   }
+  },
+  {
+   "id": "nli1ieh",
+   "url": "https://cafleurebon.com/lili-bermuda-golden-hour-review-isabelle-ramsay-brackstone-plus-magic-hour-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=lili-bermuda-golden-hour-review-isabelle-ramsay-brackstone-plus-magic-hour-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-19T21:22:41.000Z",
+   "original": "Lili Bermuda Golden Hour Review (Isabelle Ramsay-Brackstone) + Magic Hour Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lili Bermuda Golden Hour Review (Isabelle Ramsay-Brackstone) + Magic Hour Giveaway",
+    "en": "Lili Bermuda Golden Hour Review (Isabelle Ramsay-Brackstone) + Magic Hour Giveaway"
+   },
+   "summary": {
+    "ar": "Lili Bermuda Golden Hour by Isabelle Ramsay-Brackstone captures that brief magical moment when day loosens its grip and twilight takes over The post Lili Bermuda Golden Hour Review (Isabelle Ramsay-Brackstone) + Magic Hour Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Lili Bermuda Golden Hour by Isabelle Ramsay-Brackstone captures that brief magical moment when day loosens its grip and twilight takes over The post Lili Bermuda Golden Hour Review (Isabelle Ramsay-Brackstone) + Magic Hour Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nulk7m8",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcWp2NlEtakZ6UHBXNVdJQ2IxT2ZYU1lac2JSbWh6bkxSSEpIVGZKbmVDYWp6REdkT0g5N1ZkamtOUlF2X2lnR1d0OFJCZ1VTNUh5ck9PRnhzT0hJaGRvR2pjdE1zeFZhZmk2N2tQLWhVb29DMmNqUFJ2TmRNMVd2cnhjVzBubHhsNGxqNTFjU0dkUWxjTjVRVGVB?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T20:20:18.000Z",
+   "original": "يقدم الشباب في تاي نغوين البخور ويشعلون الشموع تكريماً للشهداء الأبطال.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "يقدم الشباب في تاي نغوين البخور ويشعلون الشموع تكريماً للشهداء الأبطال.",
+    "en": "يقدم الشباب في تاي نغوين البخور ويشعلون الشموع تكريماً للشهداء الأبطال."
+   },
+   "summary": {
+    "ar": "يقدم الشباب في تاي نغوين البخور ويشعلون الشموع تكريماً للشهداء الأبطال.",
+    "en": "يقدم الشباب في تاي نغوين البخور ويشعلون الشموع تكريماً للشهداء الأبطال."
+   }
+  },
+  {
+   "id": "n115w1ag",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdXd5Wk9oeGY2TXNreXEtdnNtcVlvODFqVVFWQ0lBblk5OHpzYXgxUVZVZVZvSV9IX25YaV9RbXdPcWpsaVEtTzcxMU5MODRqYVNhaXRySXBiZDczbkJqNlkybHNqVHQ2RDN6Z3dpbndwMWNDSE1CZEloWktWZ05WRm9mMDEyVk9EMXBoWndpZjcwREZSdVBmbmpaOG5JZ3c4bF9jTXJnTWw1WWdyTFdobWFyWWJrSmtfT3ZKNFpJaEUxZ1cxTUJrZWxIOTB1MTQza1lBaW5VcG82aTg?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-19T19:00:37.000Z",
+   "original": "“Il a marqué toute une génération” : ce parfum Mugler culte des années 1990 connaît une seconde jeunesse",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "“Il a marqué toute une génération” : ce parfum Mugler culte des années 1990 connaît une seconde jeunesse",
+    "en": "“Il a marqué toute une génération” : ce parfum Mugler culte des années 1990 connaît une seconde jeunesse"
+   },
+   "summary": {
+    "ar": "“Il a marqué toute une génération” : ce parfum Mugler culte des années 1990 connaît une seconde jeunesse",
+    "en": "“Il a marqué toute une génération” : ce parfum Mugler culte des années 1990 connaît une seconde jeunesse"
+   }
+  },
+  {
+   "id": "n1u9zmk3",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMGpzY3dvWWluVDNPMmhpVWpacURkWkxaVm9wUDFMbllIaHNRWXVsVHFPbnJiSmQxYzM5MFNuSC1oZlVvTkQ0UXhlN1hNb3h1SjVRUzdMMDdJbVFPMzlua1NaNjFEMWZMWm9fU0c4MWg2MEdPZnBpQ29nUzNNWS03NWc3QjkxT3BVLWg1aVluOGJiWnhFbll0bHVGMzdxcmdCWVppb01vbjNMQzd4OWoyVGt6dzZsTUp2OXhnQmlRelNEZ1ZGX29MeEJfcVRWd2RHbXN1dTZZUERrY1poXzdMcdIB7gFBVV95cUxNR01sSUdQOTFNQXJsVjY0MU1fYlVmTU9Ya1p4anhDSF81OTUwcXF4QnBweHl4ZTgzaS1QSkRZbW43X21sMEdUZHhQdUR6NHlXT3JnVXZxV09oVkVXV3FocENTZ0tjc0dFa25BX1d0enBwRjZRMVR2RUdvWVhBaUFmaU1ORk5kVzJzMElkOVJnZ1hicExoNS1lX3lOcW1GMjU0VjBXUXFNYktDZXdVMFJ6VmVYakV1YzZkNzJ3Nnp0bzlnTU5ES2FYc3M5bENxclliSlpqRzRrMkN5dEVvSVlFT3hnSXhRdjJXUzdsTkpB?oc=5",
+   "source": "Indulge Express",
+   "publishedAt": "2026-12-19T17:02:44.000Z",
+   "original": "The secret to longer-lasting perfume? Fragrance enhancers are having a moment",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The secret to longer-lasting perfume? Fragrance enhancers are having a moment",
+    "en": "The secret to longer-lasting perfume? Fragrance enhancers are having a moment"
+   },
+   "summary": {
+    "ar": "The secret to longer-lasting perfume? Fragrance enhancers are having a moment",
+    "en": "The secret to longer-lasting perfume? Fragrance enhancers are having a moment"
+   }
+  },
+  {
+   "id": "nri1o91",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fTVNDaWNCMldXSkRSTlJ5OGhBVlhwWlNrWGhNUFp6a1RmbFpReVFQTzFkTEUtRGd3cDlOWUlWakh5SHQ1c0tHdQ?oc=5",
+   "source": "جريدة الأنباء الكويتية",
+   "publishedAt": "2026-12-19T16:50:47.000Z",
+   "original": "سعد العود.. حين يتحول الغناء إلى فرح",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "سعد العود.. حين يتحول الغناء إلى فرح",
+    "en": "سعد العود.. حين يتحول الغناء إلى فرح"
+   },
+   "summary": {
+    "ar": "سعد العود.. حين يتحول الغناء إلى فرح",
+    "en": "سعد العود.. حين يتحول الغناء إلى فرح"
+   }
+  },
   {
    "id": "n1ybsxuc",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR1pFcl9kN0EtTzVjaG1hSXpPaEZXWlZFWVdxZW1MSHMzZUJXTGxSLXhwVHc4QmxvSGE5S2RiU2lnVHo0YjRrLXNoYWtaNHNLNFBsOHM0Z0RGVU5rbjhUUEMtZk15RGRpSGJtTXpKSmdVZkVUXzFlX1FSWjZSVHBNRGl0NnVWNE9INmNhNFl2Mkt5b0FQQWZIcENUOFdxbUFka2tJNktES2pPTC1QZG96a0dQLWtBT0c1SXZRSzlLOUc3QXdOOUlCclFLTVRZdw?oc=5",
@@ -190,24 +434,6 @@
    }
   },
   {
-   "id": "nrvb6h",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWRnR0trZmFNaE1Xd1ZHenl5dmp5cGdxSko5a0xjLXdPbXE0ZlNuRzNkY0l5YXQtbkdNcmxKVkZfYW9vTU56aGZkWXdBTXhJN2RSSGJoX3JfeWhOczN6VTE0RGxfRFQ4LVFVNEsydm9ZcWthZm9UQmxtTXpNMllzZU9xMjhmMmVHTWdWYXJJemxMS1pvdnRtYk9OLWtRTjFRLTY3TFNTR1QzMVNESGVUUFh3WXM?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T15:20:24.000Z",
-   "original": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
-    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
-   },
-   "summary": {
-    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
-    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
-   }
-  },
-  {
    "id": "n1w7bc1w",
    "url": "https://nstperfume.com/2026/12/19/acqua-di-parma-vaniglia-ambrosia-new-fragrance/",
    "source": "Now Smell This",
@@ -223,6 +449,24 @@
    "summary": {
     "ar": "Italian niche line Acqua di Parma has introduced Vaniglia Ambrosia, a new Extrait de Parfum of Vaniglia . (And see also: Gelsomino a Freddo Ambrosia, Zafferano Ambrosia and Oud Ambrosia ...)",
     "en": "Italian niche line Acqua di Parma has introduced Vaniglia Ambrosia, a new Extrait de Parfum of Vaniglia . (And see also: Gelsomino a Freddo Ambrosia, Zafferano Ambrosia and Oud Ambrosia ...)"
+   }
+  },
+  {
+   "id": "nrvb6h",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWRnR0trZmFNaE1Xd1ZHenl5dmp5cGdxSko5a0xjLXdPbXE0ZlNuRzNkY0l5YXQtbkdNcmxKVkZfYW9vTU56aGZkWXdBTXhJN2RSSGJoX3JfeWhOczN6VTE0RGxfRFQ4LVFVNEsydm9ZcWthZm9UQmxtTXpNMllzZU9xMjhmMmVHTWdWYXJJemxMS1pvdnRtYk9OLWtRTjFRLTY3TFNTR1QzMVNESGVUUFh3WXM?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-19T15:20:24.000Z",
+   "original": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
+    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
+   },
+   "summary": {
+    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
+    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
    }
   },
   {
@@ -385,258 +629,6 @@
    "summary": {
     "ar": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
     "en": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر"
-   }
-  },
-  {
-   "id": "n1fuwn8b",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORzZUTkJrbVAwRU0xb2dIN25NVHF5bFA4bm1oYUtoWVcxclJMT0daTkpLTGxiM2ozd3l5aDFHU19WME5sdnNkWkpqZEl4WG95N1NwYW44YVdxTVFMOU5KeEY3MVktaHZhQU10QzVXaVBLenZIb1dNWlQ1S0pfNEdfcnFhR0U3X3U0NW5VT1BTSWhZazdNejlTZV9jQ216di1HdW54UEtjYzZyN216Zm1hNDRQa2JEQQ?oc=5",
-   "source": "Newswav",
-   "publishedAt": "2026-12-19T12:51:00.000Z",
-   "original": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January",
-    "en": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January"
-   },
-   "summary": {
-    "ar": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January",
-    "en": "Smells like birthday cake: Kayali’s ‘Vanilla Cupcake’ scent rides the dessert perfume craze, wider Malaysian rollout in January"
-   }
-  },
-  {
-   "id": "n8tuaye",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DQ0VvS3JZVGI0clk4T2IwUjdrM1pnQjRaOXE3dXBiVHl1Q19KelpVanlzb2IzalhXQkxlV2xRY1dOcnFGSWZWYzJJZXFtS0xzdlVDeTZlNjc?oc=5",
-   "source": "Ahram Online",
-   "publishedAt": "2026-12-19T11:14:07.000Z",
-   "original": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style",
-    "en": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style"
-   },
-   "summary": {
-    "ar": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style",
-    "en": "Ancient Egyptian-inspired perfume enters world’s largest fragrance archive - Style - Life & Style"
-   }
-  },
-  {
-   "id": "n1dfcm4o",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHhoT0kwb0dKZ29oN3ZmQWkwRkkzdWRQOUp2NElaUDVCem4tQjdHanYxYXB4VU5aT09SM2JHYzR5RnhNMGpMRzBpZzZpdmMyQ1VFc3E4RzFHZG1RNUkycGh3MUFiSkdpTEgzNDZaWGVOU3JBb1BmbTREZENibzNXTnJ5VmFwYnJYWmNzXzc1Mm1oQWdLQmFJWDdra0FJZUQ4TVpvcUxSakE?oc=5",
-   "source": "Watson",
-   "publishedAt": "2026-12-19T10:58:00.000Z",
-   "original": "Voici les parfums préférés des Suisses pour Noël",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Voici les parfums préférés des Suisses pour Noël",
-    "en": "Voici les parfums préférés des Suisses pour Noël"
-   },
-   "summary": {
-    "ar": "Voici les parfums préférés des Suisses pour Noël",
-    "en": "Voici les parfums préférés des Suisses pour Noël"
-   }
-  },
-  {
-   "id": "n1y07a5i",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNem9UbDRBc2o5ejBxR3NvTVlmTXo0d0l6RUsyUVlpTFVZMk9xUGlhYVhxYnI0UDFwY2poT25mZVN5MkpTc0JrWFFtQk5WaUdaV0Z3a3NIZ0FlZ0pTSTBmTldDanBXTTgzV3pyRjRxZ2xFOWtkRHNILXA5ZUpUcWJKeDVxb1EwMnE3RGxQbUJoSFFGMlAtQ2g0RWY3TzVTcmVSakloa2xURlFhb3RqcllRMTBJN1N6SnFDZGc?oc=5",
-   "source": "Unidivers",
-   "publishedAt": "2026-12-19T10:31:51.000Z",
-   "original": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026",
-    "en": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026"
-   },
-   "summary": {
-    "ar": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026",
-    "en": "Composez votre parfum naturel sur-mesure, Ateliers Octopodes, Chambéry – 22 décembre 2026"
-   }
-  },
-  {
-   "id": "n7b824y",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclNBcHRBb2dvZzhKUWdIT29Md19YZ3BmanNVZkVwQ2dXOW5LRTlHZjg3VGs1WVNBTFEzUmZSTTkwcVRkckR4WmFyZndRS0g0a2pSZGV6bURscW9xbGszR3ZHRnluTWx2SGgyWmNNeXBSSlBHSEx3LWFobktDUG9CMk9VY1gwQmsyLW5CVVZqOFl2ZVFyY0JCR2RVVkEtZzdPUlJyTEtFTHVqX2FacmlnTnNvWm1hSnAzWmJBMDVfSzlhcTUzeDlVc1hOeFRhOEJaTU5Oc0ExOHdkclNmUVdF?oc=5",
-   "source": "Doctissimo",
-   "publishedAt": "2026-12-19T07:31:55.000Z",
-   "original": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora",
-    "en": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora"
-   },
-   "summary": {
-    "ar": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora",
-    "en": "Dragibus, champagne, caramel torréfié : cette marque de parfums coréenne débarque chez Sephora"
-   }
-  },
-  {
-   "id": "nflke4h",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1kxMEFoWk9Gb2xQNl9vX05MRnhKQ0d6STl6ek5QZmtNWHJBUDVmWlUza1g2ckJWZ2lOOEZnZFZVRGRMY3FkZWhHLU5lZ1VQSl8tdjRvclB2Y3VoODlmRVJvSU92V2dZRm1TcEYtX1VIUUU5NDFMcUtldGRmbnVOSlRTUzRHZmNqVThPcUczX3hrVGQ5eGhCX19Cd3BSNTFtRXI2dm5xM24yRF9OTXBJbFFZT1k4Y1VUNEU2U0NfZjBUUTR1aGJ2eEl3?oc=5",
-   "source": "Femme Actuelle",
-   "publishedAt": "2026-12-19T06:56:00.000Z",
-   "original": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand",
-    "en": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand"
-   },
-   "summary": {
-    "ar": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand",
-    "en": "Parfums fruités : 10 nouveautés envoûtantes pour un hiver chaleureux et gourmand"
-   }
-  },
-  {
-   "id": "n124tosu",
-   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNZzhKd2tvTTJtTjJDeXdydDV4Q0pXY3ZtcUNHRjgyWm5kRXFObkVvZmxDS1YwbWduT3QwSnlVcm1XY0JaSHd2Q1pia01Cc3AxcnRuUXk1SmRsZDlzQS1GajlLR1RyZFdqbmZyci0wYVFiUFAwQ1laUmkySE9GVDlWUUtSTTNpV2VLVExPZmk4QXRmVExjRHhzdkNmVG92cWNhcnpoLU4tVlpYX0U1clZTRGRvRG1hTDJMUHFhTmJ5cENfTmhKSDBrM0xGTzUxdlZmdHEwUndhMFBjR2RORS1CRExNZnRFckdFVGVvOU1nVmIyRDU1c250eW0tZEt6RlJpWktPdGhIRTY4cTVYTEx5OThfM052YXpvQTQ5TVh2Q291M1Nvb1lDNklqb2JqNUdoSTNDWWJqSl94MXNsSDJpUkFCV3I4dkxPRkl1bTBTckFfNDR6ZS14MUNqYlVpNHZGY0ZGOEREaF83YjlJOHNVTnNucm00NWI1eHJWQm81UVJNX3d1ajFCcHAwWnBaaVZwdG5GNkdCdGgtZktYM0FNUHZoYzRnMEVQSFdsWFBnekRGeUg4UUFKUmc3MlJISHZlUFd5N0loSTZYdld0TmQ5aWRSWnE3SnM3c3l3eUYzNFNZWWR0Q3VUNU1fY0tyNkx6WW5veA?oc=5",
-   "source": "rudawarabia.net",
-   "publishedAt": "2026-12-19T05:22:28.000Z",
-   "original": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو",
-    "en": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو"
-   },
-   "summary": {
-    "ar": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو",
-    "en": "صناعة العود العراقي.. حرفة متوارثة يعززها اعتراف اليونسكو"
-   }
-  },
-  {
-   "id": "n5jzw7z",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1ZFUU1HM1RXSUswdGVHbm5Ybjl3Rk1VbjFmb1g4VXpjWHhUNl9KYlJuYWN0UkluN2JSa3o2cGJIQU02V3BxNEVFbGdUeGZORFQzS3M1Y1I4YXVuYVpQRVJoNmVaUkpVaDJRakliSnJVcGViTjBOM1B1bVNiNl8tZXlHeUxnM0VwQjR3OTRQUmtFbUFuemtiX2RlRU4zNHpYMlBMLWM4aDc4VmxoalV5U3hwUk0?oc=5",
-   "source": "The Observer",
-   "publishedAt": "2026-12-19T05:18:05.000Z",
-   "original": "Parfum de corpse: why perfumes with a scent of death have become a hit",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Parfum de corpse: why perfumes with a scent of death have become a hit",
-    "en": "Parfum de corpse: why perfumes with a scent of death have become a hit"
-   },
-   "summary": {
-    "ar": "Parfum de corpse: why perfumes with a scent of death have become a hit",
-    "en": "Parfum de corpse: why perfumes with a scent of death have become a hit"
-   }
-  },
-  {
-   "id": "nqofnbi",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lSnpzTGNaOEVfQW5sdW5NZExIZ01xZDhnRU1BWnFjR3pxa3AwMHB0OXVqdHpsY0VwZTV3YngyUDRDUEJ1Y2VyWEJXVkp4YXVSdXdremUtbHZ0WTkydFFacWNnQ01vdkQ5Y1FuMWV6LW5UVlBDc3dUSHNmRQ?oc=5",
-   "source": "LiveChennai",
-   "publishedAt": "2026-12-19T04:22:01.000Z",
-   "original": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance",
-    "en": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance"
-   },
-   "summary": {
-    "ar": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance",
-    "en": "SKINN - House of Titan Expands the Iconic Amalfi collection with 'Amalfi Riviera' - A New Unisex fragrance"
-   }
-  },
-  {
-   "id": "n5yj17v",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS1JDaWZySkFvQlBLQjRxcVRFWFJHV3NvTFBka3AxeEhoZUtfY2o2OUFWbEFaRTRyMjllNDZCZ1RIc2FyQUhwRWxvOFdMUnJNd2pub2FZQ0o2TzFBMXRtcGFqaDNJTXJNd3hpUUQzazRQSUJpTkpEUVNiOGtJV01uYzdaTDQyb25ZX1hkaV9nUFdzR0lNUnZNTk95aWkybGs1YVgyellPbnh1Wjh1SUFiMVBiTEItak8yUkFIVXY2eVU0Z2Fwa3dMYjc4NWtvY1U?oc=5",
-   "source": "ArcInfo",
-   "publishedAt": "2026-12-19T04:00:00.000Z",
-   "original": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances",
-    "en": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances"
-   },
-   "summary": {
-    "ar": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances",
-    "en": "Cadeaux d’ici: un atelier de création de parfum guidé par une Locloise experte en fragrances"
-   }
-  },
-  {
-   "id": "n1uo3ipi",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTNBczQxMXNpMzFid3RtZ2pkVWZIMHpGZS1VOV9ZWFJ4R3B6QURWLWIyQUtSNDlybFowcHhsX1c2Wnd0ZEtmWm5nakxualBRR21PVnV5WjlOZlg0MFhsWXpOY2RvN3ZMNmJRdW1WUkxlb2JhTXpvNEZXV05nYnJxdkNlU3k3WnNI?oc=5",
-   "source": "HelloBeautiful",
-   "publishedAt": "2026-12-19T03:50:22.000Z",
-   "original": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’",
-    "en": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’"
-   },
-   "summary": {
-    "ar": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’",
-    "en": "Jackie Aina Teaches Us How To Layer FORVR Fragrances On ‘The Tamron Hall Show’"
-   }
-  },
-  {
-   "id": "n6kusw0",
-   "url": "https://nstperfume.com/2026/12/18/the-daily-lemming-1986/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-19T01:56:19.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "From Native, a trio from the Peanuts collaboration, in Peppermint Patty: \"Your everyday routine — perfectly layered. The Daily Body Trio pairs a gentle clean, lightweight hydration, and long-lasting odor protection in the same craveable scent. Start fresh in the shower, lock in softness, and finish with confidence that lasts.\" With peppermint, vanilla bark and […]",
-    "en": "From Native, a trio from the Peanuts collaboration, in Peppermint Patty: \"Your everyday routine — perfectly layered. The Daily Body Trio pairs a gentle clean, lightweight hydration, and long-lasting odor protection in the same craveable scent. Start fresh in the shower, lock in softness, and finish with confidence that lasts.\" With peppermint, vanilla bark and […]"
-   }
-  },
-  {
-   "id": "n1xp23xy",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGMUhSQU9NX29ZNXduNDZ6Tk1selN4RERUcFdhR1dkdTd4SDlSMmhNcUw4Mk5WNllDNWg1amJILVJPbURqUlpqU3k1NDV5QlhqX2g0TTgxMndoeHNP?oc=5",
-   "source": "ACROFAN USA",
-   "publishedAt": "2026-12-19T00:51:50.000Z",
-   "original": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
-    "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
-   },
-   "summary": {
-    "ar": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums",
-    "en": "Prix Versailles Names Xuelei Fragrance Museum One of the World's Most Beautiful Museums"
-   }
-  },
-  {
-   "id": "n196ueh7",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdUs2SEc4aEFPWjc5LXhZMm1sZzUyQ1EwMUlVaUNza3lmR3VmMmxFbHp4T3hWaFlZakt4SGIzUWNQR19MeUcwc2xUbkc1dTVBYnEybVlFTXZaMnJTTkR6ZXhqeVJYSllsODVucHQ5MzVEb0RNT0x3blk1S1BkY2JDVlk4dEo2bW55TVhDRkt4V01WejNJUU5tYXl2VGl0b09UYWhoTjc3VXk5SWhjMlA3SF9zSDd3anM2cjM4Mk12V0NoanhHa3ZGeWV0WFhnYjU2aU9kdjhtVldhRHUwU1hXWjJ4TmhEVzhIN2trOWlMaUtjQmV1aF9GZGZ4SEwwc0xGMHR5RnNKanRYOWRkU0ZtSWxMWDRMTGFlNHdqelNLTlBVSGJKN09HdVBVR19PYWp6N2RCQlRheXRic3JqRXExN1ZHSVk?oc=5",
-   "source": "Azzaman",
-   "publishedAt": "2026-12-18T22:45:12.000Z",
-   "original": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
-    "en": "منزل أثري بالقاهرة..حاضنة لعازفي العود"
-   },
-   "summary": {
-    "ar": "منزل أثري بالقاهرة..حاضنة لعازفي العود",
-    "en": "منزل أثري بالقاهرة..حاضنة لعازفي العود"
    }
   }
  ]
