@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T09:14:35.064Z",
- "nextUpdateAt": "2026-12-20T21:14:35.064Z",
+ "updatedAt": "2026-12-20T19:16:27.558Z",
+ "nextUpdateAt": "2026-12-21T07:16:27.558Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,20 +10,56 @@
  },
  "sources": [
   {
-   "name": "Vietnam.vn",
-   "count": 8
-  },
-  {
    "name": "Grazia",
-   "count": 2
+   "count": 3
   },
   {
-   "name": "الوطن",
-   "count": 2
+   "name": "Vietnam.vn",
+   "count": 3
   },
   {
-   "name": "Now Smell This",
-   "count": 2
+   "name": "المصري اليوم",
+   "count": 1
+  },
+  {
+   "name": "The Business Standard",
+   "count": 1
+  },
+  {
+   "name": "Ouest-France",
+   "count": 1
+  },
+  {
+   "name": "البوابة نيوز",
+   "count": 1
+  },
+  {
+   "name": "الجزيرة نت",
+   "count": 1
+  },
+  {
+   "name": "Who What Wear",
+   "count": 1
+  },
+  {
+   "name": "IndexBox",
+   "count": 1
+  },
+  {
+   "name": "Auparfum",
+   "count": 1
+  },
+  {
+   "name": "When In Manila",
+   "count": 1
+  },
+  {
+   "name": "زاد الاردن الاخباري",
+   "count": 1
+  },
+  {
+   "name": "Univers-Simu.com",
+   "count": 1
   },
   {
    "name": "Informateur judiciaire",
@@ -38,6 +74,14 @@
    "count": 1
   },
   {
+   "name": "Press Trust of India",
+   "count": 1
+  },
+  {
+   "name": "Robinhood",
+   "count": 1
+  },
+  {
    "name": "مجلة لها",
    "count": 1
   },
@@ -47,10 +91,6 @@
   },
   {
    "name": "مجلة هي",
-   "count": 1
-  },
-  {
-   "name": "Robinhood",
    "count": 1
   },
   {
@@ -70,27 +110,227 @@
    "count": 1
   },
   {
-   "name": "Irish Country Magazine",
-   "count": 1
-  },
-  {
-   "name": "InStyle",
-   "count": 1
-  },
-  {
-   "name": "جريدة الجريدة الكويتية",
-   "count": 1
-  },
-  {
-   "name": "Howl.link",
-   "count": 1
-  },
-  {
-   "name": "إرم نيوز",
+   "name": "الوطن",
    "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1dj8d0t",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZDBVZ2pTUW9meVhKdG5tdFRPS3lpWVdoV2duOG1OWjAxYlNhZHdlSXpVUjMwa3RpQ0hFdUlUR0NISTAwdFNnNFd0bHF4bHJ0YVU2cTdDQ1hPR2I2dWhZ?oc=5",
+   "source": "المصري اليوم",
+   "publishedAt": "2026-12-20T18:36:00.000Z",
+   "original": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد",
+    "en": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد"
+   },
+   "summary": {
+    "ar": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد",
+    "en": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد"
+   }
+  },
+  {
+   "id": "n1i63rp1",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzJDY1hDN1ZHY29oQXZZTVZ6aGtoNGF2ZjNpZlduSkx0N0txNjEyenlpbEJuMHhKR3hGb1ZjQUVHVmk2TmxSSWxNeWRVQndJOVF2NGdJZEVRUzk4Q0hSU0JEam52UnlDcHkwMGhPaUJmX3BJQkV3ME8zZjJMOVRzTExkNTh5TFp3Rm5B?oc=5",
+   "source": "The Business Standard",
+   "publishedAt": "2026-12-20T17:09:27.000Z",
+   "original": "6 fragrances to wrap you in winter warmth",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "6 fragrances to wrap you in winter warmth",
+    "en": "6 fragrances to wrap you in winter warmth"
+   },
+   "summary": {
+    "ar": "6 fragrances to wrap you in winter warmth",
+    "en": "6 fragrances to wrap you in winter warmth"
+   }
+  },
+  {
+   "id": "n1t7id1s",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNVGlERVQwRG8xNWF0c1pHandINzhLQkQtSHRNZ3JhZEN0NHl5ZU9DbGVYWWRIejJ1OEx5dGNJTE9ZbGl5WFBlYXB4cndfWlViSE9HVnJkY1ZpMF9FTFZpOUwxeXJHOXI5TjZKbU1PQzhnWHlTM0U5SWxFN3EtTjYzcXpvM0xLMXVQTjRua3hyd1BfQUZjNmNfS1BQQWxLVnRDcENDRHA3WWZfcEpHWTF3NVQxZkdGTld2Snd5SEhROHpKWExfWVFrTHZiMDBqeERQU0p3OFdJWEprcUtrUDNDNmRXZzJNZkl3VDdXd1JCLUlxcFlQdUtfZ2RJTGJHaVk0V05FZXhFS2l5cFktQlZ5Vk9Dak5yNWtySnFIdGc2NnA3bjRaXzA0?oc=5",
+   "source": "Ouest-France",
+   "publishedAt": "2026-12-20T13:09:24.000Z",
+   "original": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville",
+    "en": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville"
+   },
+   "summary": {
+    "ar": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville",
+    "en": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville"
+   }
+  },
+  {
+   "id": "nhiiarv",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LVks4eTlTT2pZcDR4Zk9fNFVlcnp4eGk5TzdGRnpCV1lTdWpENENCOWtiQnhrcHRHSE1RS3dmQk9LbF9Lb0xaV1N1clY?oc=5",
+   "source": "البوابة نيوز",
+   "publishedAt": "2026-12-20T12:30:00.000Z",
+   "original": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش",
+    "en": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش"
+   },
+   "summary": {
+    "ar": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش",
+    "en": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش"
+   }
+  },
+  {
+   "id": "n1dxvv4a",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRGxfeHpwYWNhdEpQS2ZtOHpJZ1BYbzNmR0dNaU53emFYYWFtMC01SExiOVU1Njl0T2gtQjd5VVZEM0k5ZnZLYzVRdTB4TGF6bmNVMk91WS1tV2VWQmpuNWc5elRXZjJJYkQ3Q3EyWlZpX1ZWUGR1SFFtT1pfTHVFcVdhdl93MkFNa3hpYm42Q2xIS1FXY2oxeE81a1RnRjhpLWU2dGM5d1c2SnVrMkFCR3AwdHkzdmRfV2dJLWJCUWctS3FDaUx0c0tramUwcjhrWVl6RzJ3V0pQeml4cVpPbmUxTG9Hb0o5M25sSFprbXdueldlbENJc1ota29MRC1BbzlHRU5yUnBrSS02cUliSE5DTTJKeURqekd4X2FkTFZEZU1ZMGRNcVAzRQ?oc=5",
+   "source": "الجزيرة نت",
+   "publishedAt": "2026-12-20T12:29:01.000Z",
+   "original": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
+    "en": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟"
+   },
+   "summary": {
+    "ar": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
+    "en": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟"
+   }
+  },
+  {
+   "id": "n1ns5pe3",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ERjNfdFlINUN4SVNMZkxuNE9WVXl5dk4tTFVRSlBGaUdYeUl0MUhDS3NjU1h1SWJ1U2NjdVppWVI5c1BrcHlKSUJ4TTJDTGtDZ09Sc3k5SENCalU4eGlVVlB2MzlRelU3dFlDc0Y1RUQ2aUIxS3dB?oc=5",
+   "source": "Who What Wear",
+   "publishedAt": "2026-12-20T12:00:00.000Z",
+   "original": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
+    "en": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent"
+   },
+   "summary": {
+    "ar": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
+    "en": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent"
+   }
+  },
+  {
+   "id": "noma7qx",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWlpGUUxheDkwT0JOT1JFTTR2WnMzN2JjdVdhQ2NEc3FKSEZQLTdCczYwVTNqZFo2NUNwTmktWGNHOThWMGEwXzlXeThrOHFOOUJwVkd0M1g5TmRocFNYZnBNZ2NQcGRFaHY3Vk5EeEs2TmZacVBiQzJNVnM3ZG9iS1daSDBKc2VtbnFIZXVDS3dHeDVPQWhmdjdEVElwQnUzZGdMODlUNHlwNUctN2FDRWh3NUJkdW1odFRSU0R5alNVTDl0eTY2M0ZwVXdjalNJM1pUYjF0UQ?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-20T11:31:29.000Z",
+   "original": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights",
+    "en": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights"
+   },
+   "summary": {
+    "ar": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights",
+    "en": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights"
+   }
+  },
+  {
+   "id": "nue302z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkticjVPQXhWN2FhLTNqcFliS1hxV2N3ZXQtT0F4VGpYMk52anh5M1QtbDBJczFWeHZ3UUxGc2N4blFaM0NFb2tiUTVYVUYwamg4VnNFTXo1LU01WmhiN1NDcnQwWWo3MTQ2TW83c1RtR1NEd2tUTjc2eVFiM19LTy10a3R3UVlBd1FOdkFfVEk1X2JJWU1lZ3YzSDBPN1UxNVQ2MURYZG42M1BoT1JNSjhkUVFMOFpOWkppcW54dENYdTllcU9IZE1COU1LSzR5UmRF?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-20T10:33:41.000Z",
+   "original": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves",
+    "en": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves"
+   },
+   "summary": {
+    "ar": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves",
+    "en": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves"
+   }
+  },
+  {
+   "id": "n53l08m",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2Yk5pMENGVWxEaWVJSF83Z3oyZ2EtbW9wWlV2UTNtMlNkT2M3Ry1qR081N1VKQ3JtVDVmeDBqUGhzdkhpaW9YNmVXdW9JdVRVR2VVV0ZZS2NLbXRPcFVRMlFxS3h6QUo5ZVNqSi1PYw?oc=5",
+   "source": "Auparfum",
+   "publishedAt": "2026-12-20T10:33:08.000Z",
+   "original": "Eau de Narcisse Bleu d’Hermès : critique et avis",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Eau de Narcisse Bleu d’Hermès : critique et avis",
+    "en": "Eau de Narcisse Bleu d’Hermès : critique et avis"
+   },
+   "summary": {
+    "ar": "Eau de Narcisse Bleu d’Hermès : critique et avis",
+    "en": "Eau de Narcisse Bleu d’Hermès : critique et avis"
+   }
+  },
+  {
+   "id": "n3gxu7b",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zVDhpN0lqdi1SRm1jM1FlN0hWcklRLUFPODBib2c0V2RHRnBHZTZiOEcyVXpvSDFHZERjd1kwQ0pJRERndjBmUDRGdktpckFXaVRadXNHc0p6UlJYcmZiZG81UUZNS1FMTDBra1RYbndoQ0hLcnp0WmlxMA?oc=5",
+   "source": "When In Manila",
+   "publishedAt": "2026-12-20T10:22:50.000Z",
+   "original": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances",
+    "en": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances"
+   },
+   "summary": {
+    "ar": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances",
+    "en": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances"
+   }
+  },
+  {
+   "id": "n12qxrew",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzWGdTRDJfRjI5bmVQVzlVMWdvSUxKNVZjbkZYVEpqd2Y3MUpPRkg0T3Z1a2RLVURRX0ZDekxwUjAwdkRNUnFKN3BNUi00ODhENEp6bzlmakZDbzdMQzNBN0VGaEVvaFZzM2c?oc=5",
+   "source": "زاد الاردن الاخباري",
+   "publishedAt": "2026-12-20T10:11:57.000Z",
+   "original": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور",
+    "en": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور"
+   },
+   "summary": {
+    "ar": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور",
+    "en": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور"
+   }
+  },
+  {
+   "id": "npnmlso",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3NMeVoxeWFUeGtraFp3M0djUkdPdGJ3RHBpSlFoa0ttQkpzeHhoLVM2ajlUSFFOVjJnZHVGZzA4MUtrbDZBZDAxZ0R6dUpmWHl4cEJfVDRnY0xZNEVfXzJPX1pYakUtYmd4Nm92QTFLYXdBZ1lFVF84OEdKaHNZZjdjczA4TjZnc091U0g1TnUwYVpqWkE?oc=5",
+   "source": "Univers-Simu.com",
+   "publishedAt": "2026-12-20T09:58:33.000Z",
+   "original": "Boutique ETS2 et ATS : parfum Truck Yeah et collector",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Boutique ETS2 et ATS : parfum Truck Yeah et collector",
+    "en": "Boutique ETS2 et ATS : parfum Truck Yeah et collector"
+   },
+   "summary": {
+    "ar": "Boutique ETS2 et ATS : parfum Truck Yeah et collector",
+    "en": "Boutique ETS2 et ATS : parfum Truck Yeah et collector"
+   }
+  },
   {
    "id": "n6ca1fa",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEhlaEtlQkZEeDVuQ2lEajRrblZYcEdHb19MT054VElqY1NtLUN6OHFVMlpZd1hsWEpBdUVHTnhnUHBrOUNGdl9tRHo1Qjd1dmdoU3ZBYUktaHZrZFBqZ054Z2RIRzhVamlvSDFVYnVDTEFjdnpVQVRFalUtYzQ3RUdmcUQ4R2ZMaWNOMmlvSlJrNnRNUXNvVVdQek00MV9GQXV5c0djbTVGR0FSazFMaG5MLXlQellNQzljLQ?oc=5",
@@ -164,21 +404,39 @@
    }
   },
   {
-   "id": "n1tej87d",
-   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPWWl0bXRIWUpTdGRsREVEcEYyTS05X1d4Wm1JUEdmZkJVOFNUek51TVVST0JiTnhKWG9JWEVVc0sxaTBrQ3NGbWJKYjd1Zlh1dUYyYW9NUzJfam1tc05RdGZQY2RZQXJoTklJdE9URkItaHlKYW9uc1dWTTBMUFlYcVZmRWZSZ19LQ2JUbzVRbUU2LUUtWDRKVkc1V0Z2ellnNkl2dGdhX2pJNGFZUlBNazhnYWhhZnZCX0UxZnVvd1Z6SGlTTUE0V1NyN2k5bkZ4aHJvNTRNZk52UEdOem1OajdsVmZ1NkFqbExLSDhWanN3NWJ5eUlYMF91d09ma1F4M0R5VnZpZWpHLUtyZ3lsU0Z6czBrZmdjcmdDU1ViR2xjQmRMYUI5ODhEaUZiSlB1aVlJeGxiLWpOMWFRX3pvQUtHTlR0MS1QNllQU1BrclBOQm1mb01lSk9JQlNncmMweTVKTTliMGRxV0luZ0lWVkp5MDM2bnFyT2FaeGRQb1hZZ0RteEZDQk96NE1sb0I1VEUxVzBpdTRNMVQzc09wSWlPaDBqTXdJNEE4MTZBZEhDaVJTOE9NaExyN29hT2lnTjNBWGZVNVl3Z1VURHMwb0wxOGNha0xXWXVSVzJpVjhYbTV2?oc=5",
-   "source": "مجلة لها",
-   "publishedAt": "2026-12-20T06:41:35.000Z",
-   "original": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+   "id": "nb168t8",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ203Yjl3TTJzRWVJOUZIOTJzdjNzR1NmMWxyOFh6TzhQeVZnVHVmTXpoR3lDQkU2TmtMOWRFTXhHRVBMYlB4X08yQ3FQeS1ZNTQtZkFpZmdpOW5zNThGSW40dmRZeHFQM05TX21QWXVRUXRneUhJbHNJUWplQWw0Qzh6eUFielUzSXNUSENhck54c19EWUo5X3VUVEV5VnJ5NTNJOG9BeUVnS2QyeTMxWThFdzY?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-20T07:41:27.000Z",
+   "original": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الشهداء الأبطال في لام دونغ.",
    "lang": "ar",
-   "category": "launch",
+   "category": "culture",
    "importance": 2,
    "title": {
-    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
-    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الشهداء الأبطال في لام دونغ.",
+    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الشهداء الأبطال في لام دونغ."
    },
    "summary": {
-    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
-    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الشهداء الأبطال في لام دونغ.",
+    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الشهداء الأبطال في لام دونغ."
+   }
+  },
+  {
+   "id": "n4yqgb6",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGdaMUxRRnd3UmUxT21fQ2pFdW5fYmVPTUxNeTl1SHFsVnhfek9uSUFTdTYxSWh4Tm1STGhRTExBbjQ5UDdFdWNORFlaU25WcW8xWlhwWEZfQnhOYmQ0VEZqQ3ZRQ1NyOTZEVklGX0o3bnhlS2VxMS1BYndsRS1td0E2TzR4OUF2NzN1UlMyWWg3WjhEdmRBUWo2QWVJcmkwdkd3MUVSNHdVNURaSzdyN3N0RnFpUmhkVTZWUTRaWVZmb3Nhd1pSM3g2MVBlNV9YNDJ6Q0V0ZHF0YjRCLXdzeWpfMkozUXBhdmNUNnl0V0w?oc=5",
+   "source": "Press Trust of India",
+   "publishedAt": "2026-12-20T05:38:35.000Z",
+   "original": "A Million Customers and Counting: Embark Perfumes Marks the Milestone with Gift Sets for the 2026 Festive Season",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A Million Customers and Counting: Embark Perfumes Marks the Milestone with Gift Sets for the 2026 Festive Season",
+    "en": "A Million Customers and Counting: Embark Perfumes Marks the Milestone with Gift Sets for the 2026 Festive Season"
+   },
+   "summary": {
+    "ar": "A Million Customers and Counting: Embark Perfumes Marks the Milestone with Gift Sets for the 2026 Festive Season",
+    "en": "A Million Customers and Counting: Embark Perfumes Marks the Milestone with Gift Sets for the 2026 Festive Season"
    }
   },
   {
@@ -197,6 +455,42 @@
    "summary": {
     "ar": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ.",
     "en": "قدمت لجنة الحزب في كومونة ترونغ ها البخور لإحياء ذكرى الرئيس هو تشي منه والشهيد البطل كيم دونغ."
+   }
+  },
+  {
+   "id": "n7j1l5a",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFRRT0d6QUVTWDlFRTd2U3NOTl93dDlHaVM1eTFkNDdIanM1RXJTQTExWVBJck9TaU1wM1o1ZmZDZTFGX3Ayb0xlS3plTU05RjdFNkNQZ3ZBd0R1SWFoNHVnU2puZk5HOGFaWmRYLTVIT09tRjl0ZnBsV2drejNUVENGN1o4ZWhjTWszNWV1d3REZGVad3A1b3B6X2sxenRyZ005bnEzak5aSmh5RDJHajFLYnI0UXVteFVieFFBaG1qYm41?oc=5",
+   "source": "Robinhood",
+   "publishedAt": "2026-12-19T21:32:13.000Z",
+   "original": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
+    "en": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market"
+   },
+   "summary": {
+    "ar": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
+    "en": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market"
+   }
+  },
+  {
+   "id": "n1tej87d",
+   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPWWl0bXRIWUpTdGRsREVEcEYyTS05X1d4Wm1JUEdmZkJVOFNUek51TVVST0JiTnhKWG9JWEVVc0sxaTBrQ3NGbWJKYjd1Zlh1dUYyYW9NUzJfam1tc05RdGZQY2RZQXJoTklJdE9URkItaHlKYW9uc1dWTTBMUFlYcVZmRWZSZ19LQ2JUbzVRbUU2LUUtWDRKVkc1V0Z2ellnNkl2dGdhX2pJNGFZUlBNazhnYWhhZnZCX0UxZnVvd1Z6SGlTTUE0V1NyN2k5bkZ4aHJvNTRNZk52UEdOem1OajdsVmZ1NkFqbExLSDhWanN3NWJ5eUlYMF91d09ma1F4M0R5VnZpZWpHLUtyZ3lsU0Z6czBrZmdjcmdDU1ViR2xjQmRMYUI5ODhEaUZiSlB1aVlJeGxiLWpOMWFRX3pvQUtHTlR0MS1QNllQU1BrclBOQm1mb01lSk9JQlNncmMweTVKTTliMGRxV0luZ0lWVkp5MDM2bnFyT2FaeGRQb1hZZ0RteEZDQk96NE1sb0I1VEUxVzBpdTRNMVQzc09wSWlPaDBqTXdJNEE4MTZBZEhDaVJTOE9NaExyN29hT2lnTjNBWGZVNVl3Z1VURHMwb0wxOGNha0xXWXVSVzJpVjhYbTV2?oc=5",
+   "source": "مجلة لها",
+   "publishedAt": "2026-12-20T06:41:35.000Z",
+   "original": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+   },
+   "summary": {
+    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
    }
   },
   {
@@ -233,24 +527,6 @@
    "summary": {
     "ar": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار",
     "en": "عطور الموسم.. تركيبات آسرة تجمع بين دفء النفحات وسحر الأزهار"
-   }
-  },
-  {
-   "id": "n7j1l5a",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFRRT0d6QUVTWDlFRTd2U3NOTl93dDlHaVM1eTFkNDdIanM1RXJTQTExWVBJck9TaU1wM1o1ZmZDZTFGX3Ayb0xlS3plTU05RjdFNkNQZ3ZBd0R1SWFoNHVnU2puZk5HOGFaWmRYLTVIT09tRjl0ZnBsV2drejNUVENGN1o4ZWhjTWszNWV1d3REZGVad3A1b3B6X2sxenRyZ005bnEzak5aSmh5RDJHajFLYnI0UXVteFVieFFBaG1qYm41?oc=5",
-   "source": "Robinhood",
-   "publishedAt": "2026-12-19T21:32:13.000Z",
-   "original": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
-    "en": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market"
-   },
-   "summary": {
-    "ar": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market",
-    "en": "December 20, 2026: Mustafa Fragrance House Strikers vs IAS Invincibles Cricket Prediction Market"
    }
   },
   {
@@ -377,258 +653,6 @@
    "summary": {
     "ar": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر",
     "en": "هدايا تنتظر كل برج في رأس السنة.. من العطور الفاخرة إلى تذاكر السفر"
-   }
-  },
-  {
-   "id": "n1j01qg2",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuSFNiS1dKZTZxN09IS3hMNzh2TElJeEhKWGE2TTNBVjVXbDZWU2pveDN5UUw4N3hnNjBkRlVuWjd1cWhYV05yWERSOUVxTklyRHFNaXBmbEF4V0djM011RjhxbE9nS0hOZGsxTXd2THFkSXV4LTFfcXRmdjJNZHc?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T16:20:26.000Z",
-   "original": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد.",
-    "en": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد."
-   },
-   "summary": {
-    "ar": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد.",
-    "en": "تقديم البخور تعبيراً عن الامتنان، واستمراراً لشعلة التقاليد."
-   }
-  },
-  {
-   "id": "nymi0yw",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbmZWLTFGM1diQXVVUmdnMVZqOV9uazJRTFprZV83cDA4NlhoOVBDQmtFYUtpMVVVRmMxbHdnek90YmptZVVLNFJaaUFSaDFzejlhMXN4alRFaXNkWUxxcVJ1Vk8tVm9IUEJEUU5uZG5WTTRnaUZES2h6U0IxcUxyVW41TzJQclpGVVFhdjcwdGt6MWJqY3dlTVRR?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T15:43:56.000Z",
-   "original": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال.",
-    "en": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال."
-   },
-   "summary": {
-    "ar": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال.",
-    "en": "يقدم شباب حي فيت هونغ البخور لإحياء ذكرى الشهداء الأبطال."
-   }
-  },
-  {
-   "id": "n1mwnam",
-   "url": "https://nstperfume.com/2026/12/19/lazy-3-day-weekend-poll-open-thread-mid-december-2026/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-19T15:29:18.000Z",
-   "original": "Lazy 3-day weekend poll ~ open thread, mid December 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Lazy 3-day weekend poll ~ open thread, mid December 2026",
-    "en": "Lazy 3-day weekend poll ~ open thread, mid December 2026"
-   },
-   "summary": {
-    "ar": "It's our last-weekend-before-the-holidays edition of the open thread poll. If you're reading this on Saturday, there are 12 more days to go in the year. Talk about anything you like — the fragrance you’re wearing today, what you’re hoping to see on fragrance counters in 2027, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…",
-    "en": "It's our last-weekend-before-the-holidays edition of the open thread poll. If you're reading this on Saturday, there are 12 more days to go in the year. Talk about anything you like — the fragrance you’re wearing today, what you’re hoping to see on fragrance counters in 2027, whatever. Or, ask a question about fragrance, then see if anyone else has asked a question that you can answer…"
-   }
-  },
-  {
-   "id": "n1w7bc1w",
-   "url": "https://nstperfume.com/2026/12/19/acqua-di-parma-vaniglia-ambrosia-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-19T15:15:06.000Z",
-   "original": "Acqua di Parma Vaniglia Ambrosia ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Acqua di Parma Vaniglia Ambrosia ~ new fragrance",
-    "en": "Acqua di Parma Vaniglia Ambrosia ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Italian niche line Acqua di Parma has introduced Vaniglia Ambrosia, a new Extrait de Parfum of Vaniglia . (And see also: Gelsomino a Freddo Ambrosia, Zafferano Ambrosia and Oud Ambrosia ...)",
-    "en": "Italian niche line Acqua di Parma has introduced Vaniglia Ambrosia, a new Extrait de Parfum of Vaniglia . (And see also: Gelsomino a Freddo Ambrosia, Zafferano Ambrosia and Oud Ambrosia ...)"
-   }
-  },
-  {
-   "id": "nrvb6h",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWRnR0trZmFNaE1Xd1ZHenl5dmp5cGdxSko5a0xjLXdPbXE0ZlNuRzNkY0l5YXQtbkdNcmxKVkZfYW9vTU56aGZkWXdBTXhJN2RSSGJoX3JfeWhOczN6VTE0RGxfRFQ4LVFVNEsydm9ZcWthZm9UQmxtTXpNMllzZU9xMjhmMmVHTWdWYXJJemxMS1pvdnRtYk9OLWtRTjFRLTY3TFNTR1QzMVNESGVUUFh3WXM?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T15:20:24.000Z",
-   "original": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
-    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
-   },
-   "summary": {
-    "ar": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي.",
-    "en": "رئيس الجمعية الوطنية تران ثانه مان يقدم البخور في النصب التذكاري الوطني الخاص بقلعة دين هاي."
-   }
-  },
-  {
-   "id": "n1nkaphd",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHh2TGFLQTlpX0Uwbm5BNU5hZXZDdHhBTU0wcGliU1hqQkR1SjZnSHpiRlYwNXlsV0kxUUVhXzZ3d3VLQ3dwOUx0bDZFNGNaR2NtQWlEcHNaUWJ2Wjh6QUwxdXFHUUFrTUZ1ZDdVZEZVcFF6OTk5SGNLZkdIQm53X1h2VmJCTzVRcmM4ZTRnNWlYVWxf?oc=5",
-   "source": "Irish Country Magazine",
-   "publishedAt": "2026-12-19T15:09:07.000Z",
-   "original": "Editor’s picks: Irish scents to set the scene for Christmas",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Editor’s picks: Irish scents to set the scene for Christmas",
-    "en": "Editor’s picks: Irish scents to set the scene for Christmas"
-   },
-   "summary": {
-    "ar": "Editor’s picks: Irish scents to set the scene for Christmas",
-    "en": "Editor’s picks: Irish scents to set the scene for Christmas"
-   }
-  },
-  {
-   "id": "nkvp1g8",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYT2dOLUVDcXVDWVl4R0lZcmZySWM1QU5udDZxNFlYeFJTMEJKLTBsaVZhaWVrR2RIV3lieEozT2Y0TEo5Mk56aE1PdW5Ca3U3RGRSLUpBZjJvN0Fic0tTVE5iLTU?oc=5",
-   "source": "InStyle",
-   "publishedAt": "2026-12-19T15:00:00.000Z",
-   "original": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends",
-    "en": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends"
-   },
-   "summary": {
-    "ar": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends",
-    "en": "Welcome to the Fresh, Tangy, and Nostalgic World of 2027 Fragrance Trends"
-   }
-  },
-  {
-   "id": "ntxqn22",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVlRnWnlBZUR5NkJ1Q0IwOXJXeWpfc1hpZllvaFNsYktuRGNsOUIwclBwZkRZN3VqNGxXRHlqYVJsUWZwb1VXbndnbURqYjFOMmlLeVpTYVJiUjJpS2ZvNlJyMWtXMVFrdE9HVHFGMW9HOUlubHRtUWJuNm83Nk5KZG9yVEhuMlRpOFVqa0Q4WDdkS3F2TWcwbUxWY3pwNUZvZ3ZITFZFd2ppOEU0Nzd4Zk53bVc5Vnp5YnE4?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T14:56:07.000Z",
-   "original": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية.",
-    "en": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية."
-   },
-   "summary": {
-    "ar": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية.",
-    "en": "قام الشباب في مقاطعة دونغ ناي بتقديم البخور وإضاءة الشموع بشكل جماعي لإحياء الذكرى الثمانين لحرب المقاومة الوطنية."
-   }
-  },
-  {
-   "id": "n1n7oych",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jSk5WblR3bW1NY2tReXMtVEJxVWF4OUFqcmVKeHNnQnY1TzdVeHBSeHh6M3BrSElnRlRKdUN6TEVVRlNGVEQ4d0lXUVB0LWRJ0gFWQVVfeXFMUGJLZ2RWSTJ1UnF3NXBXMTA5LXdZSy12aVY0TFJTQzNlZUVFM2hmdHNFbUp1T3RWdUlUd0txbXU2SXZUd241REJ1YjBqclZBbE15VU12SUE?oc=5",
-   "source": "جريدة الجريدة الكويتية",
-   "publishedAt": "2026-12-19T14:23:00.000Z",
-   "original": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»",
-    "en": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»"
-   },
-   "summary": {
-    "ar": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»",
-    "en": "العود يعزف على أوتار «عاشت لنا الكويت» و«أنا مو ولهان»"
-   }
-  },
-  {
-   "id": "n1mcpc6f",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sbFVVb3BsQ1hTUGR3T0xGeU9BTG5jMFU0dHZ1SkpNMjgta09YQlVFV1A0cTJVVm5mU0g4?oc=5",
-   "source": "Howl.link",
-   "publishedAt": "2026-12-19T13:59:01.000Z",
-   "original": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت",
-    "en": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت"
-   },
-   "summary": {
-    "ar": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت",
-    "en": "مقابل «الدفء».. فاجعة أب وطفله تكشف وجه البخور المميت"
-   }
-  },
-  {
-   "id": "n1y56a8r",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzhONVlXRnI2YWo2NEV1b1FndEJHRFFOTEVQS3d3c1VlaFM5WGJhanJuYnN3QWZYMjNRcExUVmdaUjlmM0VSZ21VTzVFV2NMM1ZMa0t3dXhmOVBKYUVCblVhUEdfSzI0TTZlSXo5UEVRSmUxbmhZR0xwRlJWNWlvZmVoM2RqMTEtMXJPSFgxaDRrZmpHMXZqalA4NFFnMjMwMExyOFJCb240X2pDRi1jeHlPQUFCSmZtQlJWMGdnbEh0RGM?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T13:40:08.000Z",
-   "original": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي.",
-    "en": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي."
-   },
-   "summary": {
-    "ar": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي.",
-    "en": "[صورة] رئيس الجمعية الوطنية تران ثانه مان يقدم البخور لإحياء ذكرى الأبطال والشهداء في قلعة دين هاي."
-   }
-  },
-  {
-   "id": "n4g3j69",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzFJSV9hd1RlZVVGMGkwMEdydVE4dWh4QmxjelRzY29EVHZ2OXBlS2JYS2t2Rjh6MFRLdlEteUV3MWR4RXVFV2J3M1pFbS1oWjRpRzl2T2F3anF2aGVxZElOUkZJbHh6REVqcnF6ZDFFOWVKNERRQkFxOE1ybVBIX1VGeWZ2cEp6U0NGdFh0QlpyYzduMUtuNlBTTkZMN3ZJVmZnRHFsQXlZbU50R05aVEs3OTBUSWJmdWZwYmRwb0xfbDFzR1owWGREZmNxTjB0bmJpWQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-19T13:40:08.000Z",
-   "original": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ.",
-    "en": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ."
-   },
-   "summary": {
-    "ar": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ.",
-    "en": "قام رئيس الجمعية الوطنية تران ثانه مان بتقديم البخور لإحياء ذكرى الشهداء الأبطال وزار عائلات المستفيدين من السياسات في دا نانغ."
-   }
-  },
-  {
-   "id": "nqw6q8e",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XNnlKVUU1cXlEaUw5dmFhY3dXYk1FZWQ0aFRXREIxNkw4WHYzUkRpWkNPRG8zcUkyMlplRktDQjl1eTU0ZW5ydXVrb3NBdzB5UEpGcEhEdS1mbkQ4?oc=5",
-   "source": "الوطن",
-   "publishedAt": "2026-12-19T13:10:10.000Z",
-   "original": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت",
-    "en": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت"
-   },
-   "summary": {
-    "ar": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت",
-    "en": "دخان البخور ينهي حياة أب ونجله بالشيخ زايد.. وطفل ثالث بين الحياة والموت"
-   }
-  },
-  {
-   "id": "nff9sjb",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wb0dnbkZ1UDdKNWZSc3d1SGlOMnIyNGUtbTI3NW5UQUd2M1FHcHpRT3NVUDJ6N3E2bjBDY051VklwZjRfQnkzLWltSUJ0RDdQRFJ1LUFBbEdoZw?oc=5",
-   "source": "إرم نيوز",
-   "publishedAt": "2026-12-19T13:07:26.000Z",
-   "original": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
-    "en": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر"
-   },
-   "summary": {
-    "ar": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر",
-    "en": "بسبب دخان البخور.. وفاة أب ونجله بطريقة مأساوية في مصر"
    }
   }
  ]
