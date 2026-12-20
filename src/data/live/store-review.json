@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T23:28:48.533Z",
+ "updatedAt": "2026-12-20T05:37:14.843Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-19T23:28:12.611Z",
+  "at": "2026-12-20T05:36:46.872Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9335,
+    "rate": 12.9324,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,11 +37,11 @@
     "gone": 15
    }
   ],
-  "rate": 12.9335,
+  "rate": 12.9324,
   "prices": {
    "count": 1063,
    "min": 515,
-   "median": 2720,
+   "median": 2710,
    "max": 7795,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35957
+  "durationMs": 28013
  },
  "items": [
   {
@@ -4064,8 +4064,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/zimaya-amber-is-great-eau-de-parfum-100ml-354.html"
   },
@@ -4109,8 +4108,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/reflection-for-her-100ml-by-gulf-orchid-358.html"
   },
@@ -4144,8 +4142,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/al-qannas-eau-de-parfum-100ml-by-ard-al-zaafaran-361.html"
   },
