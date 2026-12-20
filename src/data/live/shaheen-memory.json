@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T09:15:15.208Z",
+ "updatedAt": "2026-12-20T19:17:25.590Z",
  "entries": [
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "For a citrus cologne, Hedione or Ambroxan work best as fixatives. They extend the lifespan of volatile citrus notes without altering the bright, fresh character.\n\nUse them at a percentage of 1% to 3% of the total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 60\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```\n\nI need to double-check this before I can treat it as settled.",
+   "at": "2026-12-20T19:17:25.590Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "جلتّك جافة أو طبيعة بشرتك بتشرب العطر بسرعة، والزيوت الطبيعية في الجلد هي اللي بتثبت الريحة.\n\nعلشان تثبّت العطر لأطول وقت:\n- رطّب جسمك بكريم مرطب من غير ريحة قبل ما ترش العطر.\n- رش على أماكن النبض زي الرقبة ومعصم الإيدين.\n- ابعد عن فرك المعصمين ببعض علشان ذرات العطر ما تتكسرش وتطير أسرع.\n- خزن العزاس في مكان ضلمة وبارد بعيد عن الشمس والحمام.\n\nعايز تركيبة عطرية تكون ثابتة أكتر ومركّزة معاك؟\n\nالمعلومة دي محتاجة مراجعة أكتر قبل ما أأكدها.",
+   "at": "2026-12-20T19:17:25.590Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
    "question": "اقترح نوتات لعطر صيفي منعش للرجال",
@@ -63,32 +83,12 @@
    "source": "probe"
   },
   {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "For a citrus cologne, Hedione or Ambroxan work best as fixatives. They extend the lifespan of volatile citrus notes without altering the bright, fresh character.\n\nUse them at a percentage of 1% to 3% of the total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 60\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```\n\nI need to double-check this before I can treat it as settled.",
-   "at": "2026-12-19T09:03:53.770Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
    "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "lang": "ar",
    "style": "auto",
    "answer": "أهلاً بيك — طلبات الجملة والتجار ليها طريق خاص عندنا بعرض سعر مكتوب، مش أسعار المتجر العادية.\n\nسجّلت عندي: **100 زجاجة**.\n\n**عشان العرض يطلع دقيق، جهّز:**\n- المنتجات أو الطابع اللي عايزه\n- الكمية التقريبية لكل منتج\n- البلد والمدينة\n- هتبيعها في محل ولا أونلاين ولا للاستخدام\n\n**إزاي تطلب العرض:** افتح «مساعد شام للخدمات» واختار «محتاج عرض سعر جملة» — الطلب بيوصل الفريق ويردوا عليك بعرض مكتوب.\nأو ابعت التفاصيل على s.p.culculat@gmail.com وفي العنوان «[شام | الطلبات]».\n\n_أسعار الكميات بتتحدد في العرض الرسمي حسب الكمية والشحن — مش هقولك رقم في الشات مش متأكد منه._",
    "at": "2026-12-19T09:03:53.770Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "السبب الأساسي هو طبيعة جلدك لو كان جاف لأن الجلد الرطب أو الدهني بيمسك الريح لفترة أطول، ده غير إن بعض الروائح خفيفة بطبيعتها زي الحمضيات بتطير بسرعة.\n\nعلشان تزود الثبات:\n- رطّب جلدك بكريم مرطب بدون ريحة أو بشوية فازلين خفيف قبل ما ترش العطر.\n- رش العطر على نقط النبض زي الرقبة ومعصم الإيد علشان حرارة الجسم تطلع الريحة تدريجياً.\n- رش العطر على هدومك بحرص لو نوعه بيسمح بكده، لأن النسيج بيمسك الريحة أكتر من الجلد بكتير.\n- ابعد العطور عن الحرارة والشمس المباشرة علشان تركيزها ما يبصش.",
-   "at": "2026-12-18T19:43:27.459Z",
    "hits": 0,
    "source": "probe"
   }
