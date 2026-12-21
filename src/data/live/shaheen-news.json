@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T10:23:57.112Z",
- "nextUpdateAt": "2026-12-21T22:23:57.112Z",
+ "updatedAt": "2026-12-21T22:32:57.776Z",
+ "nextUpdateAt": "2026-12-22T10:32:57.776Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,16 +10,80 @@
  },
  "sources": [
   {
-   "name": "www.icon-icon.com",
-   "count": 2
-  },
-  {
    "name": "Vietnam.vn",
+   "count": 3
+  },
+  {
+   "name": "Sharjah24",
    "count": 2
   },
   {
-   "name": "Grazia",
-   "count": 2
+   "name": "صحيفة الخليج",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "Nez - le mouvement culturel olfactif",
+   "count": 1
+  },
+  {
+   "name": "Le Parisien",
+   "count": 1
+  },
+  {
+   "name": "Yahoo",
+   "count": 1
+  },
+  {
+   "name": "THISDAYLIVE",
+   "count": 1
+  },
+  {
+   "name": "NewBeauty",
+   "count": 1
+  },
+  {
+   "name": "Il Sole 24 ORE",
+   "count": 1
+  },
+  {
+   "name": "MEGA Magazine",
+   "count": 1
+  },
+  {
+   "name": "Sustainable Brands",
+   "count": 1
+  },
+  {
+   "name": "IMPACT Magazine",
+   "count": 1
+  },
+  {
+   "name": "Cosmetics Business",
+   "count": 1
+  },
+  {
+   "name": "36Kr",
+   "count": 1
+  },
+  {
+   "name": "Masrawy",
+   "count": 1
+  },
+  {
+   "name": "Midi Libre",
+   "count": 1
+  },
+  {
+   "name": "Unidivers",
+   "count": 1
+  },
+  {
+   "name": "Paris Match",
+   "count": 1
   },
   {
    "name": "ميدل ايست اونلاين",
@@ -27,6 +91,10 @@
   },
   {
    "name": "selecta bisso",
+   "count": 1
+  },
+  {
+   "name": "www.icon-icon.com",
    "count": 1
   },
   {
@@ -48,77 +116,369 @@
   {
    "name": "Creusot Infos",
    "count": 1
-  },
-  {
-   "name": "7NEWS",
-   "count": 1
-  },
-  {
-   "name": "https://the-ethos.co/",
-   "count": 1
-  },
-  {
-   "name": "Howl.link",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "الإمارات اليوم",
-   "count": 1
-  },
-  {
-   "name": "Complex",
-   "count": 1
-  },
-  {
-   "name": "المصري اليوم",
-   "count": 1
-  },
-  {
-   "name": "THISDAYLIVE",
-   "count": 1
-  },
-  {
-   "name": "The Business Standard",
-   "count": 1
-  },
-  {
-   "name": "Ouest-France",
-   "count": 1
-  },
-  {
-   "name": "البوابة نيوز",
-   "count": 1
-  },
-  {
-   "name": "الجزيرة نت",
-   "count": 1
-  },
-  {
-   "name": "Who What Wear",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "Auparfum",
-   "count": 1
-  },
-  {
-   "name": "When In Manila",
-   "count": 1
-  },
-  {
-   "name": "زاد الاردن الاخباري",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nutltcj",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPc0gxZ2dOX1FRbmdGcjZKamRxdXpMbkp0WjhCUXRDRjhLZ2ZjbU5nMWN2ckphbTB0Z2VSeXhwNWU1ZkN6ZFVUMEpDODhMOWd3eWI0eFlrT3ZCRmZCSThsVnVtekNYeHJmVVdpbWo5MUx2dXc3aElkeTc0c1B6c1RoTlFQZ25wU3VJNDdxNHVCZm1fd0EtWEdyVVpndUdyaU5JNEtSRGR6dUhLbFdLaEVMZk92VHowY2F0ZHVmXzNsNHNTNEpmSW5SbGo2ekx4cDN5TEVnVjJyR0NwSy05djNiSFF2dmxBSlVGcG5NQjNzN1NkcTBnbGlxQ2dCbGszb0RncV9XSmtqZTBuZjJtLWZOV0tud2pZZWpMS2lYNkxwc0NWV1IxWEhENUZWczFGd08xaHBvNUNyV2haMThfNlkyS3hXNGg5OFpSU2lpNVEySFNIQkFfWHJWT2hVT1ViUTVTQ3JQc1lnQmx2RDBkSGNTdENFSVRsUGNCRm9UVGUzTzdqZVYydUJiREVwYWwxQm1UbUhBME1FVzA1eFNWdGwzbExNTHlseVExZlNwX2s3Vm8tRkxLdG9xUHlOSWtHVkxKVEV4NW1JSG5mV0RXUWhlVXBnVzVQZkJFYzYtd2hzMXhwZHhXMzVR?oc=5",
+   "source": "صحيفة الخليج",
+   "publishedAt": "2026-12-21T21:56:15.000Z",
+   "original": "ورشة لصناعة العطور في «الشارقة للتمكين»",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "ورشة لصناعة العطور في «الشارقة للتمكين»",
+    "en": "ورشة لصناعة العطور في «الشارقة للتمكين»"
+   },
+   "summary": {
+    "ar": "ورشة لصناعة العطور في «الشارقة للتمكين»",
+    "en": "ورشة لصناعة العطور في «الشارقة للتمكين»"
+   }
+  },
+  {
+   "id": "n16i4g33",
+   "url": "https://cafleurebon.com/dsh-perfumes-sperm-whale-cologne-dawn-spencer-hurwitz-2026-plus-golden-glow-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=dsh-perfumes-sperm-whale-cologne-dawn-spencer-hurwitz-2026-plus-golden-glow-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-21T21:37:15.000Z",
+   "original": "DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway",
+    "en": "DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway"
+   },
+   "summary": {
+    "ar": "Perfumer Dawn Spencer Hurwitz invites us to bask in the golden glow of a seafaring sunset with the new DSH Perfumes Sperm Whale Cologne. The post DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Perfumer Dawn Spencer Hurwitz invites us to bask in the golden glow of a seafaring sunset with the new DSH Perfumes Sperm Whale Cologne. The post DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nnk8x0y",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQLWxwOFNMTVg1eUpGaEFnMWRKTEVRRWZPcFFPMzhIWE9CUXFFNkRGbXU2dzhGSEZUZno1LWt3aGt6Q1BGQ0JjcmFWS1NtQUJfTlU3Yi1sQ2dBdUEtekhDUzdpTl9qTEI3LUZQdHBnMHV2VjVzSHpiNWxCYm5iZTBZVXEzbGFuZ21YNjlvQVFLa3poOXVaN0dSbVpSUEZUSVh3Y1RqM2QwR21YeEZQU25HcnVWNUp3TUFSTzZiNzdOUnV3cXB3ZklYaUpLOWZpSTdneVdhMHVrLW10LUNrVGNUdTBXdjQ4bXZzbGV0N25lZkpKSmMtLXFrS09kQlprZFhBMGhRWU9zUHVEUFRrM3B0NkU5d3FTOTNIVm1wQ2ZmYnZpWHRvb2drZEZuRkR3Qld4bmJ3RG10TGg0azExYUdiU2ln?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-21T19:29:01.000Z",
+   "original": "نظمت شرطة كومونة دينه ترانغ ثونغ حفلاً لوضع الزهور وتقديم البخور عند النصب التذكاري لإحياء ذكرى الجنود الذين سقطوا، وذلك احتفالاً بالذكرى الثانية والثمانين لتأسيس جيش الشعب الفيتنامي والذكرى السابعة والثلاثين ليوم الدفاع الوطني.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "نظمت شرطة كومونة دينه ترانغ ثونغ حفلاً لوضع الزهور وتقديم البخور عند النصب التذكاري لإحياء ذكرى الجنود الذين سقطوا، وذلك احتفالاً بالذكرى الثانية والثمانين لتأسيس جيش الشعب الفيتنامي والذكرى السابعة والثلاثين ليوم الدفاع الوطني.",
+    "en": "نظمت شرطة كومونة دينه ترانغ ثونغ حفلاً لوضع الزهور وتقديم البخور عند النصب التذكاري لإحياء ذكرى الجنود الذين سقطوا، وذلك احتفالاً بالذكرى الثانية والثمانين لتأسيس جيش الشعب الفيتنامي والذكرى السابعة والثلاثين ليوم الدفاع الوطني."
+   },
+   "summary": {
+    "ar": "نظمت شرطة كومونة دينه ترانغ ثونغ حفلاً لوضع الزهور وتقديم البخور عند النصب التذكاري لإحياء ذكرى الجنود الذين سقطوا، وذلك احتفالاً بالذكرى الثانية والثمانين لتأسيس جيش الشعب الفيتنامي والذكرى السابعة والثلاثين ليوم الدفاع الوطني.",
+    "en": "نظمت شرطة كومونة دينه ترانغ ثونغ حفلاً لوضع الزهور وتقديم البخور عند النصب التذكاري لإحياء ذكرى الجنود الذين سقطوا، وذلك احتفالاً بالذكرى الثانية والثمانين لتأسيس جيش الشعب الفيتنامي والذكرى السابعة والثلاثين ليوم الدفاع الوطني."
+   }
+  },
+  {
+   "id": "noe495q",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15cGxaU3p6a3VaY0FnRmJlaGtma01LYW1wMy1QTy1xOGJReHg0c3ppOVVQMHBWcWpMUHBvaGxnTVRqRjczemZ0MU9WLXVPN1JGbmYxSWJzTDNXbFY1SXYtSm5nU2lMZHFWUXpHQ2g0dw?oc=5",
+   "source": "Nez - le mouvement culturel olfactif",
+   "publishedAt": "2026-12-21T17:40:13.000Z",
+   "original": "Who does fragrance belong to? The question of perfumers’ copyright debated at the Senate",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Who does fragrance belong to? The question of perfumers’ copyright debated at the Senate",
+    "en": "Who does fragrance belong to? The question of perfumers’ copyright debated at the Senate"
+   },
+   "summary": {
+    "ar": "Who does fragrance belong to? The question of perfumers’ copyright debated at the Senate",
+    "en": "Who does fragrance belong to? The question of perfumers’ copyright debated at the Senate"
+   }
+  },
+  {
+   "id": "n7kem4o",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdW5PZHdpUUE3UGlvd3B4NTQxM25VQWV2ajdQcVhLbTJraTVjSnhvakdDY3ZuXzhBS2ZEejVGZENmZnI2R0d2emp6QWxoeDNhc010WC0wWmRBS1JtQVBXazk1aUhHaGhrVXRoenFxejRpbUw4dmNRbVJyRkszZnJtR0Zxc0hVWXBuaU01NnJuRThZRWFORjdvQjBDWmZZTFBoX1dqTUVVXy14d2lWOTIzZzMwUk45Z1U1VjhZNzY3amNMS3daU1Q1YVRxNVRCdV9CZ1VZQXVkUVFid3NuYzJjbXhvV21TY2NRU09ybVd0Q3FaWTBXN1dXNEcxYzFrZjZBbk5UUGR6UjlVZw?oc=5",
+   "source": "Le Parisien",
+   "publishedAt": "2026-12-21T17:29:24.000Z",
+   "original": "La tradition du parfum dans la lessive remise au goût du jour par une jeune entrepreneuse girondine",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "La tradition du parfum dans la lessive remise au goût du jour par une jeune entrepreneuse girondine",
+    "en": "La tradition du parfum dans la lessive remise au goût du jour par une jeune entrepreneuse girondine"
+   },
+   "summary": {
+    "ar": "La tradition du parfum dans la lessive remise au goût du jour par une jeune entrepreneuse girondine",
+    "en": "La tradition du parfum dans la lessive remise au goût du jour par une jeune entrepreneuse girondine"
+   }
+  },
+  {
+   "id": "n637at3",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVWJ6UnBlWTJ4bHM5cjROa0lwVGtjYmEwa1VVdkdqSGtxSC1SVVFFaUR1WmpYbGFJbEJRSTFrYWM3cmtHUDE4RUxIR2JjcUlVNFFad1d6ZlNEQkptSHBsdnZEcHlyRFNDb1JDUzJva3I1YmVCS09RUVl5YzkyTHhleTNCUFVxcm5LTjdJZTRicGhwUm9uN0Q3Q1JjOWZxT1lINFc1OUtsLXZDMUFacm9JOFF2MVBpNW1Ja3dFRXR3TENERV95cnFKQVNYMWFnRU5mWXhacjJtMmZEVTB5WHhDeS1R?oc=5",
+   "source": "Yahoo",
+   "publishedAt": "2026-12-21T16:51:04.000Z",
+   "original": "Does smelling like dessert actually make you happier? Here's what scent experts say",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Does smelling like dessert actually make you happier? Here's what scent experts say",
+    "en": "Does smelling like dessert actually make you happier? Here's what scent experts say"
+   },
+   "summary": {
+    "ar": "Does smelling like dessert actually make you happier? Here's what scent experts say",
+    "en": "Does smelling like dessert actually make you happier? Here's what scent experts say"
+   }
+  },
+  {
+   "id": "n675leo",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbkVoV0pqZmozS2lWNy03czBJbDhiM1NvOV9pb0VxT0VwQWlmWkkzZ1RDb2g4elJTREptNTFqVmowQmtZbGNVMVBtLVRZWTJUN2ZGbFR5OTZUQ1Y4?oc=5",
+   "source": "Sharjah24",
+   "publishedAt": "2026-12-21T16:13:22.000Z",
+   "original": "\"الشارقة للتمكين الاجتماعي\" تنمّي مهارات منتسباتها بصناعة العطور",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "\"الشارقة للتمكين الاجتماعي\" تنمّي مهارات منتسباتها بصناعة العطور",
+    "en": "\"الشارقة للتمكين الاجتماعي\" تنمّي مهارات منتسباتها بصناعة العطور"
+   },
+   "summary": {
+    "ar": "\"الشارقة للتمكين الاجتماعي\" تنمّي مهارات منتسباتها بصناعة العطور",
+    "en": "\"الشارقة للتمكين الاجتماعي\" تنمّي مهارات منتسباتها بصناعة العطور"
+   }
+  },
+  {
+   "id": "n1sjcs7d",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeW4weENrSGlHYTc2Rjk4cXFYOGpKMW9Ha1FITWZad01USm0tNkJCTURSYVk0WlJLOGd4MWoyOXh4QTlOaDQzUEM4UjNnaVJtaFFiMi1XcGx0WUdhWGJEcm4wWUR1cGs5X0tMX2E4OWZwaVJNN2FVUG9SOA?oc=5",
+   "source": "THISDAYLIVE",
+   "publishedAt": "2026-12-21T16:02:08.000Z",
+   "original": "A Memorable Scentiversary Party",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A Memorable Scentiversary Party",
+    "en": "A Memorable Scentiversary Party"
+   },
+   "summary": {
+    "ar": "A Memorable Scentiversary Party",
+    "en": "A Memorable Scentiversary Party"
+   }
+  },
+  {
+   "id": "n1u8ylqu",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNalhzZDc1aUgtNDBoVVkwOWRxb3R0VXJTUEp2MHloVWNkWWloa1FTSkFEQnltYU4yZjZTS1A1cmVlZXV4dmV5M21YVlpiZkxsV0FocF9TQ2psVHFuYXl0SmF1OG5taUlqMmNoY29TVFRzVnVIaGliNnNrSVlOWEs2djdqb2FKZVNa?oc=5",
+   "source": "NewBeauty",
+   "publishedAt": "2026-12-21T15:00:37.000Z",
+   "original": "Dove’s Limited-Edition Capsule Collections Are Built for Fragrance Layering—and Nothing Tops $9",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Dove’s Limited-Edition Capsule Collections Are Built for Fragrance Layering—and Nothing Tops $9",
+    "en": "Dove’s Limited-Edition Capsule Collections Are Built for Fragrance Layering—and Nothing Tops $9"
+   },
+   "summary": {
+    "ar": "Dove’s Limited-Edition Capsule Collections Are Built for Fragrance Layering—and Nothing Tops $9",
+    "en": "Dove’s Limited-Edition Capsule Collections Are Built for Fragrance Layering—and Nothing Tops $9"
+   }
+  },
+  {
+   "id": "n1q47lxj",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVuZ0hteDR3ZU80Smx5VFJ1aEhyWWttSEF5WXFYNlFma2NIeFFMbDlLOFVnYzUwSFdaZXdXY0dsdi04VHdnSjJJZF9wRTJPd3FpRzZMRm5OaUgzazBpZ0VJbVU5WlpKYkp1b3M1VGxBR19yYlJ5dERBTTJPaWE3ZnZpSlVaSnZDLWhBb29qeWQwQkFUT2JZeHVoMHZfZUdUWWNKMHVn?oc=5",
+   "source": "Il Sole 24 ORE",
+   "publishedAt": "2026-12-21T14:06:57.000Z",
+   "original": "Rosa Vaia: the art of creating fragrances, blending intuition and research",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Rosa Vaia: the art of creating fragrances, blending intuition and research",
+    "en": "Rosa Vaia: the art of creating fragrances, blending intuition and research"
+   },
+   "summary": {
+    "ar": "Rosa Vaia: the art of creating fragrances, blending intuition and research",
+    "en": "Rosa Vaia: the art of creating fragrances, blending intuition and research"
+   }
+  },
+  {
+   "id": "natx48l",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WS0FLUDNkelJzdE1EWVlDNXNYVXdzdC1PclR2RkRTNmJNdUg2TlpkOVFVRURRTmZVV3RiZ2xhNmdYMzA0eXB1aHV3dDBrenUtNHhoaFgyQ2J3ZTRCRFZWMmVpX01JWHQwZGN2WEI2Q1lXQVR1Tml6VFZ0TQ?oc=5",
+   "source": "MEGA Magazine",
+   "publishedAt": "2026-12-21T13:01:45.000Z",
+   "original": "New Filipino Fragrance Brand La Craux Is All About Experimentation",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "New Filipino Fragrance Brand La Craux Is All About Experimentation",
+    "en": "New Filipino Fragrance Brand La Craux Is All About Experimentation"
+   },
+   "summary": {
+    "ar": "New Filipino Fragrance Brand La Craux Is All About Experimentation",
+    "en": "New Filipino Fragrance Brand La Craux Is All About Experimentation"
+   }
+  },
+  {
+   "id": "n9hkolw",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdk8tN2VzMDRqbllLTEJkSHRUdjVTVnpjZ25KOVRrc1c4TDhMbjdEZWpwSE9INjcwQkZmTkdVaW4xODBKQ3FIbzQ1T29nSElaUFlacmhSQ0F3NnU3dUx3Z0x1Q2dlcWNYWkxiaHFDOUQ5UWFWTjZvc0VsUS1QaUxDTFlPbl9YZlN1VUstVUk0c1I1QkxOY1JoY2FoZHFqT29LY0V3ejczZ3dVRXZRZzNEYWJR?oc=5",
+   "source": "Sustainable Brands",
+   "publishedAt": "2026-12-21T13:00:00.000Z",
+   "original": "The Unworn Bottle: What Trial Sizes Can and Cannot Do About Waste in Fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Unworn Bottle: What Trial Sizes Can and Cannot Do About Waste in Fragrance",
+    "en": "The Unworn Bottle: What Trial Sizes Can and Cannot Do About Waste in Fragrance"
+   },
+   "summary": {
+    "ar": "The Unworn Bottle: What Trial Sizes Can and Cannot Do About Waste in Fragrance",
+    "en": "The Unworn Bottle: What Trial Sizes Can and Cannot Do About Waste in Fragrance"
+   }
+  },
+  {
+   "id": "n10guxxg",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWpvQm5saWVRNXY1V2RHU3Q3NlB5UnFJMVN2S2NPeHk4emJMazZxRTZrZU4wOENrMXBNTnB2TTVqckRUZTZYN21aMzFoMkt1S2dYOWJGb21ZX0p4TkFlamJxaHVaSVpONDZWRl9WNXlzTWJSeWFER1VZSVpvU1V4NDY4WjlxQjhMeXp3bjBpNTF0MUNXQmdnSDUyVjYxRDljNDU1OVFjYkQ0ejBzZGdETmh2ekYxNVpPXzloWkRQZmxpdHN5VFV0czFB?oc=5",
+   "source": "IMPACT Magazine",
+   "publishedAt": "2026-12-21T12:54:37.000Z",
+   "original": "RUMI and SMOOR Bring Fragrance and Chocolate Together for a Sensory Affair",
+   "lang": "en",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "RUMI and SMOOR Bring Fragrance and Chocolate Together for a Sensory Affair",
+    "en": "RUMI and SMOOR Bring Fragrance and Chocolate Together for a Sensory Affair"
+   },
+   "summary": {
+    "ar": "RUMI and SMOOR Bring Fragrance and Chocolate Together for a Sensory Affair",
+    "en": "RUMI and SMOOR Bring Fragrance and Chocolate Together for a Sensory Affair"
+   }
+  },
+  {
+   "id": "n16agwoh",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tREotTVlOMmtIa005ZlVqekxMdVZ6QmVTanpLZk9BdmV0RTBuWDdyUENJalQ4QV9PME51MUh3RTEwdVVWOHAxWUtDSFBYZllSZUFtTzVFdExUMkc1?oc=5",
+   "source": "Sharjah24",
+   "publishedAt": "2026-12-21T11:43:39.000Z",
+   "original": "SSEF holds winter perfume-making workshop",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "SSEF holds winter perfume-making workshop",
+    "en": "SSEF holds winter perfume-making workshop"
+   },
+   "summary": {
+    "ar": "SSEF holds winter perfume-making workshop",
+    "en": "SSEF holds winter perfume-making workshop"
+   }
+  },
+  {
+   "id": "nq5l44c",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnTnE3NUJPLVZzS2ZFcHlvZzcwdTI0c05XYWJBTVhiV0xFUXR2MUdUNUplWlVOWkMxdkR2NGZZNTJVSUVDaE5XbHF0Z2tvbWtCZWVKUkhuWUVURWhUR1NVenFnLVBMZ1dIRU5GZVk0WGVBWGd6Rkw3YXF3?oc=5",
+   "source": "Cosmetics Business",
+   "publishedAt": "2026-12-21T11:15:47.000Z",
+   "original": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
+    "en": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey"
+   },
+   "summary": {
+    "ar": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
+    "en": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey"
+   }
+  },
+  {
+   "id": "nno14p8",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55Z2duSktTTlo4SDlUNndvVXZQUFJ0VWpoUmRJbFVORWZMSHlXenN4X090bzZ3SHN5SlM0OWo4SWIydXhmeWViVFh6cC1ZSVRLdkQ0?oc=5",
+   "source": "36Kr",
+   "publishedAt": "2026-12-21T11:12:15.000Z",
+   "original": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
+    "en": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era"
+   },
+   "summary": {
+    "ar": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
+    "en": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era"
+   }
+  },
+  {
+   "id": "n1oa240q",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNdWNkSVgycGNmaVY0S2FfLTB0cGxjWVdRUG1UbWZkeGdRNnIxZUNTODJYS1JUYUp4Z1NsMEpadXR1UUJJWHY0c1h2R0dGdDN0V05TX1BpWHJ3UThFZ2dwM1UtUWM5TUFGZ0RoNGdhNENzb29rMzJmakpVNGx0VWhVSVZzZnVYak5ON1U0a0xFQVM1RWZzMnI2RERLVnFhOFUtVU9rNm9tT2NNNGoxUGVXSnNDeHF2MndyNVZGeWNEaGRSOWtZQUk0aUtkSV9JLXduQ2NGNFB2dVFoQUgtay14emd3OGV2V19MdEJSeGZNQ2E0enlXNzkzZ093bGV3MjM1RFg5RFM2cklGa0lhSnRaa2NTUXVPa0l4UE1UYnM2azFtalNPUUlIN0lFUUhmSHVnRXV5MDB5ckFUbHJMdGpIZEg0YVkwWExHYUhrNWFJa3pQTUtPdnRJQXF5WmRXa0dONnpETzZjNFF6RHBmT19ocHFoRmRBSUwyN1lJ0gGAA0FVX3lxTE5mZHYtSTBqQlhjSGVKS0Q3VDRxaS1ONXJla1FhZnZ0N1FaUk5JSkF3M0RqcnFUZDQyajVLSXNHTDBSNGljQWRoV2JMeTJWLUR2RzNLa1VtVHNaYlF3LW9ha0lYS1JyVXJwaHlnT2J6RUFFZWxHZk5ZMHJZUGxvU3lncDFrNVpYTms3aE54WFN4MUlQQlRDZ2VFaGdCSm51WHVRUXZ0N1Y1a1Z1LXQ1NjMxSmRtZHh0bV90VFpibzFXVWIwWU9ScVQ1cGtManRESVJMeHhUMXo2bVBzRkxsNjFtUmpyZUpwdFdCMmtfVXNXMXBTWEJaSGlwTHl2WFhKc2V0a0ZaYWhnSEZDQ1VNaFBFQXFEZ0VfYjFMWWs4VWF5Rnh6ZHlCZkE1NlNDdEJOY2xpYVdxZVg2OGUyRmVlcnNDSEoxMlRmU1B4RnI0MDJxU1Uzbkc5S29NRmx3ZTJTY1YxZEdTWnNWTVUzTG9fYlVlZnJid00xa1ZqTmxyLU80YQ?oc=5",
+   "source": "Masrawy",
+   "publishedAt": "2026-12-21T11:00:00.000Z",
+   "original": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟",
+    "en": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟"
+   },
+   "summary": {
+    "ar": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟",
+    "en": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟"
+   }
+  },
+  {
+   "id": "n1xrhtro",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQ0t5LWNGaTlaVFVuQTNpTXlSYmFRS1FNSmxCYzRmWll5dEppbllWa0VtVlZLVE9icDdyZlRZSjhYVzZrRTlkOHB5ZW1WckY1bkhOQkYyQkZpdkNFSHp2MElhTVpreXViUXdRaTRTTk16R0lnblozVGxUUlp1V256VGFPb1ZiUWdkWXVQV3RPdDdUWEt0a2prVDAwWVlzQndOYWQ4WG9jUmEzREZQOHBSYmFJVm5CN2h4b1hiZlhrMVBFenU4dkJYMWIzSzIyWWp6alR2WWJac1NkbkpNVzVmU1Z3SjZpREx2endXY0hZdENKRG13Tnc?oc=5",
+   "source": "Midi Libre",
+   "publishedAt": "2026-12-21T11:00:00.000Z",
+   "original": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie",
+   "lang": "fr",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie",
+    "en": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie"
+   },
+   "summary": {
+    "ar": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie",
+    "en": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie"
+   }
+  },
+  {
+   "id": "n1tobmp9",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZbkJBeDFpVW9SSkhCX0g5TXd4NXpRdkRHWFFnODM1ZWd2aEJzNWYwQ01MVHlNcjhJZ2hwQmRodW1rRlNIYmxteTdzNUxFbDAta2NsN0JyWlNhSkNzcmNkWDByaUxXVDRsdnVrZg?oc=5",
+   "source": "Unidivers",
+   "publishedAt": "2026-12-21T10:28:27.000Z",
+   "original": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles",
+    "en": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles"
+   },
+   "summary": {
+    "ar": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles",
+    "en": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles"
+   }
+  },
+  {
+   "id": "n16ro4pc",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWllqYUJaQ0VKQXdwZ1BLek9EY3NHZ01VaE9ubVRMQlV3N0p5ZTU4VkVxQkNYQThfS1JkcTZNbXcyMjBxOTdfc0Z1d0RWNVhNVjNNOS0wTmNJX3M3Z3Q1OVZtUnZaeXpQb0dUQ0pLYnEyc21zb2hmbjQ5dXZNcGNoWkE3UUxDTDc3U1pjZDJVa0hTUTlxUG1r?oc=5",
+   "source": "Paris Match",
+   "publishedAt": "2026-12-21T10:26:07.000Z",
+   "original": "MyOrigines : la haute parfumerie et son expertise en ligne",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "MyOrigines : la haute parfumerie et son expertise en ligne",
+    "en": "MyOrigines : la haute parfumerie et son expertise en ligne"
+   },
+   "summary": {
+    "ar": "MyOrigines : la haute parfumerie et son expertise en ligne",
+    "en": "MyOrigines : la haute parfumerie et son expertise en ligne"
+   }
+  },
   {
    "id": "n1w07c3m",
    "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNdGpZTUNudzR0ZENxQkxFcE0xeFRXU0dtMnRKWGlvdkRlczluVDhjYndnUndERXY3SlBOTFRFam5FUlhKcllDVTF1ZUJFUmhzcWVHRlFwd1lmMW1BNFBjUkdqRmFLUUdOeWtxaUFrdC1HQmNHaDRYYnhVYklPZmlUdGVXZl9zcm5nVmN4WU9vc3J2MzhsS2tYLVdNNkhmaFBKR0JmdXR6YU9KTVJKQkpBZUpNQ3J3Yl8yQnF2enltaTE5c3p2Q0NHQ094N2ZPMk1XRFRaMVpCVmZiYlZQTlU4dmVWMWJockRBMEQzYTRxckhMcTJ1QndadXJzNlM1Y1lJUjBjNTN5R0V2VTRRZkdJSk11N25FdGlRTzNER3A4UlZtbGxrOHVkeUx1aGZieExHZWtMSU1CaEQybXlERGtfTzAyX3FKOUl6eGRncEJWaEpYdFpiSHF5bWZGc3dtSDVzOE5fck1Pb0E1VDRoUXJKRDRpemNHbG1IeTlaa0RtRmx3SkdiRHhYRnVCdWVWenNTWXN2aVdUaw?oc=5",
@@ -297,366 +657,6 @@
    "summary": {
     "ar": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista",
     "en": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista"
-   }
-  },
-  {
-   "id": "n1ek20gn",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWswVVZ0aUFsZkZVVndsSlhhLWtQT0tqenFEQWhIZGVKaWxiU1ZnZWs2cHRPSzlSYU93b0djZ3VDVjFrMDJNODUwbTJxQUtBMVEyRHZkWW9faUdxRFNPS0VYOFFiQXM0UFUxWnBTOWxWV2tqdHJFN2Q4NFlYTjMxajA1RUluS2VldUhHOEJ3?oc=5",
-   "source": "www.icon-icon.com",
-   "publishedAt": "2026-12-21T01:02:56.000Z",
-   "original": "Chanel: Two Olfactory Novelties For An Absolute Style Ritual",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Chanel: Two Olfactory Novelties For An Absolute Style Ritual",
-    "en": "Chanel: Two Olfactory Novelties For An Absolute Style Ritual"
-   },
-   "summary": {
-    "ar": "Chanel: Two Olfactory Novelties For An Absolute Style Ritual",
-    "en": "Chanel: Two Olfactory Novelties For An Absolute Style Ritual"
-   }
-  },
-  {
-   "id": "n5dzbf5",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWnZjT3M5NDNQRVFaQTlRS1hsb0lMV0dsY3cxNVdZUDduYVNteGUwbTFmQnJfRkFXMk9GdnNfUmdLM21Vb2VVM2dSNGJSZHZ2UHgxcUNSTFpUN29NT2JVR0w3MDZSdGh6LUZhRktMNHJNcmtsN2lUeTF6cHgtbThXLVhTSEFjUFFId1E4bzBkYjJQNXY0M0h0UlJnTG00RXNqNTVHSFEwNHQyWGwxUHJXRWFIcVIxZmZjUUR5ZUhXd1o4cEpWMG92X081b1BSUjFUWC1ON3RnQzBVaDRIOHA5ZWhKNUpwRmlha3l1NEtuazlub1NqUFdnRy1hONIBgAJBVV95cUxPSUI0Z3d3Q1RyZlBJVGF5ZEZhaVhmVWhKdnkwdVJWam9ubVNJclg5NzV2di1xeUJZNXZfZWdoazUyWUxxQ2lYWHdMSFF3QVVjbDhCUWhxOThiaVFUc1g3ZW1hWjI0ei12bnI4X0RWMjgzdVllRC1BcklsWlpobUxtNlhkaTJvMTNZc0dJVngxemZRZ3VfSWw4ZW93a2NWbjhNQWNvTGowVG5ZSkJzVWtZU21LTnlyaEVvWWM3ZjRhdVRKQTBQR1ZibFdjcS1QdFMtdjF4eXR5Z3JTWVZaelBicTNfNlRNcFhpQzd1azk5SWRsaXRCRF9iMm5ETkh2dVRX?oc=5",
-   "source": "7NEWS",
-   "publishedAt": "2026-12-20T22:59:00.000Z",
-   "original": "The perfect last-minute gift: Cult fragrance brand Aerre drops candles that smell like your favourite Diptyque and Byredo buys",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The perfect last-minute gift: Cult fragrance brand Aerre drops candles that smell like your favourite Diptyque and Byredo buys",
-    "en": "The perfect last-minute gift: Cult fragrance brand Aerre drops candles that smell like your favourite Diptyque and Byredo buys"
-   },
-   "summary": {
-    "ar": "The perfect last-minute gift: Cult fragrance brand Aerre drops candles that smell like your favourite Diptyque and Byredo buys",
-    "en": "The perfect last-minute gift: Cult fragrance brand Aerre drops candles that smell like your favourite Diptyque and Byredo buys"
-   }
-  },
-  {
-   "id": "n1mpub82",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHU3JyN3lQX2pJWEJzQ3Rrcm5UUWxNa3NfdnlLbE53ZjB0RUhkSFFlQWJrZXAySG5oNlBvbFRhd0syMmt6WjY5cnltQ1dLVVVVSEJlRVJCaWxQc3JjTnZmaERPbUJIeW9JVWY4OVk0XzlDcjd0bEgtN3RMcw?oc=5",
-   "source": "https://the-ethos.co/",
-   "publishedAt": "2026-12-20T22:00:16.000Z",
-   "original": "Clean Fig Perfumes, From Green Leaf to Milky Fruit",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Clean Fig Perfumes, From Green Leaf to Milky Fruit",
-    "en": "Clean Fig Perfumes, From Green Leaf to Milky Fruit"
-   },
-   "summary": {
-    "ar": "Clean Fig Perfumes, From Green Leaf to Milky Fruit",
-    "en": "Clean Fig Perfumes, From Green Leaf to Milky Fruit"
-   }
-  },
-  {
-   "id": "n1666hd6",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQcHlCa0VwbWtjaWVNQmhxcm9vUlhHU0ZlM3dWZGJrTTRjd1FyLUg4dzhOTTZVTktkcU84?oc=5",
-   "source": "Howl.link",
-   "publishedAt": "2026-12-20T21:46:56.000Z",
-   "original": "الرياض على موعد مع عبق التاريخ.. معرض «العطور عبر العصور» يطلق نسخته الثانية عشرة نهاية ديسمبر",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "الرياض على موعد مع عبق التاريخ.. معرض «العطور عبر العصور» يطلق نسخته الثانية عشرة نهاية ديسمبر",
-    "en": "الرياض على موعد مع عبق التاريخ.. معرض «العطور عبر العصور» يطلق نسخته الثانية عشرة نهاية ديسمبر"
-   },
-   "summary": {
-    "ar": "الرياض على موعد مع عبق التاريخ.. معرض «العطور عبر العصور» يطلق نسخته الثانية عشرة نهاية ديسمبر",
-    "en": "الرياض على موعد مع عبق التاريخ.. معرض «العطور عبر العصور» يطلق نسخته الثانية عشرة نهاية ديسمبر"
-   }
-  },
-  {
-   "id": "nmxrd6y",
-   "url": "https://cafleurebon.com/francesca-bianchi-insomnia-winner/?utm_source=rss&utm_medium=rss&utm_campaign=francesca-bianchi-insomnia-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-20T21:09:13.000Z",
-   "original": "Francesca Bianchi Insomnia Winner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Francesca Bianchi Insomnia Winner",
-    "en": "Francesca Bianchi Insomnia Winner"
-   },
-   "summary": {
-    "ar": "From first spritz, Francesca Bianchi Perfumes Insomnia Is unapologetically, fiercely, fabulously old-school, take-no-prisoners floral glam. The post Francesca Bianchi Insomnia Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "From first spritz, Francesca Bianchi Perfumes Insomnia Is unapologetically, fiercely, fabulously old-school, take-no-prisoners floral glam. The post Francesca Bianchi Insomnia Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "ng13yaw",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QeE1rVDFlYUZYbjhoRTNfcExkQU1zQ0pmQlBwM0xiMXJjaTFtN2tYLXpKdWY0VVRFV2M0VF9sSmNtWFVVMUZ4TTNqQmRlcXkyWTBldHoxX2NPN0dKRWFHc0w1MXJUOFJCSDN4SS12T1hxdEU2elJrRQ?oc=5",
-   "source": "الإمارات اليوم",
-   "publishedAt": "2026-12-20T20:21:55.000Z",
-   "original": "صانع عطور يقطّر الحلم الإماراتي الفاخر..رائحة «زمن الطيبين» تفوح في أسواق العالم",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "صانع عطور يقطّر الحلم الإماراتي الفاخر..رائحة «زمن الطيبين» تفوح في أسواق العالم",
-    "en": "صانع عطور يقطّر الحلم الإماراتي الفاخر..رائحة «زمن الطيبين» تفوح في أسواق العالم"
-   },
-   "summary": {
-    "ar": "صانع عطور يقطّر الحلم الإماراتي الفاخر..رائحة «زمن الطيبين» تفوح في أسواق العالم",
-    "en": "صانع عطور يقطّر الحلم الإماراتي الفاخر..رائحة «زمن الطيبين» تفوح في أسواق العالم"
-   }
-  },
-  {
-   "id": "n6bfjym",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUEtMUk9jc2hYVXh6aEwwZnFRTzh0UmdWYzNhRjIwLTRqQkJIcVdQYWktTk1HNDhiSnJRUmxXTHdnLVRMSVpuTDcyOFZwWWlGX3dwemc1RWhEaHdQQ2JZZ1JESjFwRnNDakFuQVRMYk5SSm9tV0gyRUZzQXJVWENDSF9nTmdMbXBkc2JTdmswSU5yb3BKSlE?oc=5",
-   "source": "Complex",
-   "publishedAt": "2026-12-20T19:51:04.000Z",
-   "original": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
-    "en": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance"
-   },
-   "summary": {
-    "ar": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
-    "en": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance"
-   }
-  },
-  {
-   "id": "n1kjqczc",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdXN2ekdpYjY3d3dCRUVjWmJGT25xcnhzZjdBUzM0QXpmaDI1Y19VdG1aRy1ZSFl1LUpvdEY0RmIzS1Zwcnprclg4VkVfVVpySWxiRFl5SXVRcTVFalp0SmQ5c2Q4bFkyRWxqenVienA0TjFreFh4R3FocG13a0xQOFlONnBOLWRUNlBZUGw4b1BQbEtNdUVabjNub0VGWFJYVklPVnc5TjVSM0k4Y3BCQmM5T3d2cGZmUkdZbjZuZ3RLdEZabXZaOXFVTVpSMkNzck1BLWpyWjNLa1g1WVhOMFdXMVVJUDhoQmY4NGtxTzdMcENJUFFxZ1VmMEtqQQ?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-20T19:30:21.000Z",
-   "original": "\"Nos grands-mères l'ont peut-être déjà senti\" : lancé en 1914, ce parfum au flacon Baccarat s'est revendu plus de 100 000 euros",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Nos grands-mères l'ont peut-être déjà senti\" : lancé en 1914, ce parfum au flacon Baccarat s'est revendu plus de 100 000 euros",
-    "en": "\"Nos grands-mères l'ont peut-être déjà senti\" : lancé en 1914, ce parfum au flacon Baccarat s'est revendu plus de 100 000 euros"
-   },
-   "summary": {
-    "ar": "\"Nos grands-mères l'ont peut-être déjà senti\" : lancé en 1914, ce parfum au flacon Baccarat s'est revendu plus de 100 000 euros",
-    "en": "\"Nos grands-mères l'ont peut-être déjà senti\" : lancé en 1914, ce parfum au flacon Baccarat s'est revendu plus de 100 000 euros"
-   }
-  },
-  {
-   "id": "n1dj8d0t",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZDBVZ2pTUW9meVhKdG5tdFRPS3lpWVdoV2duOG1OWjAxYlNhZHdlSXpVUjMwa3RpQ0hFdUlUR0NISTAwdFNnNFd0bHF4bHJ0YVU2cTdDQ1hPR2I2dWhZ?oc=5",
-   "source": "المصري اليوم",
-   "publishedAt": "2026-12-20T18:36:00.000Z",
-   "original": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد",
-    "en": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد"
-   },
-   "summary": {
-    "ar": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد",
-    "en": "«منافذ التهوية كانت مغلقة بالكامل».. قرارات النيابة في مصرع أب ونجله اختناقًا بدخان البخور بالشيخ زايد"
-   }
-  },
-  {
-   "id": "n1sjcs7d",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeW4weENrSGlHYTc2Rjk4cXFYOGpKMW9Ha1FITWZad01USm0tNkJCTURSYVk0WlJLOGd4MWoyOXh4QTlOaDQzUEM4UjNnaVJtaFFiMi1XcGx0WUdhWGJEcm4wWUR1cGs5X0tMX2E4OWZwaVJNN2FVUG9SOA?oc=5",
-   "source": "THISDAYLIVE",
-   "publishedAt": "2026-12-20T18:28:37.000Z",
-   "original": "A Memorable Scentiversary Party",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A Memorable Scentiversary Party",
-    "en": "A Memorable Scentiversary Party"
-   },
-   "summary": {
-    "ar": "A Memorable Scentiversary Party",
-    "en": "A Memorable Scentiversary Party"
-   }
-  },
-  {
-   "id": "n1i63rp1",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzJDY1hDN1ZHY29oQXZZTVZ6aGtoNGF2ZjNpZlduSkx0N0txNjEyenlpbEJuMHhKR3hGb1ZjQUVHVmk2TmxSSWxNeWRVQndJOVF2NGdJZEVRUzk4Q0hSU0JEam52UnlDcHkwMGhPaUJmX3BJQkV3ME8zZjJMOVRzTExkNTh5TFp3Rm5B?oc=5",
-   "source": "The Business Standard",
-   "publishedAt": "2026-12-20T17:09:27.000Z",
-   "original": "6 fragrances to wrap you in winter warmth",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "6 fragrances to wrap you in winter warmth",
-    "en": "6 fragrances to wrap you in winter warmth"
-   },
-   "summary": {
-    "ar": "6 fragrances to wrap you in winter warmth",
-    "en": "6 fragrances to wrap you in winter warmth"
-   }
-  },
-  {
-   "id": "n1t7id1s",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNVGlERVQwRG8xNWF0c1pHandINzhLQkQtSHRNZ3JhZEN0NHl5ZU9DbGVYWWRIejJ1OEx5dGNJTE9ZbGl5WFBlYXB4cndfWlViSE9HVnJkY1ZpMF9FTFZpOUwxeXJHOXI5TjZKbU1PQzhnWHlTM0U5SWxFN3EtTjYzcXpvM0xLMXVQTjRua3hyd1BfQUZjNmNfS1BQQWxLVnRDcENDRHA3WWZfcEpHWTF3NVQxZkdGTld2Snd5SEhROHpKWExfWVFrTHZiMDBqeERQU0p3OFdJWEprcUtrUDNDNmRXZzJNZkl3VDdXd1JCLUlxcFlQdUtfZ2RJTGJHaVk0V05FZXhFS2l5cFktQlZ5Vk9Dak5yNWtySnFIdGc2NnA3bjRaXzA0?oc=5",
-   "source": "Ouest-France",
-   "publishedAt": "2026-12-20T13:09:24.000Z",
-   "original": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville",
-    "en": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville"
-   },
-   "summary": {
-    "ar": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville",
-    "en": "« L’odeur, c’est compliqué, ça ne se traduit pas en mots » : un atelier de création de parfums se cache à Valcanville"
-   }
-  },
-  {
-   "id": "nhiiarv",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LVks4eTlTT2pZcDR4Zk9fNFVlcnp4eGk5TzdGRnpCV1lTdWpENENCOWtiQnhrcHRHSE1RS3dmQk9LbF9Lb0xaV1N1clY?oc=5",
-   "source": "البوابة نيوز",
-   "publishedAt": "2026-12-20T12:30:00.000Z",
-   "original": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش",
-    "en": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش"
-   },
-   "summary": {
-    "ar": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش",
-    "en": "في ذكرى رحيل «ملك العود».. حفلات فنية تستعيد روائع فريد الأطرش"
-   }
-  },
-  {
-   "id": "n1dxvv4a",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRGxfeHpwYWNhdEpQS2ZtOHpJZ1BYbzNmR0dNaU53emFYYWFtMC01SExiOVU1Njl0T2gtQjd5VVZEM0k5ZnZLYzVRdTB4TGF6bmNVMk91WS1tV2VWQmpuNWc5elRXZjJJYkQ3Q3EyWlZpX1ZWUGR1SFFtT1pfTHVFcVdhdl93MkFNa3hpYm42Q2xIS1FXY2oxeE81a1RnRjhpLWU2dGM5d1c2SnVrMkFCR3AwdHkzdmRfV2dJLWJCUWctS3FDaUx0c0tramUwcjhrWVl6RzJ3V0pQeml4cVpPbmUxTG9Hb0o5M25sSFprbXdueldlbENJc1ota29MRC1BbzlHRU5yUnBrSS02cUliSE5DTTJKeURqekd4X2FkTFZEZU1ZMGRNcVAzRQ?oc=5",
-   "source": "الجزيرة نت",
-   "publishedAt": "2026-12-20T12:29:01.000Z",
-   "original": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
-    "en": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟"
-   },
-   "summary": {
-    "ar": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
-    "en": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟"
-   }
-  },
-  {
-   "id": "n1ns5pe3",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ERjNfdFlINUN4SVNMZkxuNE9WVXl5dk4tTFVRSlBGaUdYeUl0MUhDS3NjU1h1SWJ1U2NjdVppWVI5c1BrcHlKSUJ4TTJDTGtDZ09Sc3k5SENCalU4eGlVVlB2MzlRelU3dFlDc0Y1RUQ2aUIxS3dB?oc=5",
-   "source": "Who What Wear",
-   "publishedAt": "2026-12-20T12:00:00.000Z",
-   "original": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
-    "en": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent"
-   },
-   "summary": {
-    "ar": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
-    "en": "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent"
-   }
-  },
-  {
-   "id": "noma7qx",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWlpGUUxheDkwT0JOT1JFTTR2WnMzN2JjdVdhQ2NEc3FKSEZQLTdCczYwVTNqZFo2NUNwTmktWGNHOThWMGEwXzlXeThrOHFOOUJwVkd0M1g5TmRocFNYZnBNZ2NQcGRFaHY3Vk5EeEs2TmZacVBiQzJNVnM3ZG9iS1daSDBKc2VtbnFIZXVDS3dHeDVPQWhmdjdEVElwQnUzZGdMODlUNHlwNUctN2FDRWh3NUJkdW1odFRSU0R5alNVTDl0eTY2M0ZwVXdjalNJM1pUYjF0UQ?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-20T11:31:29.000Z",
-   "original": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights",
-    "en": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights"
-   },
-   "summary": {
-    "ar": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights",
-    "en": "World Floral Cologne - Market Analysis, Forecast, Size, Trends and Insights"
-   }
-  },
-  {
-   "id": "nue302z",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkticjVPQXhWN2FhLTNqcFliS1hxV2N3ZXQtT0F4VGpYMk52anh5M1QtbDBJczFWeHZ3UUxGc2N4blFaM0NFb2tiUTVYVUYwamg4VnNFTXo1LU01WmhiN1NDcnQwWWo3MTQ2TW83c1RtR1NEd2tUTjc2eVFiM19LTy10a3R3UVlBd1FOdkFfVEk1X2JJWU1lZ3YzSDBPN1UxNVQ2MURYZG42M1BoT1JNSjhkUVFMOFpOWkppcW54dENYdTllcU9IZE1COU1LSzR5UmRF?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-20T10:33:41.000Z",
-   "original": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves",
-    "en": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves"
-   },
-   "summary": {
-    "ar": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves",
-    "en": "In 1953, Estée Lauder Made a Bath Oil That Doubled as Perfume So Women Would Buy It for Themselves"
-   }
-  },
-  {
-   "id": "n53l08m",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2Yk5pMENGVWxEaWVJSF83Z3oyZ2EtbW9wWlV2UTNtMlNkT2M3Ry1qR081N1VKQ3JtVDVmeDBqUGhzdkhpaW9YNmVXdW9JdVRVR2VVV0ZZS2NLbXRPcFVRMlFxS3h6QUo5ZVNqSi1PYw?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-20T10:33:08.000Z",
-   "original": "Eau de Narcisse Bleu d’Hermès : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Eau de Narcisse Bleu d’Hermès : critique et avis",
-    "en": "Eau de Narcisse Bleu d’Hermès : critique et avis"
-   },
-   "summary": {
-    "ar": "Eau de Narcisse Bleu d’Hermès : critique et avis",
-    "en": "Eau de Narcisse Bleu d’Hermès : critique et avis"
-   }
-  },
-  {
-   "id": "n3gxu7b",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zVDhpN0lqdi1SRm1jM1FlN0hWcklRLUFPODBib2c0V2RHRnBHZTZiOEcyVXpvSDFHZERjd1kwQ0pJRERndjBmUDRGdktpckFXaVRadXNHc0p6UlJYcmZiZG81UUZNS1FMTDBra1RYbndoQ0hLcnp0WmlxMA?oc=5",
-   "source": "When In Manila",
-   "publishedAt": "2026-12-20T10:22:50.000Z",
-   "original": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances",
-    "en": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances"
-   },
-   "summary": {
-    "ar": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances",
-    "en": "Christmas Gifting Doesn’t Get More Filipino Than With These Kalsada-Inspired Fragrances"
-   }
-  },
-  {
-   "id": "n12qxrew",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzWGdTRDJfRjI5bmVQVzlVMWdvSUxKNVZjbkZYVEpqd2Y3MUpPRkg0T3Z1a2RLVURRX0ZDekxwUjAwdkRNUnFKN3BNUi00ODhENEp6bzlmakZDbzdMQzNBN0VGaEVvaFZzM2c?oc=5",
-   "source": "زاد الاردن الاخباري",
-   "publishedAt": "2026-12-20T10:11:57.000Z",
-   "original": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور",
-    "en": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور"
-   },
-   "summary": {
-    "ar": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور",
-    "en": "وفاة أب ونجله اختناقاً داخل شقتهما في مصر بسبب دخان البخور"
    }
   }
  ]
