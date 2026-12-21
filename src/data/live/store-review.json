@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T16:08:31.265Z",
+ "updatedAt": "2026-12-21T23:15:03.481Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-21T16:07:55.644Z",
+  "at": "2026-12-21T23:14:26.568Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -61,8 +61,8 @@
     {
      "sku": "ARM-480",
      "name": "Club De Nuit Intense Limited by Armaf 105ml EDP Men CDNI",
-     "price": 7655,
-     "supplierEgp": 5102.57,
+     "price": 7665,
+     "supplierEgp": 5108.22,
      "sizeMl": 105
     },
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35639
+  "durationMs": 36948
  },
  "items": [
   {
@@ -1691,8 +1691,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/eclaire-by-lattafa-100ml-edp-women-141.html"
   },
@@ -5451,8 +5450,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/tobacco-your-touch-by-maison-alhambra-100-ml-unisex-477.html"
   },
@@ -5474,8 +5472,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/tribal-gold-man-by-grandeur-100ml-edp-men-479.html"
   },
