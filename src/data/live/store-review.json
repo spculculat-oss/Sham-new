@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T23:49:29.018Z",
+ "updatedAt": "2026-12-21T06:15:13.368Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-20T23:49:03.273Z",
+  "at": "2026-12-21T06:14:36.466Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9324,
+    "rate": 12.9322,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9324,
+  "rate": 12.9322,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 25795
+  "durationMs": 36921
  },
  "items": [
   {
@@ -5155,8 +5155,7 @@
    "name": "Jorge Di Profumo by Maison Alhambra 100ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/jorge-di-profumo-by-maison-alhambra-100ml-451.html"
   },
