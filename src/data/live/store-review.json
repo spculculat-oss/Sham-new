@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T23:15:03.481Z",
+ "updatedAt": "2026-12-22T07:00:45.544Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-21T23:14:26.568Z",
+  "at": "2026-12-22T07:00:01.252Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9322,
+    "rate": 12.8911,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9322,
+  "rate": 12.8911,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 36948
+  "durationMs": 44310
  },
  "items": [
   {
@@ -5762,8 +5762,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/only-you-by-zimaya-perfume-elixir-100ml-edp-505.html"
   },
@@ -5830,7 +5829,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/zukhruf-femme-pink-by-zimaya-100ml-edp-women-511.html"
   },
@@ -5875,7 +5875,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/shams-al-emarat-khususi-100ml-edp-unisex-515.html"
   },
