@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T22:32:57.776Z",
- "nextUpdateAt": "2026-12-22T10:32:57.776Z",
+ "updatedAt": "2026-12-22T10:01:53.956Z",
+ "nextUpdateAt": "2026-12-22T22:01:53.956Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,11 +11,51 @@
  "sources": [
   {
    "name": "Vietnam.vn",
-   "count": 3
+   "count": 4
+  },
+  {
+   "name": "IndexBox",
+   "count": 2
   },
   {
    "name": "Sharjah24",
    "count": 2
+  },
+  {
+   "name": "بوابة الوسط",
+   "count": 1
+  },
+  {
+   "name": "DFNI",
+   "count": 1
+  },
+  {
+   "name": "Vogue Singapore",
+   "count": 1
+  },
+  {
+   "name": "Issuewire",
+   "count": 1
+  },
+  {
+   "name": "openPR.com",
+   "count": 1
+  },
+  {
+   "name": "Marie Claire",
+   "count": 1
+  },
+  {
+   "name": "Passionate In Marketing",
+   "count": 1
+  },
+  {
+   "name": "Travels Dubai",
+   "count": 1
+  },
+  {
+   "name": "아시아경제",
+   "count": 1
   },
   {
    "name": "صحيفة الخليج",
@@ -23,6 +63,10 @@
   },
   {
    "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "Trend Hunter",
    "count": 1
   },
   {
@@ -64,66 +108,266 @@
   {
    "name": "Cosmetics Business",
    "count": 1
-  },
-  {
-   "name": "36Kr",
-   "count": 1
-  },
-  {
-   "name": "Masrawy",
-   "count": 1
-  },
-  {
-   "name": "Midi Libre",
-   "count": 1
-  },
-  {
-   "name": "Unidivers",
-   "count": 1
-  },
-  {
-   "name": "Paris Match",
-   "count": 1
-  },
-  {
-   "name": "ميدل ايست اونلاين",
-   "count": 1
-  },
-  {
-   "name": "selecta bisso",
-   "count": 1
-  },
-  {
-   "name": "www.icon-icon.com",
-   "count": 1
-  },
-  {
-   "name": "Vogue Arabia",
-   "count": 1
-  },
-  {
-   "name": "My London",
-   "count": 1
-  },
-  {
-   "name": "Men's Journal",
-   "count": 1
-  },
-  {
-   "name": "Preview.ph",
-   "count": 1
-  },
-  {
-   "name": "Creusot Infos",
-   "count": 1
   }
  ],
  "items": [
   {
+   "id": "n7pwi47",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfY3owSzdHcGtDMkdoVUx4MGhqYnFWakFoUTFyeXF3UkxYUFR3RmJROHJTU1NYMFZtN0V5Z0ktZ1pTODU3?oc=5",
+   "source": "بوابة الوسط",
+   "publishedAt": "2026-12-22T09:59:00.000Z",
+   "original": "«ليبيا على العود» من درنة.. هشام عريش يوثق التنوع الموسيقي الليبي في خريطة تفاعلية (صور)",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "«ليبيا على العود» من درنة.. هشام عريش يوثق التنوع الموسيقي الليبي في خريطة تفاعلية (صور)",
+    "en": "«ليبيا على العود» من درنة.. هشام عريش يوثق التنوع الموسيقي الليبي في خريطة تفاعلية (صور)"
+   },
+   "summary": {
+    "ar": "«ليبيا على العود» من درنة.. هشام عريش يوثق التنوع الموسيقي الليبي في خريطة تفاعلية (صور)",
+    "en": "«ليبيا على العود» من درنة.. هشام عريش يوثق التنوع الموسيقي الليبي في خريطة تفاعلية (صور)"
+   }
+  },
+  {
+   "id": "n1fvgtlq",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWRpTnNiVXJ5NVA5YVRNWjBOaWJYUU9mVTZNX2MyczFhck9lWHM5MFdkWTFoQVhFbjlCa1czUjlhRk1Zei02a2JCNzZLd2V2R3JhV2gyNTFhUFZ4OXh0LTAxR0RRbUh2Y2hzMGpoRHk0bVdSNndSTVBBWUJkWmlrQVl2aV9MTUxnbnQ5ckxRUzhHX1B1Y2dReUE1ZjRBTk9jWTFVTmU4RQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-22T09:25:39.000Z",
+   "original": "مراسم تقديم البخور إحياءً لذكرى الشهداء الستين الأبطال من سرية المتطوعين الشباب رقم 915.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "مراسم تقديم البخور إحياءً لذكرى الشهداء الستين الأبطال من سرية المتطوعين الشباب رقم 915.",
+    "en": "مراسم تقديم البخور إحياءً لذكرى الشهداء الستين الأبطال من سرية المتطوعين الشباب رقم 915."
+   },
+   "summary": {
+    "ar": "مراسم تقديم البخور إحياءً لذكرى الشهداء الستين الأبطال من سرية المتطوعين الشباب رقم 915.",
+    "en": "مراسم تقديم البخور إحياءً لذكرى الشهداء الستين الأبطال من سرية المتطوعين الشباب رقم 915."
+   }
+  },
+  {
+   "id": "nt0mcaf",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmJaZjlUSzNOTmxHMDZPVTB0c2d6RVlqSHlwZVlRQk5aVVRUdnJMMmJscTNtZFY2T0MxMmpXWHdPX3QwRUpRX0l0QXdWUXpTVk5SNUUtTzI2a1BDVmxEbU9EYVotQkRheWxWNXhTOUxWSEllQ1NreUVVcU9MaEl3dDZMN3ZjYy1Cem01bDExLUUyYnRGR0pSaHkxRUZKcG9sczk3QjlZMkhrN1ptT19jU2JrY1N2VzFBOVM5cU1NMDZIcjZydkVFQTU3RlUyRnNZTi1wUFdmd1ZGZVkxZmFITUdJbw?oc=5",
+   "source": "DFNI",
+   "publishedAt": "2026-12-22T08:48:45.000Z",
+   "original": "Lotte Duty Free strengthens beauty offer at Jeju Airport with Chanel and niche fragrances",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lotte Duty Free strengthens beauty offer at Jeju Airport with Chanel and niche fragrances",
+    "en": "Lotte Duty Free strengthens beauty offer at Jeju Airport with Chanel and niche fragrances"
+   },
+   "summary": {
+    "ar": "Lotte Duty Free strengthens beauty offer at Jeju Airport with Chanel and niche fragrances",
+    "en": "Lotte Duty Free strengthens beauty offer at Jeju Airport with Chanel and niche fragrances"
+   }
+  },
+  {
+   "id": "nt0xrsy",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81SjVrclFVVlFFZ0w4bllaQ2Q4eklLVXlGVGF0amRlRDJkNXA5SXNXcWxEdGNTT1hYWThSdFNRbGR2NUQtNDZEUEpxaXY5QQ?oc=5",
+   "source": "Vogue Singapore",
+   "publishedAt": "2026-12-22T07:19:06.000Z",
+   "original": "Rice, lotus and ginger paint an olfactory portrait of Vietnam",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Rice, lotus and ginger paint an olfactory portrait of Vietnam",
+    "en": "Rice, lotus and ginger paint an olfactory portrait of Vietnam"
+   },
+   "summary": {
+    "ar": "Rice, lotus and ginger paint an olfactory portrait of Vietnam",
+    "en": "Rice, lotus and ginger paint an olfactory portrait of Vietnam"
+   }
+  },
+  {
+   "id": "n1xtbi4m",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnFsdzByd3pHQ05wVnk3dGNJaE5rZXk5SzdlWDNVdkN3Vk1SaUpybGhjVzBycnozVkFwMm8xSGVNYXBKTDhRd0lKekI5RjlEcUpzUG45WDVlUE5hQTRZZ0k1QmlNSW5WRzNOazhKZ1hmQW9UWE5EWjNOTGNHLVJDbTI3OHVOTHBIUlA2N1VWS3hHdXZDalM2LTVmWl9lTVZJUXdaNFdXcl94cEJRM1RzRnAwSnc?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-22T06:41:43.000Z",
+   "original": "يقدم رئيس الوزراء السابق نغوين تان دونغ البخور لإحياء ذكرى الشهداء الأبطال في آن جيانغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "يقدم رئيس الوزراء السابق نغوين تان دونغ البخور لإحياء ذكرى الشهداء الأبطال في آن جيانغ.",
+    "en": "يقدم رئيس الوزراء السابق نغوين تان دونغ البخور لإحياء ذكرى الشهداء الأبطال في آن جيانغ."
+   },
+   "summary": {
+    "ar": "يقدم رئيس الوزراء السابق نغوين تان دونغ البخور لإحياء ذكرى الشهداء الأبطال في آن جيانغ.",
+    "en": "يقدم رئيس الوزراء السابق نغوين تان دونغ البخور لإحياء ذكرى الشهداء الأبطال في آن جيانغ."
+   }
+  },
+  {
+   "id": "n16dvwv9",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaE1SajlWc2ZQMUgwYlZONkpRbUI3UEE1Nmd2ZVZxYTVCMUp6V3JUWDUwY3FiZXNzblZqZ3FqNjRLVVpEbU1Xc3FzWEZaRGFjeE5oLWh5TjBfS2pETGJYTEc4N0hBXzgtXy1OVWxla21ldkg3OGhqTjdIR090SGNHU2VYS1FENnpOVm1FQUJkR2k2OXFsczhnb0hURnI2bllfUC1mQ3BpWG1HUGxJWlNvWEQ5VnRXbmJvYTlKVi1xWmY2UQ?oc=5",
+   "source": "Issuewire",
+   "publishedAt": "2026-12-22T06:30:26.000Z",
+   "original": "Silverline Chemicals Expands Its Range of Essential Oils and Aromatic Ingredients",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Silverline Chemicals Expands Its Range of Essential Oils and Aromatic Ingredients",
+    "en": "Silverline Chemicals Expands Its Range of Essential Oils and Aromatic Ingredients"
+   },
+   "summary": {
+    "ar": "Silverline Chemicals Expands Its Range of Essential Oils and Aromatic Ingredients",
+    "en": "Silverline Chemicals Expands Its Range of Essential Oils and Aromatic Ingredients"
+   }
+  },
+  {
+   "id": "n108enqz",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHVrME83bmstcnRSV2tQcjU4a1lnSjN3Wk0xaHdQWjAzUUZKWkZjY1ZQdEdGLV9oMEhKYnExaHVFYXhZUXJVcWZ0UTR5V1hLd1RwX3B5TWsza0FORlpqc0FhZWVHTXljZzA0cXIzR1M5UlprcE4tV2c2eDFMdlQ3S1pra1lDMHp0c1Bkb3ZfU3JwX1pFaTlBMjd1dw?oc=5",
+   "source": "openPR.com",
+   "publishedAt": "2026-12-22T06:08:39.000Z",
+   "original": "Citral Market to Reach USD 4.6 Billion by 2036 as Fragrance",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Citral Market to Reach USD 4.6 Billion by 2036 as Fragrance",
+    "en": "Citral Market to Reach USD 4.6 Billion by 2036 as Fragrance"
+   },
+   "summary": {
+    "ar": "Citral Market to Reach USD 4.6 Billion by 2036 as Fragrance",
+    "en": "Citral Market to Reach USD 4.6 Billion by 2036 as Fragrance"
+   }
+  },
+  {
+   "id": "nsxdov1",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1NXRWIwWHZkN2pxQ1lyd2ItanIyUElfWk9aRS0ybHJCMHlYZnVkdkM0U1M4TEhsTWJGODlEVVJUc1luNl9VMnhTby1aMDRyeENTc3lfNnFmUkk5MWZxb0xZQWFvZ1BjTThDb0JoWlBnZzV1NlNHdTRHTTU5ZGVTeg?oc=5",
+   "source": "Marie Claire",
+   "publishedAt": "2026-12-22T05:59:09.000Z",
+   "original": "What’s Your Signature French Girl Scent?",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "What’s Your Signature French Girl Scent?",
+    "en": "What’s Your Signature French Girl Scent?"
+   },
+   "summary": {
+    "ar": "What’s Your Signature French Girl Scent?",
+    "en": "What’s Your Signature French Girl Scent?"
+   }
+  },
+  {
+   "id": "n1np99yn",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFdseEtMcEViczRyUzZ1dFlCeTU0bG5KeF9wc1RIMUtqcHNwcFRsQkViT2t5aVEzbGE1Wk5MWXluemo4NUp1eWtzNTNCcEI1bTczU25pR0Z6XzZPQTZsdUpMOXMxYWJDZ3dIMjMtNm9xbkJmaXBmNm5SVEZ5X2JadkxEbnc5OTFpcHc4Qm93REdnWk5BVjhKUlJ0dw?oc=5",
+   "source": "Passionate In Marketing",
+   "publishedAt": "2026-12-22T04:58:57.000Z",
+   "original": "RUMI Partners With SMOOR for Bengaluru Fragrance Pop Ups",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "RUMI Partners With SMOOR for Bengaluru Fragrance Pop Ups",
+    "en": "RUMI Partners With SMOOR for Bengaluru Fragrance Pop Ups"
+   },
+   "summary": {
+    "ar": "RUMI Partners With SMOOR for Bengaluru Fragrance Pop Ups",
+    "en": "RUMI Partners With SMOOR for Bengaluru Fragrance Pop Ups"
+   }
+  },
+  {
+   "id": "ng12wic",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm5WRTlRbHdseVptQVRYT3RxZlJIVTYwRllfc3phZVYxNTBMblRtdEh3WElPaXVkNXNUYm5lQlpXS3FkRjh3b09BcEJtOVppRXNqeE9LbWxsZzdfaG8ySTVZUGV6OU1SVklzT1Q5WVN6aHJnSlllUE5lYlNqbTlBb2hTWDNSaWhDdUIxN19GaUFuNVd1YUgyUl9NV3VuRHg5SG11UGJqelQzZWx0RUtYQlgxb0k0M2dZLVg0LUQyYXY?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-22T04:20:16.000Z",
+   "original": "قدمت النيابة العامة في المنطقة الأولى - كان ثو البخور وأضاءت الشموع تعبيراً عن الامتنان بمناسبة الذكرى الثمانين ليوم المقاومة الوطنية.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدمت النيابة العامة في المنطقة الأولى - كان ثو البخور وأضاءت الشموع تعبيراً عن الامتنان بمناسبة الذكرى الثمانين ليوم المقاومة الوطنية.",
+    "en": "قدمت النيابة العامة في المنطقة الأولى - كان ثو البخور وأضاءت الشموع تعبيراً عن الامتنان بمناسبة الذكرى الثمانين ليوم المقاومة الوطنية."
+   },
+   "summary": {
+    "ar": "قدمت النيابة العامة في المنطقة الأولى - كان ثو البخور وأضاءت الشموع تعبيراً عن الامتنان بمناسبة الذكرى الثمانين ليوم المقاومة الوطنية.",
+    "en": "قدمت النيابة العامة في المنطقة الأولى - كان ثو البخور وأضاءت الشموع تعبيراً عن الامتنان بمناسبة الذكرى الثمانين ليوم المقاومة الوطنية."
+   }
+  },
+  {
+   "id": "n18pnb3y",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGxRTkJ4RjVXWG5Vb0d3cnpnQXVYa2x1dmtNNG9YeGdPVm0yQy1ISDZiOWlINm1tdU40bm15VWVDV3NVb3lCNENabG45NmlLbHppNFlGTW9sV3JaOGJZQVFGVVJyMEc4dEtLdC1VNVN1SHB2bV9fLW9WYTQ4OUZHSGQ3SS1CREU4dTI1cGlVREYtV2xJeF9IUWhyQk9ydFhwZVBEeWd0aW4zWjAzcktKWXAxbGE?oc=5",
+   "source": "Travels Dubai",
+   "publishedAt": "2026-12-22T04:15:00.000Z",
+   "original": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence",
+    "en": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence"
+   },
+   "summary": {
+    "ar": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence",
+    "en": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence"
+   }
+  },
+  {
+   "id": "n1dlgsx0",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LbVV5Q2I3U1N5U2tHbDd4NFhrWkJVT0cxenJobk9LOEV4by1FWjg4UVhCTGR2UkpKS3ZBbVdBeld4aGU3UndEd19WSGFSRWJBYjJYUVBOTlhpREc5XzVIZU9CT2VJU2dYcTdxS3dGM05mMVZfRVlORg?oc=5",
+   "source": "아시아경제",
+   "publishedAt": "2026-12-22T00:11:52.000Z",
+   "original": "Lotte Duty Free Opens Chanel Cosmetics Store at Jeju Airport... Adds Premium Fragrance Brands",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lotte Duty Free Opens Chanel Cosmetics Store at Jeju Airport... Adds Premium Fragrance Brands",
+    "en": "Lotte Duty Free Opens Chanel Cosmetics Store at Jeju Airport... Adds Premium Fragrance Brands"
+   },
+   "summary": {
+    "ar": "Lotte Duty Free Opens Chanel Cosmetics Store at Jeju Airport... Adds Premium Fragrance Brands",
+    "en": "Lotte Duty Free Opens Chanel Cosmetics Store at Jeju Airport... Adds Premium Fragrance Brands"
+   }
+  },
+  {
+   "id": "n125e6jm",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTG5SQ2VERzgwV2xRNUNhU0lwNnhQd1c0eGk1Smc4dzhVLTcwcWVDcjZBX1FXaUM5TVVvQkpkdzFvdGpVTnUxRlBid2lLcVBLZzRxN3ZybGNEZHA1YWVDejRvOFFiQzNlWDRsSENrWHhkS2ZSeXVDdm81b3pzdjUxTnlQSzd1OGNPMEdRNkdDblpadlNaZnhBTlBfZjU3WkFJaWF6ZlJPc1piVDZFazJSb01VdnlvTUJV?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-22T00:07:26.000Z",
+   "original": "Solid Perfume Gift Set Market in Brazil: Size, Trends and Forecast to 2035",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Solid Perfume Gift Set Market in Brazil: Size, Trends and Forecast to 2035",
+    "en": "Solid Perfume Gift Set Market in Brazil: Size, Trends and Forecast to 2035"
+   },
+   "summary": {
+    "ar": "Solid Perfume Gift Set Market in Brazil: Size, Trends and Forecast to 2035",
+    "en": "Solid Perfume Gift Set Market in Brazil: Size, Trends and Forecast to 2035"
+   }
+  },
+  {
+   "id": "n83bh4j",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWRJRHU5VlRndVZZdVhwbU9ZYUJxblotdFUyUUVPR3VmcmdhLU5OTl9Tcjl6LUVCbFgwUkxEcURZTmdYbk94YUc5Tm1rMlFPcmY4YUFubmFJb19VQTJSelY1UWlNaDE2TzlZdEhFbUFNUmE0aHpGVGh4RmZLQWk4aEY5VDRuY0t0eE53aS1aQUUyM1lEUmxkdUk3aG41SkVBbW8zWkQ2enZjUlNzckZVM0Y3QUpqY0pVbFpF?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-22T00:07:22.000Z",
+   "original": "Fragrance Free Body Wash Market in Brazil: Size, Trends and Forecast to 2035",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance Free Body Wash Market in Brazil: Size, Trends and Forecast to 2035",
+    "en": "Fragrance Free Body Wash Market in Brazil: Size, Trends and Forecast to 2035"
+   },
+   "summary": {
+    "ar": "Fragrance Free Body Wash Market in Brazil: Size, Trends and Forecast to 2035",
+    "en": "Fragrance Free Body Wash Market in Brazil: Size, Trends and Forecast to 2035"
+   }
+  },
+  {
    "id": "nutltcj",
    "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPc0gxZ2dOX1FRbmdGcjZKamRxdXpMbkp0WjhCUXRDRjhLZ2ZjbU5nMWN2ckphbTB0Z2VSeXhwNWU1ZkN6ZFVUMEpDODhMOWd3eWI0eFlrT3ZCRmZCSThsVnVtekNYeHJmVVdpbWo5MUx2dXc3aElkeTc0c1B6c1RoTlFQZ25wU3VJNDdxNHVCZm1fd0EtWEdyVVpndUdyaU5JNEtSRGR6dUhLbFdLaEVMZk92VHowY2F0ZHVmXzNsNHNTNEpmSW5SbGo2ekx4cDN5TEVnVjJyR0NwSy05djNiSFF2dmxBSlVGcG5NQjNzN1NkcTBnbGlxQ2dCbGszb0RncV9XSmtqZTBuZjJtLWZOV0tud2pZZWpMS2lYNkxwc0NWV1IxWEhENUZWczFGd08xaHBvNUNyV2haMThfNlkyS3hXNGg5OFpSU2lpNVEySFNIQkFfWHJWT2hVT1ViUTVTQ3JQc1lnQmx2RDBkSGNTdENFSVRsUGNCRm9UVGUzTzdqZVYydUJiREVwYWwxQm1UbUhBME1FVzA1eFNWdGwzbExNTHlseVExZlNwX2s3Vm8tRkxLdG9xUHlOSWtHVkxKVEV4NW1JSG5mV0RXUWhlVXBnVzVQZkJFYzYtd2hzMXhwZHhXMzVR?oc=5",
    "source": "صحيفة الخليج",
-   "publishedAt": "2026-12-21T21:56:15.000Z",
+   "publishedAt": "2026-12-21T21:58:07.000Z",
    "original": "ورشة لصناعة العطور في «الشارقة للتمكين»",
    "lang": "ar",
    "category": "industry",
@@ -153,6 +397,24 @@
    "summary": {
     "ar": "Perfumer Dawn Spencer Hurwitz invites us to bask in the golden glow of a seafaring sunset with the new DSH Perfumes Sperm Whale Cologne. The post DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway appeared first on ÇaFleureBon Perfume Blog .",
     "en": "Perfumer Dawn Spencer Hurwitz invites us to bask in the golden glow of a seafaring sunset with the new DSH Perfumes Sperm Whale Cologne. The post DSH Perfumes Sperm Whale Cologne (Dawn Spencer Hurwitz) 2026 + Golden Glow Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nektv6h",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSldlMHVwUUd4cXdRM3FERmh3bVYxNjdjMG5UbkN6S3FReDFsdWdEcDhVeWxCX0dxbEdCQmJFeGxSenJSUWpxLXJuRGRJYVNSQ1E0ZlBrYVNRejFyZmZYUmYwMnF6MUJpNktEU1kxRkM0Zw?oc=5",
+   "source": "Trend Hunter",
+   "publishedAt": "2026-12-21T21:13:46.000Z",
+   "original": "Bakery-Inspired Gourmand Fragrances",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Bakery-Inspired Gourmand Fragrances",
+    "en": "Bakery-Inspired Gourmand Fragrances"
+   },
+   "summary": {
+    "ar": "Bakery-Inspired Gourmand Fragrances",
+    "en": "Bakery-Inspired Gourmand Fragrances"
    }
   },
   {
@@ -387,276 +649,6 @@
    "summary": {
     "ar": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
     "en": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey"
-   }
-  },
-  {
-   "id": "nno14p8",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55Z2duSktTTlo4SDlUNndvVXZQUFJ0VWpoUmRJbFVORWZMSHlXenN4X090bzZ3SHN5SlM0OWo4SWIydXhmeWViVFh6cC1ZSVRLdkQ0?oc=5",
-   "source": "36Kr",
-   "publishedAt": "2026-12-21T11:12:15.000Z",
-   "original": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
-    "en": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era"
-   },
-   "summary": {
-    "ar": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
-    "en": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era"
-   }
-  },
-  {
-   "id": "n1oa240q",
-   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNdWNkSVgycGNmaVY0S2FfLTB0cGxjWVdRUG1UbWZkeGdRNnIxZUNTODJYS1JUYUp4Z1NsMEpadXR1UUJJWHY0c1h2R0dGdDN0V05TX1BpWHJ3UThFZ2dwM1UtUWM5TUFGZ0RoNGdhNENzb29rMzJmakpVNGx0VWhVSVZzZnVYak5ON1U0a0xFQVM1RWZzMnI2RERLVnFhOFUtVU9rNm9tT2NNNGoxUGVXSnNDeHF2MndyNVZGeWNEaGRSOWtZQUk0aUtkSV9JLXduQ2NGNFB2dVFoQUgtay14emd3OGV2V19MdEJSeGZNQ2E0enlXNzkzZ093bGV3MjM1RFg5RFM2cklGa0lhSnRaa2NTUXVPa0l4UE1UYnM2azFtalNPUUlIN0lFUUhmSHVnRXV5MDB5ckFUbHJMdGpIZEg0YVkwWExHYUhrNWFJa3pQTUtPdnRJQXF5WmRXa0dONnpETzZjNFF6RHBmT19ocHFoRmRBSUwyN1lJ0gGAA0FVX3lxTE5mZHYtSTBqQlhjSGVKS0Q3VDRxaS1ONXJla1FhZnZ0N1FaUk5JSkF3M0RqcnFUZDQyajVLSXNHTDBSNGljQWRoV2JMeTJWLUR2RzNLa1VtVHNaYlF3LW9ha0lYS1JyVXJwaHlnT2J6RUFFZWxHZk5ZMHJZUGxvU3lncDFrNVpYTms3aE54WFN4MUlQQlRDZ2VFaGdCSm51WHVRUXZ0N1Y1a1Z1LXQ1NjMxSmRtZHh0bV90VFpibzFXVWIwWU9ScVQ1cGtManRESVJMeHhUMXo2bVBzRkxsNjFtUmpyZUpwdFdCMmtfVXNXMXBTWEJaSGlwTHl2WFhKc2V0a0ZaYWhnSEZDQ1VNaFBFQXFEZ0VfYjFMWWs4VWF5Rnh6ZHlCZkE1NlNDdEJOY2xpYVdxZVg2OGUyRmVlcnNDSEoxMlRmU1B4RnI0MDJxU1Uzbkc5S29NRmx3ZTJTY1YxZEdTWnNWTVUzTG9fYlVlZnJid00xa1ZqTmxyLU80YQ?oc=5",
-   "source": "Masrawy",
-   "publishedAt": "2026-12-21T11:00:00.000Z",
-   "original": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟",
-    "en": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟"
-   },
-   "summary": {
-    "ar": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟",
-    "en": "كيف تتجنب مخاطر البخور بعد وفاة شخصين؟"
-   }
-  },
-  {
-   "id": "n1xrhtro",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQ0t5LWNGaTlaVFVuQTNpTXlSYmFRS1FNSmxCYzRmWll5dEppbllWa0VtVlZLVE9icDdyZlRZSjhYVzZrRTlkOHB5ZW1WckY1bkhOQkYyQkZpdkNFSHp2MElhTVpreXViUXdRaTRTTk16R0lnblozVGxUUlp1V256VGFPb1ZiUWdkWXVQV3RPdDdUWEt0a2prVDAwWVlzQndOYWQ4WG9jUmEzREZQOHBSYmFJVm5CN2h4b1hiZlhrMVBFenU4dkJYMWIzSzIyWWp6alR2WWJac1NkbkpNVzVmU1Z3SjZpREx2endXY0hZdENKRG13Tnc?oc=5",
-   "source": "Midi Libre",
-   "publishedAt": "2026-12-21T11:00:00.000Z",
-   "original": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie",
-   "lang": "fr",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie",
-    "en": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie"
-   },
-   "summary": {
-    "ar": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie",
-    "en": "Deux heures pour créer sa propre fragrance unique : cet artisan héraultais vous dévoile les secrets de la parfumerie"
-   }
-  },
-  {
-   "id": "n1tobmp9",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZbkJBeDFpVW9SSkhCX0g5TXd4NXpRdkRHWFFnODM1ZWd2aEJzNWYwQ01MVHlNcjhJZ2hwQmRodW1rRlNIYmxteTdzNUxFbDAta2NsN0JyWlNhSkNzcmNkWDByaUxXVDRsdnVrZg?oc=5",
-   "source": "Unidivers",
-   "publishedAt": "2026-12-21T10:28:27.000Z",
-   "original": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles",
-    "en": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles"
-   },
-   "summary": {
-    "ar": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles",
-    "en": "Japon. Les cinq parfums d’APFR, un atlas de poche pour voyageurs immobiles"
-   }
-  },
-  {
-   "id": "n16ro4pc",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWllqYUJaQ0VKQXdwZ1BLek9EY3NHZ01VaE9ubVRMQlV3N0p5ZTU4VkVxQkNYQThfS1JkcTZNbXcyMjBxOTdfc0Z1d0RWNVhNVjNNOS0wTmNJX3M3Z3Q1OVZtUnZaeXpQb0dUQ0pLYnEyc21zb2hmbjQ5dXZNcGNoWkE3UUxDTDc3U1pjZDJVa0hTUTlxUG1r?oc=5",
-   "source": "Paris Match",
-   "publishedAt": "2026-12-21T10:26:07.000Z",
-   "original": "MyOrigines : la haute parfumerie et son expertise en ligne",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "MyOrigines : la haute parfumerie et son expertise en ligne",
-    "en": "MyOrigines : la haute parfumerie et son expertise en ligne"
-   },
-   "summary": {
-    "ar": "MyOrigines : la haute parfumerie et son expertise en ligne",
-    "en": "MyOrigines : la haute parfumerie et son expertise en ligne"
-   }
-  },
-  {
-   "id": "n1w07c3m",
-   "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNdGpZTUNudzR0ZENxQkxFcE0xeFRXU0dtMnRKWGlvdkRlczluVDhjYndnUndERXY3SlBOTFRFam5FUlhKcllDVTF1ZUJFUmhzcWVHRlFwd1lmMW1BNFBjUkdqRmFLUUdOeWtxaUFrdC1HQmNHaDRYYnhVYklPZmlUdGVXZl9zcm5nVmN4WU9vc3J2MzhsS2tYLVdNNkhmaFBKR0JmdXR6YU9KTVJKQkpBZUpNQ3J3Yl8yQnF2enltaTE5c3p2Q0NHQ094N2ZPMk1XRFRaMVpCVmZiYlZQTlU4dmVWMWJockRBMEQzYTRxckhMcTJ1QndadXJzNlM1Y1lJUjBjNTN5R0V2VTRRZkdJSk11N25FdGlRTzNER3A4UlZtbGxrOHVkeUx1aGZieExHZWtMSU1CaEQybXlERGtfTzAyX3FKOUl6eGRncEJWaEpYdFpiSHF5bWZGc3dtSDVzOE5fck1Pb0E1VDRoUXJKRDRpemNHbG1IeTlaa0RtRmx3SkdiRHhYRnVCdWVWenNTWXN2aVdUaw?oc=5",
-   "source": "ميدل ايست اونلاين",
-   "publishedAt": "2026-12-21T09:15:17.000Z",
-   "original": "بغداد تحافظ على أسرار صناعة العود العراقي الأصيل",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بغداد تحافظ على أسرار صناعة العود العراقي الأصيل",
-    "en": "بغداد تحافظ على أسرار صناعة العود العراقي الأصيل"
-   },
-   "summary": {
-    "ar": "بغداد تحافظ على أسرار صناعة العود العراقي الأصيل",
-    "en": "بغداد تحافظ على أسرار صناعة العود العراقي الأصيل"
-   }
-  },
-  {
-   "id": "nzxsxdj",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGt6VG9RMEtYSXpuTWRkVHFHXzd4SFBLTXpaMXVIbkd6NnVDX0FFR1llUEFSdFMycWtvU1pvZ2RkMDVLS2lUMlI3OXpXdVhyY012b1ViWE5leWJVZldzaTFYUmEwY2ptOHViRk0zMVV0TUFkSkU1d1RCRXhPalVTM29iTWlxTmpZd2dva3FkeHFha3UtNmpLWTRSb0pBM0NYcElVRlNGMGhsY2pxSS1jMUprUQ?oc=5",
-   "source": "selecta bisso",
-   "publishedAt": "2026-12-21T08:42:59.000Z",
-   "original": "CARNIVAL x MITH Bangkok : « Madness Ride », un parfum qui célèbre 16 ans de culture streetwear",
-   "lang": "fr",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "CARNIVAL x MITH Bangkok : « Madness Ride », un parfum qui célèbre 16 ans de culture streetwear",
-    "en": "CARNIVAL x MITH Bangkok : « Madness Ride », un parfum qui célèbre 16 ans de culture streetwear"
-   },
-   "summary": {
-    "ar": "CARNIVAL x MITH Bangkok : « Madness Ride », un parfum qui célèbre 16 ans de culture streetwear",
-    "en": "CARNIVAL x MITH Bangkok : « Madness Ride », un parfum qui célèbre 16 ans de culture streetwear"
-   }
-  },
-  {
-   "id": "n11tzuo9",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjIwYjJrNEhyeldRdkJ1U3BDWUlzRWN2ZWdXSTVhU0daOWVqa3gzeDVuekt2aG1Xb2V1eTUtS1MxZktaUXA3cHU1YjZVekhCa1pkM3dqQlc0eEZPam5DeDBhWVhKWXZwb1BtRGQ0NXJtbEF3MEV0Y2M5WGlUeTZid1FLcm0tSTlsNlp5Vmg2aw?oc=5",
-   "source": "www.icon-icon.com",
-   "publishedAt": "2026-12-21T07:25:41.000Z",
-   "original": "SPECIAL Exclusive Perfumes for Women Valentine’s Day 2025",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "SPECIAL Exclusive Perfumes for Women Valentine’s Day 2025",
-    "en": "SPECIAL Exclusive Perfumes for Women Valentine’s Day 2025"
-   },
-   "summary": {
-    "ar": "SPECIAL Exclusive Perfumes for Women Valentine’s Day 2025",
-    "en": "SPECIAL Exclusive Perfumes for Women Valentine’s Day 2025"
-   }
-  },
-  {
-   "id": "nqorks5",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmk3WmdjaUtQa3NBNUtCdWtxMkFlM2VGWFJjNDJrYVdDS3JTOFA5bHVGd1ljQTN6d0JGOUkwaGFwWDk2LUVoNG84TEpmX1dRQjY3QmZRc096LTdMVkpnbXVqY1QyenBabUJjYS1BdkNNRFJzWUJtd0g4eThtVVNQSDBsTVM?oc=5",
-   "source": "Vogue Arabia",
-   "publishedAt": "2026-12-21T05:00:00.000Z",
-   "original": "A Grown-Up Guide to Marshmallow Fragrances",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A Grown-Up Guide to Marshmallow Fragrances",
-    "en": "A Grown-Up Guide to Marshmallow Fragrances"
-   },
-   "summary": {
-    "ar": "A Grown-Up Guide to Marshmallow Fragrances",
-    "en": "A Grown-Up Guide to Marshmallow Fragrances"
-   }
-  },
-  {
-   "id": "n83fc99",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFB0OWloWV84QjBsNUVBTjFEMWxjUUNHX2tnZFZLSmREZm5zVHg1bGdEbWZ4Nm00bUtDOVZYVTlQcklwbDJjbUI4Yk5WQnZ5Z1dFbXN0VzBndmJJeG0yMTdaQ3JQQ04zaU1RREp3YTlhNkktaEdaaWxfSGZKY3lxVjdydThXcHQ4RDNB?oc=5",
-   "source": "My London",
-   "publishedAt": "2026-12-21T04:34:45.000Z",
-   "original": "'Beautiful' £105 Gucci fragrance that 'lasts for ages' drops to under £40",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "'Beautiful' £105 Gucci fragrance that 'lasts for ages' drops to under £40",
-    "en": "'Beautiful' £105 Gucci fragrance that 'lasts for ages' drops to under £40"
-   },
-   "summary": {
-    "ar": "'Beautiful' £105 Gucci fragrance that 'lasts for ages' drops to under £40",
-    "en": "'Beautiful' £105 Gucci fragrance that 'lasts for ages' drops to under £40"
-   }
-  },
-  {
-   "id": "n1ojlk4o",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pdGlWSVhiTlhRS0N6YTZFalgzcjNZRFV6RlVjWmxJa0xKVkNHN2RHanRCbmxlZFlCeDZfYW1vUGJyeTFidElYXzZGa3pJVTZBdWtRODNlSlpjVHlleUhfMnpMSmpnMWw0Z0N6WldRVHRURV8xN3BWX0swRUlJUQ?oc=5",
-   "source": "Men's Journal",
-   "publishedAt": "2026-12-21T03:58:00.000Z",
-   "original": "This Prohibition-Inspired Grooming Brand Just Launched a New $86 Cologne",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "This Prohibition-Inspired Grooming Brand Just Launched a New $86 Cologne",
-    "en": "This Prohibition-Inspired Grooming Brand Just Launched a New $86 Cologne"
-   },
-   "summary": {
-    "ar": "This Prohibition-Inspired Grooming Brand Just Launched a New $86 Cologne",
-    "en": "This Prohibition-Inspired Grooming Brand Just Launched a New $86 Cologne"
-   }
-  },
-  {
-   "id": "n1ei58wm",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFU0bVBJMml6STkxUDFOMDdLNjJUZlBieGh4aEU0QjFoZkM1U21faDhOVkdKbHdOdnBnOXZIa0NpVVhJLTlaYlNjdzQwWEt1bERXclM2REdoUU9QX3JEeDhXa3kwR3RmSkhqOUV4ejdsQkEyWWFEUHdPalk3WnhVQ2hfeElrdXZFOS1yRENNWjlXYWtDczVWZDhXbUVDQVls?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-21T03:34:33.000Z",
-   "original": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في مقبرة شهداء ترا فو.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في مقبرة شهداء ترا فو.",
-    "en": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في مقبرة شهداء ترا فو."
-   },
-   "summary": {
-    "ar": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في مقبرة شهداء ترا فو.",
-    "en": "تقديم البخور لإحياء ذكرى الشهداء الأبطال في مقبرة شهداء ترا فو."
-   }
-  },
-  {
-   "id": "n1qncbb3",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc1Y5Y1hlVnJaM3ZYYWdDcjIweFdheHlPdnluVk1USFgxTE1uWlNOVFZfalVubWg4aTEzTU1vQWlzaVFZcUVpbVQ5RzVFc0djWmRKSkpOQzlOb21NdEhOZVl0X0laSHFJSlRzQjRNS25vYVlVdlN5MjJxNWQyMGV6YnRCRQ?oc=5",
-   "source": "Preview.ph",
-   "publishedAt": "2026-12-21T02:57:35.000Z",
-   "original": "10 Things We Learned About Perfume at a Fragrance Masterclass",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "10 Things We Learned About Perfume at a Fragrance Masterclass",
-    "en": "10 Things We Learned About Perfume at a Fragrance Masterclass"
-   },
-   "summary": {
-    "ar": "10 Things We Learned About Perfume at a Fragrance Masterclass",
-    "en": "10 Things We Learned About Perfume at a Fragrance Masterclass"
-   }
-  },
-  {
-   "id": "n1kiypet",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWFnUk5MbXRDT2JxTExOR1NnMDRnQU83NFZ0TFZEeXhlNmdlUE05NGNFQlE2dlo5Yjh5aUs4SzdjdTUtNFdKbkVzanpoNjZoMkZmNnRfS0FVZkxCaEkxUmY4RTZXVXZLaDR4clhON25WY3pYMkZXUDJPQWh5SDRhckRpRXZ4TU5hQ1E0cXIzOWZrSVlpZkIyVUhINTU3WURhZWJMMlh5RXhpRnZHQTREVTNR?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-21T02:51:56.000Z",
-   "original": "قامت المنطقة العسكرية التاسعة بوضع أكاليل الزهور وتقديم البخور لإحياء ذكرى الشهداء الأبطال والرئيس هو تشي منه.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قامت المنطقة العسكرية التاسعة بوضع أكاليل الزهور وتقديم البخور لإحياء ذكرى الشهداء الأبطال والرئيس هو تشي منه.",
-    "en": "قامت المنطقة العسكرية التاسعة بوضع أكاليل الزهور وتقديم البخور لإحياء ذكرى الشهداء الأبطال والرئيس هو تشي منه."
-   },
-   "summary": {
-    "ar": "قامت المنطقة العسكرية التاسعة بوضع أكاليل الزهور وتقديم البخور لإحياء ذكرى الشهداء الأبطال والرئيس هو تشي منه.",
-    "en": "قامت المنطقة العسكرية التاسعة بوضع أكاليل الزهور وتقديم البخور لإحياء ذكرى الشهداء الأبطال والرئيس هو تشي منه."
-   }
-  },
-  {
-   "id": "nu56bzy",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbWRUUm1mRzFFTVd1WWM0eWh0aFhDaGpoeEtRd3dKSFRaV2lKSXQ3R2l2MjVJWjZ5V3d4bVNSSUktUHgzZ0ZJUmN0SHl0NHhXZHZHMUxVazVpN2ZrY0JnNWhTOVRaaTUxbWcxc2Uwdlg3VzBMWHAzdnpaSzVoMnRyU21oMmRJUDE4U1dXRWJwellWSDlFWjh5RjV5Q0QxaTFxaUVKaEh3VUNxS1JqMnltQUYwX2s4MFZUUm5XWFlfRmc3UEVrdkw4MVBmVzdnYmFEanctUWhtRExrREl4X0p0MlhxdnNvOHA2akNTMVF0Q3RuU3dOQXFkdEFSanhmMU9tT25ZeW1TbUFrSUlh?oc=5",
-   "source": "Creusot Infos",
-   "publishedAt": "2026-12-21T02:16:00.000Z",
-   "original": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista",
-    "en": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista"
-   },
-   "summary": {
-    "ar": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista",
-    "en": "LE CREUSOT : «On propose aussi des cadeaux à petits prix», explique Carine Marino de la Parfumerie Kalista"
    }
   }
  ]
