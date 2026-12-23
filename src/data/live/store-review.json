@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T21:40:31.088Z",
+ "updatedAt": "2026-12-23T02:53:20.729Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-22T21:40:03.840Z",
+  "at": "2026-12-23T02:52:45.548Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.8911,
+    "rate": 12.897,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.8911,
+  "rate": 12.897,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 27274
+  "durationMs": 35200
  },
  "items": [
   {
