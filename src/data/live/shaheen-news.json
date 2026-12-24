@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T20:37:07.928Z",
- "nextUpdateAt": "2026-12-24T08:37:07.928Z",
+ "updatedAt": "2026-12-24T10:09:26.451Z",
+ "nextUpdateAt": "2026-12-24T22:09:26.451Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,12 +10,64 @@
  },
  "sources": [
   {
-   "name": "WWD",
+   "name": "IndexBox",
+   "count": 3
+  },
+  {
+   "name": "Daily Beirut",
    "count": 2
   },
   {
-   "name": "Big News Network.com",
-   "count": 2
+   "name": "Toronto Star",
+   "count": 1
+  },
+  {
+   "name": "Lampoon Magazine",
+   "count": 1
+  },
+  {
+   "name": "Liverpool Echo",
+   "count": 1
+  },
+  {
+   "name": "The Guardian Nigeria News",
+   "count": 1
+  },
+  {
+   "name": "Hindustan Metro",
+   "count": 1
+  },
+  {
+   "name": "매일경제",
+   "count": 1
+  },
+  {
+   "name": "Maroc Hebdo",
+   "count": 1
+  },
+  {
+   "name": "Premier Construction News",
+   "count": 1
+  },
+  {
+   "name": "NewBeauty",
+   "count": 1
+  },
+  {
+   "name": "FLAUNT",
+   "count": 1
+  },
+  {
+   "name": "Essence",
+   "count": 1
+  },
+  {
+   "name": "Monocle",
+   "count": 1
+  },
+  {
+   "name": "مجلة هي",
+   "count": 1
   },
   {
    "name": "Pulse Uganda",
@@ -50,6 +102,10 @@
    "count": 1
   },
   {
+   "name": "WWD",
+   "count": 1
+  },
+  {
    "name": "Now Smell This",
    "count": 1
   },
@@ -60,69 +116,315 @@
   {
    "name": "The Zoe Report",
    "count": 1
-  },
-  {
-   "name": "Premier Construction News",
-   "count": 1
-  },
-  {
-   "name": "Head Topics",
-   "count": 1
-  },
-  {
-   "name": "openPR.com",
-   "count": 1
-  },
-  {
-   "name": "Indian Retailer",
-   "count": 1
-  },
-  {
-   "name": "Biba Magazine",
-   "count": 1
-  },
-  {
-   "name": "Liverpool Echo",
-   "count": 1
-  },
-  {
-   "name": "www.aap.com.au",
-   "count": 1
-  },
-  {
-   "name": "Lokmat Times",
-   "count": 1
-  },
-  {
-   "name": "Retail News Asia",
-   "count": 1
-  },
-  {
-   "name": "British Vogue",
-   "count": 1
-  },
-  {
-   "name": "Admirals",
-   "count": 1
-  },
-  {
-   "name": "NRJ Belgique",
-   "count": 1
-  },
-  {
-   "name": "بوابة الأهرام",
-   "count": 1
-  },
-  {
-   "name": "صحيفة اخبارنا",
-   "count": 1
-  },
-  {
-   "name": "Yahoo Life France",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n7drh5b",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbHR1OHNVeVdMd0hmWUM5ZkhYc0tZaFJTODlFNG9ZYzhSYTdnclNIQnNmelpRaG1ZMU1DTTZKbGxXMWtaU003VlFOX1NFN3gwbXVqMW1abWpNZjNHYzRvcXlfalFrR19sLXJ2b01CYVRjSFZXOVdvU1dEOGs5ekwwa09ZcmxscDZrRktGMkpKVWFnTEItckxycDZUTkZHdk5OaEFYRnd4OTR2VTVDVlg3LUxiN0pOa3VrWDNfOGpXbVV4RjBIaFNDbFYyQURSMUlPdzFicXpTSFk3eUFjbWFWMTVxOHFxdU1JdDlWNEUwYXQyeElMRlNzRmw4RjJEaE9TUGI0d19zUnpWRF9ieWZlZUhvd05jejU5?oc=5",
+   "source": "Toronto Star",
+   "publishedAt": "2026-12-24T10:00:00.000Z",
+   "original": "What do Toronto teen boys want for Christmas this year? Fragrance — the more luxurious, the better",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "What do Toronto teen boys want for Christmas this year? Fragrance — the more luxurious, the better",
+    "en": "What do Toronto teen boys want for Christmas this year? Fragrance — the more luxurious, the better"
+   },
+   "summary": {
+    "ar": "What do Toronto teen boys want for Christmas this year? Fragrance — the more luxurious, the better",
+    "en": "What do Toronto teen boys want for Christmas this year? Fragrance — the more luxurious, the better"
+   }
+  },
+  {
+   "id": "nfj2mvi",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0QxTTlLMXhnSG54R3RCTFI3ZE5ScU5PUk10UzloWGFEaC1RWXZaTDJfekxiQW85YldPcWNWUkFKWFF6YUlrME5UaGJ1UGNRQlVNOV9yUHV6a09zYi1VUWFjbDBmd2hoRU1xRDFId2NDT1ZQcG5WR3daT0h2T3N2Sks3RUVzZnNLUWV2dXMzTDFZV0F3Wjl1Y2I3dTY?oc=5",
+   "source": "Daily Beirut",
+   "publishedAt": "2026-12-24T09:42:27.000Z",
+   "original": "Ice Spice twerke sur TikTok Live pour vendre son parfum",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Ice Spice twerke sur TikTok Live pour vendre son parfum",
+    "en": "Ice Spice twerke sur TikTok Live pour vendre son parfum"
+   },
+   "summary": {
+    "ar": "Ice Spice twerke sur TikTok Live pour vendre son parfum",
+    "en": "Ice Spice twerke sur TikTok Live pour vendre son parfum"
+   }
+  },
+  {
+   "id": "nonpjea",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEp2V0dQVXh6aTVoaHpTY2EtbDBXejZpR3oyV3BBMUlmc0JqR1ZTSjBwVEhXMWxWMUk2U2d2cEZqMWVpZHVkY1hETk9kQktmWGQ5RElZVHdwRE1SUlJZNDVBVWNBTV9sX05xMXp5OUlKV3IydGFINmJ3MVBsdVNmUWI2cGtHRWppREt2Xw?oc=5",
+   "source": "Daily Beirut",
+   "publishedAt": "2026-12-24T09:37:38.000Z",
+   "original": "Ice Spice Perfume Promo Sparks Online Backlash",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Ice Spice Perfume Promo Sparks Online Backlash",
+    "en": "Ice Spice Perfume Promo Sparks Online Backlash"
+   },
+   "summary": {
+    "ar": "Ice Spice Perfume Promo Sparks Online Backlash",
+    "en": "Ice Spice Perfume Promo Sparks Online Backlash"
+   }
+  },
+  {
+   "id": "nyne9v8",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMElQYXFNNGZ1SU5aY2hNSEFEUnRkMUZ4TkVHbWNPdFBpQzFnNVluMEZuVHNUUW52R2tUZzFkMnNGVmFXX3FfQ3M4QUo0cEVRbG12dzR2OENCRU1DY09yQ0EzTTl5SHFLVUZpNEktMHRjdXdLR2loUGZZQWdRWXk1VFZKak05WWFYb3M1bDhyR0gydWVKRXBMd3lieUNaeWFTMDFRTm5Ma21qWlFjRWdMMVctem5HNWtsX2FZU1JHTmU0X1g3djlF?oc=5",
+   "source": "Lampoon Magazine",
+   "publishedAt": "2026-12-24T08:40:20.000Z",
+   "original": "Jil Sander Salt, a sea fragrance grown on land",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Jil Sander Salt, a sea fragrance grown on land",
+    "en": "Jil Sander Salt, a sea fragrance grown on land"
+   },
+   "summary": {
+    "ar": "Jil Sander Salt, a sea fragrance grown on land",
+    "en": "Jil Sander Salt, a sea fragrance grown on land"
+   }
+  },
+  {
+   "id": "nump3kq",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZV9SaFh6YThCeU5ENjlHdkJSVU9RYlQwVkk4ckVmUHo0ZkhWdFVFWXc1WnBjelRmQTR2UFpDQUtHM2VDTnB3TWtGdC1lQnRkQ2J6Ujc3RTZCa21RUmZUSEZGalJaTmFRRXQyV1RjV3gzTG9XYjVHSV9EbmtYWmFaTWthWGdWRkhpRlo0ek55NNIBlAFBVV95cUxOTnJEQ3ZxWjJBVmcyY3FvcXBuMmNQaDhORDVMbjZtNlhOVmxhWk0tbGowMVN4eHJMang0ZkhRMGc1b2FERkptTndGVGVHdGFkVTNjdXpJaWFfUDFIMHI0dkhBS1Z2WEdVcm9qekhNTmp1U2pfZjZ1aFFfSTJLYWJuenNqXzNtMUNZU0RVOVh6bWhqeFpR?oc=5",
+   "source": "Liverpool Echo",
+   "publishedAt": "2026-12-24T08:36:00.000Z",
+   "original": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'",
+    "en": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'"
+   },
+   "summary": {
+    "ar": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'",
+    "en": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'"
+   }
+  },
+  {
+   "id": "nsyw05k",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2tzOWZqQlk5V0YxeGxscjdlalA5UVlzNjFlUTF4RkFtSXpmbTQ3ZFhJb0FVdXFkYUhsWjVxWVJVSDZvb0prUW5FZW93X0pibjk5QXNMZnhfTThiT1MwMEZnT25lMGxNNXROVUlIUmZ1Xy1uRnVsQVg4STJWMmhubEFDbjRXX3RMdXRSalA5bUw4T1Y1OURCTG9R?oc=5",
+   "source": "The Guardian Nigeria News",
+   "publishedAt": "2026-12-24T08:11:10.000Z",
+   "original": "Inside Akintha Parfums, where African stories become scents",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Inside Akintha Parfums, where African stories become scents",
+    "en": "Inside Akintha Parfums, where African stories become scents"
+   },
+   "summary": {
+    "ar": "Inside Akintha Parfums, where African stories become scents",
+    "en": "Inside Akintha Parfums, where African stories become scents"
+   }
+  },
+  {
+   "id": "n1k1fr76",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakVtN3BJT0pGcEpuODlldEt3THdhYlM1QloyRzE1bjJFN2szYUo5Ymk1QlVqX2hzZkZ0Q2RJaE5xdjhOcmQtZ3pwMG9RSkl1bk91YXliR1ctejctOWVST3M0OE1ucUMtUzNBc016dG5xamVHallPODBBWXgwdmZ2dWxHLU1hTndzV3ZOUnQzeHVud0F1eXBmaHpaWTBRT1lEcTZxeW14bmVaTDlHX0VGTGxrZm9jRjRNRTQtSW5SQmJQT2M?oc=5",
+   "source": "Hindustan Metro",
+   "publishedAt": "2026-12-24T07:41:13.000Z",
+   "original": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions",
+    "en": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions"
+   },
+   "summary": {
+    "ar": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions",
+    "en": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions"
+   }
+  },
+  {
+   "id": "njycqai",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UaVA3X2hSd3Jtc3NwaTZOTGx5bUR5R0tvdW0yMWtWcXFCUGltM0k0T1ZXN1FaVUdxYTVJMDdtZWdxaU9KbmVNdTAtc2RjQ05KWVNB?oc=5",
+   "source": "매일경제",
+   "publishedAt": "2026-12-24T02:12:22.000Z",
+   "original": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle",
+    "en": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle"
+   },
+   "summary": {
+    "ar": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle",
+    "en": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle"
+   }
+  },
+  {
+   "id": "n1c39z67",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0xCQ3NSZzVKNGdxeTRDUTZYdzVsTXBmVUc3VlpPUzI1dW44NnhBOUlQV2NVYnpfX3F1OVFWVWhVcXJiOWFDTXFYS09vTGJsN19nMVpSOUQ2UUZEVmdBS2lOcUF0bmdsSk5RN1dpWXQ5WnJNRU5YN3EtZlNVcnhPMzRjYVB0UERSeFQyRWZKc29nSUtfMDdKR3hKc3M3SVlOOUFUcEczTUlNTDhYdjVwdzloNHBFNVdGSm5n?oc=5",
+   "source": "Maroc Hebdo",
+   "publishedAt": "2026-12-24T00:27:00.000Z",
+   "original": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée",
+   "lang": "fr",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée",
+    "en": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée"
+   },
+   "summary": {
+    "ar": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée",
+    "en": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée"
+   }
+  },
+  {
+   "id": "nkjhfzw",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV2VjZmlNdWtfR1htUVo0UkZjNE5kb0pXQkZJR08zUkwydmFHWlZMVFNJX1JWV2ZLN0ljWWpDMGsyc2drRlZDOHVzVC1FbWRTWDdraUJJSUpNQ1lmMTBEQmpqMWRha1B2UXJtazVzZzJjeFVpNDB5aWszTS1Md0RHd3RLRE5URzF6R1VUZ3hzMUhXM0RHQ01pVDVOeHZmNF9iSXd6QnpMU1B0T0llWThYRmlxZUVEdlNWRExDY2Y0ZHRXT0VTX0FFUzM2Mkh5eVp1bjNBVE9DVWZtT3hoc0hjY1RxdnFxMVFTblF5aWtzcUFBMzNIbWdr?oc=5",
+   "source": "Premier Construction News",
+   "publishedAt": "2026-12-23T23:04:28.000Z",
+   "original": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
+    "en": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities"
+   },
+   "summary": {
+    "ar": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
+    "en": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities"
+   }
+  },
+  {
+   "id": "n18611fk",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkTU1BRmVtYlZYRUdJcDBDVWFUQ3BleGdvNTlYV0pacGpQcHBsQk83VS1kRUVWcV9XNjFsNGFxVUViTHIxUXdhSXU1RU5Kd3FJNjUxb3F0TjU0VEtLTmJRbHVNR2Rtejc4dmdtVGd4U243eDQ?oc=5",
+   "source": "NewBeauty",
+   "publishedAt": "2026-12-23T22:03:04.000Z",
+   "original": "Video: Revlon's Amber Garrison Talks Fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Video: Revlon's Amber Garrison Talks Fragrance",
+    "en": "Video: Revlon's Amber Garrison Talks Fragrance"
+   },
+   "summary": {
+    "ar": "Video: Revlon's Amber Garrison Talks Fragrance",
+    "en": "Video: Revlon's Amber Garrison Talks Fragrance"
+   }
+  },
+  {
+   "id": "n2rmcrf",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHUxOVVIWFp3dllOX3RrWnlTYnBteExZRHNwV1Fscjk1R3c3cDFFMGt4bHFrQU00N3lzUEtXZEpRQzZxY1BPcWVyeEVfZ2ZZVE1keDZfU1c3QkJna1gwN2lWZXkwbHk1cC1mcDMwOEliNkplU3F1aFdYRm95VE93emhoSlhkT2Iya3duSHVvamdzcDRtSUI1cnVYN1g0QlBrMy1n?oc=5",
+   "source": "FLAUNT",
+   "publishedAt": "2026-12-23T21:51:36.000Z",
+   "original": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare",
+    "en": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare"
+   },
+   "summary": {
+    "ar": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare",
+    "en": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare"
+   }
+  },
+  {
+   "id": "n17isybi",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WllsYUZPc0dRXzctWXROZlhvYmtQMThGcU9lOFlSZldnNE1ERWltY0t3NXdjXzRhVjljSlJoMms5YWN2N2luVjlUVEdUc2pRc1M4TmFCck16OGRLazZUMmZR?oc=5",
+   "source": "Essence",
+   "publishedAt": "2026-12-23T21:44:17.000Z",
+   "original": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like",
+    "en": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like"
+   },
+   "summary": {
+    "ar": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like",
+    "en": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like"
+   }
+  },
+  {
+   "id": "n105mq2a",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEtmNnp5N2oxY0JmQk0tdTR4YkpGX2doM3VULTgxeFI3VEl0NXJ0Y0dzSF9EU2VTWktOODdsVkxfbnN0aVA2XzFhNGVMVC1YaTl1T1FDQ2lWZHVILVg0OXZKd05PLWdManRjQnFxVWVYYjhpM2FTZy1xSjJEWWU0MS0tdVNtdw?oc=5",
+   "source": "Monocle",
+   "publishedAt": "2026-12-23T20:11:00.000Z",
+   "original": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels",
+    "en": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels"
+   },
+   "summary": {
+    "ar": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels",
+    "en": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels"
+   }
+  },
+  {
+   "id": "n1yrshmz",
+   "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxQVjJFMXVsYWtsUjZDaG00aXdkUDhmdjBEcFJMeWczdzB0MFE1ejZMSkItSTQ4WmlObjBIcUQ2Nmg5SXhOdG9mNTVvQ2hGZ0dNWjBlNG94c2JINXI5N1J6T1VyUVdnaTVvZW1yeEVPbTdseEE2WXFDRnIxSHpwc0xYWXBhbl94UzgzdEZicmd4Qm4tZ3ZtaHBQUzh5Q09tV2pWSDh3S2dCdFo1X3ctbjFZWEotS0dGOTZxNUFjZ2k5ZUs1U2NnZjVwWi1VZEFZVHBrcVdkQW9HRXBUS1h0RWlta2J2R3JWWGZkMjBKZGpvSVdRRFBpQ0o5QWxFZHRlSS03QmpwMUlyRlFvTUN1OV9FSFNkNFhZOXZRX1laU0YyWUliajZScGl0ZzJTaGVvRVZuQzVSVjZwa2JIaThTQlJTUS1faG5YWEh3b2VuV0c0ekFaVjZtYmR6V3lCTnpvbGVtNGRiMVk1Z1J4amtsLXY2UUI2c3dEbWxyNVp5RjhrY29vQkZ4ZGYzeDdMeHlIQ3FhYmVIMXc5QlBONV91eE5mdEVxSkQyVkpJc0d5VVdqYktsd2E0WDNzV185c215WGhXTG8tdTV2d2k5OF9NV1JVdVpNQzhTa2JqQXVrRGlXUGwyQk9DUHY5TDhldno4Y2pvS3NIVjhWd0RoRkZpY0wzUjlWaG85Z0MtWUNRNTdHUEdseTUxbW9tUWlxWTJvdDVzcmVIUklXd1N0LWk3UEF5WWZTNHNEbmdTejE1NXBMQ3YtWnFvNzJhdEtyV2hhOW5TNTBXT0F2VEtSNW5DWUtCQVo1TXlxeHJFbDhmVkxpUVVRZnBrMFhSLU0xNXVXejBVbHdSNlR1TGgwM0tYeXFPdno2T1RRSTZBT0UyMkJOTlJZMTVhM3NJ?oc=5",
+   "source": "مجلة هي",
+   "publishedAt": "2026-12-23T20:10:47.000Z",
+   "original": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم",
+    "en": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم"
+   },
+   "summary": {
+    "ar": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم",
+    "en": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم"
+   }
+  },
+  {
+   "id": "ndkxiqg",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWNhQnpvUzhIM2p0VTJpczFZQ1pmaTJHS2NJaW1NT0l0Z3R0QUJMUjFFTDlGdjVwdTVkb2NBY2NzYW5WUm1LQlFYUVdtRTVFSXpOUGgtbGxzTUN1WV9kY0xoSTVIQUdwc1FvZ2lZZy1sZmZ1dWh4VTFjeGlZdU9nQWVtZTFoaVJObFAtTjV2aHpFMWhENTQ5ZHFXRUhvSlNGclZ6Zm5wbmNBLXpjS1FzSkp6cERic3pSWi1XMmE0VXcwdFJqRDd6Z2ZrR0pENzQ?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-23T19:26:14.000Z",
+   "original": "Woody Body Mist Market Growth Advances as Unisex Scent Layering Expands Demand by 2035 - News and Statistics",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Woody Body Mist Market Growth Advances as Unisex Scent Layering Expands Demand by 2035 - News and Statistics",
+    "en": "Woody Body Mist Market Growth Advances as Unisex Scent Layering Expands Demand by 2035 - News and Statistics"
+   },
+   "summary": {
+    "ar": "Woody Body Mist Market Growth Advances as Unisex Scent Layering Expands Demand by 2035 - News and Statistics",
+    "en": "Woody Body Mist Market Growth Advances as Unisex Scent Layering Expands Demand by 2035 - News and Statistics"
+   }
+  },
+  {
+   "id": "n1ylelz",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdm5iZ213VVlreHdBUnlXQnNFR3NRS2dBaENDeUU5U0MzUDY4RHZYa01FZGFYQU1JcjAyU2N2SzdadkZmTFZvUG93Q3czY2stR09OVEZicFdLQVhQajJMUnlDelU2aXJjV0JlaFJTaGk3cjUzLWl3c2UwU0REaDFob2l5dFhhLW4wbG11RkNYRVk2Z0NGaFVoOWtqSy00X0ZyWVlxc2NsVFl3VWtLZGdRV1YzTmtvTllLQ0wwOG9DclpzalhVaVJCdg?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-23T19:11:14.000Z",
+   "original": "Floral Mens Cologne Market Growth by 2035 Supported by Premiumization and Demand for Complex Scents",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Floral Mens Cologne Market Growth by 2035 Supported by Premiumization and Demand for Complex Scents",
+    "en": "Floral Mens Cologne Market Growth by 2035 Supported by Premiumization and Demand for Complex Scents"
+   },
+   "summary": {
+    "ar": "Floral Mens Cologne Market Growth by 2035 Supported by Premiumization and Demand for Complex Scents",
+    "en": "Floral Mens Cologne Market Growth by 2035 Supported by Premiumization and Demand for Complex Scents"
+   }
+  },
   {
    "id": "nxi3jc0",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkhqb21oUVloSm1xeG9vZjlOUGxueUphVk5USmVBNWY0NHR2N2o2ZkpuMXdCeHdRZlVKb09YUExVNm10Y2NZVFZMeUk0TjJHWm5FNWQzOXdGMHBwZDFHUGtIeVJackEzRzVxV1NoQWNhQms1WG9STGRmNWxIR05QSVVCc2dITDdP?oc=5",
@@ -139,6 +441,24 @@
    "summary": {
     "ar": "Fragrance specialist Daniel Otim on Kampala’s favourite perfumes and why fruity scents could win over men",
     "en": "Fragrance specialist Daniel Otim on Kampala’s favourite perfumes and why fruity scents could win over men"
+   }
+  },
+  {
+   "id": "njncgc",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVGNIOXRoSWFXZlZBZlR3V2NQSEN3UlNFYVUxeE4tQV9yT0JaTUp1TkZJUnFyRGN4bFZmb2RyYWI3a3NKeWpUaVFGMkxsUjYwckxXX3FUNVg3alRGLW9IWWw0bnZzcWFCX2p4UjYycWo5VUgwX1ZjQ0VqTC1NajEwbzJVWjF4ci1WR3V6XzM0aVV4Z3dwTF9nU0d6MGtEUDNVdjhabEtNQWJwSG9WblpzWk9qVHFQc0xLODA5WA?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-23T17:51:14.000Z",
+   "original": "Cologne Market Growth Through 2035 Supported by Premium Fragrance Demand and Digital Reach",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Cologne Market Growth Through 2035 Supported by Premium Fragrance Demand and Digital Reach",
+    "en": "Cologne Market Growth Through 2035 Supported by Premium Fragrance Demand and Digital Reach"
+   },
+   "summary": {
+    "ar": "Cologne Market Growth Through 2035 Supported by Premium Fragrance Demand and Digital Reach",
+    "en": "Cologne Market Growth Through 2035 Supported by Premium Fragrance Demand and Digital Reach"
    }
   },
   {
@@ -337,330 +657,6 @@
    "summary": {
     "ar": "Gourmands Are Out & These Fragrances Are In For 2027",
     "en": "Gourmands Are Out & These Fragrances Are In For 2027"
-   }
-  },
-  {
-   "id": "nkjhfzw",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV2VjZmlNdWtfR1htUVo0UkZjNE5kb0pXQkZJR08zUkwydmFHWlZMVFNJX1JWV2ZLN0ljWWpDMGsyc2drRlZDOHVzVC1FbWRTWDdraUJJSUpNQ1lmMTBEQmpqMWRha1B2UXJtazVzZzJjeFVpNDB5aWszTS1Md0RHd3RLRE5URzF6R1VUZ3hzMUhXM0RHQ01pVDVOeHZmNF9iSXd6QnpMU1B0T0llWThYRmlxZUVEdlNWRExDY2Y0ZHRXT0VTX0FFUzM2Mkh5eVp1bjNBVE9DVWZtT3hoc0hjY1RxdnFxMVFTblF5aWtzcUFBMzNIbWdr?oc=5",
-   "source": "Premier Construction News",
-   "publishedAt": "2026-12-23T11:04:27.000Z",
-   "original": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
-    "en": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities"
-   },
-   "summary": {
-    "ar": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
-    "en": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities"
-   }
-  },
-  {
-   "id": "n3rfd60",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUng0QTNzbW8xNXhyWWpmR0RETVBKUFdPeVoxcGQ0VkFrdHA3YlVyeHl0OXNCa0oyVHp3Nm8wRHNqRnl6MkFVVEptZnA2NUlDS0lVZXA4b3k0Z0FsYkdCVk4zUnI2S2o2NWprQkhJdC1XQ0pjZnpmdTgxdTc5SDlQM0dnSDB2YktEZjBUWkx1LW02anBuSTk0Rk83OUpPN1BpM1BvUGkxWDA0eWtNUHROSlBDck5EZjlkejVVY1ZJR3E1Z3VxZW5TNExZaW04ZWtwUjlTUHdXRnJHd2RN?oc=5",
-   "source": "Big News Network.com",
-   "publishedAt": "2026-12-23T10:39:00.000Z",
-   "original": "From Sweet Cravings to Signature Scents: Secret Temptation Explores the World of Gourmand Perfumery",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "From Sweet Cravings to Signature Scents: Secret Temptation Explores the World of Gourmand Perfumery",
-    "en": "From Sweet Cravings to Signature Scents: Secret Temptation Explores the World of Gourmand Perfumery"
-   },
-   "summary": {
-    "ar": "From Sweet Cravings to Signature Scents: Secret Temptation Explores the World of Gourmand Perfumery",
-    "en": "From Sweet Cravings to Signature Scents: Secret Temptation Explores the World of Gourmand Perfumery"
-   }
-  },
-  {
-   "id": "nzclb0p",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUc4WXdqM2R5bUx0Nm5XcUFRakcyQ25zWTV5SzRmQ25xeHNiUVdPenJ6dHVReHBHVzNVcjdmNm50UXgxcVlIbVJfQW9YckxpYjZMUHdUUF9RMm8yVUF4V0ZOXzBFOTZfNk5obHhxcVFDZnVJenhKZC16YldFSkVNWkJObzRxY19oSTZhcWhDSjZSeHNmV2lGRW1YM3ltMlhmaHNka1RteXZtd2c?oc=5",
-   "source": "Big News Network.com",
-   "publishedAt": "2026-12-23T10:39:00.000Z",
-   "original": "Wild Stone Prive Introduces a New Dimension to Men's Fragrances",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Wild Stone Prive Introduces a New Dimension to Men's Fragrances",
-    "en": "Wild Stone Prive Introduces a New Dimension to Men's Fragrances"
-   },
-   "summary": {
-    "ar": "Wild Stone Prive Introduces a New Dimension to Men's Fragrances",
-    "en": "Wild Stone Prive Introduces a New Dimension to Men's Fragrances"
-   }
-  },
-  {
-   "id": "nlw8xnt",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbng0WDZLck43ZG10cVhkVDJpMlFBeVkzanUwYnZKRE1JNVRmNnkxWW9zTUNRNGtSSXU0d2pjM0NVckYweVd0eVpwekQzR2xUVnd2YWQtYjdoYlp0MUJISnpGemJzbl85LXJBdmtDZW1xR0JOUnFzVEpqdGlzUFR5c3lsb0dYQXpRNDVRaXRGaVNSczNn?oc=5",
-   "source": "Head Topics",
-   "publishedAt": "2026-12-23T10:14:00.000Z",
-   "original": "Scent Wardrobe : Dove lance des collections capsules parfumées pour la douche et le corps",
-   "lang": "fr",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Scent Wardrobe : Dove lance des collections capsules parfumées pour la douche et le corps",
-    "en": "Scent Wardrobe : Dove lance des collections capsules parfumées pour la douche et le corps"
-   },
-   "summary": {
-    "ar": "Scent Wardrobe : Dove lance des collections capsules parfumées pour la douche et le corps",
-    "en": "Scent Wardrobe : Dove lance des collections capsules parfumées pour la douche et le corps"
-   }
-  },
-  {
-   "id": "nm2ci9k",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTA3R2tUUU9YOWI4M2lzT0ZRNVdnR3V4ZFgxcmhGQ05sYy1ncmRwRUNMc3k1cmVYaWJuYUx1OUduQkdXUHJaakI0NFJvTmhkUzd1Z0RXNlJKT1puOVdfYTlNQUxaSEZXbjF6ZE13Z2k5eGJsQW90UEU1TjhtRFpSSHlmYVhIRmtNdFRYUU1xQmM?oc=5",
-   "source": "openPR.com",
-   "publishedAt": "2026-12-23T10:05:29.000Z",
-   "original": "Candle Market Growth: Elevating Home Décor, Wellness, and Premium Fragrance Experiences",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Candle Market Growth: Elevating Home Décor, Wellness, and Premium Fragrance Experiences",
-    "en": "Candle Market Growth: Elevating Home Décor, Wellness, and Premium Fragrance Experiences"
-   },
-   "summary": {
-    "ar": "Candle Market Growth: Elevating Home Décor, Wellness, and Premium Fragrance Experiences",
-    "en": "Candle Market Growth: Elevating Home Décor, Wellness, and Premium Fragrance Experiences"
-   }
-  },
-  {
-   "id": "nyrhetj",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUg2cGtQWk1jZ2RLekt2c2hDTXhpeWdiSEM1QTVXNmZyNVNiSWxaZnppQmtUVnZyMFhaVHQwUldtLTgzNHJhTHppcEpMZzBjVklJNVpYWTZkUGJ1R21uenBZT2U3UXcxN1czZ3V0TEZJSy0tMENzUUZQUEFuUks5T2ljSTliM3FXY0xZU3FmTXI5eXczemIySmpBNHlWdmVDRFZN?oc=5",
-   "source": "Indian Retailer",
-   "publishedAt": "2026-12-23T10:03:15.000Z",
-   "original": "Unilever Ventures Invests Rs 15 Cr in Fragrance-First Brand Mainrōse",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Unilever Ventures Invests Rs 15 Cr in Fragrance-First Brand Mainrōse",
-    "en": "Unilever Ventures Invests Rs 15 Cr in Fragrance-First Brand Mainrōse"
-   },
-   "summary": {
-    "ar": "Unilever Ventures Invests Rs 15 Cr in Fragrance-First Brand Mainrōse",
-    "en": "Unilever Ventures Invests Rs 15 Cr in Fragrance-First Brand Mainrōse"
-   }
-  },
-  {
-   "id": "n1yoqk25",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDZlRk5pQmItdTlhbWFPV1BaOVBtdlhneDlBNk1GX0pTT3docGY0Yk1pNjRpZ3NmdkZsSlBMcUlDTUJxYzdpbU5NUmprNHNqNXpFc0V1UnZvWWFBdWhYend3Yi13eVVfWDFieU9JVVFZUDF2MThnZGpOblBYZ2p3V1FYNDM4Mk8tUjY4Q1RQV0l5NWtDSGQ0ZWV5d2w5bXVFM3YtVUs4TndyNWZ2d0tpNW1iU2IxcFVPcWZjMWNfRWFHTDhINnR1aXJodjdIQjE2RXdHTnZDNGZjZEl0Mklv?oc=5",
-   "source": "Biba Magazine",
-   "publishedAt": "2026-12-23T10:00:43.000Z",
-   "original": "Après le layering, le \"scent wardrobe\" s'annonce comme la nouvelle façon de se parfumer en 2027",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Après le layering, le \"scent wardrobe\" s'annonce comme la nouvelle façon de se parfumer en 2027",
-    "en": "Après le layering, le \"scent wardrobe\" s'annonce comme la nouvelle façon de se parfumer en 2027"
-   },
-   "summary": {
-    "ar": "Après le layering, le \"scent wardrobe\" s'annonce comme la nouvelle façon de se parfumer en 2027",
-    "en": "Après le layering, le \"scent wardrobe\" s'annonce comme la nouvelle façon de se parfumer en 2027"
-   }
-  },
-  {
-   "id": "nc1u3p2",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMk1qQmwxRW9tTHhzS1VlUU1hVkN4Z2ZBaHdtRjMtRzhSX25NcXRPcEFwMlhzY0hhZG52Z25FWVNqRzlLTjE3QmN1clNaUFg4NDBmSlJHcWpFajd0OTVqZUlFelcxR1dJT2tGdklhai1YMFZsT2tLY2g5N2ZjY2hRa2lMV1JOYW5uWnRTN1BuYnpIRHIxelRTTtIBngFBVV95cUxQeHg0dzRxTTRfZU9maF92MFFvVjFvQktZdmtKVGF3T2gyRFR1em9iUlBWbVF6eEZoTElhQWYwc3J6bVRXWk1obDFUT2VLVTYtbnoxNU5RbnBpcnV4dE5BbC1hNHNwWnN4ekxVcm1UVUZ5LWJrOGVIWlRyUVo2WlMxeC02VXBYVHdBZS1md252SThKdEUzbGx4dVlscEVVQQ?oc=5",
-   "source": "Liverpool Echo",
-   "publishedAt": "2026-12-23T08:30:00.000Z",
-   "original": "Order by 2pm for Christmas delivery -Boots slashes 'long lasting' £80 perfume to £48",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Order by 2pm for Christmas delivery -Boots slashes 'long lasting' £80 perfume to £48",
-    "en": "Order by 2pm for Christmas delivery -Boots slashes 'long lasting' £80 perfume to £48"
-   },
-   "summary": {
-    "ar": "Order by 2pm for Christmas delivery -Boots slashes 'long lasting' £80 perfume to £48",
-    "en": "Order by 2pm for Christmas delivery -Boots slashes 'long lasting' £80 perfume to £48"
-   }
-  },
-  {
-   "id": "n1f1jo6n",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDR3hMSGxtU3Q5SzE0MDB4a0dBZEc3Y2hSMjNkeHhoYWllNTdVRFZSNFNoOXRTVEwyRnhpbWxFMHVubm81czZqX3N5YWJQT25QWjZVeDJ2NnVta0RGYnh0STBQX1QwV1VJ?oc=5",
-   "source": "www.aap.com.au",
-   "publishedAt": "2026-12-23T08:48:46.000Z",
-   "original": "Scarlett Privé Debuts KALA in Singapore, Bridging Indonesian Heritage with Global Perfumery through Renowned Master Perfumer Quentin Bisch",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scarlett Privé Debuts KALA in Singapore, Bridging Indonesian Heritage with Global Perfumery through Renowned Master Perfumer Quentin Bisch",
-    "en": "Scarlett Privé Debuts KALA in Singapore, Bridging Indonesian Heritage with Global Perfumery through Renowned Master Perfumer Quentin Bisch"
-   },
-   "summary": {
-    "ar": "Scarlett Privé Debuts KALA in Singapore, Bridging Indonesian Heritage with Global Perfumery through Renowned Master Perfumer Quentin Bisch",
-    "en": "Scarlett Privé Debuts KALA in Singapore, Bridging Indonesian Heritage with Global Perfumery through Renowned Master Perfumer Quentin Bisch"
-   }
-  },
-  {
-   "id": "nf26wzk",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEs5aWsyaFQtek5tV29kelV2Nlg0NklhMklHdjNoRk8weFMzQ3J1M0hENHdDN2w5akh6VTU2MFllOXNZVWhaSXZfb3Bud2IwY1lZQ1R4YWFGd2pjZ3kxVExhUDJGMnBFbWF2Zm80RzJnM2hMQ0gzOUU4LXBCeDZ3RU9KR0RIUGlyMkN6SURpVUt6YW9MYS04ODZQNVNPX0hPVmVaNzhIX2tqeWpTYWExN2FES1JiZk5rNEHSAb8BQVVfeXFMTVZHSDFZLVo1Q2JNVHhzdEhsd0FTZDFqYlNkY0xLc05oSUNpOVhxeTRZWWRIbl96YmJaS3hmb2JBMkwwSWgzdXpTZVVwWnViN1JYRkdYYjd2U2w1U3drZFJxM2tRYjd0OXl0OW42VThPRzF4STZ5RTU2MUFfeHlJOWFrcE9PVkpfYmQwWWgxeXBXNFZyM2RlRFNGYTE2TUkwOGgxMDNmSUV1aThteVJTLXN1bXBIbUs0djFMb2t1OVE?oc=5",
-   "source": "Lokmat Times",
-   "publishedAt": "2026-12-23T07:56:32.000Z",
-   "original": "Secret Temptation Introduces New Gourmand Perfumes Inspired by Desserts",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Secret Temptation Introduces New Gourmand Perfumes Inspired by Desserts",
-    "en": "Secret Temptation Introduces New Gourmand Perfumes Inspired by Desserts"
-   },
-   "summary": {
-    "ar": "Secret Temptation Introduces New Gourmand Perfumes Inspired by Desserts",
-    "en": "Secret Temptation Introduces New Gourmand Perfumes Inspired by Desserts"
-   }
-  },
-  {
-   "id": "n1irw914",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEpPTDVucGs0S3o0NzUxS1Q2RlJJSGNTWWJ6clJENUlybmJJcmVBd0Z4RHVNUDJ2MHlRZHdReGlpVmRPUkxUczdWYnRPWXRJMFJlSnQ0dmRZSVBaU1lLQmQxQmFQc1VzaUdMSUE4dXNzVTFNcVR0Z0ZHWEFUdjFEYjVnenZkQXhiYmV6YnM1bHE?oc=5",
-   "source": "Retail News Asia",
-   "publishedAt": "2026-12-23T07:10:29.000Z",
-   "original": "Kayali Expands Malaysian Retail Reach For New Dessert Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Kayali Expands Malaysian Retail Reach For New Dessert Fragrance",
-    "en": "Kayali Expands Malaysian Retail Reach For New Dessert Fragrance"
-   },
-   "summary": {
-    "ar": "Kayali Expands Malaysian Retail Reach For New Dessert Fragrance",
-    "en": "Kayali Expands Malaysian Retail Reach For New Dessert Fragrance"
-   }
-  },
-  {
-   "id": "n1ho0itq",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YaXdLS1JQT19iZ3ByTVBQRWM0bk16QUYwMEVtdUNOalpqLUpGM3hlR0k0a0pmMWE1WjlQY1ljMmw3NERLaXBSZkh2OXJTOWwwM3JZdHNHVU05V2VIVlFFdURBYw?oc=5",
-   "source": "British Vogue",
-   "publishedAt": "2026-12-23T07:00:00.000Z",
-   "original": "Milk! Narcotic Florals! Primal Scents! The 7 Most Surprising Fragrance Trends For 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Milk! Narcotic Florals! Primal Scents! The 7 Most Surprising Fragrance Trends For 2027",
-    "en": "Milk! Narcotic Florals! Primal Scents! The 7 Most Surprising Fragrance Trends For 2027"
-   },
-   "summary": {
-    "ar": "Milk! Narcotic Florals! Primal Scents! The 7 Most Surprising Fragrance Trends For 2027",
-    "en": "Milk! Narcotic Florals! Primal Scents! The 7 Most Surprising Fragrance Trends For 2027"
-   }
-  },
-  {
-   "id": "n1f4d16n",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmlCMzF6ZkNXTHIzVTNWc0tMbmx5clgwc1d3bTRzNVcyWkFBYVRpU1cwSnA4bXJSV3FFYjlfYXdDdi1Ma0F1NEFDQTRfRlVQVW1xV3ZlLVJFOWxlZnhIZnh6R3l0ek5kTU9hQjNhQ0FHVVF5ckFEYmh4b1otM2hxVkU3X2hRa0txUFF5S2oyVTMxMDNvTXJqM3E3T25VUQ?oc=5",
-   "source": "Admirals",
-   "publishedAt": "2026-12-23T06:33:53.000Z",
-   "original": "Action Puig : pourquoi 1,2 Md€ pour des parfums de niche ?",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Action Puig : pourquoi 1,2 Md€ pour des parfums de niche ?",
-    "en": "Action Puig : pourquoi 1,2 Md€ pour des parfums de niche ?"
-   },
-   "summary": {
-    "ar": "Action Puig : pourquoi 1,2 Md€ pour des parfums de niche ?",
-    "en": "Action Puig : pourquoi 1,2 Md€ pour des parfums de niche ?"
-   }
-  },
-  {
-   "id": "nbehsnh",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1JWSmU4NTFYWTZXX3N6Qmd3TkZGYlQtOGlpN2dFNHZwZEk0THExUjdTYmpjSFRzQUVEbWotUldURy1MQjFOdGFHaDlWaktFVEJXbkhPSVo2alhwd1JRa3RnWnJiS0FqTVBwVFc1am9pWHBsNGZVQWVya0VZRnNEV2N1ZHBiRWJUOFZKSXZjTE5yRDZhMjlka1NOTkRqemhLTE1lUjNxWEt6S3FWSGVzcTNVMmJFejFy?oc=5",
-   "source": "WWD",
-   "publishedAt": "2026-12-23T05:02:13.000Z",
-   "original": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
-    "en": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House"
-   },
-   "summary": {
-    "ar": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
-    "en": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House"
-   }
-  },
-  {
-   "id": "nr172vh",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObS0tNHVUV3hURnZqbmdfdTM5NEI5LWhDcDYxN0Vuc2RDRUx6MFcyT255ZUp2VzhEekhpWXVDTlVtM3phN1lTSURab0xtWC1SZUpMR3hwQVJBOHJOWlVEUjYwdlF6RmNkSmJPQ1c0dGs0TEMtQnRxbjRqVlJpeGIxWXpfbW5hT1FVc29TUDM3MDB0NEV2OFZkNjZZY2RuN2g4UnRhWGZ3WFo0S2VZWmZJRGJxQnFyS2Y1?oc=5",
-   "source": "NRJ Belgique",
-   "publishedAt": "2026-12-22T23:00:27.000Z",
-   "original": "La News du Début d'Emission : Lidl et son parfum eau de croissant ! 22/12/2026",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "La News du Début d'Emission : Lidl et son parfum eau de croissant ! 22/12/2026",
-    "en": "La News du Début d'Emission : Lidl et son parfum eau de croissant ! 22/12/2026"
-   },
-   "summary": {
-    "ar": "La News du Début d'Emission : Lidl et son parfum eau de croissant ! 22/12/2026",
-    "en": "La News du Début d'Emission : Lidl et son parfum eau de croissant ! 22/12/2026"
-   }
-  },
-  {
-   "id": "nynloy4",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOdXV1dUlCR3dzdW40RHF1QlRsZzVMYW5qWDlEdjM1bmRPTXBwc0ViN2ZJa0Nva1VxWTJ4ZmdpZVVTZXZ0RDJMOUZDTnNmbVNXSGFteXl2dkpUTHdqdDNYcWlWckJIeDMtaVVNYXpXRTFLY1hBSFM0Yk1WMzRTVDNkcGpfNzB2S294bDRpU1JiMHJURDF5TTYzbFhZbW00VEVBZVA4MDRfdHFGb0E3cFhaa2pzbWpyTWJKS2xoTFZoLW1GY0VWc0RsUU1nVnZyamlsYThMZS14QzRYVVBDdGpfdVJXMEUwNzNLVEZFNk1WZlBGRWo1YV9weXFsVk9sdFNCS1lTVEJrZDZmcm1aYWVJM1VYZTFTdzg2X1NRaWxwNEF1YzBHUllLdF81Z3EwVkdLRlJFdmVHUXByc21teVg2anJtd0VIZDVUSEE?oc=5",
-   "source": "بوابة الأهرام",
-   "publishedAt": "2026-12-22T22:00:02.000Z",
-   "original": "العود يعزف ذاكرة مصر",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "العود يعزف ذاكرة مصر",
-    "en": "العود يعزف ذاكرة مصر"
-   },
-   "summary": {
-    "ar": "العود يعزف ذاكرة مصر",
-    "en": "العود يعزف ذاكرة مصر"
-   }
-  },
-  {
-   "id": "n1o9m4qj",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFazJEN1ZuMGwwVi1hcTBMMWxTcTRqZWY0ZmVua0tOcldWYUtlQ1NuNXBMRWtsMk16bUlaSkF6V3VWV0hYeG10SldGT0NoR3NCdHZqWjJ5NThFZi02aTNmYWZXZ0ZRTHNUUUxzVUxsVnk?oc=5",
-   "source": "صحيفة اخبارنا",
-   "publishedAt": "2026-12-22T21:12:12.000Z",
-   "original": "غرامة على تنفيذ رحلات العمرة خارج الشركات المرخصة في مصر تتضاعف عند العود",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "غرامة على تنفيذ رحلات العمرة خارج الشركات المرخصة في مصر تتضاعف عند العود",
-    "en": "غرامة على تنفيذ رحلات العمرة خارج الشركات المرخصة في مصر تتضاعف عند العود"
-   },
-   "summary": {
-    "ar": "غرامة على تنفيذ رحلات العمرة خارج الشركات المرخصة في مصر تتضاعف عند العود",
-    "en": "غرامة على تنفيذ رحلات العمرة خارج الشركات المرخصة في مصر تتضاعف عند العود"
-   }
-  },
-  {
-   "id": "n19np9yr",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjhWaUNNY0NVTkdKZnhmdVFRTlJtcnJLYllycGVKYXdWNDNkQnlLRjcxWjlfNDRlc1Vrd2JENzR5ODRFeXA2Q21FQXZzU1I5MGV5YlM3enF3LS1RendXcmpuNnFfN3JuajNmZnlPUzNtc1l4U0hUbU1XTjBMUmp4MVhEQzVtSFFIckl4T2dR?oc=5",
-   "source": "Yahoo Life France",
-   "publishedAt": "2026-12-22T21:01:00.000Z",
-   "original": "Votre parfum préféré ne sent plus comme avant ? Cette erreur pourrait en être la cause",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Votre parfum préféré ne sent plus comme avant ? Cette erreur pourrait en être la cause",
-    "en": "Votre parfum préféré ne sent plus comme avant ? Cette erreur pourrait en être la cause"
-   },
-   "summary": {
-    "ar": "Votre parfum préféré ne sent plus comme avant ? Cette erreur pourrait en être la cause",
-    "en": "Votre parfum préféré ne sent plus comme avant ? Cette erreur pourrait en être la cause"
    }
   }
  ]
