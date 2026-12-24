@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T09:18:22.023Z",
+ "updatedAt": "2026-12-24T17:26:19.994Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-24T09:17:50.403Z",
+  "at": "2026-12-24T17:25:47.122Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -41,7 +41,7 @@
   "prices": {
    "count": 1063,
    "min": 505,
-   "median": 2705,
+   "median": 2700,
    "max": 7795,
    "top": [
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 31642
+  "durationMs": 32899
  },
  "items": [
   {
@@ -7682,7 +7682,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/dubai-nights-midnight-by-armaf-100ml-edp-men-677.html"
   },
@@ -7704,8 +7705,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/narissa-poudree-100ml-by-maison-alhambra-679.html"
   },
