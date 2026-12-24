@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T20:37:57.496Z",
+ "updatedAt": "2026-12-24T10:10:10.318Z",
  "entries": [
+  {
+   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "أهلاً بيك — طلبات الجملة والتجار ليها طريق خاص عندنا بعرض سعر مكتوب، مش أسعار المتجر العادية.\n\nسجّلت عندي: **100 زجاجة**.\n\n**عشان العرض يطلع دقيق، جهّز:**\n- المنتجات أو الطابع اللي عايزه\n- الكمية التقريبية لكل منتج\n- البلد والمدينة\n- هتبيعها في محل ولا أونلاين ولا للاستخدام\n\n**إزاي تطلب العرض:** افتح «مساعد شام للخدمات» واختار «محتاج عرض سعر جملة» — الطلب بيوصل الفريق ويردوا عليك بعرض مكتوب.\nأو ابعت التفاصيل على s.p.culculat@gmail.com وفي العنوان «[شام | الطلبات]».\n\n_أسعار الكميات بتتحدد في العرض الرسمي حسب الكمية والشحن — مش هقولك رقم في الشات مش متأكد منه._",
+   "at": "2026-12-24T10:10:10.318Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "For a citrus cologne, Hedione or Ambroxan work best as fixatives. They extend the lifespan of volatile citrus notes without altering the bright, fresh character.\n\nUse them at a percentage of 1% to 3% of the total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 60\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```\n\nI need to double-check this before I can treat it as settled.",
+   "at": "2026-12-24T10:10:10.318Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
    "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
@@ -68,26 +88,6 @@
    "lang": "ar",
    "style": "auto",
    "answer": "الخلطة الشتوية المضبوطة بتقوم على قاعدة خشبية دافية مع لمسة عود ولمسة عنبر تحسسك بالدفا، زي خلطة العود بالعنبر والباتشولي اللي بتدّي حضور قوي وثبات عالي في الجو البارد.\n\n### مقترحات التركيبة الشتوية (زجاجة 50 مل، تركيز EDP بنسبة 20%)\nكمية الزيت العطري = 10 مل، وكمية الكحول 96 = 40 مل (المجموع 50 مل تماماً).\n\n| المكون | الفئة | نسبة من الزيت | الكمية بالمل (لـ 10 مل زيت) |\n|:--- |:--- |:--- |:--- |\n| زيت العود الهندي | قاعدة | 35% | 3.5 مل |\n| مسك العنبر | قاعدة | 30% | 3.0 مل |\n| باتشولي إندونيسي | قلب العطر | 20% | 2.0 مل |\n| فانيليا مدغشقر | مقدمة | 15% | 1.5 مل |\n\n```sham-formula\n{\n  \"title\": \"خلطة الشتاء الدافئة\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"زيت العود الهندي\",\n      \"nameEn\": \"Indian Agarwood Oil\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 35\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"مسك العنبر\",\n      \"nameEn\": \"Amber Musk\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"باتشولي إندونيسي\",\n      \"nameEn\": \"Indonesian Patchouli\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"فانيليا مدغشقر\",\n      \"nameEn\": \"Madagascar Vanilla\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 15\n    }\n  ]\n}\n```\n\nتحب نزود نسبة الفانيليا عشان تكون سويت أكتر، ولا نخليها مركزة أكتر على العود والخشب؟\n\nالمعلومة دي محتاجة مراجعة أكتر قبل ما أأكدها.",
-   "at": "2026-12-22T20:49:41.028Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "أهلاً بيك — طلبات الجملة والتجار ليها طريق خاص عندنا بعرض سعر مكتوب، مش أسعار المتجر العادية.\n\nسجّلت عندي: **100 زجاجة**.\n\n**عشان العرض يطلع دقيق، جهّز:**\n- المنتجات أو الطابع اللي عايزه\n- الكمية التقريبية لكل منتج\n- البلد والمدينة\n- هتبيعها في محل ولا أونلاين ولا للاستخدام\n\n**إزاي تطلب العرض:** افتح «مساعد شام للخدمات» واختار «محتاج عرض سعر جملة» — الطلب بيوصل الفريق ويردوا عليك بعرض مكتوب.\nأو ابعت التفاصيل على s.p.culculat@gmail.com وفي العنوان «[شام | الطلبات]».\n\n_أسعار الكميات بتتحدد في العرض الرسمي حسب الكمية والشحن — مش هقولك رقم في الشات مش متأكد منه._",
-   "at": "2026-12-22T20:49:41.028Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "For a citrus cologne, Hedione or Ambroxan work best as fixatives. They extend the lifespan of volatile citrus notes without altering the bright, fresh character.\n\nUse them at a percentage of 1% to 3% of the total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 60\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```\n\nI need to double-check this before I can treat it as settled.",
    "at": "2026-12-22T20:49:41.028Z",
    "hits": 0,
    "source": "probe"
