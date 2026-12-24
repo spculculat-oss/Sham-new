@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T19:17:13.723Z",
+ "updatedAt": "2026-12-24T00:46:12.717Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-23T19:16:35.737Z",
+  "at": "2026-12-24T00:45:38.208Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.897,
+    "rate": 12.9228,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.897,
+  "rate": 12.9228,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 38019
+  "durationMs": 34538
  },
  "items": [
   {
@@ -1757,7 +1757,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/pure-musk-by-lattafa-khalis-musk-100ml-edp-147.html"
   },
