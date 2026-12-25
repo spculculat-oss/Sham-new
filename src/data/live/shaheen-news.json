@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T10:18:32.573Z",
- "nextUpdateAt": "2026-12-25T22:18:32.573Z",
+ "updatedAt": "2026-12-25T20:30:47.931Z",
+ "nextUpdateAt": "2026-12-26T08:30:47.931Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,23 +10,51 @@
  },
  "sources": [
   {
+   "name": "Vietnam.vn",
+   "count": 3
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 2
+  },
+  {
    "name": "IndexBox",
    "count": 2
   },
   {
-   "name": "Grazia",
-   "count": 2
+   "name": "조선일보",
+   "count": 1
   },
   {
-   "name": "Vietnam.vn",
-   "count": 2
+   "name": "صدى البلد",
+   "count": 1
   },
   {
-   "name": "Daily Beirut",
-   "count": 2
+   "name": "قناة صدى البلد",
+   "count": 1
+  },
+  {
+   "name": "إقرأ نيوز",
+   "count": 1
+  },
+  {
+   "name": "الإمارات اليوم",
+   "count": 1
+  },
+  {
+   "name": "جريدة عمان",
+   "count": 1
+  },
+  {
+   "name": "Le Matin.ma",
+   "count": 1
   },
   {
    "name": "مجلة هي",
+   "count": 1
+  },
+  {
+   "name": "OTC Markets",
    "count": 1
   },
   {
@@ -42,11 +70,11 @@
    "count": 1
   },
   {
-   "name": "Journal des Femmes",
+   "name": "Who What Wear",
    "count": 1
   },
   {
-   "name": "CaFleureBon",
+   "name": "Journal des Femmes",
    "count": 1
   },
   {
@@ -82,39 +110,155 @@
    "count": 1
   },
   {
-   "name": "Brand Icon Image",
-   "count": 1
-  },
-  {
-   "name": "https://horticulture-abadie-pyrenees.com/",
-   "count": 1
-  },
-  {
-   "name": "عكاظ",
-   "count": 1
-  },
-  {
-   "name": "Webull",
-   "count": 1
-  },
-  {
-   "name": "Toronto Star",
-   "count": 1
-  },
-  {
-   "name": "Lampoon Magazine",
-   "count": 1
-  },
-  {
-   "name": "Liverpool Echo",
-   "count": 1
-  },
-  {
-   "name": "The Guardian Nigeria News",
+   "name": "Grazia",
    "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nvdd6c4",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkhXR2x0UkJrbXNUS2xQcXZSUG13XzhwNkNfblljdVBjaVlSX2VfUzdad0ZZeklKVkpqa0xSbXBtYlkyQlJkVkR4TEFUZGh6QnNIQ1lPR01kS1hVZS1Sck1seFg2TzZ5UHpWM2FTc3pIY2pPUmVsZnZJRXpqTXBMaXNTck9Pd0V0?oc=5",
+   "source": "조선일보",
+   "publishedAt": "2026-12-25T16:04:24.000Z",
+   "original": "The Scent of Love",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Scent of Love",
+    "en": "The Scent of Love"
+   },
+   "summary": {
+    "ar": "The Scent of Love",
+    "en": "The Scent of Love"
+   }
+  },
+  {
+   "id": "nwcojvo",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OUy1kRFprakNOSEtjenE2UlAxNnpyTmlKcWp5NWxnUWtpeTNhdV9MRDVOdWszZE8wR0E1cmtSSFZCX25iakZn?oc=5",
+   "source": "صدى البلد",
+   "publishedAt": "2026-12-25T15:15:00.000Z",
+   "original": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟",
+    "en": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟"
+   },
+   "summary": {
+    "ar": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟",
+    "en": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟"
+   }
+  },
+  {
+   "id": "n1ywpel6",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNUGNfSDl6eUNiMU0xOWxleENxbjhzNS00bDRXUXNlUzh5TjduYkRkeUZmU0JMbzlTU1JiczdLUjFmTlB1U2hxWDY5XzhpZUNzWG84b05kd3FkelJfbXpJLXhsQlRZUURsN0RYS09SSTZZZGZiUjQ1SE9KWWhjU0J6VkJvb3ZXRnA2enV1X3FCc1liUU93VndPZ19SLUVhN0JLY3dRaFNtMTV1SHh3T1EzekR1dVFQMDZaMDlyYWZzWEczU1VFSUFJd09kMDYzN19kUVZobkc2TFl2RnZVc2dsNDJBaFZkN0FlMHZ3MFJocE1wR1JYUnlNTFkyR09mWGVoTHhOZXVaVHlGSUM0VE5BX2Rzdm1EZ1RkT2JybjlLbVk0VVFjRHJ5UUFmaHlWTWtiV0I4dUNScVVkcHhvRS15VDN3?oc=5",
+   "source": "قناة صدى البلد",
+   "publishedAt": "2026-12-25T14:46:07.000Z",
+   "original": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية",
+    "en": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية"
+   },
+   "summary": {
+    "ar": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية",
+    "en": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية"
+   }
+  },
+  {
+   "id": "n1wvn4de",
+   "url": "https://cafleurebon.com/rania-j-paris-bois-toukal-winner/?utm_source=rss&utm_medium=rss&utm_campaign=rania-j-paris-bois-toukal-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-25T14:43:00.000Z",
+   "original": "Rania J Paris Bois Toukal Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Rania J Paris Bois Toukal Winner",
+    "en": "Rania J Paris Bois Toukal Winner"
+   },
+   "summary": {
+    "ar": "Rania J Paris Bois Toukal by perfumer Rania Jouaneh turns to nature. The perfume captures the summit of the mountain from the ground up. The post Rania J Paris Bois Toukal Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Rania J Paris Bois Toukal by perfumer Rania Jouaneh turns to nature. The perfume captures the summit of the mountain from the ground up. The post Rania J Paris Bois Toukal Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nx1dofo",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMb0JCUFVqMzNaRGxOdjZJNThoTU5jYjNQRzBtVlg4LWVhZUFfOVdObGMxa2tfT1k5U1AtclpMNEE4NVY0Tm9DbGxTeTgxRjg?oc=5",
+   "source": "إقرأ نيوز",
+   "publishedAt": "2026-12-25T13:47:17.000Z",
+   "original": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر",
+    "en": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر"
+   },
+   "summary": {
+    "ar": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر",
+    "en": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر"
+   }
+  },
+  {
+   "id": "n1rqenrd",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WXzZUQXJ3eHoyQ0xaeklDQ3JOdWNlYjctcWpUZVFyZVVuREJSa2o1T0FRc01QUHpPNmVEclk1RV9oeDJrV2xoQ0MxOUg0N3FYTG10QXQ3aXRPb0Z5eUZ4WThLR3BMbUx0WkVIRWNB?oc=5",
+   "source": "الإمارات اليوم",
+   "publishedAt": "2026-12-25T13:27:05.000Z",
+   "original": "راشد الماجد يطلق عطر «ولهان»",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "راشد الماجد يطلق عطر «ولهان»",
+    "en": "راشد الماجد يطلق عطر «ولهان»"
+   },
+   "summary": {
+    "ar": "راشد الماجد يطلق عطر «ولهان»",
+    "en": "راشد الماجد يطلق عطر «ولهان»"
+   }
+  },
+  {
+   "id": "n1p2v97l",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YRnI3UnlGSEhXdU1tWW5IMzduWUhWU1NfbWlRWm5RM01DWmxPRWd6OWVtcXExZ3ZTa0pXZFVkSEFZbEluUEQzR1MyMFViSm12YWfSAVZBVV95cUxQbjZEc1lTdTBpR2JtRWJkNHhSV0VBWHhnREhiRzVXalRNeU5nZWxFQmRRa2tlSmpuWDhuOHlIMlY1RnVEYV9hLS1fZHpUVlZXVFJQVXJLUQ?oc=5",
+   "source": "جريدة عمان",
+   "publishedAt": "2026-12-25T12:11:20.000Z",
+   "original": "معرض تراثي دائم في البيت العود بإبراء يصون ذاكرة الأجداد",
+   "lang": "ar",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "معرض تراثي دائم في البيت العود بإبراء يصون ذاكرة الأجداد",
+    "en": "معرض تراثي دائم في البيت العود بإبراء يصون ذاكرة الأجداد"
+   },
+   "summary": {
+    "ar": "معرض تراثي دائم في البيت العود بإبراء يصون ذاكرة الأجداد",
+    "en": "معرض تراثي دائم في البيت العود بإبراء يصون ذاكرة الأجداد"
+   }
+  },
+  {
+   "id": "nrd3njg",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTN2WDU3UElJdGhwTEJ2dHlHQ2wxMnFRVmJlWVVuczUzU2N0QUIyWkVZbHdOQmpLekpmSGpZa0tZY1VkNl9qSGd3U2NvVm5sWkNVTmFOTFhaTkdyOVNWaWFtdXRBT1ZjTWFPMU54bHlHLXJ2MWRUc0dEX0hpSXVsd0hPY3p5SEpqRTRRbFNmMlBQekwtTnZUcXdWREVIdG1Ca3lN0gGoAUFVX3lxTE8tRVdHR0lpdkVnQWc4OEZPVHVYSUxFZDVqbzRwLXI0OVVFT2Z1MjZIV2dQNElXTURGYmY5QnA2SlIxeS1qd2phbVJkNk1mLWxHSjN5MEx6bFN0TkhBWUgtUlhKa1VLdHhOTTQta0luY2ozZUNYbzI5REJpbVd5MF9POVZqb2FqbXZQc1FEaXM3dkRTdGg0dFh4UERUTWI5WXNNQk1fVFZDYw?oc=5",
+   "source": "Le Matin.ma",
+   "publishedAt": "2026-12-25T11:10:00.000Z",
+   "original": "Parfumerie de niche : Aromak fait son entrée sur le marché marocain",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Parfumerie de niche : Aromak fait son entrée sur le marché marocain",
+    "en": "Parfumerie de niche : Aromak fait son entrée sur le marché marocain"
+   },
+   "summary": {
+    "ar": "Parfumerie de niche : Aromak fait son entrée sur le marché marocain",
+    "en": "Parfumerie de niche : Aromak fait son entrée sur le marché marocain"
+   }
+  },
   {
    "id": "n1xx5qx4",
    "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxQY0tocW1jbl9PTHdGNnd2NEw5Rlhsd0ZvS2RnM0xpTVJBLWNWTnhadWZmQkxoYmFCNWlVcjhlX1RhZDRtZmRWWHkxU3VtSFhjTlk2T3UwYWJ0REZhS2RqMmZ4Wi1ZRVVlTkxNbi1pQ1BKazRWZUxNbTVpbXNuaDNTUjdZZjE4blM0d3BTU0x5VFlpSGNJdkoxMkFoOUxLOEp6eXU1OUFxdV9VREJleHc5RUlIenp2V0dfT2lZZ2ZWSE9hSnVFYnpUMTg4RFhRMDhFSG02OFdvel95dU83dHpCMTdfdmNlNFN4UVJGT3NROVNrZ3hfMXRuNVQtSmtiS291RHc2MW9mRDY4ZWtpakY5NDdXNDhXRGYyam5hX2QxeGJnSlNVdFRxYmpuWnB6V1NFMFVYdlVGMGJRRFU3cXBHTU1kaWNlWDBUcXN3Ynkwa0ZUMjUxZlp2NGNtMjRhS21BVTdWTFF5S2d4WGdkR2pYejFEYllzVGExQko2NFYxQ2xVT21ILVZNelRtMDBXcnVoeEw4NGlCazBtd29lcVhEWExtWXFhN3ZaakIxa2VqaWlpNDlHdndWYXhfWW5FNmdMVktMV1ZCbXNwcnRwbGV3X0xHWEdxZTdmUkk2eHNfVUdXZE13LWFiS3RyMjUtdzV6ZXBFbGpnZTdibHRoRC16MGxrSnN6eFZhNzY1eVFHZ1p0cFhIUnZnNER2dldqUHBaYmtFX1FrVTBKcDVUS3Y5VWZYd3loU2lNcGpJUktYWUI3bnlGc2t0VEFyc3Z0RTIwV3FBa2hRUGFXcGFWX1R3OVZWaHdSRnVhelNOUGpJOG9rWXUyWHFNaTl5b1p2WE4xOXhWNHI5bjlDSVpZNWk4UnVEczZwa3pfTV9MYkM4ZV9FYkxzNVRqci1SQQ?oc=5",
@@ -134,10 +278,28 @@
    }
   },
   {
+   "id": "n1r1kkar",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTDQtcVQ5NGVYRU5iallROGxiVXFSWVg0clY2UEdmR3VCNnlIcnp1VmFxSUZ0S2Z5N0RBV0dFSGp3WDZhMnJFTGtlWFJuamM0MUdGa3JMNEhPQTZ6aDVrWVRpV2tmdWJ4MFFGY0xfNnV3MFBnTlhXZ3Jxc01JN295b0lDczZDX0tHVDhIVFVfaG1MclJzRVVObDhWMVk1QXB6cnplazU3U2M5XzJldGxwSkZ5RVlTeDNDdnh0d19PdGJKbF9UTmg4MFRuXzd5dWlCck5IM0lUaTVuZFlrVDFUc292ZWZLOTA?oc=5",
+   "source": "OTC Markets",
+   "publishedAt": "2026-12-25T08:02:25.000Z",
+   "original": "IFF - International Flavors & Fragrances, Inc | News",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "IFF - International Flavors & Fragrances, Inc | News",
+    "en": "IFF - International Flavors & Fragrances, Inc | News"
+   },
+   "summary": {
+    "ar": "IFF - International Flavors & Fragrances, Inc | News",
+    "en": "IFF - International Flavors & Fragrances, Inc | News"
+   }
+  },
+  {
    "id": "ncws3y4",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVjJBa0ZxVmJCU1hhTnByTkhIZTRZUUE2bkwtX1lEakFGdnNYMDI0cnJlZEhFYVdNY3Fob21vMEtmYmQxVHJ4YTQydm9XNVQtektCU2tUODctbVlvYUNQQXAwYzdCdU1aVEQzQUpqTEdpYi1GT1dpQjgwTks1NUVlQkZIME12b2hnNHlEbGtld0NjZUJGZXhkSlk0dlUtN3Rqc05tcUhFZHJ2NkVvOWV1dndYOU5tQ0FwZ1hNTkZIRGlLWHhraVRTaWtCdHFqLWJk?oc=5",
    "source": "The Hype Magazine",
-   "publishedAt": "2026-12-25T07:31:05.000Z",
+   "publishedAt": "2026-12-25T07:57:21.000Z",
    "original": "Scarlett Privé Introduces KALA, a Quentin Bisch Fragrance Trio Rooted in Indonesian Heritage",
    "lang": "en",
    "category": "launch",
@@ -185,6 +347,60 @@
    "summary": {
     "ar": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla",
     "en": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla"
+   }
+  },
+  {
+   "id": "n1jy0tv3",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xM2pTOHdBd3hGRWhkeW4yOVF1aU1odVBpU3hwWHJQZ0N6Y0FwS3JhNWpQU2UzSGtkMHgtWkpBYmo3a1FDaDB4bmVhYjY2Q1RPY20xbW1Bc0lLMERqcmhIeE4yU3ZadGk0WTNUODlaR1A4cWM5RTVUem1zbG1rOE0?oc=5",
+   "source": "Who What Wear",
+   "publishedAt": "2026-12-25T06:00:00.000Z",
+   "original": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These",
+    "en": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These"
+   },
+   "summary": {
+    "ar": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These",
+    "en": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These"
+   }
+  },
+  {
+   "id": "n11zwzm5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWt3ckU1NzRIMm9tcmVsVi1INDNQd3pBZDhDZVpiR21yVkNGNDFNbnd3TVpOQkJnWkZoYktRZktRekd3VmlLbGtJamc5d3JEQjRBMk52bVFJU2RPMGw4V3lDQ3ZScDhObk8xN3ItYTU2Vk55MVVDaG9zN2xSVUxsLUZ1RlpzTUZLVEhZTzg3blF2MVBPZWhvclE1LXFzeGM0VmI0Y0pXbmlqSXFqZlFQX1FzczF2LWM?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-25T04:35:45.000Z",
+   "original": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه.",
+    "en": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه."
+   },
+   "summary": {
+    "ar": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه.",
+    "en": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه."
+   }
+  },
+  {
+   "id": "noc0ea5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFIxOTRGV0JQWDJNcnpScjlSQVh2N0o3Vm5GYXFyUHNOMV94MWg3ZHZ5STQyRWFVcFVuaFlEZUxiZzBrT2wybGhxRFFQMXRrbUZHX0RlSUhmN2pFLUdoRTBtQVZubWJlRnViaWZOZDR0dkYydll5cW80eV9CclFzSWFxN3lhTXJ4RV9COEVSX1Axd1VPUzlzQjFKWQ?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-25T04:35:16.000Z",
+   "original": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور.",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور.",
+    "en": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور."
+   },
+   "summary": {
+    "ar": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور.",
+    "en": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور."
    }
   },
   {
@@ -437,222 +653,6 @@
    "summary": {
     "ar": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
     "en": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027."
-   }
-  },
-  {
-   "id": "n1og4xmu",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSG9oMy1MQWdLMEp6S0VFdXV2VmdpMjlzRElEeGE4M3l5ZnluUWZQZldsVGVxbkhGbURIOTUwTFBRVUJBSV9lUE5UeFRTbTVNSWF1OUlVdHNjcWFtal9kanZ1bWxFejdEQlExTUFGbml4cW4tcGxISmQxaGI1Y011M0tBYjFiOVJ4VnM3M0lENDRlYkQ2TkVrMnZVQjBoUl9GYXMyQm5JeUQwa1Zwd3c?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-24T12:33:06.000Z",
-   "original": "قدّم الوزير هوانغ ثانه تونغ البخور لإحياء ذكرى الشهداء الأبطال في ديان بيان فو.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قدّم الوزير هوانغ ثانه تونغ البخور لإحياء ذكرى الشهداء الأبطال في ديان بيان فو.",
-    "en": "قدّم الوزير هوانغ ثانه تونغ البخور لإحياء ذكرى الشهداء الأبطال في ديان بيان فو."
-   },
-   "summary": {
-    "ar": "قدّم الوزير هوانغ ثانه تونغ البخور لإحياء ذكرى الشهداء الأبطال في ديان بيان فو.",
-    "en": "قدّم الوزير هوانغ ثانه تونغ البخور لإحياء ذكرى الشهداء الأبطال في ديان بيان فو."
-   }
-  },
-  {
-   "id": "n1cyn8eu",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjViaUxkY00zTlQ2NHlLdHFuNTg3MzYzZEFoTVJydXN0NnFIOHlWQlFZM1h1a3YzdHUtWTRGekgweHcxdy12WGlTQWp3Uy14d3RWNlBhY0p6Mk0taHo5Vl9DYzBKamh6UktYUmJpYTlzQXJZbGlQenZ0U09iNTZiQVJ2R09JdEpkLVE?oc=5",
-   "source": "Brand Icon Image",
-   "publishedAt": "2026-12-24T12:23:00.000Z",
-   "original": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards",
-    "en": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards"
-   },
-   "summary": {
-    "ar": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards",
-    "en": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards"
-   }
-  },
-  {
-   "id": "n3z1qnp",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NHVCcVI4UGxfNFg3UUlpX3NkTVRZRW1MMTYtZ05uZWpjVl9WMUh3U3NBLVdRMkNlUTdVQmdyRVVRajQ0MW1uTzlxY3BvSzJ1YjJRNlNXbTVFdnUtVWpVR1FGNkpnd2Q5eHBzVnJn?oc=5",
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "publishedAt": "2026-12-24T13:06:31.000Z",
-   "original": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
-   },
-   "summary": {
-    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
-   }
-  },
-  {
-   "id": "ndywew",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxORGs0bV9INHotUXBnN3p0TWstdEdBY3EyaF95OTNNbWctMVhXSVRKSldnOVI5NF9ZLTdZYXFIYS12RXJYZHhpTkdmaHRNaWNXQ3hXZ2NuUC12RDlnTGt2eUFuREtWN2R1bm1oaEYzZzFCakdzR0ZKdEVTQUtSZEc3ZkRNc2JzY0lVMWV2aXhrcTJIQ2tTem9XbjdoX05ObkVUOWZDMzloakR5N3RKNjZnMFYzcWo1ZGhlYUJ4bkVZcVl2a2tpaFhZUVRmY09GbDZqeGpmMGs5NHFfUDg0ZUJuTUFvdTQweVBhQVdYTFJjeHlXTjZrWmtuRnA2SWFFRmhnNHdHd0VxMms2Zk9udG9MU081R09mS3Y4ekY2Zll4M2dWM2drbEtVdTFNRVItQ05KMWt5NnV1SlRlLWs?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-24T11:45:04.000Z",
-   "original": "Le parfum préféré de Letizia d’Espagne, culte depuis les années 90, figure parmi les plus beaux flacons de Noël 2026 : « Depuis plus de 20 ans, je ne me lasse pas de cette fragrance",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le parfum préféré de Letizia d’Espagne, culte depuis les années 90, figure parmi les plus beaux flacons de Noël 2026 : « Depuis plus de 20 ans, je ne me lasse pas de cette fragrance",
-    "en": "Le parfum préféré de Letizia d’Espagne, culte depuis les années 90, figure parmi les plus beaux flacons de Noël 2026 : « Depuis plus de 20 ans, je ne me lasse pas de cette fragrance"
-   },
-   "summary": {
-    "ar": "Le parfum préféré de Letizia d’Espagne, culte depuis les années 90, figure parmi les plus beaux flacons de Noël 2026 : « Depuis plus de 20 ans, je ne me lasse pas de cette fragrance",
-    "en": "Le parfum préféré de Letizia d’Espagne, culte depuis les années 90, figure parmi les plus beaux flacons de Noël 2026 : « Depuis plus de 20 ans, je ne me lasse pas de cette fragrance"
-   }
-  },
-  {
-   "id": "n1cito87",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoR1ZnbnRnenNlb281bjY1MFB4Y0o5R3dRV0hjblNUUUg2a2RrZFBXS01vbzYwVlVTdzdaODk2TTBDMGd4ZkNaUFlheVRCOHVTZFdDbWJn0gFUQVVfeXFMT3dvNGszUURnbzdlV1p1SUlMM0hueDlCZTM4WVZ5akxlb1R6QXFKNnlrLVVQTUJBNWpZU0dpLUEwMmloenpXZWxvdmxjbkI5U0hwb29P?oc=5",
-   "source": "عكاظ",
-   "publishedAt": "2026-12-24T11:40:00.000Z",
-   "original": "إلهام شاهين تطالب بتطبيقها على مرتضى منصور.. ماذا تعرف عن أحكام العود؟",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "إلهام شاهين تطالب بتطبيقها على مرتضى منصور.. ماذا تعرف عن أحكام العود؟",
-    "en": "إلهام شاهين تطالب بتطبيقها على مرتضى منصور.. ماذا تعرف عن أحكام العود؟"
-   },
-   "summary": {
-    "ar": "إلهام شاهين تطالب بتطبيقها على مرتضى منصور.. ماذا تعرف عن أحكام العود؟",
-    "en": "إلهام شاهين تطالب بتطبيقها على مرتضى منصور.. ماذا تعرف عن أحكام العود؟"
-   }
-  },
-  {
-   "id": "n1nwv377",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KMDEtWnFpS2NpZm9JeV9DRTNMSlVQVkZ6clpxWmItUnNpcU9IRkxIOWdMMVZvSHBtcW1pb3QtNDE5M1hmS0RGNnhNV3ZYVnZBSEQtYXNqNmM?oc=5",
-   "source": "Webull",
-   "publishedAt": "2026-12-24T11:11:37.000Z",
-   "original": "PARIS HILTON CELEBRATES WHAT MAKES AN ICON WITH THE DEBUT OF ICONIC QUEEN EAU DE PARFUM",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "PARIS HILTON CELEBRATES WHAT MAKES AN ICON WITH THE DEBUT OF ICONIC QUEEN EAU DE PARFUM",
-    "en": "PARIS HILTON CELEBRATES WHAT MAKES AN ICON WITH THE DEBUT OF ICONIC QUEEN EAU DE PARFUM"
-   },
-   "summary": {
-    "ar": "PARIS HILTON CELEBRATES WHAT MAKES AN ICON WITH THE DEBUT OF ICONIC QUEEN EAU DE PARFUM",
-    "en": "PARIS HILTON CELEBRATES WHAT MAKES AN ICON WITH THE DEBUT OF ICONIC QUEEN EAU DE PARFUM"
-   }
-  },
-  {
-   "id": "n8whevr",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbHR1OHNVeVdMd0hmWUM5ZkhYc0tZaFJTODlFNG9ZYzhSYTdnclNIQnNmelpRaG1ZMU1DTTZKbGxXMWtaU003VlFOX1NFN3gwbXVqMW1abWpNZjNHYzRvcXlfalFrR19sLXJ2b01CYVRjSFZXOVdvU1dEOGs5ekwwa09ZcmxscDZrRktGMkpKVWFnTEItckxycDZUTkZHdk5OaEFYRnd4OTR2VTVDVlg3LUxiN0pOa3VrWDNfOGpXbVV4RjBIaFNDbFYyQURSMUlPdzFicXpTSFk3eUFjbWFWMTVxOHFxdU1JdDlWNEUwYXQyeElMRlNzRmw4RjJEaE9TUGI0d19zUnpWRF9ieWZlZUhvd05jejU5?oc=5",
-   "source": "Toronto Star",
-   "publishedAt": "2026-12-24T10:00:00.000Z",
-   "original": "Why Toronto’s teen boys are the new connoisseurs of high-end fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Why Toronto’s teen boys are the new connoisseurs of high-end fragrance",
-    "en": "Why Toronto’s teen boys are the new connoisseurs of high-end fragrance"
-   },
-   "summary": {
-    "ar": "Why Toronto’s teen boys are the new connoisseurs of high-end fragrance",
-    "en": "Why Toronto’s teen boys are the new connoisseurs of high-end fragrance"
-   }
-  },
-  {
-   "id": "nfj2mvi",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0QxTTlLMXhnSG54R3RCTFI3ZE5ScU5PUk10UzloWGFEaC1RWXZaTDJfekxiQW85YldPcWNWUkFKWFF6YUlrME5UaGJ1UGNRQlVNOV9yUHV6a09zYi1VUWFjbDBmd2hoRU1xRDFId2NDT1ZQcG5WR3daT0h2T3N2Sks3RUVzZnNLUWV2dXMzTDFZV0F3Wjl1Y2I3dTY?oc=5",
-   "source": "Daily Beirut",
-   "publishedAt": "2026-12-24T09:42:27.000Z",
-   "original": "Ice Spice twerke sur TikTok Live pour vendre son parfum",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Ice Spice twerke sur TikTok Live pour vendre son parfum",
-    "en": "Ice Spice twerke sur TikTok Live pour vendre son parfum"
-   },
-   "summary": {
-    "ar": "Ice Spice twerke sur TikTok Live pour vendre son parfum",
-    "en": "Ice Spice twerke sur TikTok Live pour vendre son parfum"
-   }
-  },
-  {
-   "id": "nonpjea",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEp2V0dQVXh6aTVoaHpTY2EtbDBXejZpR3oyV3BBMUlmc0JqR1ZTSjBwVEhXMWxWMUk2U2d2cEZqMWVpZHVkY1hETk9kQktmWGQ5RElZVHdwRE1SUlJZNDVBVWNBTV9sX05xMXp5OUlKV3IydGFINmJ3MVBsdVNmUWI2cGtHRWppREt2Xw?oc=5",
-   "source": "Daily Beirut",
-   "publishedAt": "2026-12-24T09:37:38.000Z",
-   "original": "Ice Spice Perfume Promo Sparks Online Backlash",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Ice Spice Perfume Promo Sparks Online Backlash",
-    "en": "Ice Spice Perfume Promo Sparks Online Backlash"
-   },
-   "summary": {
-    "ar": "Ice Spice Perfume Promo Sparks Online Backlash",
-    "en": "Ice Spice Perfume Promo Sparks Online Backlash"
-   }
-  },
-  {
-   "id": "nyne9v8",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMElQYXFNNGZ1SU5aY2hNSEFEUnRkMUZ4TkVHbWNPdFBpQzFnNVluMEZuVHNUUW52R2tUZzFkMnNGVmFXX3FfQ3M4QUo0cEVRbG12dzR2OENCRU1DY09yQ0EzTTl5SHFLVUZpNEktMHRjdXdLR2loUGZZQWdRWXk1VFZKak05WWFYb3M1bDhyR0gydWVKRXBMd3lieUNaeWFTMDFRTm5Ma21qWlFjRWdMMVctem5HNWtsX2FZU1JHTmU0X1g3djlF?oc=5",
-   "source": "Lampoon Magazine",
-   "publishedAt": "2026-12-24T08:39:46.000Z",
-   "original": "Jil Sander Salt, a sea fragrance grown on land",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Jil Sander Salt, a sea fragrance grown on land",
-    "en": "Jil Sander Salt, a sea fragrance grown on land"
-   },
-   "summary": {
-    "ar": "Jil Sander Salt, a sea fragrance grown on land",
-    "en": "Jil Sander Salt, a sea fragrance grown on land"
-   }
-  },
-  {
-   "id": "nump3kq",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZV9SaFh6YThCeU5ENjlHdkJSVU9RYlQwVkk4ckVmUHo0ZkhWdFVFWXc1WnBjelRmQTR2UFpDQUtHM2VDTnB3TWtGdC1lQnRkQ2J6Ujc3RTZCa21RUmZUSEZGalJaTmFRRXQyV1RjV3gzTG9XYjVHSV9EbmtYWmFaTWthWGdWRkhpRlo0ek55NNIBlAFBVV95cUxOTnJEQ3ZxWjJBVmcyY3FvcXBuMmNQaDhORDVMbjZtNlhOVmxhWk0tbGowMVN4eHJMang0ZkhRMGc1b2FERkptTndGVGVHdGFkVTNjdXpJaWFfUDFIMHI0dkhBS1Z2WEdVcm9qekhNTmp1U2pfZjZ1aFFfSTJLYWJuenNqXzNtMUNZU0RVOVh6bWhqeFpR?oc=5",
-   "source": "Liverpool Echo",
-   "publishedAt": "2026-12-24T08:36:00.000Z",
-   "original": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'",
-    "en": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'"
-   },
-   "summary": {
-    "ar": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'",
-    "en": "Beauty lovers nab full size Limited edition Sol de Janeiro perfume for £12.50 that 'smells incredible'"
-   }
-  },
-  {
-   "id": "nsyw05k",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2tzOWZqQlk5V0YxeGxscjdlalA5UVlzNjFlUTF4RkFtSXpmbTQ3ZFhJb0FVdXFkYUhsWjVxWVJVSDZvb0prUW5FZW93X0pibjk5QXNMZnhfTThiT1MwMEZnT25lMGxNNXROVUlIUmZ1Xy1uRnVsQVg4STJWMmhubEFDbjRXX3RMdXRSalA5bUw4T1Y1OURCTG9R?oc=5",
-   "source": "The Guardian Nigeria News",
-   "publishedAt": "2026-12-24T08:11:10.000Z",
-   "original": "Inside Akintha Parfums, where African stories become scents",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Inside Akintha Parfums, where African stories become scents",
-    "en": "Inside Akintha Parfums, where African stories become scents"
-   },
-   "summary": {
-    "ar": "Inside Akintha Parfums, where African stories become scents",
-    "en": "Inside Akintha Parfums, where African stories become scents"
    }
   }
  ]
