@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T23:14:04.354Z",
+ "updatedAt": "2026-12-25T06:55:27.035Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-24T23:13:31.336Z",
+  "at": "2026-12-25T06:54:47.682Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9228,
+    "rate": 12.9551,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9228,
+  "rate": 12.9551,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 33053
+  "durationMs": 39369
  },
  "items": [
   {
@@ -8271,7 +8271,8 @@
    "name": "Abadi Opulent by Zimaya EDP 100ml Men",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/abadi-opulent-by-zimaya-edp-100ml-men-730.html"
   },
