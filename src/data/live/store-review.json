@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T15:57:47.996Z",
+ "updatedAt": "2026-12-25T21:34:16.095Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-25T15:57:12.873Z",
+  "at": "2026-12-25T21:33:44.575Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35149
+  "durationMs": 31545
  },
  "items": [
   {
@@ -1859,8 +1859,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/nebras-by-lattafa-pride-100ml-edp-women-156.html"
   },
