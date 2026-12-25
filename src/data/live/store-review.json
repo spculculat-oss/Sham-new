@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T06:55:27.035Z",
+ "updatedAt": "2026-12-25T15:57:47.996Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-25T06:54:47.682Z",
+  "at": "2026-12-25T15:57:12.873Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 39369
+  "durationMs": 35149
  },
  "items": [
   {
@@ -1826,8 +1826,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/shaheen-gold-by-lattafa-perfumes-unisex-100-ml-153.html"
   },
@@ -8595,7 +8594,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/vanilla-voyage-by-maison-asrar-100ml-edp-unisex-759.html"
   },
