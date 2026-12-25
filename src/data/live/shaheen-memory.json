@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T10:19:19.194Z",
+ "updatedAt": "2026-12-25T20:31:27.562Z",
  "entries": [
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "Ambroxan and ISO E Super work best for a citrus cologne to anchor the volatile top notes without altering the crisp profile, typically used at 1 to 3 percent of the total formula.",
+   "at": "2026-12-25T20:31:27.562Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "جفاف الجلد هو السبب الأساسي لتبخر العطر بسرعة لأن البشرة الرطبة بتمسك الريحة وتثبتها أحسن، وطبيعة جسمك الحرارية بتلعب دور كمان.\n\n### إزاي تزود الثبات\n1. **رطب بشرتك الأول:** حط كريم مرطب من\nغير ريحة أو فازلين خفيف على نقط الرش قبل ما تبخ العطر.\n2. **رش في الأماكن الصح:** ركز على نبض الجسم زي الرقبة، المعصمين، وخلف الودان.\n3. **رش على الهدوم:** الأقمشة زي القطن والصوف بتمسك الريحة لفترة أطول بكتير من الجلد.\n4. **ابعد عن الفرك:** ما تفركش معصمك ببعضه بعد الرش عشان ما تكسرش جزيئات العطر وتخليه يطير أسرع.\n\nتحب نقترح تركيز أعلى لعطرك الجاي عشان يعيش معاك أطول؟",
+   "at": "2026-12-25T20:31:27.562Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
    "question": "اقترح نوتات لعطر صيفي منعش للرجال",
@@ -69,26 +89,6 @@
    "style": "auto",
    "answer": "أهلاً بيك — طلبات الجملة والتجار ليها طريق خاص عندنا بعرض سعر مكتوب، مش أسعار المتجر العادية.\n\nسجّلت عندي: **100 زجاجة**.\n\n**عشان العرض يطلع دقيق، جهّز:**\n- المنتجات أو الطابع اللي عايزه\n- الكمية التقريبية لكل منتج\n- البلد والمدينة\n- هتبيعها في محل ولا أونلاين ولا للاستخدام\n\n**إزاي تطلب العرض:** افتح «مساعد شام للخدمات» واختار «محتاج عرض سعر جملة» — الطلب بيوصل الفريق ويردوا عليك بعرض مكتوب.\nأو ابعت التفاصيل على s.p.culculat@gmail.com وفي العنوان «[شام | الطلبات]».\n\n_أسعار الكميات بتتحدد في العرض الرسمي حسب الكمية والشحن — مش هقولك رقم في الشات مش متأكد منه._",
    "at": "2026-12-24T10:10:10.318Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "For a citrus cologne, Hedione or Ambroxan work best as fixatives. They extend the lifespan of volatile citrus notes without altering the bright, fresh character.\n\nUse them at a percentage of 1% to 3% of the total oil concentration.\n\n```sham-formula\n{\n  \"title\": \"Citrus Cologne Fixative Guide\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 15,\n  \"concentrationType\": \"edc\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 2,\n  \"macerationDays\": 14,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 60\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"ليمون\",\n      \"nameEn\": \"Lemon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"أمبروكسان\",\n      \"nameEn\": \"Ambroxan\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```\n\nI need to double-check this before I can treat it as settled.",
-   "at": "2026-12-24T10:10:10.318Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "جلتّك جافة أو طبيعة بشرتك بتشرب العطر بسرعة، والزيوت الطبيعية في الجلد هي اللي بتثبت الريحة.\n\nعلشان تثبّت العطر لأطول وقت:\n- رطّب جسمك بكريم مرطب من غير ريحة قبل ما ترش العطر.\n- رش على أماكن النبض زي الرقبة ومعصم الإيدين.\n- ابعد عن فرك المعصمين ببعض علشان ذرات العطر ما تتكسرش وتطير أسرع.\n- خزن العزاس في مكان ضلمة وبارد بعيد عن الشمس والحمام.\n\nعايز تركيبة عطرية تكون ثابتة أكتر ومركّزة معاك؟\n\nالمعلومة دي محتاجة مراجعة أكتر قبل ما أأكدها.",
-   "at": "2026-12-23T20:37:57.496Z",
    "hits": 0,
    "source": "probe"
   }
