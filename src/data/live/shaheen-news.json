@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T20:35:33.238Z",
- "nextUpdateAt": "2026-12-25T08:35:33.238Z",
+ "updatedAt": "2026-12-25T10:18:32.573Z",
+ "nextUpdateAt": "2026-12-25T22:18:32.573Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,7 +10,7 @@
  },
  "sources": [
   {
-   "name": "NewBeauty",
+   "name": "IndexBox",
    "count": 2
   },
   {
@@ -18,8 +18,28 @@
    "count": 2
   },
   {
+   "name": "Vietnam.vn",
+   "count": 2
+  },
+  {
    "name": "Daily Beirut",
    "count": 2
+  },
+  {
+   "name": "مجلة هي",
+   "count": 1
+  },
+  {
+   "name": "The Hype Magazine",
+   "count": 1
+  },
+  {
+   "name": "vijesti.me",
+   "count": 1
+  },
+  {
+   "name": "Harper's BAZAAR",
+   "count": 1
   },
   {
    "name": "Journal des Femmes",
@@ -34,11 +54,23 @@
    "count": 1
   },
   {
-   "name": "IndexBox",
+   "name": "THISDAYLIVE",
+   "count": 1
+  },
+  {
+   "name": "DD News",
+   "count": 1
+  },
+  {
+   "name": "Premium Beauty News",
    "count": 1
   },
   {
    "name": "Yahoo News Canada",
+   "count": 1
+  },
+  {
+   "name": "NewBeauty",
    "count": 1
   },
   {
@@ -50,15 +82,11 @@
    "count": 1
   },
   {
-   "name": "https://horticulture-abadie-pyrenees.com/",
-   "count": 1
-  },
-  {
-   "name": "Vietnam.vn",
-   "count": 1
-  },
-  {
    "name": "Brand Icon Image",
+   "count": 1
+  },
+  {
+   "name": "https://horticulture-abadie-pyrenees.com/",
    "count": 1
   },
   {
@@ -84,41 +112,99 @@
   {
    "name": "The Guardian Nigeria News",
    "count": 1
-  },
-  {
-   "name": "Hindustan Metro",
-   "count": 1
-  },
-  {
-   "name": "매일경제",
-   "count": 1
-  },
-  {
-   "name": "Maroc Hebdo",
-   "count": 1
-  },
-  {
-   "name": "Premier Construction News",
-   "count": 1
-  },
-  {
-   "name": "FLAUNT",
-   "count": 1
-  },
-  {
-   "name": "Essence",
-   "count": 1
-  },
-  {
-   "name": "Monocle",
-   "count": 1
-  },
-  {
-   "name": "مجلة هي",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1xx5qx4",
+   "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxQY0tocW1jbl9PTHdGNnd2NEw5Rlhsd0ZvS2RnM0xpTVJBLWNWTnhadWZmQkxoYmFCNWlVcjhlX1RhZDRtZmRWWHkxU3VtSFhjTlk2T3UwYWJ0REZhS2RqMmZ4Wi1ZRVVlTkxNbi1pQ1BKazRWZUxNbTVpbXNuaDNTUjdZZjE4blM0d3BTU0x5VFlpSGNJdkoxMkFoOUxLOEp6eXU1OUFxdV9VREJleHc5RUlIenp2V0dfT2lZZ2ZWSE9hSnVFYnpUMTg4RFhRMDhFSG02OFdvel95dU83dHpCMTdfdmNlNFN4UVJGT3NROVNrZ3hfMXRuNVQtSmtiS291RHc2MW9mRDY4ZWtpakY5NDdXNDhXRGYyam5hX2QxeGJnSlNVdFRxYmpuWnB6V1NFMFVYdlVGMGJRRFU3cXBHTU1kaWNlWDBUcXN3Ynkwa0ZUMjUxZlp2NGNtMjRhS21BVTdWTFF5S2d4WGdkR2pYejFEYllzVGExQko2NFYxQ2xVT21ILVZNelRtMDBXcnVoeEw4NGlCazBtd29lcVhEWExtWXFhN3ZaakIxa2VqaWlpNDlHdndWYXhfWW5FNmdMVktMV1ZCbXNwcnRwbGV3X0xHWEdxZTdmUkk2eHNfVUdXZE13LWFiS3RyMjUtdzV6ZXBFbGpnZTdibHRoRC16MGxrSnN6eFZhNzY1eVFHZ1p0cFhIUnZnNER2dldqUHBaYmtFX1FrVTBKcDVUS3Y5VWZYd3loU2lNcGpJUktYWUI3bnlGc2t0VEFyc3Z0RTIwV3FBa2hRUGFXcGFWX1R3OVZWaHdSRnVhelNOUGpJOG9rWXUyWHFNaTl5b1p2WE4xOXhWNHI5bjlDSVpZNWk4UnVEczZwa3pfTV9MYkM4ZV9FYkxzNVRqci1SQQ?oc=5",
+   "source": "مجلة هي",
+   "publishedAt": "2026-12-25T09:29:47.000Z",
+   "original": "6 عطور نسائية فاخرة تسحر الحواس في مناسبات نهاية العام وتترك أثراً لا يُنسى",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "6 عطور نسائية فاخرة تسحر الحواس في مناسبات نهاية العام وتترك أثراً لا يُنسى",
+    "en": "6 عطور نسائية فاخرة تسحر الحواس في مناسبات نهاية العام وتترك أثراً لا يُنسى"
+   },
+   "summary": {
+    "ar": "6 عطور نسائية فاخرة تسحر الحواس في مناسبات نهاية العام وتترك أثراً لا يُنسى",
+    "en": "6 عطور نسائية فاخرة تسحر الحواس في مناسبات نهاية العام وتترك أثراً لا يُنسى"
+   }
+  },
+  {
+   "id": "ncws3y4",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVjJBa0ZxVmJCU1hhTnByTkhIZTRZUUE2bkwtX1lEakFGdnNYMDI0cnJlZEhFYVdNY3Fob21vMEtmYmQxVHJ4YTQydm9XNVQtektCU2tUODctbVlvYUNQQXAwYzdCdU1aVEQzQUpqTEdpYi1GT1dpQjgwTks1NUVlQkZIME12b2hnNHlEbGtld0NjZUJGZXhkSlk0dlUtN3Rqc05tcUhFZHJ2NkVvOWV1dndYOU5tQ0FwZ1hNTkZIRGlLWHhraVRTaWtCdHFqLWJk?oc=5",
+   "source": "The Hype Magazine",
+   "publishedAt": "2026-12-25T07:31:05.000Z",
+   "original": "Scarlett Privé Introduces KALA, a Quentin Bisch Fragrance Trio Rooted in Indonesian Heritage",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Scarlett Privé Introduces KALA, a Quentin Bisch Fragrance Trio Rooted in Indonesian Heritage",
+    "en": "Scarlett Privé Introduces KALA, a Quentin Bisch Fragrance Trio Rooted in Indonesian Heritage"
+   },
+   "summary": {
+    "ar": "Scarlett Privé Introduces KALA, a Quentin Bisch Fragrance Trio Rooted in Indonesian Heritage",
+    "en": "Scarlett Privé Introduces KALA, a Quentin Bisch Fragrance Trio Rooted in Indonesian Heritage"
+   }
+  },
+  {
+   "id": "n1kqhdxp",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhVaXFDaHBGZ05XcG5RUkZBeFdsZWFXX3RGMzh3QTREYVFSdTJpYVBlMEtxRHFFb09sQmp4NjZiNGI2ekNzaVFjUlRTU3BuRlN2SWlfR2xZSl9DcDVCdVpXaVN3MUNtblBFTDlCcGphTzZ5d3Vxc2ExRXhZMGNqRVVTdjV2VmlKNVkwcENhU21aLUR2UmFsQWo0b3BHUnNOcXNDME44VjJzdWFJalNZ0gGOAUFVX3lxTFBnRmRqdmdBam5ILUIydUFCUlBldHN4SWlQSGIwZTdQTE1uR3huRFd6VWo0TTJncGxLVkJtbXM1T1hrSXNBWDVsR0xtUU1ZT2FZejBXWkwyVy1pb3RSZTJmOFl3ejhNSjBoRThFcDduSHMzM2N2bTR6Y0NLT0ZZXzVnbGFiTlQxbldEbTM2a0E?oc=5",
+   "source": "vijesti.me",
+   "publishedAt": "2026-12-25T07:04:49.000Z",
+   "original": "What do the best perfumes in the world smell like?",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "What do the best perfumes in the world smell like?",
+    "en": "What do the best perfumes in the world smell like?"
+   },
+   "summary": {
+    "ar": "What do the best perfumes in the world smell like?",
+    "en": "What do the best perfumes in the world smell like?"
+   }
+  },
+  {
+   "id": "n1nbr1fz",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMElxMjJla3d1TkpuelBTQzhERmIyR244ZnU5UTQ1ZFZmczh4dkdlMEhFbXRkY0R4ZF9nUXB5SXFJZ3JEOVJ2UFpjaWk4b05zNlZDTEs5VHBPUDdCcVhKOE1WeWxTUnA3cWg5ejVIUVFDRDRtX1l3NmN5bG5jRlhoa0x1TERWYXlJSTM5WXF2Sk91dXB3?oc=5",
+   "source": "Harper's BAZAAR",
+   "publishedAt": "2026-12-25T07:01:56.000Z",
+   "original": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla",
+    "en": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla"
+   },
+   "summary": {
+    "ar": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla",
+    "en": "Meet 2027's biggest fragrance trends, from sunkissed florals to boozy, sophisticated vanilla"
+   }
+  },
+  {
+   "id": "n14d6qbd",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLVFUT01Lb25HT3M2Qm44Wm0wejRPb0R1N3AtRGp2bTJmRDRPSHZNUkotSkxGU0pqQ0pvcl81U0J6NHJsckt1VkRreVRBRHZGNWVqQlhfMWRFRk1MTm9XbVNBeWxPbm05YW9Yc0ZaRHpGa09vNGJOeEZaa05zQTZ6SnJsVUtuS1NUQklmQWhvMUMyazB5QVZkWU5FYXIyMDdPTzdLR0U3X0hsRmhWaG5Zd2gxM0hTLVRvblNmMEczbDFXblE4MlNkWkRvSjE4QmhXeUE?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-24T20:21:16.000Z",
+   "original": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights",
+    "en": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights"
+   },
+   "summary": {
+    "ar": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights",
+    "en": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights"
+   }
+  },
   {
    "id": "nqgbhl2",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVmpuSGtrZjR1ZHVRcVI4VWNuRWdXLTE0b2RhWU1Hck53RWxOLWlPOENrOFlOZGxNTjJ0T3NDb3ZYZGZiT1JXU3dNTlNudUdXSjVCdTlRbENCdmdBNWpiWUc4dzlfOVlGLThCRjh1bGFfTVpSXzdjazZOaGl1YXRNaktoZGhWTDVQaGcwQUlETmV5aWFEbFozdHNFb2pEWXpmSXByRU0tTGFqVlZBUmVPdzY2RHRIN2NETlN3ODdrc3NQOENMcUt1RDB6bW5pbWhjN0dmX3lfOFZUTGFXRzVDV2FvX1hEZUlBcm8yaUR2M1pQMWgzRERmejhMQ0xIcmJWY0E?oc=5",
@@ -174,6 +260,24 @@
    }
   },
   {
+   "id": "nawxsuv",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTFZzM25YQlkzVnJaWDk2WVMtUExBN0Z0WTc1dlFsM012RXZlMUtUZnlnSWVGVWZNUmVaSDhqaUt2bGVJdTJxdXBuWlVKT0REZkdkdmNKTHhVaklONzVRc3lTTERFTkc2bWk0ODU0ekVIV3JidEZnMlo4bGpidXQ3eGF5WTM1OW9wX0p5M3Bweng0amNoSXlISE91c0ZQNmtKalEwYU9xeTB2Y3RxV2dEZXJvOExRTUdEN0E5RG1WUkZtdw?oc=5",
+   "source": "THISDAYLIVE",
+   "publishedAt": "2026-12-24T18:59:01.000Z",
+   "original": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents",
+    "en": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents"
+   },
+   "summary": {
+    "ar": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents",
+    "en": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents"
+   }
+  },
+  {
    "id": "nqxh9q",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9XcVE3V3BmTkR5WC0yNTQ1QS1FZU9fV1ZqbktscFF2eV9iVXgxbUJNMmtNM21lX2VLNU1hNGdHbTVOc1VyTXpGS19JaHNjTkRaSjRjVVRBcTE2ZDRLWFZJdFN4M3B3R0Q4YmJoTlBGR2F6WlFMZmh4WjNmNGkzTHlQdEtzRXhNNjB1Z2tLU1N3U1hQRW5uLW9tOEp2NkJMcE95OUhkdFJFVXpyN2JpN3lqTTRUVGI4VjMybA?oc=5",
    "source": "IndexBox",
@@ -189,6 +293,42 @@
    "summary": {
     "ar": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035",
     "en": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035"
+   }
+  },
+  {
+   "id": "n1qaew4o",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdVliNHFaR2F5ZEkwM2YtQzVYUm9WUHdJREpwQmtfRVhMaXEtR2t6YmNDTDZaSVN1RERWb1RlcHU5YmR4MVRHam0xZ2VidE9hV0hMUTJCVjBYNkpoLTFMR1NpT1dZNndIVGRkN2xoemprRnAwODNabnRQQ3VtUWpvbFFtRFdmVHc3cWZTMlNqa2ZZZ1o1YThodElBS1lsNUJLYUQ2dWFZbkZrOTFsX3JObVhzUXpfc240Y1ROaV9mNWdSUWpvY1RPLVhEeGgtMUNJeVRfZmZJYXdRWU43?oc=5",
+   "source": "DD News",
+   "publishedAt": "2026-12-24T18:44:54.000Z",
+   "original": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal",
+    "en": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal"
+   },
+   "summary": {
+    "ar": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal",
+    "en": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal"
+   }
+  },
+  {
+   "id": "n71vamd",
+   "url": "https://www.premiumbeautynews.com/fr/46-000-parfums-contrefaits-saisis,28745",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-12-24T18:11:13.000Z",
+   "original": "46.000 parfums contrefaits saisis dans une usine clandestine en Seine-Saint-Denis",
+   "lang": "en",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "46.000 parfums contrefaits saisis dans une usine clandestine en Seine-Saint-Denis",
+    "en": "46.000 parfums contrefaits saisis dans une usine clandestine en Seine-Saint-Denis"
+   },
+   "summary": {
+    "ar": "Les services des douanes ont annoncé mardi 23 décembre avoir découvert au début du mois, au Blanc-Mesnil en banlieue parisienne, un site de clandestin de fabrication de faux parfums où ils ont notamment saisi plus de 46.000 flacons de contrefaçons. L'Office national antifraude (Onaf), un service de la Douane et des Finances publiques, a mené le 1er décembre une opération qui a \"permis le démantèlement d'une organisation structurée spécialisée dans la fabrication et la commercialisation de... - B",
+    "en": "Les services des douanes ont annoncé mardi 23 décembre avoir découvert au début du mois, au Blanc-Mesnil en banlieue parisienne, un site de clandestin de fabrication de faux parfums où ils ont notamment saisi plus de 46.000 flacons de contrefaçons. L'Office national antifraude (Onaf), un service de la Douane et des Finances publiques, a mené le 1er décembre une opération qui a \"permis le démantèlement d'une organisation structurée spécialisée dans la fabrication et la commercialisation de... - B"
    }
   },
   {
@@ -282,21 +422,21 @@
    }
   },
   {
-   "id": "n3z1qnp",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NHVCcVI4UGxfNFg3UUlpX3NkTVRZRW1MMTYtZ05uZWpjVl9WMUh3U3NBLVdRMkNlUTdVQmdyRVVRajQ0MW1uTzlxY3BvSzJ1YjJRNlNXbTVFdnUtVWpVR1FGNkpnd2Q5eHBzVnJn?oc=5",
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "publishedAt": "2026-12-24T13:06:31.000Z",
-   "original": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-   "lang": "fr",
-   "category": "industry",
+   "id": "nnqc3fo",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORTJWbkt5UGhFQThwZkR2enQxMmlZSUJhZjBBS0RsVmdjVTZ4UGc5YWNqbTZ5S2xjUi0wSVotTENkSzdVbUVjbk9Wbm1QcXRQbUVvSGZLV00wdFY4elJEY0lvRUVzNGhRbFpfZUNCNDhidWlid0YtNGtTUzdmY21ndlAzTGdtWW82RnlGZFBJNTJIRzNZM2Q0NU5LdUpwQkQwUEFmTll2WGtGVzVSbm05ZGRuX2RmSHpnVWtweE53ZEhBZFp0SkpSR2VQcU1QMGIxOU9SaVhuOFczeGZlWmJRN1pfTGNfUnBKOFdmUA?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-24T13:29:29.000Z",
+   "original": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
+   "lang": "ar",
+   "category": "culture",
    "importance": 2,
    "title": {
-    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
+    "ar": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
+    "en": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027."
    },
    "summary": {
-    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
+    "ar": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
+    "en": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027."
    }
   },
   {
@@ -333,6 +473,24 @@
    "summary": {
     "ar": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards",
     "en": "Akintha Parfums Wins Double Honours at 2026 Seinde Signature Perfume Awards"
+   }
+  },
+  {
+   "id": "n3z1qnp",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NHVCcVI4UGxfNFg3UUlpX3NkTVRZRW1MMTYtZ05uZWpjVl9WMUh3U3NBLVdRMkNlUTdVQmdyRVVRajQ0MW1uTzlxY3BvSzJ1YjJRNlNXbTVFdnUtVWpVR1FGNkpnd2Q5eHBzVnJn?oc=5",
+   "source": "https://horticulture-abadie-pyrenees.com/",
+   "publishedAt": "2026-12-24T13:06:31.000Z",
+   "original": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
+    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
+   },
+   "summary": {
+    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
+    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
    }
   },
   {
@@ -495,168 +653,6 @@
    "summary": {
     "ar": "Inside Akintha Parfums, where African stories become scents",
     "en": "Inside Akintha Parfums, where African stories become scents"
-   }
-  },
-  {
-   "id": "n1k1fr76",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakVtN3BJT0pGcEpuODlldEt3THdhYlM1QloyRzE1bjJFN2szYUo5Ymk1QlVqX2hzZkZ0Q2RJaE5xdjhOcmQtZ3pwMG9RSkl1bk91YXliR1ctejctOWVST3M0OE1ucUMtUzNBc016dG5xamVHallPODBBWXgwdmZ2dWxHLU1hTndzV3ZOUnQzeHVud0F1eXBmaHpaWTBRT1lEcTZxeW14bmVaTDlHX0VGTGxrZm9jRjRNRTQtSW5SQmJQT2M?oc=5",
-   "source": "Hindustan Metro",
-   "publishedAt": "2026-12-24T07:41:13.000Z",
-   "original": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions",
-    "en": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions"
-   },
-   "summary": {
-    "ar": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions",
-    "en": "Zylith Perfumes: How Maann Sethi is Building an Indian Luxury Fragrance House with Global Ambitions"
-   }
-  },
-  {
-   "id": "njycqai",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UaVA3X2hSd3Jtc3NwaTZOTGx5bUR5R0tvdW0yMWtWcXFCUGltM0k0T1ZXN1FaVUdxYTVJMDdtZWdxaU9KbmVNdTAtc2RjQ05KWVNB?oc=5",
-   "source": "매일경제",
-   "publishedAt": "2026-12-24T02:12:22.000Z",
-   "original": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle",
-    "en": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle"
-   },
-   "summary": {
-    "ar": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle",
-    "en": "Niche Perfumes Sell Despite Prices of Hundreds of Thousands of Won per Bottle"
-   }
-  },
-  {
-   "id": "n1c39z67",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0xCQ3NSZzVKNGdxeTRDUTZYdzVsTXBmVUc3VlpPUzI1dW44NnhBOUlQV2NVYnpfX3F1OVFWVWhVcXJiOWFDTXFYS09vTGJsN19nMVpSOUQ2UUZEVmdBS2lOcUF0bmdsSk5RN1dpWXQ5WnJNRU5YN3EtZlNVcnhPMzRjYVB0UERSeFQyRWZKc29nSUtfMDdKR3hKc3M3SVlOOUFUcEczTUlNTDhYdjVwdzloNHBFNVdGSm5n?oc=5",
-   "source": "Maroc Hebdo",
-   "publishedAt": "2026-12-24T00:27:00.000Z",
-   "original": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée",
-   "lang": "fr",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée",
-    "en": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée"
-   },
-   "summary": {
-    "ar": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée",
-    "en": "POLLEN se lance sur le marché des fragrances d’intérieur avec une signature raffinée"
-   }
-  },
-  {
-   "id": "nkjhfzw",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV2VjZmlNdWtfR1htUVo0UkZjNE5kb0pXQkZJR08zUkwydmFHWlZMVFNJX1JWV2ZLN0ljWWpDMGsyc2drRlZDOHVzVC1FbWRTWDdraUJJSUpNQ1lmMTBEQmpqMWRha1B2UXJtazVzZzJjeFVpNDB5aWszTS1Md0RHd3RLRE5URzF6R1VUZ3hzMUhXM0RHQ01pVDVOeHZmNF9iSXd6QnpMU1B0T0llWThYRmlxZUVEdlNWRExDY2Y0ZHRXT0VTX0FFUzM2Mkh5eVp1bjNBVE9DVWZtT3hoc0hjY1RxdnFxMVFTblF5aWtzcUFBMzNIbWdr?oc=5",
-   "source": "Premier Construction News",
-   "publishedAt": "2026-12-23T23:04:28.000Z",
-   "original": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
-    "en": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities"
-   },
-   "summary": {
-    "ar": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities",
-    "en": "MAISON 21G, The Global Scent Couturier, Redefines Luxury Hospitality with Bespoke Fragrances and Sustainable Amenities"
-   }
-  },
-  {
-   "id": "n18611fk",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkTU1BRmVtYlZYRUdJcDBDVWFUQ3BleGdvNTlYV0pacGpQcHBsQk83VS1kRUVWcV9XNjFsNGFxVUViTHIxUXdhSXU1RU5Kd3FJNjUxb3F0TjU0VEtLTmJRbHVNR2Rtejc4dmdtVGd4U243eDQ?oc=5",
-   "source": "NewBeauty",
-   "publishedAt": "2026-12-23T22:03:04.000Z",
-   "original": "Video: Revlon's Amber Garrison Talks Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Video: Revlon's Amber Garrison Talks Fragrance",
-    "en": "Video: Revlon's Amber Garrison Talks Fragrance"
-   },
-   "summary": {
-    "ar": "Video: Revlon's Amber Garrison Talks Fragrance",
-    "en": "Video: Revlon's Amber Garrison Talks Fragrance"
-   }
-  },
-  {
-   "id": "n2rmcrf",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHUxOVVIWFp3dllOX3RrWnlTYnBteExZRHNwV1Fscjk1R3c3cDFFMGt4bHFrQU00N3lzUEtXZEpRQzZxY1BPcWVyeEVfZ2ZZVE1keDZfU1c3QkJna1gwN2lWZXkwbHk1cC1mcDMwOEliNkplU3F1aFdYRm95VE93emhoSlhkT2Iya3duSHVvamdzcDRtSUI1cnVYN1g0QlBrMy1n?oc=5",
-   "source": "FLAUNT",
-   "publishedAt": "2026-12-23T21:51:36.000Z",
-   "original": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare",
-    "en": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare"
-   },
-   "summary": {
-    "ar": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare",
-    "en": "Your Perfume Deserves a Quiet Background: The Case for Scent-Free Haircare"
-   }
-  },
-  {
-   "id": "n17isybi",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WllsYUZPc0dRXzctWXROZlhvYmtQMThGcU9lOFlSZldnNE1ERWltY0t3NXdjXzRhVjljSlJoMms5YWN2N2luVjlUVEdUc2pRc1M4TmFCck16OGRLazZUMmZR?oc=5",
-   "source": "Essence",
-   "publishedAt": "2026-12-23T21:44:17.000Z",
-   "original": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like",
-    "en": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like"
-   },
-   "summary": {
-    "ar": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like",
-    "en": "'RHONY' Star Sai De Silva On Bottling Her Mom’s Memory, Being A Fragrance 'Snob’ And What NYC Smells Like"
-   }
-  },
-  {
-   "id": "n105mq2a",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEtmNnp5N2oxY0JmQk0tdTR4YkpGX2doM3VULTgxeFI3VEl0NXJ0Y0dzSF9EU2VTWktOODdsVkxfbnN0aVA2XzFhNGVMVC1YaTl1T1FDQ2lWZHVILVg0OXZKd05PLWdManRjQnFxVWVYYjhpM2FTZy1xSjJEWWU0MS0tdVNtdw?oc=5",
-   "source": "Monocle",
-   "publishedAt": "2026-12-23T20:11:00.000Z",
-   "original": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels",
-    "en": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels"
-   },
-   "summary": {
-    "ar": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels",
-    "en": "Lasting impressions: Meet Lourenço Lucena, the Lisbon perfumer creating signature scents for hotels"
-   }
-  },
-  {
-   "id": "n1yrshmz",
-   "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxQVjJFMXVsYWtsUjZDaG00aXdkUDhmdjBEcFJMeWczdzB0MFE1ejZMSkItSTQ4WmlObjBIcUQ2Nmg5SXhOdG9mNTVvQ2hGZ0dNWjBlNG94c2JINXI5N1J6T1VyUVdnaTVvZW1yeEVPbTdseEE2WXFDRnIxSHpwc0xYWXBhbl94UzgzdEZicmd4Qm4tZ3ZtaHBQUzh5Q09tV2pWSDh3S2dCdFo1X3ctbjFZWEotS0dGOTZxNUFjZ2k5ZUs1U2NnZjVwWi1VZEFZVHBrcVdkQW9HRXBUS1h0RWlta2J2R3JWWGZkMjBKZGpvSVdRRFBpQ0o5QWxFZHRlSS03QmpwMUlyRlFvTUN1OV9FSFNkNFhZOXZRX1laU0YyWUliajZScGl0ZzJTaGVvRVZuQzVSVjZwa2JIaThTQlJTUS1faG5YWEh3b2VuV0c0ekFaVjZtYmR6V3lCTnpvbGVtNGRiMVk1Z1J4amtsLXY2UUI2c3dEbWxyNVp5RjhrY29vQkZ4ZGYzeDdMeHlIQ3FhYmVIMXc5QlBONV91eE5mdEVxSkQyVkpJc0d5VVdqYktsd2E0WDNzV185c215WGhXTG8tdTV2d2k5OF9NV1JVdVpNQzhTa2JqQXVrRGlXUGwyQk9DUHY5TDhldno4Y2pvS3NIVjhWd0RoRkZpY0wzUjlWaG85Z0MtWUNRNTdHUEdseTUxbW9tUWlxWTJvdDVzcmVIUklXd1N0LWk3UEF5WWZTNHNEbmdTejE1NXBMQ3YtWnFvNzJhdEtyV2hhOW5TNTBXT0F2VEtSNW5DWUtCQVo1TXlxeHJFbDhmVkxpUVVRZnBrMFhSLU0xNXVXejBVbHdSNlR1TGgwM0tYeXFPdno2T1RRSTZBT0UyMkJOTlJZMTVhM3NJ?oc=5",
-   "source": "مجلة هي",
-   "publishedAt": "2026-12-23T20:10:47.000Z",
-   "original": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم",
-    "en": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم"
-   },
-   "summary": {
-    "ar": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم",
-    "en": "توقيعات عطرية من الشغف والجاذبية... إصدارات جديدة من العطور تلائم هذا الموسم"
    }
   }
  ]
