@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T09:05:29.659Z",
+ "updatedAt": "2026-12-26T16:38:26.122Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-26T09:04:55.600Z",
+  "at": "2026-12-26T16:37:51.539Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 34087
+  "durationMs": 34615
  },
  "items": [
   {
@@ -9488,7 +9488,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/glacier-gold-by-maison-alhambra-100ml-edp-839.html"
   },
