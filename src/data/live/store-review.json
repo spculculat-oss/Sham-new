@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T21:34:16.095Z",
+ "updatedAt": "2026-12-26T02:37:33.571Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-25T21:33:44.575Z",
+  "at": "2026-12-26T02:37:03.928Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9551,
+    "rate": 12.9616,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.9551,
+  "rate": 12.9616,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 31545
+  "durationMs": 29665
  },
  "items": [
   {
@@ -8903,7 +8903,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/armaf-club-de-nuit-iconic-105ml-edp-men-787.html"
   },
