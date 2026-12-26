@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T20:30:47.931Z",
- "nextUpdateAt": "2026-12-26T08:30:47.931Z",
+ "updatedAt": "2026-12-26T09:46:22.663Z",
+ "nextUpdateAt": "2026-12-26T21:46:22.663Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,35 +10,87 @@
  },
  "sources": [
   {
-   "name": "Vietnam.vn",
-   "count": 3
+   "name": "اوان مصر",
+   "count": 2
   },
   {
-   "name": "CaFleureBon",
-   "count": 2
+   "name": "https://www.youlyou.com/",
+   "count": 1
+  },
+  {
+   "name": "فيتو",
+   "count": 1
+  },
+  {
+   "name": "الوكالة الوطنية العراقية للأنباء| نينا",
+   "count": 1
+  },
+  {
+   "name": "Stylist",
+   "count": 1
+  },
+  {
+   "name": "| جريدة الشروق التونسية",
+   "count": 1
+  },
+  {
+   "name": "مبتدا",
+   "count": 1
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 1
+  },
+  {
+   "name": "Totally The Bomb",
+   "count": 1
   },
   {
    "name": "IndexBox",
-   "count": 2
+   "count": 1
+  },
+  {
+   "name": "The Union Star",
+   "count": 1
+  },
+  {
+   "name": "Her World Singapore",
+   "count": 1
+  },
+  {
+   "name": "Yahoo",
+   "count": 1
+  },
+  {
+   "name": "بوابة الوفد الإلكترونية",
+   "count": 1
+  },
+  {
+   "name": "الحق والضلال",
+   "count": 1
   },
   {
    "name": "조선일보",
    "count": 1
   },
   {
-   "name": "صدى البلد",
+   "name": "Inc42",
    "count": 1
   },
   {
-   "name": "قناة صدى البلد",
-   "count": 1
-  },
-  {
-   "name": "إقرأ نيوز",
+   "name": "Masrawy",
    "count": 1
   },
   {
    "name": "الإمارات اليوم",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "إقرأ نيوز",
    "count": 1
   },
   {
@@ -72,49 +124,261 @@
   {
    "name": "Who What Wear",
    "count": 1
-  },
-  {
-   "name": "Journal des Femmes",
-   "count": 1
-  },
-  {
-   "name": "TyN Magazine",
-   "count": 1
-  },
-  {
-   "name": "THISDAYLIVE",
-   "count": 1
-  },
-  {
-   "name": "DD News",
-   "count": 1
-  },
-  {
-   "name": "Premium Beauty News",
-   "count": 1
-  },
-  {
-   "name": "Yahoo News Canada",
-   "count": 1
-  },
-  {
-   "name": "NewBeauty",
-   "count": 1
-  },
-  {
-   "name": "ChemAnalyst",
-   "count": 1
-  },
-  {
-   "name": "Actu.fr",
-   "count": 1
-  },
-  {
-   "name": "Grazia",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n4d9kil",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DZnR4VUI2Qk5XRk91cTRZZVZiOHV1eU54QldacF9fR0RjZDJoOW9uZmQ5ck1Yc0w4WW0zV2V6TU55VGVp?oc=5",
+   "source": "https://www.youlyou.com/",
+   "publishedAt": "2026-12-26T09:38:34.000Z",
+   "original": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم",
+    "en": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم"
+   },
+   "summary": {
+    "ar": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم",
+    "en": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم"
+   }
+  },
+  {
+   "id": "n2pvb0e",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZU2llOUpsQUpQeWNHbTlvODBjM0EtWWxVMlpyWTBhbkpfRjVfTUZYSDdxUlZIWC01NnFqdVVLQWVrTTdUVTlz?oc=5",
+   "source": "فيتو",
+   "publishedAt": "2026-12-26T08:35:00.000Z",
+   "original": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر",
+    "en": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر"
+   },
+   "summary": {
+    "ar": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر",
+    "en": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر"
+   }
+  },
+  {
+   "id": "nx6lh64",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2T3dZUlNUVTJpUUUya1RMRUdmTGl6NUV4akhTSWZlbVBjRVBsSDZwY1ItUEtLeHlmTENZaG9GWFJtU3YxQjJwSDJMc2xGZkEzM3VsQlcyLXRlOC15SkJXa184MA?oc=5",
+   "source": "الوكالة الوطنية العراقية للأنباء| نينا",
+   "publishedAt": "2026-12-26T07:33:31.000Z",
+   "original": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي",
+    "en": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي"
+   },
+   "summary": {
+    "ar": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي",
+    "en": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي"
+   }
+  },
+  {
+   "id": "n2yea27",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDF5LUtXLVdCdjdURUhwaXVvVTlRX1pGa3BYYzZVQ3pYMDJSUUQ5UkNhd2MtLVAydmxlcFpfWWN5aG1ySEh0amJTQW9GMEVVLWNqODdGUUt1VEg0Z0ktX3NUSklXaEN5cFBzUnRiQjR4bkpENE1zT1NPQ09WbTlzdWtlSQ?oc=5",
+   "source": "Stylist",
+   "publishedAt": "2026-12-26T07:00:31.000Z",
+   "original": "Byredo Mojave Ghost review: my most complimented skin scent",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Byredo Mojave Ghost review: my most complimented skin scent",
+    "en": "Byredo Mojave Ghost review: my most complimented skin scent"
+   },
+   "summary": {
+    "ar": "Byredo Mojave Ghost review: my most complimented skin scent",
+    "en": "Byredo Mojave Ghost review: my most complimented skin scent"
+   }
+  },
+  {
+   "id": "njo5zpz",
+   "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOZkpzQVVrTlY1LUsxUS1laU1rcWNPRlhVSFFQSFBja1lXcm85cVI4SEZxZ3lHOWNoQXVGQjNON0RRNDltbHRrRDNmbnZ6LUZPaXhaNW9nZG5xOW9UMWRhYWJaeHdaYm9QWEFCMnE4OWpMN2ZmcThwcWdKZGtOa0NHbUUtaG9EUm1YU3V5NkJwTDYzWE9LWVByWGQxYUVBU1JxVUlBTkFwU1hjUzZfTWtKdjVCNnRpWjdKTGdDSlNGVktqZDBpVzZYdF9pNmt1SU94SjZ2NWdNZE9fQm5CeENKRmZNdTFaR2RQMWwzUTlqS0JVQmNKWXpPSFJIam0tdGV1SW5QWll3bnc2WkNVaWtvTE1STUh1a1VZcGFfN3FHMDBIU0dDZmZMZkFYS0JtY1NNUFNBTWwyYUNPa21QQlB3NWxFaXZPVTFHWWsyNmZQYU9ZRXI5eGF6V3ZEMVBRbVROa1NuRXc3eTRESjdLeW43SEVQT3BTajBQdEd3elA3Rm9ROGwzcVRqM2UwNEtNM3QxMGN0TzJIVjFGRUVIbEJQdWJLaW1tNkxOUnBmd1ZfSmMwdnRKR1ZLWV96Um11Z1BPOXB5cnF4UmxqVjhmRWswZk1GYw?oc=5",
+   "source": "| جريدة الشروق التونسية",
+   "publishedAt": "2026-12-26T06:14:26.000Z",
+   "original": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي",
+    "en": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي"
+   },
+   "summary": {
+    "ar": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي",
+    "en": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي"
+   }
+  },
+  {
+   "id": "n1x9wgk9",
+   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQbnJFZzFtOUhIYTBoR1NIVFl0TnU5SU15cDdpSmp3WUlUcVdDcHAyQmlaT1ZoWVZSa0lHU1F3WTJYcGp3cEJzUkFkdnAzWTMzVlZRV3FaYzNlQmx1a0VFWGFaUy1FSjE3NGVTUGZOUUJQVl9GSFVycUZ0ZGtwdHczeldGYjFlcjR5cGEzMTFCV0Z4V0xNd0ZJRUt4U3FVSW8tRlJQWjRBRHFhNS1QQnVaU1lPWmRmcjc0dFkwVDZQY2VLMGdQMTBFdFFCNjg4Z0JCcWhBTDF5LWxJMnotcjNnMHZkVnVRTC1Fc0kyV0hVajBUdUpxUjMzT1NvVktyRWdVMnZqY3kyVGl3X0l5VFNxQzF3ZXotX0I0emR2d0F0YWFGV20waXkwRWI2STZURUNobVpFRWktb0Q2UjQ0STBhOWFySkM2cFVaUkZ0YXdQSVNoUjFKM1FqS1N5ZzhfZlNTSk1zSE9leklISWNieDlucGxEeDVoOWpaRWxpd1pqWDBRbDI2MzctX0twRU1ldzU5Z053TWQtU2MwVVF1S2hESnJn?oc=5",
+   "source": "مبتدا",
+   "publishedAt": "2026-12-26T05:46:14.000Z",
+   "original": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش",
+    "en": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش"
+   },
+   "summary": {
+    "ar": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش",
+    "en": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش"
+   }
+  },
+  {
+   "id": "nim5gru",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaFp5dG84Z05jWVBBZW1qRFJ2U1oyc0ZJQmJqRWR2OUJJSnA3enV0MlpKVjU3bnBYWDdxd1hjcTMxUjdJM2VpU0ZNZHhyd3A0UEV6cTRqRUd1NlBoXzlyT2tUb3U4YnpBa1dNcnhVZ2lHeTA?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-26T05:05:59.000Z",
+   "original": "إنتاج خشب العود خلال ذروة موسم تيت.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "إنتاج خشب العود خلال ذروة موسم تيت.",
+    "en": "إنتاج خشب العود خلال ذروة موسم تيت."
+   },
+   "summary": {
+    "ar": "إنتاج خشب العود خلال ذروة موسم تيت.",
+    "en": "إنتاج خشب العود خلال ذروة موسم تيت."
+   }
+  },
+  {
+   "id": "n1n2vmsb",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nQjl5cGdFdGtuZEZLNFp4ck90ZzdZY2d1allmRWJmS3liZHl0emQ5UnpFaU9aSDRnLWNCYngwRFRHNC05OG9fS1JrYV9NS1VNVk1HNjN3d09RaDZUbmJSNWRGeWRLSHRXS1hN?oc=5",
+   "source": "Totally The Bomb",
+   "publishedAt": "2026-12-26T01:32:45.000Z",
+   "original": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3",
+    "en": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3"
+   },
+   "summary": {
+    "ar": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3",
+    "en": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3"
+   }
+  },
+  {
+   "id": "n1l1wvfs",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSnVDUDdBQklnUnNkOGlEVEZuTTNua0l0bUNfajUtTkVva1BUX0xqb2tZZnkzTUY3VkFXbE1zbEVKQWJGWW9oRHdOVVEycnZxTEZNMTVkRnhuSU1wM3JESVFLdmU1QUF2UkNXSUZ3aGZRYVQyQUhHV2FCYVNFYW5GRW83eXp5UzdHbTRDM0xKcWliV2dSTmdzRjVLeGpwQXJMTEloSkQyV2xQdHdqOGxIakE4bWVodE9NdFdSTmpjY041cHpR?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-26T00:06:16.000Z",
+   "original": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization",
+    "en": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization"
+   },
+   "summary": {
+    "ar": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization",
+    "en": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization"
+   }
+  },
+  {
+   "id": "ng08lk4",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDVibHhoMjM0VkZNNG1wOVFYdnZfWkFTQnc3R003aGJWNWxIS0x3aW5jUGd0aGJaOC1pZklLdkR5dWlvNTc0WXhRaHF0bUFxTkFwRzdjTEZFZjZTLS14MUxLY2hFLVdka05CMUY4c3hyMzF4Smo1QlRveEhPamNMdTVQRlBvTXo5LU1yemVXZ3ZjWjBGRml5T21kd0R5R1NkbE1FTU8zd0twR3MtbUlncm4yMFJBbXc5SDhGWGJRTlBDZjJiQUdjOFp4bDFlUQ?oc=5",
+   "source": "The Union Star",
+   "publishedAt": "2026-12-26T00:02:45.000Z",
+   "original": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today",
+    "en": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today"
+   },
+   "summary": {
+    "ar": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today",
+    "en": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today"
+   }
+  },
+  {
+   "id": "n11r0685",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGVHdTlLZm5DSjh5UTl4MTVMU0YxUGpiMGtfT1hMdGNsRlBLb0NZVVF1T2ZBemlLODlMVm0wNV92dkg0RnhnNFlKUGJ0dXpFeWlCTkcxb2J2bmF0WVUtWjZxZlotajdnYXNfejk2STQweUktYlVsT2U5b3JPVXh6MlM4RVpZRVlycjM5WXUxRlFZUlRBUmZwUFlPYmt1Vk9MLUE?oc=5",
+   "source": "Her World Singapore",
+   "publishedAt": "2026-12-25T23:50:00.000Z",
+   "original": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know",
+    "en": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know"
+   },
+   "summary": {
+    "ar": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know",
+    "en": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know"
+   }
+  },
+  {
+   "id": "n1lvxr7f",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGdPYU8xeF9vV2JwVTExZzk3NkZOMUlzX21GOGNlNFJ6MU83VGxNTzE2am15ZldzcGRXYXQ1cDVuZ3dwQlZwNXpsSWF6MFpETEo2T0JBMzJJU2FhcEhwenlNR0x5QkpXVFRHQ1NTR0JGUS14Y0lFTTFZbUpSRWJLM24wcXpmYkFDVnZ2Q1Nma1N4UlFmcll5RUtNMktyTEowUmZkaVl4WkVJZw?oc=5",
+   "source": "Yahoo",
+   "publishedAt": "2026-12-25T19:51:04.000Z",
+   "original": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
+    "en": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance"
+   },
+   "summary": {
+    "ar": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
+    "en": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance"
+   }
+  },
+  {
+   "id": "nrm9aig",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1NaTd2a0VRa05mcW5RLUpJY1N3ZVFQclFzamE2ZXNkeXNuWkgyaW1CNnN3QUhkMWV6c0oxSHJsUmpLWFpXTXc?oc=5",
+   "source": "بوابة الوفد الإلكترونية",
+   "publishedAt": "2026-12-25T18:42:04.000Z",
+   "original": "ملك العود ومطور الموسيقي الشرقية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "ملك العود ومطور الموسيقي الشرقية",
+    "en": "ملك العود ومطور الموسيقي الشرقية"
+   },
+   "summary": {
+    "ar": "ملك العود ومطور الموسيقي الشرقية",
+    "en": "ملك العود ومطور الموسيقي الشرقية"
+   }
+  },
+  {
+   "id": "n18eu7np",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51aHoxUkxqeHVmVDk1clRQbXc3cFoxY3JDUF9Wa0FQZERpc1Y1MkFVRVRWTHNUMEJDWlNfeWJqQ21iNmpUMTJubjFDQ2k3b3Y5?oc=5",
+   "source": "الحق والضلال",
+   "publishedAt": "2026-12-25T16:21:35.000Z",
+   "original": "دفاع إلهام شاهين يستند إلى حكمين ضد مرتضى منصور لتطبيق أحكام العود",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "دفاع إلهام شاهين يستند إلى حكمين ضد مرتضى منصور لتطبيق أحكام العود",
+    "en": "دفاع إلهام شاهين يستند إلى حكمين ضد مرتضى منصور لتطبيق أحكام العود"
+   },
+   "summary": {
+    "ar": "دفاع إلهام شاهين يستند إلى حكمين ضد مرتضى منصور لتطبيق أحكام العود",
+    "en": "دفاع إلهام شاهين يستند إلى حكمين ضد مرتضى منصور لتطبيق أحكام العود"
+   }
+  },
   {
    "id": "nvdd6c4",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkhXR2x0UkJrbXNUS2xQcXZSUG13XzhwNkNfblljdVBjaVlSX2VfUzdad0ZZeklKVkpqa0xSbXBtYlkyQlJkVkR4TEFUZGh6QnNIQ1lPR01kS1hVZS1Sck1seFg2TzZ5UHpWM2FTc3pIY2pPUmVsZnZJRXpqTXBMaXNTck9Pd0V0?oc=5",
@@ -134,39 +398,93 @@
    }
   },
   {
-   "id": "nwcojvo",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OUy1kRFprakNOSEtjenE2UlAxNnpyTmlKcWp5NWxnUWtpeTNhdV9MRDVOdWszZE8wR0E1cmtSSFZCX25iakZn?oc=5",
-   "source": "صدى البلد",
-   "publishedAt": "2026-12-25T15:15:00.000Z",
-   "original": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟",
+   "id": "n192y7mh",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOME1UQTROZTRQQkNSd1E2Ukx0S1c0TVo5Sm1jVHVlSWY0b3lOUm1OSDVjS1dGdnpFTFFmR1A0VUFSQUl6VjdmSXlZREMyRnZqSVA1em5SalNjQzdycGVKR3N6MnhFb0RTa3k4VUJpSXdfcHlJZ2g2d1hxZkpfeUV4N2RVWHJFeWtoV3VfbGZOYkZhbk9kd0RKNzR4RGlzM0M3WHh1Q3NvaS1mZS1QU3VfSmsyeG1PY1VidkpJdkFPU09KRmFFRmY4TVNlQXJvakhJWXRtekZNVjdVTWlfbmRKV2swYXdwcmR5RDNMVEZUZzk5Y0p0bndUWE9QZzdaOTBOaGZJN3Q2eTh0TjhWeTNTeVM5d3ZLd3o1SWhXVEZndGtscnlRdUl1SHZYZUlUVDVndFVJa1Rxd0FVZHh3enpIS1RZZktXckk?oc=5",
+   "source": "اوان مصر",
+   "publishedAt": "2026-12-25T15:44:44.000Z",
+   "original": "المستشار نزيه الحكيم يكتب: هل يُطبق العود على مرتضى منصور؟",
    "lang": "ar",
    "category": "culture",
    "importance": 2,
    "title": {
-    "ar": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟",
-    "en": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟"
+    "ar": "المستشار نزيه الحكيم يكتب: هل يُطبق العود على مرتضى منصور؟",
+    "en": "المستشار نزيه الحكيم يكتب: هل يُطبق العود على مرتضى منصور؟"
    },
    "summary": {
-    "ar": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟",
-    "en": "بعد مطالبة إلهام شاهين بتطبيقها على مرتضى منصور.. ما هي أحكام العود؟"
+    "ar": "المستشار نزيه الحكيم يكتب: هل يُطبق العود على مرتضى منصور؟",
+    "en": "المستشار نزيه الحكيم يكتب: هل يُطبق العود على مرتضى منصور؟"
    }
   },
   {
-   "id": "n1ywpel6",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNUGNfSDl6eUNiMU0xOWxleENxbjhzNS00bDRXUXNlUzh5TjduYkRkeUZmU0JMbzlTU1JiczdLUjFmTlB1U2hxWDY5XzhpZUNzWG84b05kd3FkelJfbXpJLXhsQlRZUURsN0RYS09SSTZZZGZiUjQ1SE9KWWhjU0J6VkJvb3ZXRnA2enV1X3FCc1liUU93VndPZ19SLUVhN0JLY3dRaFNtMTV1SHh3T1EzekR1dVFQMDZaMDlyYWZzWEczU1VFSUFJd09kMDYzN19kUVZobkc2TFl2RnZVc2dsNDJBaFZkN0FlMHZ3MFJocE1wR1JYUnlNTFkyR09mWGVoTHhOZXVaVHlGSUM0VE5BX2Rzdm1EZ1RkT2JybjlLbVk0VVFjRHJ5UUFmaHlWTWtiV0I4dUNScVVkcHhvRS15VDN3?oc=5",
-   "source": "قناة صدى البلد",
-   "publishedAt": "2026-12-25T14:46:07.000Z",
-   "original": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية",
+   "id": "n1rcq9ew",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNdy1Ib3RUSzBib0hsWjM2SmdTdHk4V19OX1FYTk5QWGMxY0czMmlGM0lhZVRNQUF5QkduRTBSSkxuSmczbGhPNk0zLW1iSzhYYnVyU2NCMUlHQ1RoS3c0NTYzZmxxY25Gb3dveTFXTk1EZ3VwUENRb2NiYjlZYTZBZVU4NEdIME9tdm4wd1VPLXBBN2tXZ0sxcFdLSkJsZHFsVnZUdHcxTmJQTFFobnpjaXFXbUZoZG41X3FXY1gxVlVPUHdhNkY4Q3BKeUk2Z2dtb3hrWXVCX0FUUWJYdjBHU2k4cWRRbnVzVGUtRFFFSDRWTjlEQWk1WWFjdHVuYjNvYUQzTm0wWVdWT3c1MlZkSXFhdF9zT3pZeElTQi1adnJ4cjdGOGg5UUdwb2pvTU9jenNmRUdLZw?oc=5",
+   "source": "اوان مصر",
+   "publishedAt": "2026-12-25T15:39:58.000Z",
+   "original": "«معرض لعقوبة مشددة».. هل تطبق أحكام العود على مرتضى منصور في اتهامه بسب وقذف إلهام شاهين ودان آدم؟",
+   "lang": "ar",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "«معرض لعقوبة مشددة».. هل تطبق أحكام العود على مرتضى منصور في اتهامه بسب وقذف إلهام شاهين ودان آدم؟",
+    "en": "«معرض لعقوبة مشددة».. هل تطبق أحكام العود على مرتضى منصور في اتهامه بسب وقذف إلهام شاهين ودان آدم؟"
+   },
+   "summary": {
+    "ar": "«معرض لعقوبة مشددة».. هل تطبق أحكام العود على مرتضى منصور في اتهامه بسب وقذف إلهام شاهين ودان آدم؟",
+    "en": "«معرض لعقوبة مشددة».. هل تطبق أحكام العود على مرتضى منصور في اتهامه بسب وقذف إلهام شاهين ودان آدم؟"
+   }
+  },
+  {
+   "id": "n1giffwg",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGFEdU5PU1FBZy0yM1NRUU9QQmFJVVF1SnlaMHFlb2pzQ1V5dmxHYTBRVFV4RHdEZl9HM3NGdmtNOHM5bjZqRkx0S1lLUFBYNHlTN090amgwVVZpc2I2NHBmLWRKLWRfd3pwUm9aYjNQSE5DVFJnby0zQmhFaE12X3g0U3dlaFV1VmVscWNUOEYxS0ZUM3pkdHNlMzJGMDhLbWc5SA?oc=5",
+   "source": "Inc42",
+   "publishedAt": "2026-12-25T14:45:51.000Z",
+   "original": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+    "en": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists"
+   },
+   "summary": {
+    "ar": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+    "en": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists"
+   }
+  },
+  {
+   "id": "n1o1bshn",
+   "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPOC0xWGJBX3piTmZpekRpek0yTXl5OTd6cU9PVVZOendKMVZNZ01TWDRNU3ZQYkpIWVNYRkhrTl92aGM5aDFuREQxRS1uRmxTVUh6V3NSNDBnSXgwT0dZVDBFTjd2Skt1bU1JNnQ2MUttYVI4c1lEbzNTMVAyc19TWWJqb0FzTEhTUFhuZC1YYWJzUnhiWHhYWFFISmNQUTk1MWFDUzBfbllvcExYYUUwN2lvcFFzN0J3TlBUSkhxMHYxSUdxTzRqOVJmd081WDlyTmhSWGVuYlV3bUp0aGJVdm42blhMbkdPeEdPaEhJZGdYc2huSWpZNGlLQ1hWdk8wYmdFVkFkOWZvUDV5N2ZhbzVxUVRKQWs2VktXVFVMdkJVZHRpdXQxLVQyd1JQcWNQNHNxQ0I0ZVFjRm9iU0Rfa0RBcE14WHN3U1pMeXp3TXZGendpRXhhUVlvNHJfeERUanJzS2tVSTBfOF9YR0hnaVNtNmpyd1RPMUtuQ014a3piNXVSMW9kT19GZHZaUmFNWk5lejY3bFdMNGRXbUlYcUlub3hZMjBOaUl0eTdSOU45RHozMDdsdDFubjFYbm03Um5QWjNBSy1mQ0VkbzVERk5NdTdnUE9qRHpVdWtWRVRmQ0hHcnJYMnFYZVd6dGdTTHAwbXluOVJDckJVOEE5bHFHYWd0STNkM2VWVHlicmRqVF9ONGI0N0lWMkhpdjV2RmRoeGo2Z3RYcC1XZE1Fb1NxdDVyRzloYW1rU2JKelpVRzNvVjFN0gHMBEFVX3lxTE9kVldEbTM2TjZiYXBldkQ3el9jMjBTWnB2aDhhSGVpa1g2ZlUwdXlOQm4tT1FNamg5bmd5Nm9oRTZnM2IwUy04c0ZkSG0wbWY3V1RxV0pFb2xuR2h0XzZnb042R1VUWGhUWloxMklRWTYzdFJGQUNvU3R6SVRXR0tJSkFDMVRRd2I1OHdYZzl1RkxMVHBMQ1A4YWNLQjloWDJacUd2dXhhS2xYMWg4dWNQMzl4T3FkQXEtSURfSGlwUmo2Z3pNQ0dKeVVwMGNiZEYxanM2ZGR0cU04SldOa1o5ODlkV2lua25jUW5YMmtUdEM2emI5eFhJRGVUUmMtLWlZNGlyallvQlJtWmZ2Sl9VTU0xLXJuWUVpVmNMTS1CUk8tWlNrbWNla0ZDczRZTy12WE4tRmpyX1dtUW9LMHBRcGtmZURjeGROVF8wTEpHa3c1TEFHZ2hjNG5RTmJ4cHJEVmFWMXQtWjRIRG1FN3RmRElWelNCenpfQ0VuUnh5LTF3czlIT1QtcnlmcXJ2WjhDVWVlc0ZZMGFJTm01N0hsQzkyZmlNa0Q2ZXp2U1lteEM1ZmpIZWRpSWJGdVhPZ0FHSjNrYUdYcGplV2s5ZXp4Vk85TUx3U2EycGs3MloyX1k3WFZ6U2NzVUpsYk9SWEhoMnhBcE83LVN3QzVsdGN3c2c3QlAxeGJXMkI1QnctaDE2UTBQNkN5Y21idzNmNTl5WHo2ZjJpdUJBWkcxZ0dNUzRydVRrSEdkVmJvUFlRRWxkN24yU2ZlaVRLZQ?oc=5",
+   "source": "Masrawy",
+   "publishedAt": "2026-12-25T13:45:21.000Z",
+   "original": "4. ضبط صاحب محل عطور يدير صفحة لترويج المنشطات مجهولة المصدر بالغربية",
    "lang": "ar",
    "category": "industry",
    "importance": 2,
    "title": {
-    "ar": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية",
-    "en": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية"
+    "ar": "4. ضبط صاحب محل عطور يدير صفحة لترويج المنشطات مجهولة المصدر بالغربية",
+    "en": "4. ضبط صاحب محل عطور يدير صفحة لترويج المنشطات مجهولة المصدر بالغربية"
    },
    "summary": {
-    "ar": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية",
-    "en": "يدير صفحة لبيع المنشطات أونلاين.. ضبط صاحب محل عطور في الغربية"
+    "ar": "4. ضبط صاحب محل عطور يدير صفحة لترويج المنشطات مجهولة المصدر بالغربية",
+    "en": "4. ضبط صاحب محل عطور يدير صفحة لترويج المنشطات مجهولة المصدر بالغربية"
+   }
+  },
+  {
+   "id": "n1rqenrd",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WXzZUQXJ3eHoyQ0xaeklDQ3JOdWNlYjctcWpUZVFyZVVuREJSa2o1T0FRc01QUHpPNmVEclk1RV9oeDJrV2xoQ0MxOUg0N3FYTG10QXQ3aXRPb0Z5eUZ4WThLR3BMbUx0WkVIRWNB?oc=5",
+   "source": "الإمارات اليوم",
+   "publishedAt": "2026-12-25T13:27:05.000Z",
+   "original": "راشد الماجد يطلق عطر «ولهان»",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "راشد الماجد يطلق عطر «ولهان»",
+    "en": "راشد الماجد يطلق عطر «ولهان»"
+   },
+   "summary": {
+    "ar": "راشد الماجد يطلق عطر «ولهان»",
+    "en": "راشد الماجد يطلق عطر «ولهان»"
    }
   },
   {
@@ -203,24 +521,6 @@
    "summary": {
     "ar": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر",
     "en": "الداخلية تضبط صاحب محل عطور بالغربية لإدارته صفحة تروج منشطات مجهولة المصدر"
-   }
-  },
-  {
-   "id": "n1rqenrd",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WXzZUQXJ3eHoyQ0xaeklDQ3JOdWNlYjctcWpUZVFyZVVuREJSa2o1T0FRc01QUHpPNmVEclk1RV9oeDJrV2xoQ0MxOUg0N3FYTG10QXQ3aXRPb0Z5eUZ4WThLR3BMbUx0WkVIRWNB?oc=5",
-   "source": "الإمارات اليوم",
-   "publishedAt": "2026-12-25T13:27:05.000Z",
-   "original": "راشد الماجد يطلق عطر «ولهان»",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "راشد الماجد يطلق عطر «ولهان»",
-    "en": "راشد الماجد يطلق عطر «ولهان»"
-   },
-   "summary": {
-    "ar": "راشد الماجد يطلق عطر «ولهان»",
-    "en": "راشد الماجد يطلق عطر «ولهان»"
    }
   },
   {
@@ -365,294 +665,6 @@
    "summary": {
     "ar": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These",
     "en": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These"
-   }
-  },
-  {
-   "id": "n11zwzm5",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWt3ckU1NzRIMm9tcmVsVi1INDNQd3pBZDhDZVpiR21yVkNGNDFNbnd3TVpOQkJnWkZoYktRZktRekd3VmlLbGtJamc5d3JEQjRBMk52bVFJU2RPMGw4V3lDQ3ZScDhObk8xN3ItYTU2Vk55MVVDaG9zN2xSVUxsLUZ1RlpzTUZLVEhZTzg3blF2MVBPZWhvclE1LXFzeGM0VmI0Y0pXbmlqSXFqZlFQX1FzczF2LWM?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-25T04:35:45.000Z",
-   "original": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه.",
-    "en": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه."
-   },
-   "summary": {
-    "ar": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه.",
-    "en": "قدم وفد من المجلس الشعبي لمقاطعة شيانغ خوانغ، بجمهورية لاو الديمقراطية الشعبية، البخور إحياءً لذكرى الرئيس هو تشي منه."
-   }
-  },
-  {
-   "id": "noc0ea5",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFIxOTRGV0JQWDJNcnpScjlSQVh2N0o3Vm5GYXFyUHNOMV94MWg3ZHZ5STQyRWFVcFVuaFlEZUxiZzBrT2wybGhxRFFQMXRrbUZHX0RlSUhmN2pFLUdoRTBtQVZubWJlRnViaWZOZDR0dkYydll5cW80eV9CclFzSWFxN3lhTXJ4RV9COEVSX1Axd1VPUzlzQjFKWQ?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-25T04:35:16.000Z",
-   "original": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور.",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور.",
-    "en": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور."
-   },
-   "summary": {
-    "ar": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور.",
-    "en": "قامت سلطات مدينة هوي بتفكيك 100 متر من سور الجامعة لإنشاء مساحة خضراء أكبر على طول نهر العطور."
-   }
-  },
-  {
-   "id": "n14d6qbd",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLVFUT01Lb25HT3M2Qm44Wm0wejRPb0R1N3AtRGp2bTJmRDRPSHZNUkotSkxGU0pqQ0pvcl81U0J6NHJsckt1VkRreVRBRHZGNWVqQlhfMWRFRk1MTm9XbVNBeWxPbm05YW9Yc0ZaRHpGa09vNGJOeEZaa05zQTZ6SnJsVUtuS1NUQklmQWhvMUMyazB5QVZkWU5FYXIyMDdPTzdLR0U3X0hsRmhWaG5Zd2gxM0hTLVRvblNmMEczbDFXblE4MlNkWkRvSjE4QmhXeUE?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-24T20:21:16.000Z",
-   "original": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights",
-    "en": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights"
-   },
-   "summary": {
-    "ar": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights",
-    "en": "World Fragrance Free Hyaluronic Acid Serum - Market Analysis, Forecast, Size, Trends and Insights"
-   }
-  },
-  {
-   "id": "nqgbhl2",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVmpuSGtrZjR1ZHVRcVI4VWNuRWdXLTE0b2RhWU1Hck53RWxOLWlPOENrOFlOZGxNTjJ0T3NDb3ZYZGZiT1JXU3dNTlNudUdXSjVCdTlRbENCdmdBNWpiWUc4dzlfOVlGLThCRjh1bGFfTVpSXzdjazZOaGl1YXRNaktoZGhWTDVQaGcwQUlETmV5aWFEbFozdHNFb2pEWXpmSXByRU0tTGFqVlZBUmVPdzY2RHRIN2NETlN3ODdrc3NQOENMcUt1RDB6bW5pbWhjN0dmX3lfOFZUTGFXRzVDV2FvX1hEZUlBcm8yaUR2M1pQMWgzRERmejhMQ0xIcmJWY0E?oc=5",
-   "source": "Journal des Femmes",
-   "publishedAt": "2026-12-24T20:20:00.000Z",
-   "original": "Thierry Wasser, le nez de Guerlain : \"ne vous fiez pas aux descriptions pour choisir un parfum, on dirait une liste de courses\"",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Thierry Wasser, le nez de Guerlain : \"ne vous fiez pas aux descriptions pour choisir un parfum, on dirait une liste de courses\"",
-    "en": "Thierry Wasser, le nez de Guerlain : \"ne vous fiez pas aux descriptions pour choisir un parfum, on dirait une liste de courses\""
-   },
-   "summary": {
-    "ar": "Thierry Wasser, le nez de Guerlain : \"ne vous fiez pas aux descriptions pour choisir un parfum, on dirait une liste de courses\"",
-    "en": "Thierry Wasser, le nez de Guerlain : \"ne vous fiez pas aux descriptions pour choisir un parfum, on dirait une liste de courses\""
-   }
-  },
-  {
-   "id": "nd7lv5s",
-   "url": "https://cafleurebon.com/hanae-mori-parfums-butterfly-bernard-ellena-1995-plus-thirty-years-of-an-icon-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=hanae-mori-parfums-butterfly-bernard-ellena-1995-plus-thirty-years-of-an-icon-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-24T20:07:03.000Z",
-   "original": "Hanae Mori Parfums Butterfly Review (Bernard Ellena) 1995 + Thirty years of an Icon Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Hanae Mori Parfums Butterfly Review (Bernard Ellena) 1995 + Thirty years of an Icon Giveaway",
-    "en": "Hanae Mori Parfums Butterfly Review (Bernard Ellena) 1995 + Thirty years of an Icon Giveaway"
-   },
-   "summary": {
-    "ar": "Hanae Mori Parfums Butterfly is a reflection on scent, nostalgia and the nineties, and on how a perfume can return to us the gift of memories The post Hanae Mori Parfums Butterfly Review (Bernard Ellena) 1995 + Thirty years of an Icon Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Hanae Mori Parfums Butterfly is a reflection on scent, nostalgia and the nineties, and on how a perfume can return to us the gift of memories The post Hanae Mori Parfums Butterfly Review (Bernard Ellena) 1995 + Thirty years of an Icon Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nl7fdwl",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhVF9UZXJLSHk0ZFFfWWo3TjdZQ2JGQjlnc1R2TDJ0LU5mM19pUXNrejlLV1NZOUMwSXllckwzTkNPNFAtRFM2aXpqcDBydGxtTzRocXlJaDlNSDhpWXVWSHdEX1AxMFVqMkZYSm5IYWpYWUttVzA5d1NiRlVHdEE?oc=5",
-   "source": "TyN Magazine",
-   "publishedAt": "2026-12-24T19:05:57.000Z",
-   "original": "Bored of Designer Scents? Try This Indonesian Perfume House",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Bored of Designer Scents? Try This Indonesian Perfume House",
-    "en": "Bored of Designer Scents? Try This Indonesian Perfume House"
-   },
-   "summary": {
-    "ar": "Bored of Designer Scents? Try This Indonesian Perfume House",
-    "en": "Bored of Designer Scents? Try This Indonesian Perfume House"
-   }
-  },
-  {
-   "id": "nawxsuv",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTFZzM25YQlkzVnJaWDk2WVMtUExBN0Z0WTc1dlFsM012RXZlMUtUZnlnSWVGVWZNUmVaSDhqaUt2bGVJdTJxdXBuWlVKT0REZkdkdmNKTHhVaklONzVRc3lTTERFTkc2bWk0ODU0ekVIV3JidEZnMlo4bGpidXQ3eGF5WTM1OW9wX0p5M3Bweng0amNoSXlISE91c0ZQNmtKalEwYU9xeTB2Y3RxV2dEZXJvOExRTUdEN0E5RG1WUkZtdw?oc=5",
-   "source": "THISDAYLIVE",
-   "publishedAt": "2026-12-24T18:59:01.000Z",
-   "original": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents",
-    "en": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents"
-   },
-   "summary": {
-    "ar": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents",
-    "en": "Wale Jana Takes Space Scenting Revolution Across Nigeria, Africa With Sapphire Scents"
-   }
-  },
-  {
-   "id": "nqxh9q",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9XcVE3V3BmTkR5WC0yNTQ1QS1FZU9fV1ZqbktscFF2eV9iVXgxbUJNMmtNM21lX2VLNU1hNGdHbTVOc1VyTXpGS19JaHNjTkRaSjRjVVRBcTE2ZDRLWFZJdFN4M3B3R0Q4YmJoTlBGR2F6WlFMZmh4WjNmNGkzTHlQdEtzRXhNNjB1Z2tLU1N3U1hQRW5uLW9tOEp2NkJMcE95OUhkdFJFVXpyN2JpN3lqTTRUVGI4VjMybA?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-24T18:58:15.000Z",
-   "original": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035",
-    "en": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035"
-   },
-   "summary": {
-    "ar": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035",
-    "en": "Travel Size Solid Perfume Market in France: Size, Trends and Forecast to 2035"
-   }
-  },
-  {
-   "id": "n1qaew4o",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdVliNHFaR2F5ZEkwM2YtQzVYUm9WUHdJREpwQmtfRVhMaXEtR2t6YmNDTDZaSVN1RERWb1RlcHU5YmR4MVRHam0xZ2VidE9hV0hMUTJCVjBYNkpoLTFMR1NpT1dZNndIVGRkN2xoemprRnAwODNabnRQQ3VtUWpvbFFtRFdmVHc3cWZTMlNqa2ZZZ1o1YThodElBS1lsNUJLYUQ2dWFZbkZrOTFsX3JObVhzUXpfc240Y1ROaV9mNWdSUWpvY1RPLVhEeGgtMUNJeVRfZmZJYXdRWU43?oc=5",
-   "source": "DD News",
-   "publishedAt": "2026-12-24T18:44:54.000Z",
-   "original": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal",
-    "en": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal"
-   },
-   "summary": {
-    "ar": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal",
-    "en": "Big relief for Assam farmers as govt approves Guwahati airport as export point for agarwood chips and oil: Piyush Goyal"
-   }
-  },
-  {
-   "id": "n71vamd",
-   "url": "https://www.premiumbeautynews.com/fr/46-000-parfums-contrefaits-saisis,28745",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-12-24T18:11:13.000Z",
-   "original": "46.000 parfums contrefaits saisis dans une usine clandestine en Seine-Saint-Denis",
-   "lang": "en",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "46.000 parfums contrefaits saisis dans une usine clandestine en Seine-Saint-Denis",
-    "en": "46.000 parfums contrefaits saisis dans une usine clandestine en Seine-Saint-Denis"
-   },
-   "summary": {
-    "ar": "Les services des douanes ont annoncé mardi 23 décembre avoir découvert au début du mois, au Blanc-Mesnil en banlieue parisienne, un site de clandestin de fabrication de faux parfums où ils ont notamment saisi plus de 46.000 flacons de contrefaçons. L'Office national antifraude (Onaf), un service de la Douane et des Finances publiques, a mené le 1er décembre une opération qui a \"permis le démantèlement d'une organisation structurée spécialisée dans la fabrication et la commercialisation de... - B",
-    "en": "Les services des douanes ont annoncé mardi 23 décembre avoir découvert au début du mois, au Blanc-Mesnil en banlieue parisienne, un site de clandestin de fabrication de faux parfums où ils ont notamment saisi plus de 46.000 flacons de contrefaçons. L'Office national antifraude (Onaf), un service de la Douane et des Finances publiques, a mené le 1er décembre une opération qui a \"permis le démantèlement d'une organisation structurée spécialisée dans la fabrication et la commercialisation de... - B"
-   }
-  },
-  {
-   "id": "nmay0em",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeU5uTWpNYm51dEsxVU9Hdnp5UHp0aDdZa3U5S0ZMOEdnZlA2Y0lMdWs2QkxINFVPWk9lS2doV1RMQ0tfSU5KVE5rY2VuVm96TlNGNkR6TENMSGNFa1RoczB5d2RLTThWeldvdVh2UHVZMlc5ZHVZMTY5VlhLVGpfRUhn?oc=5",
-   "source": "Yahoo News Canada",
-   "publishedAt": "2026-12-24T18:00:00.000Z",
-   "original": "These were our 3 favourite fragrance launches of 2026. Here’s why",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "These were our 3 favourite fragrance launches of 2026. Here’s why",
-    "en": "These were our 3 favourite fragrance launches of 2026. Here’s why"
-   },
-   "summary": {
-    "ar": "These were our 3 favourite fragrance launches of 2026. Here’s why",
-    "en": "These were our 3 favourite fragrance launches of 2026. Here’s why"
-   }
-  },
-  {
-   "id": "n1ycqyr3",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V19oNHFQMTBUZUVMSzVJRHJQODNnZ3ZYZW1BcjRjcDgzcXpuRVViSkw4eE40Q3Y0dmFpMk9pVEx6M1BCbWUxYjl6aHBFU21kWVBIcnhTLXZvcEZxRlphTQ?oc=5",
-   "source": "NewBeauty",
-   "publishedAt": "2026-12-24T18:00:00.000Z",
-   "original": "12 Sweet Treat Perfumes, From Candied Apple to Cocoa",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "12 Sweet Treat Perfumes, From Candied Apple to Cocoa",
-    "en": "12 Sweet Treat Perfumes, From Candied Apple to Cocoa"
-   },
-   "summary": {
-    "ar": "12 Sweet Treat Perfumes, From Candied Apple to Cocoa",
-    "en": "12 Sweet Treat Perfumes, From Candied Apple to Cocoa"
-   }
-  },
-  {
-   "id": "n19vm427",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanJleU9BSXJwZ05KWC0tUlY3WU9aTktfTU5leG55Mm5RVU5XWF82R3ZtUWhzeElIc2NRRE1pZ1NjOGZnX05SVzZETk5DdGxkOG5OeUYtZlRxWlFSX3hkUmV2a3oxRW94cHY5WnI0R1hRU3FpSDMwU284OFo0bjFLamlyTy1wTVhnZFUtMTBUNmNjQ1ZHVlBYYUNfZ1hOWlcyNnRF?oc=5",
-   "source": "ChemAnalyst",
-   "publishedAt": "2026-12-24T17:37:59.000Z",
-   "original": "US Alpha Pinene Prices Ease in November as Seasonal Demand Weakness Clouds December Outlook",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "US Alpha Pinene Prices Ease in November as Seasonal Demand Weakness Clouds December Outlook",
-    "en": "US Alpha Pinene Prices Ease in November as Seasonal Demand Weakness Clouds December Outlook"
-   },
-   "summary": {
-    "ar": "US Alpha Pinene Prices Ease in November as Seasonal Demand Weakness Clouds December Outlook",
-    "en": "US Alpha Pinene Prices Ease in November as Seasonal Demand Weakness Clouds December Outlook"
-   }
-  },
-  {
-   "id": "n14f5uab",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS0ZrMHFNMHZvcy1vanA0LXhuQXNiWDFrNklzQjR4Ul9zNnBfcDRka29hZVBuYjlYeHIzbFloaUh6QjlhcWJILUMxVHdMQ2JuOFJjMjAtUU9JaTZOaHo4SW8tN2dNbWlxY1VtOWg0TEpQR0tqTmFtLXBPSGp4aFhyVVF5MXNnZXUtcnBVMEVqLUR0Y0s4MWpZSDVhVmF6b21HSVFIelo2NzF5MVZPSjlCbU5VN283Z3FQdG50SlFaYVFNUmh1Q2Ixd2ZGdmJfRXJBTXB1ek84RXZocnBYRTNBMmoySTR5bFZBcW1J?oc=5",
-   "source": "Actu.fr",
-   "publishedAt": "2026-12-24T15:46:01.000Z",
-   "original": "Ce parfum, connu dès l'Antiquité et vieux de 2000 ans, a été recréé par des chercheurs tchèques",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Ce parfum, connu dès l'Antiquité et vieux de 2000 ans, a été recréé par des chercheurs tchèques",
-    "en": "Ce parfum, connu dès l'Antiquité et vieux de 2000 ans, a été recréé par des chercheurs tchèques"
-   },
-   "summary": {
-    "ar": "Ce parfum, connu dès l'Antiquité et vieux de 2000 ans, a été recréé par des chercheurs tchèques",
-    "en": "Ce parfum, connu dès l'Antiquité et vieux de 2000 ans, a été recréé par des chercheurs tchèques"
-   }
-  },
-  {
-   "id": "n15e6ur3",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPX21ZTXJnc1BFcUV2dFlIdG40ZklnUUxmZk05V3RUMVJiN0VmRTFSS2U1RjZrUkxhMGJ6bFgwdmVYRkNYU3pybklKb2dvSTVRX3I5UDl4LVV4NF82UUxVQkhWa1dGc3h6N1ZoZXNBVUVfdGMyVk9EUHB0NHR4YW53OC0wOEZZOXJvX0xKNkVQTC1ZYlBzNUpVUXppaF9fMTdVWlpqLWx4SExfUTlQWUpXM2ZtMW94YUV3MXJSMnN1Y3hQQmJhaDFEeU1fR2V1YUN2WG0waVU4LW1wRk9uU1hIOVRVSVNjaS1nUmhiNkpXczNEZlNGQkkxYWdHbzlsVUFfRnNvMVp6YzdJdFM0N0ZNQ21BUkljYUtLUm1hLTUxNjFfT3hRUWtn?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-24T15:15:32.000Z",
-   "original": "\"Nos grands-mères l'auraient adoré\" : les experts en parfumerie sont formels, ce parfum puissant va marquer cette génération grâce à son sillage exceptionnel",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Nos grands-mères l'auraient adoré\" : les experts en parfumerie sont formels, ce parfum puissant va marquer cette génération grâce à son sillage exceptionnel",
-    "en": "\"Nos grands-mères l'auraient adoré\" : les experts en parfumerie sont formels, ce parfum puissant va marquer cette génération grâce à son sillage exceptionnel"
-   },
-   "summary": {
-    "ar": "\"Nos grands-mères l'auraient adoré\" : les experts en parfumerie sont formels, ce parfum puissant va marquer cette génération grâce à son sillage exceptionnel",
-    "en": "\"Nos grands-mères l'auraient adoré\" : les experts en parfumerie sont formels, ce parfum puissant va marquer cette génération grâce à son sillage exceptionnel"
-   }
-  },
-  {
-   "id": "nnqc3fo",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORTJWbkt5UGhFQThwZkR2enQxMmlZSUJhZjBBS0RsVmdjVTZ4UGc5YWNqbTZ5S2xjUi0wSVotTENkSzdVbUVjbk9Wbm1QcXRQbUVvSGZLV00wdFY4elJEY0lvRUVzNGhRbFpfZUNCNDhidWlid0YtNGtTUzdmY21ndlAzTGdtWW82RnlGZFBJNTJIRzNZM2Q0NU5LdUpwQkQwUEFmTll2WGtGVzVSbm05ZGRuX2RmSHpnVWtweE53ZEhBZFp0SkpSR2VQcU1QMGIxOU9SaVhuOFczeGZlWmJRN1pfTGNfUnBKOFdmUA?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-24T13:29:29.000Z",
-   "original": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
-    "en": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027."
-   },
-   "summary": {
-    "ar": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027.",
-    "en": "نظمت شرطة حي فان ثيت حفلاً لتقديم البخور وتقديم الاحترام للرئيس هو تشي منه، وعقدت مؤتمراً لتلخيص عمل الشرطة في عام 2026 والتخطيط لمهام عام 2027."
    }
   }
  ]
