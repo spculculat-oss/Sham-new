@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T01:53:47.498Z",
+ "updatedAt": "2026-12-27T09:24:16.889Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-27T01:53:12.509Z",
+  "at": "2026-12-27T09:23:46.716Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35011
+  "durationMs": 30196
  },
  "items": [
   {
@@ -10141,7 +10141,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/amazon-rainfall-by-volare-100ml-edp-men-898.html"
   },
