@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T10:06:23.818Z",
- "nextUpdateAt": "2026-12-27T22:06:23.818Z",
+ "updatedAt": "2026-12-27T19:39:45.255Z",
+ "nextUpdateAt": "2026-12-28T07:39:45.255Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,8 +10,52 @@
  },
  "sources": [
   {
-   "name": "بوابة أخبار اليوم الإلكترونية",
+   "name": "Grazia",
    "count": 2
+  },
+  {
+   "name": "WWD",
+   "count": 1
+  },
+  {
+   "name": "مجلة لها",
+   "count": 1
+  },
+  {
+   "name": "Whoopsee",
+   "count": 1
+  },
+  {
+   "name": "Totally The Bomb",
+   "count": 1
+  },
+  {
+   "name": "THISDAYLIVE",
+   "count": 1
+  },
+  {
+   "name": "Presse-citron",
+   "count": 1
+  },
+  {
+   "name": "IndexBox",
+   "count": 1
+  },
+  {
+   "name": "AOL.co.uk",
+   "count": 1
+  },
+  {
+   "name": "Parade Magazine",
+   "count": 1
+  },
+  {
+   "name": "Northeast News – Northeast India news 24×7",
+   "count": 1
+  },
+  {
+   "name": "هذا اليوم",
+   "count": 1
   },
   {
    "name": "Paris Select Book",
@@ -23,10 +67,6 @@
   },
   {
    "name": "مجلة سيدتي",
-   "count": 1
-  },
-  {
-   "name": "Whoopsee",
    "count": 1
   },
   {
@@ -50,10 +90,6 @@
    "count": 1
   },
   {
-   "name": "Grazia",
-   "count": 1
-  },
-  {
    "name": "Le Parisien",
    "count": 1
   },
@@ -67,6 +103,10 @@
   },
   {
    "name": "Now Smell This",
+   "count": 1
+  },
+  {
+   "name": "بوابة أخبار اليوم الإلكترونية",
    "count": 1
   },
   {
@@ -84,49 +124,225 @@
   {
    "name": "صدى البلد",
    "count": 1
-  },
-  {
-   "name": "SugerMint",
-   "count": 1
-  },
-  {
-   "name": "الوطن",
-   "count": 1
-  },
-  {
-   "name": "بوابة الشروق",
-   "count": 1
-  },
-  {
-   "name": "الأسبوع",
-   "count": 1
-  },
-  {
-   "name": "Vietnam.vn",
-   "count": 1
-  },
-  {
-   "name": "الوكالة الوطنية العراقية للأنباء| نينا",
-   "count": 1
-  },
-  {
-   "name": "خبر صح",
-   "count": 1
-  },
-  {
-   "name": "Totally The Bomb",
-   "count": 1
-  },
-  {
-   "name": "Inventiva",
-   "count": 1
-  },
-  {
-   "name": "Stylist",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1cthpj2",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXhHdndJaVNyY3VtZXFNR0JfRkx5bXpibXJnRVlZdEZaUTNFZHBNX1dMRXl6TmJqbllzQ1gxWmpkVkxTOHJyaFNBY1BvYXdELUF4MEpvNm9HaGw4cTVvSXpvbENRSDVxV0k2M3dVQW9JQTY5RlVaS3plR2NlNjNRdWJrWUY4Rl96R2lBZE1VdWxmSUtLTGJCNlVEempCNTRhSm1kMTV4RWZJUHBYYWt5VTdn?oc=5",
+   "source": "WWD",
+   "publishedAt": "2026-12-27T19:24:39.000Z",
+   "original": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
+    "en": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter"
+   },
+   "summary": {
+    "ar": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
+    "en": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter"
+   }
+  },
+  {
+   "id": "n1tej87d",
+   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPWWl0bXRIWUpTdGRsREVEcEYyTS05X1d4Wm1JUEdmZkJVOFNUek51TVVST0JiTnhKWG9JWEVVc0sxaTBrQ3NGbWJKYjd1Zlh1dUYyYW9NUzJfam1tc05RdGZQY2RZQXJoTklJdE9URkItaHlKYW9uc1dWTTBMUFlYcVZmRWZSZ19LQ2JUbzVRbUU2LUUtWDRKVkc1V0Z2ellnNkl2dGdhX2pJNGFZUlBNazhnYWhhZnZCX0UxZnVvd1Z6SGlTTUE0V1NyN2k5bkZ4aHJvNTRNZk52UEdOem1OajdsVmZ1NkFqbExLSDhWanN3NWJ5eUlYMF91d09ma1F4M0R5VnZpZWpHLUtyZ3lsU0Z6czBrZmdjcmdDU1ViR2xjQmRMYUI5ODhEaUZiSlB1aVlJeGxiLWpOMWFRX3pvQUtHTlR0MS1QNllQU1BrclBOQm1mb01lSk9JQlNncmMweTVKTTliMGRxV0luZ0lWVkp5MDM2bnFyT2FaeGRQb1hZZ0RteEZDQk96NE1sb0I1VEUxVzBpdTRNMVQzc09wSWlPaDBqTXdJNEE4MTZBZEhDaVJTOE9NaExyN29hT2lnTjNBWGZVNVl3Z1VURHMwb0wxOGNha0xXWXVSVzJpVjhYbTV2?oc=5",
+   "source": "مجلة لها",
+   "publishedAt": "2026-12-27T18:32:12.000Z",
+   "original": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+   },
+   "summary": {
+    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
+    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
+   }
+  },
+  {
+   "id": "n1eicd42",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmlJN3NMOHcyZlBOcVJkclg0WEhWMHN3NUlFOW8yWjU0YWRDYzkyZnJzQjZQSVFNcFFlRE9xekctanBDeFphU1NHZFhGVTQzMk95ajZnRXFFZGxTSHM2UTI2V3Z2WHdUc01hLW1wSlBmWmJSRU1jZUMxT3FxSjY5YWw0dTQ2MFcxSXdtRFNWcGRjMVJRSGNEQTF5U3FHTmM?oc=5",
+   "source": "Whoopsee",
+   "publishedAt": "2026-12-27T18:27:27.000Z",
+   "original": "12_things, the perfume brand that challenges the concept of consumption",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "12_things, the perfume brand that challenges the concept of consumption",
+    "en": "12_things, the perfume brand that challenges the concept of consumption"
+   },
+   "summary": {
+    "ar": "12_things, the perfume brand that challenges the concept of consumption",
+    "en": "12_things, the perfume brand that challenges the concept of consumption"
+   }
+  },
+  {
+   "id": "n1xeemr2",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeGIxUFF3SVNtVjlNdGZtc21qa01xVjJnaWZURndhM0R2eVF0a3h0cnFCMGkySmo3T3hQcVBIb3NFY3NWd1FPY0x2bld0U05qeDFPWkswNUh2SS1mZmxiY1pn?oc=5",
+   "source": "Totally The Bomb",
+   "publishedAt": "2026-12-27T15:33:42.000Z",
+   "original": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy",
+    "en": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy"
+   },
+   "summary": {
+    "ar": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy",
+    "en": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy"
+   }
+  },
+  {
+   "id": "n1sjcs7d",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeW4weENrSGlHYTc2Rjk4cXFYOGpKMW9Ha1FITWZad01USm0tNkJCTURSYVk0WlJLOGd4MWoyOXh4QTlOaDQzUEM4UjNnaVJtaFFiMi1XcGx0WUdhWGJEcm4wWUR1cGs5X0tMX2E4OWZwaVJNN2FVUG9SOA?oc=5",
+   "source": "THISDAYLIVE",
+   "publishedAt": "2026-12-27T15:00:53.000Z",
+   "original": "A Memorable Scentiversary Party",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A Memorable Scentiversary Party",
+    "en": "A Memorable Scentiversary Party"
+   },
+   "summary": {
+    "ar": "A Memorable Scentiversary Party",
+    "en": "A Memorable Scentiversary Party"
+   }
+  },
+  {
+   "id": "n1p25qv8",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOThSX2ZaRklwbVlHcUVtMXRtQVEwbGlWaWNIX3hsY0RCenE3enhZYjR1S3I5dXFJV1pnZ0R0MXNpeUdPRHhkczdjZlJMelJkT3ZwYkJ5OVRpZ0h5YXBlVTMtRW9fUVJ2U3lWcEZJanB4RFpadkRhNEdpYmtIVXdYYndZeGt2OURUVU5VTHJiRGtMcG04aXVfZXJraFhMOVprZ2RZaTZFZG82ekRGTzZNOC1MTDVZNnREQ3JHNno1eWNtN1J3OU5wSjNFZ0hQNkx4OU1xWDFseDQ?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-27T14:30:19.000Z",
+   "original": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années",
+    "en": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années"
+   },
+   "summary": {
+    "ar": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années",
+    "en": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années"
+   }
+  },
+  {
+   "id": "n10o60r5",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXUzY1JGdVl4Z3JNLV9XY2ZDVjFXQjNuQVBpYVkwNTVGYnRlV003TjJOZ19GNEh3Z2F4RFZ4Vi1raVJfRG9HRzhsWFQ5WXhYNUpMZ29nek1tS1p5OW9oNXdBS2dNaG1FR0pMd2oyLWo4YzFKYUpoaGtpSVAxTjJaNlhNaVpxSWxsdDUzcjFYaWhVbng3VXc?oc=5",
+   "source": "Presse-citron",
+   "publishedAt": "2026-12-27T14:07:13.000Z",
+   "original": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment",
+    "en": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment"
+   },
+   "summary": {
+    "ar": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment",
+    "en": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment"
+   }
+  },
+  {
+   "id": "n1e672es",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHlKSWx1cWo5dWE0ZkRXNG5aVGhyTjJtclBBVllNdFJKSnYxLWo1N05SRmpGOGlTU0VpbTVmS0ZFM3llNmpJLWNNZ1ZUbGdjUEk2d2FSSkpCcHYtZWZEMW9PV2N1bnlEOGRHOTBfN2RIQmUtU1luVnNMUDJJbm5Bbi1fRktwckVXbWNBaHpDNVhDYko2V0oxaEN0aC15QjZDWHZLOU0zbmRmajJlcm01SkxTUXV5cnc?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-27T12:26:00.000Z",
+   "original": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035",
+    "en": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035"
+   },
+   "summary": {
+    "ar": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035",
+    "en": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035"
+   }
+  },
+  {
+   "id": "n9dws1r",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlI2bWNSZ0NvNEYzNl9KTFNiMm9YTnRrYU1NU2ozYnJ4MVVVNVRtX1ZDZ290Qm5ET24tQ292TW9UR2hzQnlNSkdqS1huZzV2Q3g2dFJqMmxGTDVxcV80ckdzTXZhZU1Qd2VnczlFektuQmRISVFFeVcxMmhRa0RFVE5McTBFbDg?oc=5",
+   "source": "AOL.co.uk",
+   "publishedAt": "2026-12-27T11:41:00.000Z",
+   "original": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices",
+    "en": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices"
+   },
+   "summary": {
+    "ar": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices",
+    "en": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices"
+   }
+  },
+  {
+   "id": "nrov1iu",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUVmZWxtcWpsOHlEcTBoYXFTZkZwaTZMN3FwcW1QUUpCNVpWRDVfRkx0b2ZiMXdWY2pqZGdCdWVwcDF6U1NBR09GUjk1dU5YMlpEQmp5bjJIVUlpUF9lRHFDR2V1VlBBOUpsTzlqRzN4QUVhMGFMRnl2Q1VPRWd3ZDZmdkRvWVJ3cVltNlZsdFBkbjFNNWNBeA?oc=5",
+   "source": "Parade Magazine",
+   "publishedAt": "2026-12-27T11:41:00.000Z",
+   "original": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices",
+    "en": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices"
+   },
+   "summary": {
+    "ar": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices",
+    "en": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices"
+   }
+  },
+  {
+   "id": "nwbzwrd",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPclRQd1FfaEQwNGlIQ2ZDNHJKdkNDNFhsbjZLcl9iNnY2Tl9vLWRGdUZDNHNSQnhhYVJxdF9FcVJoSmNXcDcyNG8yMUwyV1A0NXFuQjlmNllJMGZCVXEyTFktZndOUHlMODZpQnU4enBQMnZXYk9IcVVoTWNYOUdjT1FTU0hZelRVNDI3dnhBOUdBVFdUV2xZSjlFQ2syMEtRdF93NDZncGp0UmdFaWxnemg2RQ?oc=5",
+   "source": "Northeast News – Northeast India news 24×7",
+   "publishedAt": "2026-12-27T10:17:59.000Z",
+   "original": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum",
+    "en": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum"
+   },
+   "summary": {
+    "ar": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum",
+    "en": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum"
+   }
+  },
+  {
+   "id": "n14jwra5",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aLUJJZTdrRnJMVnpIWTB6Y1Iwc2lmNFZfS3A5N0dBZXBGeGJrbFRQa3hfaXlyQU02dkxoR0E1TGNzLVJycUdSR3pRM29OSUVM0gFKQVVfeXFMTkdrUko5NHpYaVdGY3ZnUGUtemJBOEtEWXpwTEd3WVZOLTU0bDRnMVdfOGJoVmE3cGRUWVBpVUtkdXA2bEF6STNISnc?oc=5",
+   "source": "هذا اليوم",
+   "publishedAt": "2026-12-27T09:22:02.000Z",
+   "original": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد",
+    "en": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد"
+   },
+   "summary": {
+    "ar": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد",
+    "en": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد"
+   }
+  },
   {
    "id": "n1v2wbo1",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWE2MXU4cXFUQ0VuZWl6UHJCZE84bEEzNVJLWDl5R0RHalI5VEJlOU80T2pvSXNZaGxyZUNDLWp5Tk1TY0RseDVLeXpySEhUSGp2a2NfUWI4NEhNTWZSLVV2V3Z6S3pVby1uVXJtMU5aYjZuOVJybHREd1AyQmcxbGhMZDQ0WHlSY2NmMFZ5aWx0ZDJOUWR3U1l1akF2VF9fblhic3Z6MDM1bFEzUU5KMVYwVDA0MFNoTFZpYUtxcUYtOU1qXzRXMDU5Q0ZINXZXUGdCOTZUbTh0UDVTcGlwbnlaOUdyWmM?oc=5",
@@ -179,24 +395,6 @@
    "summary": {
     "ar": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال",
     "en": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال"
-   }
-  },
-  {
-   "id": "n113gccd",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1I1RlUxcGIzNVowQ0FfRXZFamxoc3ZBU0xlY0dacU9qeFAzeW1wVXlFVnNiMllMaXplVFlzUm1tWThRV2hMN2xIUzE2a1dHM0ttcUFxTGhNd2UxbFF4X2NSS2lyMmdKZ1hUM2ZrYkV5NFd4cmM3bVZVRkhyT2VIZlZpOUJqZktMTG9IN3pCdndVQmFsVXRRTm9n?oc=5",
-   "source": "Whoopsee",
-   "publishedAt": "2026-12-27T08:13:58.000Z",
-   "original": "12_things, the perfume brand that challenges the concept of consumption",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "12_things, the perfume brand that challenges the concept of consumption",
-    "en": "12_things, the perfume brand that challenges the concept of consumption"
-   },
-   "summary": {
-    "ar": "12_things, the perfume brand that challenges the concept of consumption",
-    "en": "12_things, the perfume brand that challenges the concept of consumption"
    }
   },
   {
@@ -467,204 +665,6 @@
    "summary": {
     "ar": "عود حلمي بكر يظهر للبيع خارج مصر بـ8 آلاف دولار.. ونجله يستغيث لكشف مصير مقتنياته وميراثه",
     "en": "عود حلمي بكر يظهر للبيع خارج مصر بـ8 آلاف دولار.. ونجله يستغيث لكشف مصير مقتنياته وميراثه"
-   }
-  },
-  {
-   "id": "n16ainr4",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94dXhxVmZOUEd5anVadXUzd2dtREtGTnVLd1ZxY0pUckNvUWhINUt5UElubWEyN29tVmVvVzIweWFLSXJmeXhtRjlSbDVDQ0dvNnRJRGVBYldLOXRFNEt2R3pMRDhYZjg?oc=5",
-   "source": "SugerMint",
-   "publishedAt": "2026-12-26T15:24:57.000Z",
-   "original": "Risha Singh on Scaling Essential Oils Brand RV Organica",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Risha Singh on Scaling Essential Oils Brand RV Organica",
-    "en": "Risha Singh on Scaling Essential Oils Brand RV Organica"
-   },
-   "summary": {
-    "ar": "Risha Singh on Scaling Essential Oils Brand RV Organica",
-    "en": "Risha Singh on Scaling Essential Oils Brand RV Organica"
-   }
-  },
-  {
-   "id": "n1dahngv",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2WVJGSm1ndnUwUDJNN2d5ZjhySDZmYXBOaDdDWUtMQ2thbDFJUy0wSTJWNG1rR3lwTmZNdXllZjZsaTlGZkxxWHY1UTFaejItRC1XUjhLOVV4dGVD?oc=5",
-   "source": "الوطن",
-   "publishedAt": "2026-12-26T14:48:09.000Z",
-   "original": "عود حلمي بكر بـ8 آلاف دولار.. بلاغ جديد للنائب العام يفجر أزمة الميراث",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "عود حلمي بكر بـ8 آلاف دولار.. بلاغ جديد للنائب العام يفجر أزمة الميراث",
-    "en": "عود حلمي بكر بـ8 آلاف دولار.. بلاغ جديد للنائب العام يفجر أزمة الميراث"
-   },
-   "summary": {
-    "ar": "عود حلمي بكر بـ8 آلاف دولار.. بلاغ جديد للنائب العام يفجر أزمة الميراث",
-    "en": "عود حلمي بكر بـ8 آلاف دولار.. بلاغ جديد للنائب العام يفجر أزمة الميراث"
-   }
-  },
-  {
-   "id": "n1her5j8",
-   "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQSHN4RU1EYUk4el8yZVgwTDF4U0dLXzNGYktpUmo2LXBybWJGVGtiVW5JUkxXTHFyWWFyVGdRQ3M1SEUxeHB6TDlDY2tsYjN5cUsxVFpDUkJSTy03bzRCMkNvMTdlZEdueVc2dXpweGxBeENRMmNlSTRqb1dRSGFqdEpkQnNrM3FLeVRrV2xic2dVa0x0YUxDci1RQnB3Nlp1dUo5SlV2SVVIclY3aGExbElrMnZpdVk4TVVxT3FVaXVMeDBrNFJUeS1vNFRIbGMxb2tvSTdyV1c3NFVIV2Q0LTFZM04tRWt2RUx6REo2YlhVMFYtbnhvYzZVOTVPNnd6ZGtvV1c3a2swNVZoN2MxSUtMX1pLMDNvdExPVjhiS0oyNnpKMldrRGFaQkNRbUJBVmREYXFmRVZUbDF6WDl3VTNyVm5NMEVKVEdjZXVpYnNIRlhsal8yeHNMYlpCM01lLVFnazVldGxEdw?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "publishedAt": "2026-12-26T13:58:29.000Z",
-   "original": "عود نادر لحلمي بكر يظهر في إعلان للبيع خارج مصر.. ونجله يلجأ للنائب العام",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "عود نادر لحلمي بكر يظهر في إعلان للبيع خارج مصر.. ونجله يلجأ للنائب العام",
-    "en": "عود نادر لحلمي بكر يظهر في إعلان للبيع خارج مصر.. ونجله يلجأ للنائب العام"
-   },
-   "summary": {
-    "ar": "عود نادر لحلمي بكر يظهر في إعلان للبيع خارج مصر.. ونجله يلجأ للنائب العام",
-    "en": "عود نادر لحلمي بكر يظهر في إعلان للبيع خارج مصر.. ونجله يلجأ للنائب العام"
-   }
-  },
-  {
-   "id": "nqfm5jp",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcTFsZ0xLVFluc0pSMXcwc1ZBTEYyU0RnQ0NCQnV0OHJfZGo4a2dlbEJpOHVoZWRTREJkVC02SlNMemFDbmRZLS15QnRpZWhwLVo1VjdVcVR0dmNBelVVVGkzN1FTOWszRWUyUTZvT2JNQ3Q0d1hpQ19LMUdvZkZPb2hLQXluRFU3VkdSdERSMDYyRm5iUWtKbFoya0FtWDhzeFB5TFV3cw?oc=5",
-   "source": "بوابة الشروق",
-   "publishedAt": "2026-12-26T13:51:05.000Z",
-   "original": "هشام حلمي بكر يتقدم ببلاغ للنائب العام: عود والدي معروض للبيع خارج مصر مقابل 8 آلاف دولار",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "هشام حلمي بكر يتقدم ببلاغ للنائب العام: عود والدي معروض للبيع خارج مصر مقابل 8 آلاف دولار",
-    "en": "هشام حلمي بكر يتقدم ببلاغ للنائب العام: عود والدي معروض للبيع خارج مصر مقابل 8 آلاف دولار"
-   },
-   "summary": {
-    "ar": "هشام حلمي بكر يتقدم ببلاغ للنائب العام: عود والدي معروض للبيع خارج مصر مقابل 8 آلاف دولار",
-    "en": "هشام حلمي بكر يتقدم ببلاغ للنائب العام: عود والدي معروض للبيع خارج مصر مقابل 8 آلاف دولار"
-   }
-  },
-  {
-   "id": "npj2n23",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UQXpPQ2dvbzlRbjV3RHRuTTNXeVlfUXlpSzQ0bkpPNldMOG01RHIwQnV2TUxqUjZwZXk0dV9QTUF0WVY1TWlEYQ?oc=5",
-   "source": "الأسبوع",
-   "publishedAt": "2026-12-26T13:29:08.000Z",
-   "original": "في ذكرى رحيله.. فريد الأطرش ملك العود الذي لا تغيب ألحانه وسكن قلوب الملايين",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "في ذكرى رحيله.. فريد الأطرش ملك العود الذي لا تغيب ألحانه وسكن قلوب الملايين",
-    "en": "في ذكرى رحيله.. فريد الأطرش ملك العود الذي لا تغيب ألحانه وسكن قلوب الملايين"
-   },
-   "summary": {
-    "ar": "في ذكرى رحيله.. فريد الأطرش ملك العود الذي لا تغيب ألحانه وسكن قلوب الملايين",
-    "en": "في ذكرى رحيله.. فريد الأطرش ملك العود الذي لا تغيب ألحانه وسكن قلوب الملايين"
-   }
-  },
-  {
-   "id": "nox9djg",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbklSOVB0VVBHRS11TUZYcS1qbnRRN2Z6YVJ6SGMtWDdoTldVNzB3cXNKUnpHdmZMa0MzTWxqWktsMHVmY21IWWdpeGdaVm9xLWY0VXB3UHNVLW5aQ1dHSzB0VEEwek9qWDFjS3NVVEhvRGVKVnpjTmxxczRrQ3UwWEsxcDFVTFFUcHBOTERPME50dGxaZTZUSng2ZW1BWkM3WTV1NnEtajQxT0k?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-26T13:21:54.000Z",
-   "original": "يختتم كام جيانغ دورة تدريبية في غناء الثين وعزف التينه على العود، ويطلق وجهة سياحية مجتمعية.",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "يختتم كام جيانغ دورة تدريبية في غناء الثين وعزف التينه على العود، ويطلق وجهة سياحية مجتمعية.",
-    "en": "يختتم كام جيانغ دورة تدريبية في غناء الثين وعزف التينه على العود، ويطلق وجهة سياحية مجتمعية."
-   },
-   "summary": {
-    "ar": "يختتم كام جيانغ دورة تدريبية في غناء الثين وعزف التينه على العود، ويطلق وجهة سياحية مجتمعية.",
-    "en": "يختتم كام جيانغ دورة تدريبية في غناء الثين وعزف التينه على العود، ويطلق وجهة سياحية مجتمعية."
-   }
-  },
-  {
-   "id": "n1kvkzs",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52WDNteWRULXJpSUl0UWE5LUZzeno0RGFDN291RGc0Z2NNWUtJUEVzX0RXdHg1UmVJZGpjOWpwNXU2bGRSNlJKNDN5ODBJQm1iRDJJcEJzMlZ5T3RraDc3Vncwaw?oc=5",
-   "source": "الوكالة الوطنية العراقية للأنباء| نينا",
-   "publishedAt": "2026-12-26T12:15:19.000Z",
-   "original": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي",
-    "en": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي"
-   },
-   "summary": {
-    "ar": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي",
-    "en": "وزارة الثقافة تحتفي بادراج آلة العود على قائمة اليونسكو للتراث الثقافي غير المادي"
-   }
-  },
-  {
-   "id": "n1rgwm9m",
-   "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxPUjUtZUtFV2lHR19OUVA4cVh4dy1yWUNLc2lBNk5YZXJrTWpIcXFEdHdyTmRRX0pUUDFMM3pxdHlwb2pNaGRvVXVhRzg0YkJJaWFUVFRMUmxrREUyTmFwQ19wMTFzSHUzekt1QVg5WG1VNk51VGVucHhXVVQzbXlHa0FvdUdTd3hBSHJRbUtIZk5aOFloYWMxUHVUQktNVDNRdDJKWWZ5ZUFuNWRScWRsdExTN0J1MWUtcVhBdVNtNnFGSWRuVlhwYXduekVjMWI4eUpaeWhxeVpvcnJZaEJnTEdTSW1vVDZiTjFFeXJoa0N6RXI2RzdDeWNQT1p2MXZKeHRLVEJlRUMxV3RTWGczcmZub21LbnJ2UzlIWlQzTi0xeDR4OWx5U2pPN3JDa3VMVGRoamxEQkR2WUQxMGxZQWN3VEQzRl90bzJLcHl6dVM0Um1IbzFBcEQ4OVVRWVVGRUUtLUx6ZlFaYVpnaElqbUlaTUJaNU81bGozdXR0WVdNSXotbkFyNUhwdURJanI3QWJ2REVJZ0h4NXFsVmxmb1E3aGJvVmlZaGsweHNnckZ5VlZxNExZbUxLc1NmWTlUWEVDdEZ6a05RTW9EX3pTXzh2d2NYM3hYN0NtUzdRTWxSaEwzN2NBYmtNbDJpTUE0NHdzOWtBOG5JM3VpOXJwZmZBbi1hNnhGTF9aUVVTY3FDNGRiMDhjbzNuNEFrcnNCRzJxTDc5dDZjdFlvc3lXaDZHcFM3eHVjUTB6MzJtWlVQT3V3a21yeHpOQTdjUFhhUWM0elNHUFpYWW9JMFRlbVVoeTRIOS1zTGRjbmd4LXJ0VXk3M2hBdi1DalhrYWVMOVpJUEVmYlo3Yjl5ZFhGazFHSTQwdw?oc=5",
-   "source": "خبر صح",
-   "publishedAt": "2026-12-26T10:57:30.000Z",
-   "original": "في ذكرى وفاة فريد الأطرش.. حكاية ملك العود الذي ترك بصمة خالدة في تاريخ الموسيقى العربية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "في ذكرى وفاة فريد الأطرش.. حكاية ملك العود الذي ترك بصمة خالدة في تاريخ الموسيقى العربية",
-    "en": "في ذكرى وفاة فريد الأطرش.. حكاية ملك العود الذي ترك بصمة خالدة في تاريخ الموسيقى العربية"
-   },
-   "summary": {
-    "ar": "في ذكرى وفاة فريد الأطرش.. حكاية ملك العود الذي ترك بصمة خالدة في تاريخ الموسيقى العربية",
-    "en": "في ذكرى وفاة فريد الأطرش.. حكاية ملك العود الذي ترك بصمة خالدة في تاريخ الموسيقى العربية"
-   }
-  },
-  {
-   "id": "nxg7xau",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0V2dWM2YtcUlzbWpBb3NldUthdVk5Q1E5d0FmdExCN29JS2RVV09zOHJIWTJXMGZfZk40SkhPZllrTlJKYm5wUXBVbEJvUXlEUHhvSFlfRzJIbGYxQ0NQSkliYjdBT3dlMTFwbl93?oc=5",
-   "source": "Totally The Bomb",
-   "publishedAt": "2026-12-26T10:53:17.000Z",
-   "original": "Bath & Body Works Cherry Cola Crush Drops January 6 at 2 P.M.: A $12.95 Soda-Float Perfume Mist, Small Batch",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Bath & Body Works Cherry Cola Crush Drops January 6 at 2 P.M.: A $12.95 Soda-Float Perfume Mist, Small Batch",
-    "en": "Bath & Body Works Cherry Cola Crush Drops January 6 at 2 P.M.: A $12.95 Soda-Float Perfume Mist, Small Batch"
-   },
-   "summary": {
-    "ar": "Bath & Body Works Cherry Cola Crush Drops January 6 at 2 P.M.: A $12.95 Soda-Float Perfume Mist, Small Batch",
-    "en": "Bath & Body Works Cherry Cola Crush Drops January 6 at 2 P.M.: A $12.95 Soda-Float Perfume Mist, Small Batch"
-   }
-  },
-  {
-   "id": "n1yk803t",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTkpkLUZOb05WZ2VjM1pXcVJXdzBWZ0hBTDdMVmlFTVVLdUplR3QyQklyRU9rU1YxZVZCaGxZWWVaSVV2WjF3bnRrWjlaV2JfMHJTb0RFOXZ1RXJaUU9wd3ZPMUlaOEl2a01UUUxWbGxsN2pYd1c3TmJJelBSMlMyeEZDVGNwQQ?oc=5",
-   "source": "Inventiva",
-   "publishedAt": "2026-12-26T10:26:27.000Z",
-   "original": "Top 10 Best Perfume Brands In India In 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Top 10 Best Perfume Brands In India In 2027",
-    "en": "Top 10 Best Perfume Brands In India In 2027"
-   },
-   "summary": {
-    "ar": "Top 10 Best Perfume Brands In India In 2027",
-    "en": "Top 10 Best Perfume Brands In India In 2027"
-   }
-  },
-  {
-   "id": "n2yea27",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDF5LUtXLVdCdjdURUhwaXVvVTlRX1pGa3BYYzZVQ3pYMDJSUUQ5UkNhd2MtLVAydmxlcFpfWWN5aG1ySEh0amJTQW9GMEVVLWNqODdGUUt1VEg0Z0ktX3NUSklXaEN5cFBzUnRiQjR4bkpENE1zT1NPQ09WbTlzdWtlSQ?oc=5",
-   "source": "Stylist",
-   "publishedAt": "2026-12-26T07:00:31.000Z",
-   "original": "Byredo Mojave Ghost review: my most complimented skin scent",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Byredo Mojave Ghost review: my most complimented skin scent",
-    "en": "Byredo Mojave Ghost review: my most complimented skin scent"
-   },
-   "summary": {
-    "ar": "Byredo Mojave Ghost review: my most complimented skin scent",
-    "en": "Byredo Mojave Ghost review: my most complimented skin scent"
    }
   }
  ]
