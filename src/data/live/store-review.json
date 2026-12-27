@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T17:06:08.672Z",
+ "updatedAt": "2026-12-27T22:38:30.699Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-27T17:05:34.995Z",
+  "at": "2026-12-27T22:38:03.729Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 33701
+  "durationMs": 26996
  },
  "items": [
   {
@@ -10429,7 +10429,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/black-optra-by-paris-corner-pendora-scents-100-ml-women-924.html"
   },
@@ -10487,7 +10488,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/liquid-brun-french-avenue-100ml-edp-men-929.html"
   },
@@ -10595,7 +10597,8 @@
    "name": "Woody W Bergamot Leather 75ml EDP",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/woody-w-bergamot-leather-75ml-edp-939.html"
   },
@@ -10637,7 +10640,8 @@
    "name": "Flowers W Osma Sandalwood 75ml",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/flowers-w-osma-sandalwood-75ml-943.html"
   },
