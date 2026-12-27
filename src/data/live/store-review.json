@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T22:23:21.050Z",
+ "updatedAt": "2026-12-27T01:53:47.498Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-26T22:22:48.958Z",
+  "at": "2026-12-27T01:53:12.509Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.9616,
+    "rate": 12.9615,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,18 +37,18 @@
     "gone": 15
    }
   ],
-  "rate": 12.9616,
+  "rate": 12.9615,
   "prices": {
    "count": 1063,
    "min": 505,
    "median": 2700,
-   "max": 7795,
+   "max": 7760,
    "top": [
     {
      "sku": "AFN-879",
      "name": "Lynked Forever by Afnan 100ml Eau De Parfum",
-     "price": 7795,
-     "supplierEgp": 5193.82,
+     "price": 7760,
+     "supplierEgp": 5171.64,
      "sizeMl": 100
     },
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 32127
+  "durationMs": 35011
  },
  "items": [
   {
@@ -9997,7 +9997,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/jean-lowe-immortel-by-maison-alhambra-100ml-edp-men-885.html"
   },
