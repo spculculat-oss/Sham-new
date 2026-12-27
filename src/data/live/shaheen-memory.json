@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T19:24:14.200Z",
+ "updatedAt": "2026-12-27T10:07:02.183Z",
  "entries": [
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "السبب الأساسي إن جلدك جاف أو حرارته عالية بتخلي العطر يطير بسرعة، أو إنك بترش في أماكن حركة الجلد فيها كتيرة.\n\nعلشان تثبت العطر لفترة أطول:\n1. ركّب العطر بتركيز إكستريه أو زود نسبة الزيت العطري فيه.\n2. رطّب جسمك بكريم مرطب مرادئ من غير ريحة قبل ما ترش العطر.\n3. رش العطر على أماكن النبض زي الرقبة والمعصمين.\n4. وزّع بخة خفيفة على الهدوم لأن النسيج بيحتفظ بالريحة أكتر بكتير من الجلد.\n\nإيه نوع الكريم المرطب اللي بتستخدمه عادة؟",
+   "at": "2026-12-27T10:07:02.183Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
+   "question": "اقترح نوتات لعطر صيفي منعش للرجال",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "عطر صيفي منعش للرجال بقاعدة سيتروسية بحرية هادية، مناسب جداً للاستخدام اليومي والحر.\n\n### التركيبة التجريبية (50 مل - EDP 20%)\n\n| المكون | الفئة | النسبة من الزيت |\n|:--- |:--- |:--- |\n| زيت البرغموت الإيطالي | افتتاحية | 40% |\n| نوتات بحرية (كالون) | افتتاحية | 20% |\n| زيت الخزامى | قلب العطر | 20% |\n| خشب الأرز | قاعدة العطر | 15% |\n| المسك الأبيض | قاعدة العطر | 5% |\n\n```sham-formula\n{\n  \"title\": \"عطر صيفي منعش للرجال\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\"id\": \"note-1\", \"nameAr\": \"زيت البرغموت الإيطالي\", \"nameEn\": \"Bergamot oil\", \"category\": \"top\", \"percentageOfOil\": 40},\n    {\"id\": \"note-2\", \"nameAr\": \"نوتات بحرية\", \"nameEn\": \"Marine notes\", \"category\": \"top\", \"percentageOfOil\": 20},\n    {\"id\": \"note-3\", \"nameAr\": \"زيت الخزامى\", \"nameEn\": \"Lavender oil\", \"category\": \"heart\", \"percentageOfOil\": 20},\n    {\"id\": \"note-4\", \"nameAr\": \"خشب الأرز\", \"nameEn\": \"Cedarwood\", \"category\": \"base\", \"percentageOfOil\": 15},\n    {\"id\": \"note-5\", \"nameAr\": \"المسك الأبيض\", \"nameEn\": \"White musk\", \"category\": \"base\", \"percentageOfOil\": 5}\n  ]\n}\n```\n\nتحب نزود لمسة نعناع في الافتتاحية عشان الانتعاش يزيد؟",
+   "at": "2026-12-27T10:07:02.183Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ايه الفرق بين edp و edt و parfum في نسبة الزيت والثبات",
    "question": "ايه الفرق بين EDP و EDT و Parfum في نسبة الزيت والثبات؟",
@@ -69,26 +89,6 @@
    "style": "auto",
    "answer": "Ambroxan and ISO E Super work best for a citrus cologne to anchor the volatile top notes without altering the crisp profile, typically used at 1 to 3 percent of the total formula.",
    "at": "2026-12-25T20:31:27.562Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "جفاف الجلد هو السبب الأساسي لتبخر العطر بسرعة لأن البشرة الرطبة بتمسك الريحة وتثبتها أحسن، وطبيعة جسمك الحرارية بتلعب دور كمان.\n\n### إزاي تزود الثبات\n1. **رطب بشرتك الأول:** حط كريم مرطب من\nغير ريحة أو فازلين خفيف على نقط الرش قبل ما تبخ العطر.\n2. **رش في الأماكن الصح:** ركز على نبض الجسم زي الرقبة، المعصمين، وخلف الودان.\n3. **رش على الهدوم:** الأقمشة زي القطن والصوف بتمسك الريحة لفترة أطول بكتير من الجلد.\n4. **ابعد عن الفرك:** ما تفركش معصمك ببعضه بعد الرش عشان ما تكسرش جزيئات العطر وتخليه يطير أسرع.\n\nتحب نقترح تركيز أعلى لعطرك الجاي عشان يعيش معاك أطول؟",
-   "at": "2026-12-25T20:31:27.562Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|اقترح نوتات لعطر صيفي منعش للرجال",
-   "question": "اقترح نوتات لعطر صيفي منعش للرجال",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "عطر صيفي منعش للرجال بيعتمد على حمضيات حيوية في المقدمة، وقلب زهري مائي، وقاعدة خشبية خفيفة.\n\n### التركيبة التجريبية المقترحة (50 مل، EDP 20%)\n\n| النوتة العطرية | المادة | النسبة من الزيت |\n|:--- |:--- |:--- |\n| **المقدمة (Top)** | برغموت ولمسة نعناع | 40% |\n| **القلب (Heart)** | لافندر ونسيم البحر | 35% |\n| **القاعدة (Base)** | أخشاب الأرز والمسك الأبيض | 25% |\n\n```sham-formula\n{\n  \"title\": \"عطر صيفي منعش\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح تجريبي منعش يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"برغموت\",\n      \"nameEn\": \"Bergamot\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 25\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"نعناع\",\n      \"nameEn\": \"Mint\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 15\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"لافندر\",\n      \"nameEn\": \"Lavender\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 20\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"نسيم البحر\",\n      \"nameEn\": \"Marine Accord\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 15\n    },\n    {\n      \"id\": \"note-5\",\n      \"nameAr\": \"أخشاب الأرز\",\n      \"nameEn\": \"Cedarwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 15\n    },\n    {\n      \"id\": \"note-6\",\n      \"nameAr\": \"مسك أبيض\",\n      \"nameEn\": \"White Musk\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\nتحب نزود لمسة حمضية أكتر زي الجريب فروت، ولا نخليه مايل للأخشاب أكتر؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```",
-   "at": "2026-12-25T10:19:19.194Z",
    "hits": 0,
    "source": "probe"
   }
