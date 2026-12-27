@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T19:23:23.437Z",
- "nextUpdateAt": "2026-12-27T07:23:23.437Z",
+ "updatedAt": "2026-12-27T10:06:23.818Z",
+ "nextUpdateAt": "2026-12-27T22:06:23.818Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,12 +14,44 @@
    "count": 2
   },
   {
-   "name": "Vietnam.vn",
-   "count": 2
+   "name": "Paris Select Book",
+   "count": 1
   },
   {
-   "name": "Totally The Bomb",
-   "count": 2
+   "name": "Presse Agence",
+   "count": 1
+  },
+  {
+   "name": "مجلة سيدتي",
+   "count": 1
+  },
+  {
+   "name": "Whoopsee",
+   "count": 1
+  },
+  {
+   "name": "radar.ph",
+   "count": 1
+  },
+  {
+   "name": "yespress.io",
+   "count": 1
+  },
+  {
+   "name": "عكاظ",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "Manchester Evening News",
+   "count": 1
+  },
+  {
+   "name": "Grazia",
+   "count": 1
   },
   {
    "name": "Le Parisien",
@@ -54,6 +86,10 @@
    "count": 1
   },
   {
+   "name": "SugerMint",
+   "count": 1
+  },
+  {
    "name": "الوطن",
    "count": 1
   },
@@ -66,15 +102,19 @@
    "count": 1
   },
   {
+   "name": "Vietnam.vn",
+   "count": 1
+  },
+  {
    "name": "الوكالة الوطنية العراقية للأنباء| نينا",
    "count": 1
   },
   {
-   "name": "Presse Agence",
+   "name": "خبر صح",
    "count": 1
   },
   {
-   "name": "خبر صح",
+   "name": "Totally The Bomb",
    "count": 1
   },
   {
@@ -84,41 +124,189 @@
   {
    "name": "Stylist",
    "count": 1
-  },
-  {
-   "name": "https://www.youlyou.com/",
-   "count": 1
-  },
-  {
-   "name": "فيتو",
-   "count": 1
-  },
-  {
-   "name": "| جريدة الشروق التونسية",
-   "count": 1
-  },
-  {
-   "name": "مبتدا",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "The Union Star",
-   "count": 1
-  },
-  {
-   "name": "Her World Singapore",
-   "count": 1
-  },
-  {
-   "name": "Yahoo",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1v2wbo1",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWE2MXU4cXFUQ0VuZWl6UHJCZE84bEEzNVJLWDl5R0RHalI5VEJlOU80T2pvSXNZaGxyZUNDLWp5Tk1TY0RseDVLeXpySEhUSGp2a2NfUWI4NEhNTWZSLVV2V3Z6S3pVby1uVXJtMU5aYjZuOVJybHREd1AyQmcxbGhMZDQ0WHlSY2NmMFZ5aWx0ZDJOUWR3U1l1akF2VF9fblhic3Z6MDM1bFEzUU5KMVYwVDA0MFNoTFZpYUtxcUYtOU1qXzRXMDU5Q0ZINXZXUGdCOTZUbTh0UDVTcGlwbnlaOUdyWmM?oc=5",
+   "source": "Paris Select Book",
+   "publishedAt": "2026-12-27T09:05:53.000Z",
+   "original": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter",
+    "en": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter"
+   },
+   "summary": {
+    "ar": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter",
+    "en": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter"
+   }
+  },
+  {
+   "id": "n1b4xhkd",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTYwX1hOUkZQVWFBLUFaRFZJYlRHTkQ1aWZHRlp6aU1lbFlwNnZpS2pBRUdmYUJKNzN4cGxHY0F5d01BREUtOHpoYW9vN3R1U3hCUjB0ZVEtemNVcmtNN0hQMlVUdVZiVmxiUi1JOGJDdTJ1NTJCYm1uM3hpT0FyWWZmdmYyalA0bXhkaVBFalA3SzJ2akYwRmRmSzFHZk9Kcl9PSWZGTDRUcFpqTFE?oc=5",
+   "source": "Presse Agence",
+   "publishedAt": "2026-12-27T09:00:00.000Z",
+   "original": "Smelody : quand le parfum rencontre la musique classique à Grasse",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Smelody : quand le parfum rencontre la musique classique à Grasse",
+    "en": "Smelody : quand le parfum rencontre la musique classique à Grasse"
+   },
+   "summary": {
+    "ar": "Smelody : quand le parfum rencontre la musique classique à Grasse",
+    "en": "Smelody : quand le parfum rencontre la musique classique à Grasse"
+   }
+  },
+  {
+   "id": "n1naz9x8",
+   "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQOXdnaWtzY0Q3THJTTlNpM2ZHc09RM3RmZ0tLcF96LUtoakhvY21Ka3VkQkhDeXlsWXMwMmlrZ2dOb2N2bjZGVkdmOTcwR2R3Qm41N3JHaXk0bFQwekM3QWFDVExNSGJuMjR5elpfN2lIaE9qcWdKdjQ2eGJFM194enVhQ1ZsdDF1VUJzY2tFaWlCRjRqeDE1cGtmdm5SZDViMk5nNjYtMDg0NEFuS05Hc0lJRHpjUDQyeFZPRzdfVG5JemZiUWFlZW9kLWFwV2dYV29uOXZYVnVMYWJjSDA5dnZkUWRiTmNrMU5ZNWFUMG1HNmhfZ2p3R2IyZS1hbFZkeUtxLXNTdkVUdDVmWFdHcmJwMGs3em5JWmVMd0ZTN0VIdzVYcER3eGR1UlpQZm0xRndhZEJScWJKbFdOdEJvdHlHN29rMlA0WHlPMjRUTHFpc2t3YmJyNUpuNEVxMFVYRE83a2c2OXRZd213VHhSTkh3QmxoN2U1R1hjcnZ0ZUNDVklfRzAzUVFMUV9KWjNmRGc?oc=5",
+   "source": "مجلة سيدتي",
+   "publishedAt": "2026-12-27T08:28:39.000Z",
+   "original": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال",
+    "en": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال"
+   },
+   "summary": {
+    "ar": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال",
+    "en": "عطور 2026 التي فرضت حضورها وتركت بصمة في عالم الجمال"
+   }
+  },
+  {
+   "id": "n113gccd",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1I1RlUxcGIzNVowQ0FfRXZFamxoc3ZBU0xlY0dacU9qeFAzeW1wVXlFVnNiMllMaXplVFlzUm1tWThRV2hMN2xIUzE2a1dHM0ttcUFxTGhNd2UxbFF4X2NSS2lyMmdKZ1hUM2ZrYkV5NFd4cmM3bVZVRkhyT2VIZlZpOUJqZktMTG9IN3pCdndVQmFsVXRRTm9n?oc=5",
+   "source": "Whoopsee",
+   "publishedAt": "2026-12-27T08:13:58.000Z",
+   "original": "12_things, the perfume brand that challenges the concept of consumption",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "12_things, the perfume brand that challenges the concept of consumption",
+    "en": "12_things, the perfume brand that challenges the concept of consumption"
+   },
+   "summary": {
+    "ar": "12_things, the perfume brand that challenges the concept of consumption",
+    "en": "12_things, the perfume brand that challenges the concept of consumption"
+   }
+  },
+  {
+   "id": "nsmq1zv",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclVUMUw0Ujk2V0plV05RaW5Fc1p6dWdMbXZrRzRfbDFGa3BmSWx0dV9RLUV6eHJ2QjAzd3VHZ3NYRDE1c2JJU2p1QTE3TjZpS29wOXJ1LTR2VHdLNEhxSXRUbFBfeHhhMElPS3B4YmZzeXNfd2tNb3VGbW45QUdueGFHdWtndU12cnZoU2hEMTc?oc=5",
+   "source": "radar.ph",
+   "publishedAt": "2026-12-27T08:10:34.000Z",
+   "original": "From Chanel to Dior, the surprising PH connections in luxury perfumery",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "From Chanel to Dior, the surprising PH connections in luxury perfumery",
+    "en": "From Chanel to Dior, the surprising PH connections in luxury perfumery"
+   },
+   "summary": {
+    "ar": "From Chanel to Dior, the surprising PH connections in luxury perfumery",
+    "en": "From Chanel to Dior, the surprising PH connections in luxury perfumery"
+   }
+  },
+  {
+   "id": "nvauehy",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FLUUwQXduRjhEbkpVMlRkOHBUUUZyLTBFQVVyUVBjRG92M0psb2NyRVVVRzBDWFhwVmFTcXMzSmszLUZCR2JHTVNXRW8?oc=5",
+   "source": "yespress.io",
+   "publishedAt": "2026-12-26T23:34:44.000Z",
+   "original": "Carolina Herrera - Fashion and fragrance house",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Carolina Herrera - Fashion and fragrance house",
+    "en": "Carolina Herrera - Fashion and fragrance house"
+   },
+   "summary": {
+    "ar": "Carolina Herrera - Fashion and fragrance house",
+    "en": "Carolina Herrera - Fashion and fragrance house"
+   }
+  },
+  {
+   "id": "n1qtppjb",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rM2RwRHVMSHFFdkVnOW5WRWIzNFNrM0N3NUd6akZxcWpjZjZmTlYydHFnRXctQ2k2bFM2U0lSRy0zSFhhM0N6SjBkdHZ0c21HeExjatIBVEFVX3lxTFBTanNaTlpHQ19xU2hwMjkzQ0xjLU10aldaM0JFbnpCR0NSTjN4bXhaQUNydm1qTzBKc2xyY0pBdTZUMF9ybVUxSWhONDFqeHZuTUl1Vg?oc=5",
+   "source": "عكاظ",
+   "publishedAt": "2026-12-26T22:26:00.000Z",
+   "original": "أين اختفت مقتنيات حلمي بكر؟.. نجله يستغيث بالنائب العام بعد بيع عود بـ8 آلاف دولار",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "أين اختفت مقتنيات حلمي بكر؟.. نجله يستغيث بالنائب العام بعد بيع عود بـ8 آلاف دولار",
+    "en": "أين اختفت مقتنيات حلمي بكر؟.. نجله يستغيث بالنائب العام بعد بيع عود بـ8 آلاف دولار"
+   },
+   "summary": {
+    "ar": "أين اختفت مقتنيات حلمي بكر؟.. نجله يستغيث بالنائب العام بعد بيع عود بـ8 آلاف دولار",
+    "en": "أين اختفت مقتنيات حلمي بكر؟.. نجله يستغيث بالنائب العام بعد بيع عود بـ8 آلاف دولار"
+   }
+  },
+  {
+   "id": "n1pg2zwm",
+   "url": "https://cafleurebon.com/top-ten-fragrances-of-2026-michelyn-ida-and-j-wearescentient-plus-part-1-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=top-ten-fragrances-of-2026-michelyn-ida-and-j-wearescentient-plus-part-1-giveaways",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-26T21:11:40.000Z",
+   "original": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways",
+    "en": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways"
+   },
+   "summary": {
+    "ar": "Discover the Top Ten Fragrances of 2026, selected for originality, olfactive storytelling, and distinction in niche and artisan perfumery. The post Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Discover the Top Ten Fragrances of 2026, selected for originality, olfactive storytelling, and distinction in niche and artisan perfumery. The post Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nv3h32x",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzNyMThPUkxwRTFmTEVTemlMSDJ0bllmVjFNZ1l0d2V3aHM1Yy1yci0xbXB5TU1RSEk2UGdpa1A5WkZfU095ZTF1N2o3a0U1ZUFDVFlGNl9VY29aMGU4clJBRWI1ZVhWUTRzbGlBM09xcVNsbzVKRm5kNzg1V1N0aG53N1FRc3RGLWtnVWtHZmtMNUxONEt3eU5KX3XSAaIBQVVfeXFMUEVualBkUHFycXROVlA0cFlzNHRVRG9qRmxHdEtvenZuc2R0NlBwUjIzUkFhVktFNE9fckFRT25MdFdpckk2MGVXZ3VfaTRCU2hVZEZnbEFoVjgwcTRzSWZDa0ZkSWRDMFhaNDdLdy1GX0ZLWFdFbHJfeTdENjBnT2VzVVBweGhkX001d2lPWHV4MEhHUEFZYjVyVTBLX1g4Nmln?oc=5",
+   "source": "Manchester Evening News",
+   "publishedAt": "2026-12-26T20:21:00.000Z",
+   "original": "Boots adds new makeup, perfume, skincare, gifts and hair gadgets to 'big' Boxing Day sale",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Boots adds new makeup, perfume, skincare, gifts and hair gadgets to 'big' Boxing Day sale",
+    "en": "Boots adds new makeup, perfume, skincare, gifts and hair gadgets to 'big' Boxing Day sale"
+   },
+   "summary": {
+    "ar": "Boots adds new makeup, perfume, skincare, gifts and hair gadgets to 'big' Boxing Day sale",
+    "en": "Boots adds new makeup, perfume, skincare, gifts and hair gadgets to 'big' Boxing Day sale"
+   }
+  },
+  {
+   "id": "n1f1rv2p",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMlVRRUZOTWFueW1wLWlyZm5JbnJTVnMxd2h6Vlk3UUxwS2hIT3hxclhod3owNDZBejIzb1dxTnNNREJpNjFjcXROVms5eUp3ZU9YRzJndGs1YUZxM1ZqLXp4aTN1TkxEcnJXMk5ZR1ljTHdLTDNrTnFmSklRRTNBRVBXRExLZWFfSFZCQkM2TE5QZG5EeGlkX2k1QjZvZ3pwQjkzRURhRVdKbnFGaFBSVDlJdFdxaW42a0tYLTA5OUJXcUJvQVQ0M2lHY0l4c2xtcEdpT1p2VTR5ajFENDFKTWlUSXVrUHlPMDROY0xCQWNQb3YzMkJVS1JNMHV0WU5MV0p3S054ZTBIc1Yz?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-26T20:01:19.000Z",
+   "original": "\"Le plus populaire du monde\" : ce parfum Carolina Herrera a été noté 5/5 des milliers de fois, \"toutes les femmes devraient l'avoir\"",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "\"Le plus populaire du monde\" : ce parfum Carolina Herrera a été noté 5/5 des milliers de fois, \"toutes les femmes devraient l'avoir\"",
+    "en": "\"Le plus populaire du monde\" : ce parfum Carolina Herrera a été noté 5/5 des milliers de fois, \"toutes les femmes devraient l'avoir\""
+   },
+   "summary": {
+    "ar": "\"Le plus populaire du monde\" : ce parfum Carolina Herrera a été noté 5/5 des milliers de fois, \"toutes les femmes devraient l'avoir\"",
+    "en": "\"Le plus populaire du monde\" : ce parfum Carolina Herrera a été noté 5/5 des milliers de fois, \"toutes les femmes devraient l'avoir\""
+   }
+  },
   {
    "id": "n3qkefk",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYnR3VE0yU3JnTG5iUGlpV0FReUlnc3RCaXZoUTAtU0I5eU1welJkSGRDV2ZKTUFRam9TN2p4V0t5bWFKbGFYc0NVV3hrR2J1M0pyWXpwSENnYkI2MVFmaHFlZWhkVjZ5NmExdFVmOE1DaG1tdlk2NHJiM25zTjltNDc4bDlkalZyUWRPUm91SE5kRk1LNEIxSGN0TGZQR0pveG1TM1V0Tl9JdEZrdmJIX3lNNHZNeWMtSWdzTy10RV96Uk9lSzRuem5UMnRCb2VFOTMtNTZYT1NnNmlyVHFUcm1SVm9Gc2x6MHc2SzJzcUY0X0RtOFpKQg?oc=5",
@@ -282,6 +470,24 @@
    }
   },
   {
+   "id": "n16ainr4",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94dXhxVmZOUEd5anVadXUzd2dtREtGTnVLd1ZxY0pUckNvUWhINUt5UElubWEyN29tVmVvVzIweWFLSXJmeXhtRjlSbDVDQ0dvNnRJRGVBYldLOXRFNEt2R3pMRDhYZjg?oc=5",
+   "source": "SugerMint",
+   "publishedAt": "2026-12-26T15:24:57.000Z",
+   "original": "Risha Singh on Scaling Essential Oils Brand RV Organica",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "Risha Singh on Scaling Essential Oils Brand RV Organica",
+    "en": "Risha Singh on Scaling Essential Oils Brand RV Organica"
+   },
+   "summary": {
+    "ar": "Risha Singh on Scaling Essential Oils Brand RV Organica",
+    "en": "Risha Singh on Scaling Essential Oils Brand RV Organica"
+   }
+  },
+  {
    "id": "n1dahngv",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2WVJGSm1ndnUwUDJNN2d5ZjhySDZmYXBOaDdDWUtMQ2thbDFJUy0wSTJWNG1rR3lwTmZNdXllZjZsaTlGZkxxWHY1UTFaejItRC1XUjhLOVV4dGVD?oc=5",
    "source": "الوطن",
@@ -390,24 +596,6 @@
    }
   },
   {
-   "id": "n1b4xhkd",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTYwX1hOUkZQVWFBLUFaRFZJYlRHTkQ1aWZHRlp6aU1lbFlwNnZpS2pBRUdmYUJKNzN4cGxHY0F5d01BREUtOHpoYW9vN3R1U3hCUjB0ZVEtemNVcmtNN0hQMlVUdVZiVmxiUi1JOGJDdTJ1NTJCYm1uM3hpT0FyWWZmdmYyalA0bXhkaVBFalA3SzJ2akYwRmRmSzFHZk9Kcl9PSWZGTDRUcFpqTFE?oc=5",
-   "source": "Presse Agence",
-   "publishedAt": "2026-12-26T11:00:00.000Z",
-   "original": "Smelody : quand le parfum rencontre la musique classique à Grasse",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Smelody : quand le parfum rencontre la musique classique à Grasse",
-    "en": "Smelody : quand le parfum rencontre la musique classique à Grasse"
-   },
-   "summary": {
-    "ar": "Smelody : quand le parfum rencontre la musique classique à Grasse",
-    "en": "Smelody : quand le parfum rencontre la musique classique à Grasse"
-   }
-  },
-  {
    "id": "n1rgwm9m",
    "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxPUjUtZUtFV2lHR19OUVA4cVh4dy1yWUNLc2lBNk5YZXJrTWpIcXFEdHdyTmRRX0pUUDFMM3pxdHlwb2pNaGRvVXVhRzg0YkJJaWFUVFRMUmxrREUyTmFwQ19wMTFzSHUzekt1QVg5WG1VNk51VGVucHhXVVQzbXlHa0FvdUdTd3hBSHJRbUtIZk5aOFloYWMxUHVUQktNVDNRdDJKWWZ5ZUFuNWRScWRsdExTN0J1MWUtcVhBdVNtNnFGSWRuVlhwYXduekVjMWI4eUpaeWhxeVpvcnJZaEJnTEdTSW1vVDZiTjFFeXJoa0N6RXI2RzdDeWNQT1p2MXZKeHRLVEJlRUMxV3RTWGczcmZub21LbnJ2UzlIWlQzTi0xeDR4OWx5U2pPN3JDa3VMVGRoamxEQkR2WUQxMGxZQWN3VEQzRl90bzJLcHl6dVM0Um1IbzFBcEQ4OVVRWVVGRUUtLUx6ZlFaYVpnaElqbUlaTUJaNU81bGozdXR0WVdNSXotbkFyNUhwdURJanI3QWJ2REVJZ0h4NXFsVmxmb1E3aGJvVmlZaGsweHNnckZ5VlZxNExZbUxLc1NmWTlUWEVDdEZ6a05RTW9EX3pTXzh2d2NYM3hYN0NtUzdRTWxSaEwzN2NBYmtNbDJpTUE0NHdzOWtBOG5JM3VpOXJwZmZBbi1hNnhGTF9aUVVTY3FDNGRiMDhjbzNuNEFrcnNCRzJxTDc5dDZjdFlvc3lXaDZHcFM3eHVjUTB6MzJtWlVQT3V3a21yeHpOQTdjUFhhUWM0elNHUFpYWW9JMFRlbVVoeTRIOS1zTGRjbmd4LXJ0VXk3M2hBdi1DalhrYWVMOVpJUEVmYlo3Yjl5ZFhGazFHSTQwdw?oc=5",
    "source": "خبر صح",
@@ -477,186 +665,6 @@
    "summary": {
     "ar": "Byredo Mojave Ghost review: my most complimented skin scent",
     "en": "Byredo Mojave Ghost review: my most complimented skin scent"
-   }
-  },
-  {
-   "id": "n4d9kil",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DZnR4VUI2Qk5XRk91cTRZZVZiOHV1eU54QldacF9fR0RjZDJoOW9uZmQ5ck1Yc0w4WW0zV2V6TU55VGVp?oc=5",
-   "source": "https://www.youlyou.com/",
-   "publishedAt": "2026-12-26T09:38:34.000Z",
-   "original": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم",
-    "en": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم"
-   },
-   "summary": {
-    "ar": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم",
-    "en": "سهرة على أنغام العود.. سعد العود يلتقي جمهوره في القاهرة اليوم"
-   }
-  },
-  {
-   "id": "n2pvb0e",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZU2llOUpsQUpQeWNHbTlvODBjM0EtWWxVMlpyWTBhbkpfRjVfTUZYSDdxUlZIWC01NnFqdVVLQWVrTTdUVTlz?oc=5",
-   "source": "فيتو",
-   "publishedAt": "2026-12-26T08:35:00.000Z",
-   "original": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر",
-    "en": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر"
-   },
-   "summary": {
-    "ar": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر",
-    "en": "فريد الأطرش ملك العود.. بدأ حياته مطاردا وأوصى بدفنه في مصر"
-   }
-  },
-  {
-   "id": "njo5zpz",
-   "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOZkpzQVVrTlY1LUsxUS1laU1rcWNPRlhVSFFQSFBja1lXcm85cVI4SEZxZ3lHOWNoQXVGQjNON0RRNDltbHRrRDNmbnZ6LUZPaXhaNW9nZG5xOW9UMWRhYWJaeHdaYm9QWEFCMnE4OWpMN2ZmcThwcWdKZGtOa0NHbUUtaG9EUm1YU3V5NkJwTDYzWE9LWVByWGQxYUVBU1JxVUlBTkFwU1hjUzZfTWtKdjVCNnRpWjdKTGdDSlNGVktqZDBpVzZYdF9pNmt1SU94SjZ2NWdNZE9fQm5CeENKRmZNdTFaR2RQMWwzUTlqS0JVQmNKWXpPSFJIam0tdGV1SW5QWll3bnc2WkNVaWtvTE1STUh1a1VZcGFfN3FHMDBIU0dDZmZMZkFYS0JtY1NNUFNBTWwyYUNPa21QQlB3NWxFaXZPVTFHWWsyNmZQYU9ZRXI5eGF6V3ZEMVBRbVROa1NuRXc3eTRESjdLeW43SEVQT3BTajBQdEd3elA3Rm9ROGwzcVRqM2UwNEtNM3QxMGN0TzJIVjFGRUVIbEJQdWJLaW1tNkxOUnBmd1ZfSmMwdnRKR1ZLWV96Um11Z1BPOXB5cnF4UmxqVjhmRWswZk1GYw?oc=5",
-   "source": "| جريدة الشروق التونسية",
-   "publishedAt": "2026-12-26T06:14:26.000Z",
-   "original": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي",
-    "en": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي"
-   },
-   "summary": {
-    "ar": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي",
-    "en": "في الذكرى 52 لوفاته: فريد الأطرش.. ملك العود وصوت الشجن الباكي"
-   }
-  },
-  {
-   "id": "n1x9wgk9",
-   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQbnJFZzFtOUhIYTBoR1NIVFl0TnU5SU15cDdpSmp3WUlUcVdDcHAyQmlaT1ZoWVZSa0lHU1F3WTJYcGp3cEJzUkFkdnAzWTMzVlZRV3FaYzNlQmx1a0VFWGFaUy1FSjE3NGVTUGZOUUJQVl9GSFVycUZ0ZGtwdHczeldGYjFlcjR5cGEzMTFCV0Z4V0xNd0ZJRUt4U3FVSW8tRlJQWjRBRHFhNS1QQnVaU1lPWmRmcjc0dFkwVDZQY2VLMGdQMTBFdFFCNjg4Z0JCcWhBTDF5LWxJMnotcjNnMHZkVnVRTC1Fc0kyV0hVajBUdUpxUjMzT1NvVktyRWdVMnZqY3kyVGl3X0l5VFNxQzF3ZXotX0I0emR2d0F0YWFGV20waXkwRWI2STZURUNobVpFRWktb0Q2UjQ0STBhOWFySkM2cFVaUkZ0YXdQSVNoUjFKM1FqS1N5ZzhfZlNTSk1zSE9leklISWNieDlucGxEeDVoOWpaRWxpd1pqWDBRbDI2MzctX0twRU1ldzU5Z053TWQtU2MwVVF1S2hESnJn?oc=5",
-   "source": "مبتدا",
-   "publishedAt": "2026-12-26T05:46:14.000Z",
-   "original": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش",
-    "en": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش"
-   },
-   "summary": {
-    "ar": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش",
-    "en": "ذكرى رحيل «ملك العود».. أسرار جديدة بحياة فريد الأطرش"
-   }
-  },
-  {
-   "id": "nim5gru",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaFp5dG84Z05jWVBBZW1qRFJ2U1oyc0ZJQmJqRWR2OUJJSnA3enV0MlpKVjU3bnBYWDdxd1hjcTMxUjdJM2VpU0ZNZHhyd3A0UEV6cTRqRUd1NlBoXzlyT2tUb3U4YnpBa1dNcnhVZ2lHeTA?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-26T05:05:59.000Z",
-   "original": "إنتاج خشب العود خلال ذروة موسم تيت.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "إنتاج خشب العود خلال ذروة موسم تيت.",
-    "en": "إنتاج خشب العود خلال ذروة موسم تيت."
-   },
-   "summary": {
-    "ar": "إنتاج خشب العود خلال ذروة موسم تيت.",
-    "en": "إنتاج خشب العود خلال ذروة موسم تيت."
-   }
-  },
-  {
-   "id": "n1n2vmsb",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nQjl5cGdFdGtuZEZLNFp4ck90ZzdZY2d1allmRWJmS3liZHl0emQ5UnpFaU9aSDRnLWNCYngwRFRHNC05OG9fS1JrYV9NS1VNVk1HNjN3d09RaDZUbmJSNWRGeWRLSHRXS1hN?oc=5",
-   "source": "Totally The Bomb",
-   "publishedAt": "2026-12-26T01:32:45.000Z",
-   "original": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3",
-    "en": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3"
-   },
-   "summary": {
-    "ar": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3",
-    "en": "Dove Capsule Collections at Target, Explained: Four Scents, Everything $8.99 or Less, In Stores January 3"
-   }
-  },
-  {
-   "id": "n1l1wvfs",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSnVDUDdBQklnUnNkOGlEVEZuTTNua0l0bUNfajUtTkVva1BUX0xqb2tZZnkzTUY3VkFXbE1zbEVKQWJGWW9oRHdOVVEycnZxTEZNMTVkRnhuSU1wM3JESVFLdmU1QUF2UkNXSUZ3aGZRYVQyQUhHV2FCYVNFYW5GRW83eXp5UzdHbTRDM0xKcWliV2dSTmdzRjVLeGpwQXJMTEloSkQyV2xQdHdqOGxIakE4bWVodE9NdFdSTmpjY041cHpR?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-26T00:06:16.000Z",
-   "original": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization",
-    "en": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization"
-   },
-   "summary": {
-    "ar": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization",
-    "en": "Fresh Hair Perfume Market Demand to Advance by 2035 as Hair-Care Benefits Support Premiumization"
-   }
-  },
-  {
-   "id": "ng08lk4",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDVibHhoMjM0VkZNNG1wOVFYdnZfWkFTQnc3R003aGJWNWxIS0x3aW5jUGd0aGJaOC1pZklLdkR5dWlvNTc0WXhRaHF0bUFxTkFwRzdjTEZFZjZTLS14MUxLY2hFLVdka05CMUY4c3hyMzF4Smo1QlRveEhPamNMdTVQRlBvTXo5LU1yemVXZ3ZjWjBGRml5T21kd0R5R1NkbE1FTU8zd0twR3MtbUlncm4yMFJBbXc5SDhGWGJRTlBDZjJiQUdjOFp4bDFlUQ?oc=5",
-   "source": "The Union Star",
-   "publishedAt": "2026-12-26T00:02:45.000Z",
-   "original": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today",
-    "en": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today"
-   },
-   "summary": {
-    "ar": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today",
-    "en": "Twist Perfume Explained: Inside Miu Miu’s Apple Blossom and Pink Amber Scent That Still Turns Heads Today"
-   }
-  },
-  {
-   "id": "n11r0685",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGVHdTlLZm5DSjh5UTl4MTVMU0YxUGpiMGtfT1hMdGNsRlBLb0NZVVF1T2ZBemlLODlMVm0wNV92dkg0RnhnNFlKUGJ0dXpFeWlCTkcxb2J2bmF0WVUtWjZxZlotajdnYXNfejk2STQweUktYlVsT2U5b3JPVXh6MlM4RVpZRVlycjM5WXUxRlFZUlRBUmZwUFlPYmt1Vk9MLUE?oc=5",
-   "source": "Her World Singapore",
-   "publishedAt": "2026-12-25T23:50:00.000Z",
-   "original": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know",
-    "en": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know"
-   },
-   "summary": {
-    "ar": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know",
-    "en": "New in beauty January 2027: 6 makeup, fragrance and haircare launches to know"
-   }
-  },
-  {
-   "id": "n1lvxr7f",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGdPYU8xeF9vV2JwVTExZzk3NkZOMUlzX21GOGNlNFJ6MU83VGxNTzE2am15ZldzcGRXYXQ1cDVuZ3dwQlZwNXpsSWF6MFpETEo2T0JBMzJJU2FhcEhwenlNR0x5QkpXVFRHQ1NTR0JGUS14Y0lFTTFZbUpSRWJLM24wcXpmYkFDVnZ2Q1Nma1N4UlFmcll5RUtNMktyTEowUmZkaVl4WkVJZw?oc=5",
-   "source": "Yahoo",
-   "publishedAt": "2026-12-25T19:51:04.000Z",
-   "original": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
-    "en": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance"
-   },
-   "summary": {
-    "ar": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance",
-    "en": "Ice Spice Twerks on TikTok Live to Promote In Ha Mood Fragrance"
    }
   }
  ]
