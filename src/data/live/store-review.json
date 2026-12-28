@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T07:21:03.238Z",
+ "updatedAt": "2026-12-28T19:25:15.186Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-28T07:20:33.362Z",
+  "at": "2026-12-28T19:24:44.317Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 29898
+  "durationMs": 30893
  },
  "items": [
   {
@@ -11010,7 +11010,8 @@
    "name": "Paudree F Roses & Musk 75ml EDP",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/paudree-f-roses-and-musk-75ml-edp-977.html"
   },
