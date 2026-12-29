@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T13:02:59.972Z",
+ "updatedAt": "2026-12-29T21:30:59.106Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-29T13:02:23.411Z",
+  "at": "2026-12-29T21:30:25.538Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -66,22 +66,22 @@
      "sizeMl": 105
     },
     {
-     "sku": "BUJ-1054",
-     "name": "Too Damn Clean by Bujairami 100ml Extrait de Parfum",
-     "price": 7395,
-     "supplierEgp": 4928.33,
+     "sku": "BUJ-1027",
+     "name": "Too Damn Good by Bujairami 100ml Extrait de Parfum",
+     "price": 7380,
+     "supplierEgp": 4916.71,
      "sizeMl": 100
     },
     {
-     "sku": "BUJ-1027",
-     "name": "Too Damn Good by Bujairami 100ml Extrait de Parfum",
+     "sku": "BUJ-1054",
+     "name": "Too Damn Clean by Bujairami 100ml Extrait de Parfum",
      "price": 7380,
      "supplierEgp": 4916.71,
      "sizeMl": 100
     }
    ]
   },
-  "durationMs": 36581
+  "durationMs": 33591
  },
  "items": [
   {
