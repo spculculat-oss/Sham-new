@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T11:13:33.875Z",
- "nextUpdateAt": "2026-12-28T23:13:33.875Z",
+ "updatedAt": "2026-12-29T00:09:26.218Z",
+ "nextUpdateAt": "2026-12-29T12:09:26.218Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,15 +14,83 @@
    "count": 3
   },
   {
-   "name": "Paris Select Book",
+   "name": "ELLE",
    "count": 2
   },
   {
-   "name": "Liverpool Echo",
+   "name": "Grazia",
+   "count": 2
+  },
+  {
+   "name": "The Philadelphia Tribune",
    "count": 1
   },
   {
-   "name": "ELLE",
+   "name": "جريدة البلاد",
+   "count": 1
+  },
+  {
+   "name": "Florida Weekly",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
+   "name": "vijesti.me",
+   "count": 1
+  },
+  {
+   "name": "اقتصادكم",
+   "count": 1
+  },
+  {
+   "name": "www.thecheckout.eu",
+   "count": 1
+  },
+  {
+   "name": "Haute Living",
+   "count": 1
+  },
+  {
+   "name": "BM Outdoor",
+   "count": 1
+  },
+  {
+   "name": "shift-eg",
+   "count": 1
+  },
+  {
+   "name": "Shabiba",
+   "count": 1
+  },
+  {
+   "name": "Ouest-France",
+   "count": 1
+  },
+  {
+   "name": "Beauty Packaging",
+   "count": 1
+  },
+  {
+   "name": "Le Parisien",
+   "count": 1
+  },
+  {
+   "name": "IndexBox",
+   "count": 1
+  },
+  {
+   "name": "openPR.com",
+   "count": 1
+  },
+  {
+   "name": "Bois de Jasmin",
+   "count": 1
+  },
+  {
+   "name": "Liverpool Echo",
    "count": 1
   },
   {
@@ -34,91 +102,379 @@
    "count": 1
   },
   {
+   "name": "Paris Select Book",
+   "count": 1
+  },
+  {
    "name": "Voyage LA Magazine",
    "count": 1
   },
   {
    "name": "IDEAT",
    "count": 1
-  },
-  {
-   "name": "Le Messager",
-   "count": 1
-  },
-  {
-   "name": "مجلة لها",
-   "count": 1
-  },
-  {
-   "name": "Robb Report Singapore",
-   "count": 1
-  },
-  {
-   "name": "AOL.ca",
-   "count": 1
-  },
-  {
-   "name": "매일경제",
-   "count": 1
-  },
-  {
-   "name": "https://horticulture-abadie-pyrenees.com/",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "WWD",
-   "count": 1
-  },
-  {
-   "name": "Marie France, magazine féminin",
-   "count": 1
-  },
-  {
-   "name": "Whoopsee",
-   "count": 1
-  },
-  {
-   "name": "Totally The Bomb",
-   "count": 1
-  },
-  {
-   "name": "THISDAYLIVE",
-   "count": 1
-  },
-  {
-   "name": "Grazia",
-   "count": 1
-  },
-  {
-   "name": "Presse-citron",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
-   "count": 1
-  },
-  {
-   "name": "AOL.co.uk",
-   "count": 1
-  },
-  {
-   "name": "Parade Magazine",
-   "count": 1
-  },
-  {
-   "name": "Northeast News – Northeast India news 24×7",
-   "count": 1
-  },
-  {
-   "name": "هذا اليوم",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nyhdn3h",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWURVd0hEcEsxaXo0T1dRWE9WMnFfUmExcEE5cjltdFNMNDVLanhrMjctcXFsOGVLSGU2M1U5QU9CSGFrQ180bGFleDBWcHltUWFucmlTWDU5NmdaMlN3TmVpMmRyMmY1Wld5OFY4eEhpYWhidlJSSGRMRzVPcmt6Y0JIV05WNkN4ZGVkWVpMLXdCRENMUXdBM2FkbUNBalBZOEg3TlVrQW95M1g1UXlIYUppV2RUeE5WNzFKX1ZvSG1OM1psTXdoUzNGNzFjajk4RTRmYUxtVTc4eE9jMEM3ak9qMDB0cFFkeWhsbllWX3c3TGVjc0E1bGllaDZsenlWVWt0blJ3?oc=5",
+   "source": "The Philadelphia Tribune",
+   "publishedAt": "2026-12-29T00:00:00.000Z",
+   "original": "Philadelphia entrepreneur launches perfume academy to diversify fragrance industry | Local News | phillytrib.com",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Philadelphia entrepreneur launches perfume academy to diversify fragrance industry | Local News | phillytrib.com",
+    "en": "Philadelphia entrepreneur launches perfume academy to diversify fragrance industry | Local News | phillytrib.com"
+   },
+   "summary": {
+    "ar": "Philadelphia entrepreneur launches perfume academy to diversify fragrance industry | Local News | phillytrib.com",
+    "en": "Philadelphia entrepreneur launches perfume academy to diversify fragrance industry | Local News | phillytrib.com"
+   }
+  },
+  {
+   "id": "nwv044",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zUlhFNHg1d1Q1c3lidzMtRnVScVFtQ0JieUljYWIzcEF6X19iUlc2N000OHZLWlNMZG5zdXdjai10b3lSX0x3TWZvYnZJbWpfSzg1QU41dWh2djZpY3N1S3ZpeU1EX3lLTG96aFFHb2NiUQ?oc=5",
+   "source": "جريدة البلاد",
+   "publishedAt": "2026-12-28T23:42:05.000Z",
+   "original": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات",
+    "en": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات"
+   },
+   "summary": {
+    "ar": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات",
+    "en": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات"
+   }
+  },
+  {
+   "id": "n19sh00a",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU3BJRnU4UVE0YmVkSUN2VDBtdzJ2aDk5bmYtMy0zaTc2RlczZkxvZHU4c2hEVldpbXhaSk1Gd0NRY0xLNlBkajQyR0MzQzlHMjFIQWFLb1FscllqTmxfdUtEVkt2SDUtb0ItXzFvMW1SUk9tRllEamZlU3VWeW14THFEM0hBZXRrVUk4RFB2elFUYnhzM1JWTGFMd1RSWFVvam9PSXdVSm1fTkp2LTdjQUd6dUFZVVJYZFptLUkwTFVmRTZueDFtYzFzUDA4QktpZ3lXV1pxVQ?oc=5",
+   "source": "Florida Weekly",
+   "publishedAt": "2026-12-28T23:24:07.000Z",
+   "original": "Aromas of the Past Meet Personalized Scents in Fort Myers",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Aromas of the Past Meet Personalized Scents in Fort Myers",
+    "en": "Aromas of the Past Meet Personalized Scents in Fort Myers"
+   },
+   "summary": {
+    "ar": "Aromas of the Past Meet Personalized Scents in Fort Myers",
+    "en": "Aromas of the Past Meet Personalized Scents in Fort Myers"
+   }
+  },
+  {
+   "id": "n1ipdwbv",
+   "url": "https://cafleurebon.com/top-10-fragrances-of-2026-nicoleta-oli-and-sandi-plus-part-2-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-fragrances-of-2026-nicoleta-oli-and-sandi-plus-part-2-giveaways",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-28T21:03:45.000Z",
+   "original": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways",
+    "en": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways"
+   },
+   "summary": {
+    "ar": "The Top 10 Perfumes of 2026 highlight the fragrances that stood out this year, from independent creations to memorable niche releases The post Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The Top 10 Perfumes of 2026 highlight the fragrances that stood out this year, from independent creations to memorable niche releases The post Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nmwdqqh",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlB3M0RrT1pzdklQYXRjMmFZREdHdnZmQzAyWmloTk5oNU5rZkdkQnB2NmdEeFE4ZG9VdUF6NGFXX0Jnc0thdEpLaFc2RUVIVmVramZRZDBybmxuRVBsVFItTGRtSnY4UEpwRWMxdGk3NTFLWGRGcTlFRVRqRXZKdHBvRDQxT3c1ZUlrVHZqa1BoeWQ2LWdsOUN0djRUNXFyNC12REEtMjVkVXlJSFFJdUcwNkhjTElKMlEyVnl2S2nSAZ8BQVVfeXFMTVFVQ2JLTFFYUXpTUFdzUUY3TUM0V21jTEtjOTVEX2VTQURmLWdhMzg0bkJNblJCejYtMlZSYXhlWl9MWl9mRUZTbmF5YnZLc3NxYUZpVWxjUTlrb09IT193b0t5TlVSSHZwVGE4Y0Zxdk9lbDFQbGRIZ1VYWTB3Y2dBc3NiSmNnV3E0Q3luODYyS2dCR1ppVDlKblNwMFpV?oc=5",
+   "source": "vijesti.me",
+   "publishedAt": "2026-12-28T19:27:23.000Z",
+   "original": "These are the most popular men's and women's perfumes in 2026",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "These are the most popular men's and women's perfumes in 2026",
+    "en": "These are the most popular men's and women's perfumes in 2026"
+   },
+   "summary": {
+    "ar": "These are the most popular men's and women's perfumes in 2026",
+    "en": "These are the most popular men's and women's perfumes in 2026"
+   }
+  },
+  {
+   "id": "n1vn5vcc",
+   "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPR0dQN19EMGs4RXRqd1hXUlBBREM1UzhybE1yRUp2bTBTcjdQa0k5Z19EU24zeEJWMDBrdjhxUUdFeDg3dVEzQ3lZZjBjQlE5b0V0MjJpWUNqeXhic1hJdUpoQmVDT1h0QUMzNlk1N2ZvR2NiYUhRZTdaT2VJMHhZMUkwVEJWajhob2xkUXB3Ylo1QkJHWF9Sc3phMkxrVnhWa2lSTjI4eVhRUTR4TWZ1NFhWdV9TeFQwRzdrUnFYZlZia0dESkdFNGd3QmJsb1JxdE9NOFc4ZXYwNnhrZnhNYzBSMHdrTlpIZEhYNjZkblN2NFdHWkQ5U3NjOVJfUkNGbVd0alBLekFaVHI1SjdDYmI3Si15TWprVXJfOG5MWDl1cHJjUnFSMjJPZW9oQ0RVdnVaTFU1TEx4c1NLWGRPU09GTnNYUFA2NU1TeWdGWkcyRmpQM2JvUHFPWll5MmpOMUlSbGNQcVRlSXIwS0JpZkpocWVmVEZOMEZKREJvMTc5VEZEbDRHcUpQU240UHZqN0NXeDl6WkdNTDRKNFMzZkwtcmJtbFZqQUtHaE9WOVpENHV2UkJfT3BWdGQzZnFaN0tlMXlGY3g0UDlRTU5mQ05iYXZIVWtrSF9JRlVEX1NZcVhfSkNYako5ZU9RM0V3eXFCaTB4a01EeDh1WFN5RGl6TlB4R2NfZnFwWEdnc3RjOUVBb1VBUGZWSmptMmY5Zm1KOGR2b0tMejhsdDNqTVVyRGY0LThMYzc5X1pKNFY2ZXZVendtQlY3MDVoWmQtdHZrd0piT1RqNzdYTE1j?oc=5",
+   "source": "اقتصادكم",
+   "publishedAt": "2026-12-28T19:01:49.000Z",
+   "original": "بوفتاس لـ\"اقتصادكم\": \"سوق العطور على المحك بين إقبال نهاية السنة وتحدي التقليد\"",
+   "lang": "ar",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "بوفتاس لـ\"اقتصادكم\": \"سوق العطور على المحك بين إقبال نهاية السنة وتحدي التقليد\"",
+    "en": "بوفتاس لـ\"اقتصادكم\": \"سوق العطور على المحك بين إقبال نهاية السنة وتحدي التقليد\""
+   },
+   "summary": {
+    "ar": "بوفتاس لـ\"اقتصادكم\": \"سوق العطور على المحك بين إقبال نهاية السنة وتحدي التقليد\"",
+    "en": "بوفتاس لـ\"اقتصادكم\": \"سوق العطور على المحك بين إقبال نهاية السنة وتحدي التقليد\""
+   }
+  },
+  {
+   "id": "n5nobfe",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWTF4eWR4TUpQNjRXWXBTeW9kOURKNlR5V1BvVkRvTGdZVS1uYUpzVVdNczBPT1JPbmtfSTlZMzQ0dXNjQ01HNEwwcFBocVJaMmRLOWlmWGlTandZeGlNWnNYb1JJcjZUSGNDMC13Yk9sY1ROV0dvVGJuQ1o3b1BMNUxzLWl5UVVJWU5ia28tcmh0RFhVeXNaR3V3WnJaQXBBUUpNandVVzQ2VVk3YjVRMWowLVpESklmQkdMRWJYQUx5Ym1HOXJTM0FrOUhNNFJXaERqTktlSmJESXozQjRnaHNKTnRhS0lVS0FRR1R3?oc=5",
+   "source": "ELLE",
+   "publishedAt": "2026-12-28T18:02:00.000Z",
+   "original": "Moins sucrée que la vanille, cette note olfactive pourrait bien redéfinir les parfums gourmands en 2027",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Moins sucrée que la vanille, cette note olfactive pourrait bien redéfinir les parfums gourmands en 2027",
+    "en": "Moins sucrée que la vanille, cette note olfactive pourrait bien redéfinir les parfums gourmands en 2027"
+   },
+   "summary": {
+    "ar": "Moins sucrée que la vanille, cette note olfactive pourrait bien redéfinir les parfums gourmands en 2027",
+    "en": "Moins sucrée que la vanille, cette note olfactive pourrait bien redéfinir les parfums gourmands en 2027"
+   }
+  },
+  {
+   "id": "n1smayd5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXpVYWg0T1BQR3c0T0N1MGExX0tTRjBEeDJVbVpGNHNSdmlKek9xTzEwcVpkbHZWZ3BsbkM0LVJnaGdsUGkzc1g1Uy1KbzlvdklucWZMUXFJN3hRUHhZdHdtREZWM1JqbEdEeU1nQnpnQ1V1cVdGT2FGTnZ6QmhUUGxWeDFtLXNuUVRWLXB5RnJfdw?oc=5",
+   "source": "www.thecheckout.eu",
+   "publishedAt": "2026-12-28T17:11:44.000Z",
+   "original": "ROJA London turns Harry Potter's Philosopher's Stone into a £190 fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "ROJA London turns Harry Potter's Philosopher's Stone into a £190 fragrance",
+    "en": "ROJA London turns Harry Potter's Philosopher's Stone into a £190 fragrance"
+   },
+   "summary": {
+    "ar": "ROJA London turns Harry Potter's Philosopher's Stone into a £190 fragrance",
+    "en": "ROJA London turns Harry Potter's Philosopher's Stone into a £190 fragrance"
+   }
+  },
+  {
+   "id": "neh3pxc",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGxxaERCSl9uMk5ablZDOExjd2RrX25tSkJ2akVCbm1UXzlwejNQSGN4UUx1YVZsZGFxWnAyYmRyM3k0QjBpVUZjbjk2dUwtZmE5VXpJOUlxN0FsSlNWLWxwWm4yV1h4VGFFTEVMVjJ6RWN1VUVnMFdHNnpFOFF5YTRSWXU0QUdDem4xOEY5RmZUQnV3?oc=5",
+   "source": "Haute Living",
+   "publishedAt": "2026-12-28T16:13:15.000Z",
+   "original": "Dior Bohème: Francis Kurkdjian’s New La Collection Privée Fragrance Channels Christian Dior’s Bohemian Youth",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Dior Bohème: Francis Kurkdjian’s New La Collection Privée Fragrance Channels Christian Dior’s Bohemian Youth",
+    "en": "Dior Bohème: Francis Kurkdjian’s New La Collection Privée Fragrance Channels Christian Dior’s Bohemian Youth"
+   },
+   "summary": {
+    "ar": "Dior Bohème: Francis Kurkdjian’s New La Collection Privée Fragrance Channels Christian Dior’s Bohemian Youth",
+    "en": "Dior Bohème: Francis Kurkdjian’s New La Collection Privée Fragrance Channels Christian Dior’s Bohemian Youth"
+   }
+  },
+  {
+   "id": "nik3oi1",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aNmFrbnMycGtxMmUwVzFPeU1vd2N6eHJNc1l0MG1FVXMxVDlvMFhfYVdCdVRvNllxRDJ2UmpWanFnWTQ2VzV3V0p6NzVuZWFKbVJCS2xqQnQya29RUDdYSC1mVXIzaW1QdS15Y3BKSlY?oc=5",
+   "source": "BM Outdoor",
+   "publishedAt": "2026-12-28T16:12:31.000Z",
+   "original": "King's Hawaiian Scented Billboard: An Ad You Can Smell",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "King's Hawaiian Scented Billboard: An Ad You Can Smell",
+    "en": "King's Hawaiian Scented Billboard: An Ad You Can Smell"
+   },
+   "summary": {
+    "ar": "King's Hawaiian Scented Billboard: An Ad You Can Smell",
+    "en": "King's Hawaiian Scented Billboard: An Ad You Can Smell"
+   }
+  },
+  {
+   "id": "n738spz",
+   "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxONFhpRDZZQkdTSEpqMDdMQ2VWWG9BYmo2Wjd5NUhSTjNXRTVZaGtwN0stb2lObm1pYS04RXI1aUlNZDN4RXEzVFQtYUlVeDlpY2gxd2pRVmZIRTZQczd0cDNGd3dhZ2NsM1JIRktMaTlsbUhuZGVvRnB1bFZQWjlGTXRQaU9lNldyZ09WUTFVNWhtMnlOTzMzTlNqdUU5SHZMZEtxTGMxdXpzZXNBZlBVMGRvcXVIVWw2Y3A1R1otNm1PcHNLcWhZaW9ONkpmb2FFalFEMFZPWUE1a0ttaVU2WWZNYVljMm4wZ3RmSmhVNnVCNUNLekQ4SDZtQ1BnT3BveHpzaEgzWGJLZGViLVppajQtaTRfeVFFbVJFcmJKVUlzeVIwaFhKTGhCcm45SmhwSmRlQzlhNHNYNDd0Zld6cEtuaDJrYnl1UzMxblJYYWg4akt5d09DckVVSXlTRFdleU9BcTE2dktWVHdPV2tRRDluWUhVWEdVZ2ZXYTROaFJrQ2ZVdXhEbElJRU1Lcm8wN0N6Rmh2TnpuVWx0cXhrR1pYM0kyUjd3QTdRNGlpV3lwS1NLazJGREJPeS1vWVgyTUJaalB3VHJOMFZka0tBdkJQaUdZamR2VTVYVHdfbDdlWU82OUhZTENRRExxNl8yU2hqOWlnN2JlXy1XRERMNm5STlBBejJoeVpOdUR1ZmM4UFNsdjZtcGExa3dfOS1PaWJiUWcyUlFFb2tTVXJMbnhaZENRekdKWUkyVkdDSEVhVW1rX0HSAcsEQVVfeXFMTnZtdXJWMTNZaWp2elhaNUlUWXprcUNTS1JLcktnVXl0Y01XM0tOaWZObFYzdHNiV1RKWTlWWjJuNF9BQl9xU1pQS3lISFVpcDZwaUl0WFlPRzB2b0xwQlBUUDRpaEFPMmtzUlViNlMxSG9yWEFuZk51VkFQTVJ1VkQzV2xMelQ0MEowTkFlYTEzZ1lRSzhYdEl4ZFcxS0NtTDNKRU1Rd1hRajJQcXBJOGFUNkZzcURhSDhKRUdqeFN6S2gxSUZwc3NnMXdsSGJveGV5VmtSZnJTdlkyVVFYYm5kRDFzRE1jTHQ2eWZ2S1paTDJWaElTRllON3VKVEVRVGNFYmVZc3d5Y08yRllrSTBWbGVNU3JFS0s3M2JOUmZwNENPclU4M09wSUpmdkthajlYWGdfaURSSFBTUlhZWUlLUXNBZURIR1FPZnhHOWNnZ0VTNUxwaTdJZ1Znd05UQXdobWNYTVYyNnZROHpWOU5ON0szYUxUQlhONkpjSFJiZ0FTSU8yREQ5NHVacEY4bVZOalpMV1RhRE56SndSRkdsM2s3bXFuOFJWV0hhZ1A3VTNNYXVQMXUtcGE0V0JMMEI1WnRRZ05BeS1Ya0NVQlhPWGtMcEVFREhxYlRjbHBLcEVhMTdJaW5rWmx6dnFweDlqdTZlV0tGd3VUSnpXN3RoX3FTcEtkR3JmYkF1SmJndlc4YjVkY3FfZlJoblRWVFl1ckpzWlEwcnBTNS00cEtaWFVHeHF4LTFPWkdpQVZ5WWJBQXJkN3hUQmc?oc=5",
+   "source": "shift-eg",
+   "publishedAt": "2026-12-28T15:07:35.000Z",
+   "original": "لكزس تدمج العطور في سياراتها لتعزيز مبررات أسعارها المرتفعة.. ما القصة؟",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "لكزس تدمج العطور في سياراتها لتعزيز مبررات أسعارها المرتفعة.. ما القصة؟",
+    "en": "لكزس تدمج العطور في سياراتها لتعزيز مبررات أسعارها المرتفعة.. ما القصة؟"
+   },
+   "summary": {
+    "ar": "لكزس تدمج العطور في سياراتها لتعزيز مبررات أسعارها المرتفعة.. ما القصة؟",
+    "en": "لكزس تدمج العطور في سياراتها لتعزيز مبررات أسعارها المرتفعة.. ما القصة؟"
+   }
+  },
+  {
+   "id": "n12pat4z",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa25wRTFxZVBheW1BeG8wcUVhVkVudUxDZTc4b2cybk04RkNoVXpyWWpPWjFuaUlZZWVnT3R3WWc2Nzc1clNZWUhUQ1FhdTdmS0xDbDl1UG16a1VmSXhzblloYk1udVFINHFRaVlOZjIzMmc0OWNmN0lpOUVtOHBJR244NUFraU1yelZDWFNRNFRna0RPN3NtWVdpRVdseFdpSVZNUG4xT0R2c0MzVGQ3TlJPR0k4UUpQUWd4YVptNUNGUnl5S1NyWWlXbnBYR0psWThuWFZpLU1XNmxkNERmcGkzeWVuRjVFUEF2QQ?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-28T15:00:12.000Z",
+   "original": "Brigitte Bardot : voici le parfum Guerlain qu'elle portait dans les années 1960, il est toujours aussi culte",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Brigitte Bardot : voici le parfum Guerlain qu'elle portait dans les années 1960, il est toujours aussi culte",
+    "en": "Brigitte Bardot : voici le parfum Guerlain qu'elle portait dans les années 1960, il est toujours aussi culte"
+   },
+   "summary": {
+    "ar": "Brigitte Bardot : voici le parfum Guerlain qu'elle portait dans les années 1960, il est toujours aussi culte",
+    "en": "Brigitte Bardot : voici le parfum Guerlain qu'elle portait dans les années 1960, il est toujours aussi culte"
+   }
+  },
+  {
+   "id": "n1ji4xjd",
+   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxPSndya3JJMVhSbmxsdVhra1hlS0R1T2JtZGxGYTdocTlKTzl0ZTdaZUtPN1U3dEZhT29NbjFiNFpTY0lyMTBmWG5lUlN0UHdpcElCckZNRklWd0s0dDBXZmwyaUN1Z2wxS0RGQlZUWDViYmZxNVlSLWpVWXJnSGVDZjF4OEZwUEl4eU4xdGdRVXptTEhLaFkzeklvTjk0SF83N1Qyc0xNSmZBcV9ZWXk4Z0F6bFpTSlN0cDJuV0IwT19hcDhISTlSWV9BVHFQZWlsdnlYNDhnb2wtZGZPUVA3Q1ExaVNlWV9CdUFRRHJmRk1pWTRkcHRocm1lUnM2dHoxQkMtTFVZcHhLTkppSEZ3OHdYaVRReUIwdW5JaHplMDVtQjhNUDQzTi1OUXI1UEVHTnExSjE4VXVVbDZBdkxpejZCcExZWjRfMm9WQWdkOHJweUpGLWhZYTREdlpXSmVScDFKVUMzVmFRLUMtbjJ3ZGgtOEZoeDJENUYtaWQyekNfSmJpc0hZWUdmV21wS3E1WEVjbkl6VzJhME9FR3pUQXNISFp1Sk04YVNsbDdyblR1T2NwckdscG1hWG9iNGpENjZKR2RwcENqQlZZMkdOQmtYTGM4c1RNYUFyVk9YVHE0Y0dnbE9RZ0l2bV9FMEJVWDI0aWJNWXFJMzJRY3NFQg?oc=5",
+   "source": "Shabiba",
+   "publishedAt": "2026-12-28T14:54:11.000Z",
+   "original": "دراسة تحذر من تأثير البخور والمعطرات في جودة الهواء داخل المنازل - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "دراسة تحذر من تأثير البخور والمعطرات في جودة الهواء داخل المنازل - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+    "en": "دراسة تحذر من تأثير البخور والمعطرات في جودة الهواء داخل المنازل - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم"
+   },
+   "summary": {
+    "ar": "دراسة تحذر من تأثير البخور والمعطرات في جودة الهواء داخل المنازل - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم",
+    "en": "دراسة تحذر من تأثير البخور والمعطرات في جودة الهواء داخل المنازل - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم"
+   }
+  },
+  {
+   "id": "npizvdn",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZnc0OUM0TTQ1Mi1MTFdPaXRRd3JWMHUxOERENjY5TzFzbExjTkEwVzBfNG9VaEN5ZmVNbXllZFkzeGI3ekpiYjRNdTY4MHg5T1Q5Qk04bEc5YmRHc3NQT08wLTZzSGgtTXYwWkluYUdybVRJMG1CU1IySHRIZXpRUVZhTnE1YmVscDI2MzJVaEprcG9zOFJIVFpHZHE1aS1JeFVCdkVfcHp2Z2U4Mjl3YzNHT3hwcXl2TmVmTjRBUzVqSnhuakZJYUl0TzFtUFZaaENQSXBDM0pWTVp1THFlbWw1cVpPSmd2NTA3WWh2LUpvb29UMTljQk8yVF80cnFWM2xUTngzU01BQmU4MVZ5dHUtamdaZmdtNVFpNmY1cXlDQ094Wl9xVTUzZHJoZmNzbWtpRUZBWmI?oc=5",
+   "source": "Ouest-France",
+   "publishedAt": "2026-12-28T14:16:59.000Z",
+   "original": "Au Brésil, ce couple de jeunes entrepreneurs lance sa marque Lisieux Parfum : « Faire découvrir nos produits au plus grand nombre »",
+   "lang": "fr",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Au Brésil, ce couple de jeunes entrepreneurs lance sa marque Lisieux Parfum : « Faire découvrir nos produits au plus grand nombre »",
+    "en": "Au Brésil, ce couple de jeunes entrepreneurs lance sa marque Lisieux Parfum : « Faire découvrir nos produits au plus grand nombre »"
+   },
+   "summary": {
+    "ar": "Au Brésil, ce couple de jeunes entrepreneurs lance sa marque Lisieux Parfum : « Faire découvrir nos produits au plus grand nombre »",
+    "en": "Au Brésil, ce couple de jeunes entrepreneurs lance sa marque Lisieux Parfum : « Faire découvrir nos produits au plus grand nombre »"
+   }
+  },
+  {
+   "id": "n1txiery",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2JLUGFFTnFGNzEyalBQc1FFMldWNERFUHNjOXhDLTJTNVd3U3Ntdkd1VzFVOU1QcUVRM0FvZUpTWTQwZDJWSEhTb3hHRTRfTFZxMXB3a0FUYmZ6QmZDTFBlbk0wSTRSek50Zlp1Zjh4UW5LcDYtNFJPanZibTlTbDQ0YWFWM3o3TmJPdjI5TWs4SGlGbjdOaEw0aXRNS0tKcnVnM05IUkRNQQ?oc=5",
+   "source": "Beauty Packaging",
+   "publishedAt": "2026-12-28T13:52:00.000Z",
+   "original": "Australian Luxe Fragrance Brand Opens Global Flagship Store",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Australian Luxe Fragrance Brand Opens Global Flagship Store",
+    "en": "Australian Luxe Fragrance Brand Opens Global Flagship Store"
+   },
+   "summary": {
+    "ar": "Australian Luxe Fragrance Brand Opens Global Flagship Store",
+    "en": "Australian Luxe Fragrance Brand Opens Global Flagship Store"
+   }
+  },
+  {
+   "id": "nuo1o8b",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWU9fcUJzU2hDeFFMc1JSY292eG5JX3pIRFg4M1h2a2lrUlZMM1ZEa2JhY1JpNTRyMzZKODdqeXVjZ01zTXl6STNQS1hZaTl4MnpSZXAtU0l4SnJ2QmJJT28xSEwwV2tmd2h4c2Y3UjFiRmlzdFhncTFJMUp6TjlsU3F1ajVudWdUUzFhZzVrd0VoRzNyeGpZeDRqcUJzT2x5ejZTeHpOQklLY1F5ejFScGViazlzV1d1MEYtcEdpNkw0VFVrUU5fZjMwTlMxdHg5bWlZSThmUHdxaEw4eHVxWFViSk5zVTgzN2lQMG11MHFuajA?oc=5",
+   "source": "Grazia",
+   "publishedAt": "2026-12-28T13:32:07.000Z",
+   "original": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
+    "en": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines"
+   },
+   "summary": {
+    "ar": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines",
+    "en": "“Toute une génération l’a porté dans les années 80” : ce parfum Cacharel fait un retour remarqué ces dernières semaines"
+   }
+  },
+  {
+   "id": "n1igubql",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdFZscm9VeUY1NHRqeVBHaDQ3TnNvcnRUZVYxQ0d2V2k5VURCcl9JQUZEQUwxRE0xVUlUWFNmY2NGbjhsbGpVY3hZbGNJX1FrMGRtOG5ya0F5dmFFRTg1Mjc2c1h0dDlDMzRqeUlIZGppel9GZFZBQzBfMVB1aXc0ejgxcUUzbFZTWWtCZG15dm9weXdCcEsxOGxKLUdjaVAwaUctTW5XVVNjNkVROU5vZk5sWGt2REw5N1Q1b1dITW9qamdCOEowQmhseXhYMUpHbGhaVHN4cV9VRTZNc3ZpaHNObVNRcDB1RjVnTng4UTdrWTRx?oc=5",
+   "source": "Le Parisien",
+   "publishedAt": "2026-12-28T13:00:00.000Z",
+   "original": "TF1 et Netflix dévoilent « Le Nez », un talent show consacré au métier d’artisan parfumeur",
+   "lang": "fr",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "TF1 et Netflix dévoilent « Le Nez », un talent show consacré au métier d’artisan parfumeur",
+    "en": "TF1 et Netflix dévoilent « Le Nez », un talent show consacré au métier d’artisan parfumeur"
+   },
+   "summary": {
+    "ar": "TF1 et Netflix dévoilent « Le Nez », un talent show consacré au métier d’artisan parfumeur",
+    "en": "TF1 et Netflix dévoilent « Le Nez », un talent show consacré au métier d’artisan parfumeur"
+   }
+  },
+  {
+   "id": "n5wl5w6",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVEtTYVRoRzBTU20tNzBodTVuNU9kSUN1UUV2VTgyTjdwMTByOUM3Tnc5TTNRa3ViajBJTmwyMno1Z0ZLRlhORGsydF9NWEV2M1BGQ180UEJnLU9MMmNWdXNXUm5CMlFlX2E1RzA5RGZJYVNlZmFnWUp3NURvaXdBMXRqSjY2TWFOQ2pXOGNmdFJVUTdqNkFiRC1SM0JqblJOODY4dWtpeGhWVElRc3pYVHpvOF81dzl3THNyM3g5dFdKQQ?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-28T12:55:34.000Z",
+   "original": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035",
+    "en": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035"
+   },
+   "summary": {
+    "ar": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035",
+    "en": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035"
+   }
+  },
+  {
+   "id": "n1xfylcj",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONW1uZEhIa2JGZnhDOU9JMWplcjUySGR4YTJ5Q2tXd2I5UlIwU2VQM3o4OHRWQXNUdEFiYWdiNHlXQk82VmF0WjZINUVHbjZrY2stTmtfQTZjRkNoYnN0d3NHa2kzdGFPa1NzV29KT1Y0ZVYyYkI2M0NhM1RQQmtpYjdSU2hoZ1RnVzFlVW1idndwOS1hYXFqQWVaSQ?oc=5",
+   "source": "openPR.com",
+   "publishedAt": "2026-12-28T12:52:06.000Z",
+   "original": "The Crown Choice highlights authentic scents in natural air fresheners",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Crown Choice highlights authentic scents in natural air fresheners",
+    "en": "The Crown Choice highlights authentic scents in natural air fresheners"
+   },
+   "summary": {
+    "ar": "The Crown Choice highlights authentic scents in natural air fresheners",
+    "en": "The Crown Choice highlights authentic scents in natural air fresheners"
+   }
+  },
+  {
+   "id": "n1t1zgrf",
+   "url": "https://boisdejasmin.com/2026/12/recommend-me-a-perfume-december-2026.html",
+   "source": "Bois de Jasmin",
+   "publishedAt": "2026-12-28T12:08:41.000Z",
+   "original": "Recommend Me a Perfume : December 2026",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Recommend Me a Perfume : December 2026",
+    "en": "Recommend Me a Perfume : December 2026"
+   },
+   "summary": {
+    "ar": "As the year draws to a close, I have two pieces of good news to share. My newsletter, Bois de Jasmin Circle, has become one of Substack’s bestselling newsletters. A lovely way to wrap up the year! I started my Substack a year ago as a place to write about perfume, of course, but also […] The post Recommend Me a Perfume : December 2026 appeared first on Bois de Jasmin .",
+    "en": "As the year draws to a close, I have two pieces of good news to share. My newsletter, Bois de Jasmin Circle, has become one of Substack’s bestselling newsletters. A lovely way to wrap up the year! I started my Substack a year ago as a place to write about perfume, of course, but also […] The post Recommend Me a Perfume : December 2026 appeared first on Bois de Jasmin ."
+   }
+  },
   {
    "id": "n1ajichx",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUEJOWU1hMUlsYmR6UDc5SEtaejJDejhZVEJjbzhzVTg1Q1E5c3RjVUdHMkR3M0NmbUtVUEZial9KaGg4UDJ4TjlWU0pRbWVTOTltSXpnWmd0ZVAydHVVRHpRSlNKR1NMV2oya2VfSG1mZlNOOTZmaE5pT3V0OHlQWDJXakEwN0p1eDlJM0Vn0gGTAUFVX3lxTE51M1FxWmoxcGZyUnVPczNrUzBYN2xXZVMwSXF0M09jTjVSWTdvZDVhTVFwUDRxb1FieTVzWkItcHJSQ0JnZHBtRC1QbHRwSHNIRTE1YW91RXRjYmVMTUJ3blloakZDb09MZTRKb0xBWHZ2a1FfX2lQSlllSHVaUVZ3bXlGTXd5MG1SLUJ6am5TbDBuTQ?oc=5",
@@ -297,366 +653,6 @@
    "summary": {
     "ar": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques",
     "en": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques"
-   }
-  },
-  {
-   "id": "nn9si04",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQlhMOG94X3JwSmtpZDlkc2tvZHBUeGQtbW85VWRkeTJvbXRvbWNldUhoeGR3VWkxdDVKeWZfVXgwOHR0aG1qakFpWlE4N0xnQzQ2TnZPQjlkaHBtdXZNc1JzbndTOXdXc01PdUZicWZRaXpJMHR6eERCZjJTN01UZndHSHZ5MVpCcnhhck10Rk5GXzl1OWN4eEs4dzV3aHQtX3RSNGJBS2s4Ymd3cnN3WWRHUFlfTFQtY0tCalNpMmI?oc=5",
-   "source": "Le Messager",
-   "publishedAt": "2026-12-28T05:03:00.000Z",
-   "original": "Commerce : des bougies, des senteurs et une amitié au parfum de douceur",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Commerce : des bougies, des senteurs et une amitié au parfum de douceur",
-    "en": "Commerce : des bougies, des senteurs et une amitié au parfum de douceur"
-   },
-   "summary": {
-    "ar": "Commerce : des bougies, des senteurs et une amitié au parfum de douceur",
-    "en": "Commerce : des bougies, des senteurs et une amitié au parfum de douceur"
-   }
-  },
-  {
-   "id": "n1tej87d",
-   "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPWWl0bXRIWUpTdGRsREVEcEYyTS05X1d4Wm1JUEdmZkJVOFNUek51TVVST0JiTnhKWG9JWEVVc0sxaTBrQ3NGbWJKYjd1Zlh1dUYyYW9NUzJfam1tc05RdGZQY2RZQXJoTklJdE9URkItaHlKYW9uc1dWTTBMUFlYcVZmRWZSZ19LQ2JUbzVRbUU2LUUtWDRKVkc1V0Z2ellnNkl2dGdhX2pJNGFZUlBNazhnYWhhZnZCX0UxZnVvd1Z6SGlTTUE0V1NyN2k5bkZ4aHJvNTRNZk52UEdOem1OajdsVmZ1NkFqbExLSDhWanN3NWJ5eUlYMF91d09ma1F4M0R5VnZpZWpHLUtyZ3lsU0Z6czBrZmdjcmdDU1ViR2xjQmRMYUI5ODhEaUZiSlB1aVlJeGxiLWpOMWFRX3pvQUtHTlR0MS1QNllQU1BrclBOQm1mb01lSk9JQlNncmMweTVKTTliMGRxV0luZ0lWVkp5MDM2bnFyT2FaeGRQb1hZZ0RteEZDQk96NE1sb0I1VEUxVzBpdTRNMVQzc09wSWlPaDBqTXdJNEE4MTZBZEhDaVJTOE9NaExyN29hT2lnTjNBWGZVNVl3Z1VURHMwb0wxOGNha0xXWXVSVzJpVjhYbTV2?oc=5",
-   "source": "مجلة لها",
-   "publishedAt": "2026-12-28T02:02:12.000Z",
-   "original": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
-    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
-   },
-   "summary": {
-    "ar": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف",
-    "en": "من المجوهرات إلى العطور.. هدايا العام الجديد بلمسات من الترف"
-   }
-  },
-  {
-   "id": "n1we5syf",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90OV9KYnZZWnQ3cU92SWQ2WnF4ejhLRkhuV3dXUU5xTVhwcWNmT1dhTmZCbk5fdWZMaXZlNDhnNDE0dHpXbzVITENoYzRILTM1d2JlelQxam94X0tKTWVMVA?oc=5",
-   "source": "Robb Report Singapore",
-   "publishedAt": "2026-12-28T00:45:47.000Z",
-   "original": "The 26 best new fragrances of 2026",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "The 26 best new fragrances of 2026",
-    "en": "The 26 best new fragrances of 2026"
-   },
-   "summary": {
-    "ar": "The 26 best new fragrances of 2026",
-    "en": "The 26 best new fragrances of 2026"
-   }
-  },
-  {
-   "id": "nx3v3kp",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkoyUU5IN0dvZWh3dElUaVpnS3pUeDZfdGRJUENJTmExRzBEaUFkSFhCaVI0TG5IQ0UxUGpRVHhRZWdFYkN6UHBzRkpfMjZvTmo1QzZLOVljeVlyTVNMeXBjQ0QzNmszMVIydkpUUlhXRmd1cFhyMkswTmMxS1ZKVVdDT0J3eUE?oc=5",
-   "source": "AOL.ca",
-   "publishedAt": "2026-12-28T00:42:00.000Z",
-   "original": "Fragrance Expert Reveals Why You Shouldn't Store Perfume in the Bathroom",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Expert Reveals Why You Shouldn't Store Perfume in the Bathroom",
-    "en": "Fragrance Expert Reveals Why You Shouldn't Store Perfume in the Bathroom"
-   },
-   "summary": {
-    "ar": "Fragrance Expert Reveals Why You Shouldn't Store Perfume in the Bathroom",
-    "en": "Fragrance Expert Reveals Why You Shouldn't Store Perfume in the Bathroom"
-   }
-  },
-  {
-   "id": "ndticnm",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiUjVRSVl0VDJxS2E1Z2ZkSDNKVkVSc21aOGVFVzI1enpwa1daSDFrQ1RoajVmVzRvYWZNNnlPYjNGTURsN1hIS0hfSFVLMU9TYnZj?oc=5",
-   "source": "매일경제",
-   "publishedAt": "2026-12-28T00:32:02.000Z",
-   "original": "“What Perfume Did Hermione Wear?” ... Beauty Industry Gets Swept Up in Harry Potter",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "“What Perfume Did Hermione Wear?” ... Beauty Industry Gets Swept Up in Harry Potter",
-    "en": "“What Perfume Did Hermione Wear?” ... Beauty Industry Gets Swept Up in Harry Potter"
-   },
-   "summary": {
-    "ar": "“What Perfume Did Hermione Wear?” ... Beauty Industry Gets Swept Up in Harry Potter",
-    "en": "“What Perfume Did Hermione Wear?” ... Beauty Industry Gets Swept Up in Harry Potter"
-   }
-  },
-  {
-   "id": "n3z1qnp",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94NHVCcVI4UGxfNFg3UUlpX3NkTVRZRW1MMTYtZ05uZWpjVl9WMUh3U3NBLVdRMkNlUTdVQmdyRVVRajQ0MW1uTzlxY3BvSzJ1YjJRNlNXbTVFdnUtVWpVR1FGNkpnd2Q5eHBzVnJn?oc=5",
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "publishedAt": "2026-12-27T23:23:07.000Z",
-   "original": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
-   },
-   "summary": {
-    "ar": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville",
-    "en": "Conférence exclusive : « Dior, les jardins et les parfums » à Granville"
-   }
-  },
-  {
-   "id": "n1lyz0f1",
-   "url": "https://cafleurebon.com/aedes-de-venustas-la-selection-collection-de-parfums-winner/?utm_source=rss&utm_medium=rss&utm_campaign=aedes-de-venustas-la-selection-collection-de-parfums-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-27T20:47:12.000Z",
-   "original": "Aedes de Venustas La Sélection Collection de Parfums Winner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Aedes de Venustas La Sélection Collection de Parfums Winner",
-    "en": "Aedes de Venustas La Sélection Collection de Parfums Winner"
-   },
-   "summary": {
-    "ar": "Aedes de Venustas La Sélection Collection de Parfums is a set of fourteen Eau de Parfum sprays that reveals a distinct facet of the house. The post Aedes de Venustas La Sélection Collection de Parfums Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Aedes de Venustas La Sélection Collection de Parfums is a set of fourteen Eau de Parfum sprays that reveals a distinct facet of the house. The post Aedes de Venustas La Sélection Collection de Parfums Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1cthpj2",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXhHdndJaVNyY3VtZXFNR0JfRkx5bXpibXJnRVlZdEZaUTNFZHBNX1dMRXl6TmJqbllzQ1gxWmpkVkxTOHJyaFNBY1BvYXdELUF4MEpvNm9HaGw4cTVvSXpvbENRSDVxV0k2M3dVQW9JQTY5RlVaS3plR2NlNjNRdWJrWUY4Rl96R2lBZE1VdWxmSUtLTGJCNlVEempCNTRhSm1kMTV4RWZJUHBYYWt5VTdn?oc=5",
-   "source": "WWD",
-   "publishedAt": "2026-12-27T19:24:39.000Z",
-   "original": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
-    "en": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter"
-   },
-   "summary": {
-    "ar": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
-    "en": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter"
-   }
-  },
-  {
-   "id": "n12yu8x9",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSXlVaG1pTmxNanRlamVRRW9HejhTT2E4ZEdHbUV3UDgtSmN4R19YeTJJRGMwM0tvaHhOMTREczZKLVluNTlubjVpdmV3VTJDYk92RERhYktHVmRDYmlHQ3phaFFGbVBzRGtHR1lrTGprSUJ3U3YwNjY3ZHJLRXNCVEtGSDQwMUt3QjE2Rmp2TDJmTGNOV3FKNWdqYWJIYWJXOG01M28zMHVpWEpXTEw1dzZWcEpZSnZLX0hTVVRxN0RZZkZndVpLSmRSV1liUTA5YUFXYUowQ1g1Q3RxZWlRWTd0MUR4NkFXbkdpY1FSQjlfU0ItTWxhQ0hB?oc=5",
-   "source": "Marie France, magazine féminin",
-   "publishedAt": "2026-12-27T19:07:54.000Z",
-   "original": "Estelle Denis, 50 ans : \"Je ne trouve pas de parfum qui me plaise autant que cette eau de toilette Dior à la fleur de tiaré\"",
-   "lang": "fr",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Estelle Denis, 50 ans : \"Je ne trouve pas de parfum qui me plaise autant que cette eau de toilette Dior à la fleur de tiaré\"",
-    "en": "Estelle Denis, 50 ans : \"Je ne trouve pas de parfum qui me plaise autant que cette eau de toilette Dior à la fleur de tiaré\""
-   },
-   "summary": {
-    "ar": "Estelle Denis, 50 ans : \"Je ne trouve pas de parfum qui me plaise autant que cette eau de toilette Dior à la fleur de tiaré\"",
-    "en": "Estelle Denis, 50 ans : \"Je ne trouve pas de parfum qui me plaise autant que cette eau de toilette Dior à la fleur de tiaré\""
-   }
-  },
-  {
-   "id": "n1eicd42",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmlJN3NMOHcyZlBOcVJkclg0WEhWMHN3NUlFOW8yWjU0YWRDYzkyZnJzQjZQSVFNcFFlRE9xekctanBDeFphU1NHZFhGVTQzMk95ajZnRXFFZGxTSHM2UTI2V3Z2WHdUc01hLW1wSlBmWmJSRU1jZUMxT3FxSjY5YWw0dTQ2MFcxSXdtRFNWcGRjMVJRSGNEQTF5U3FHTmM?oc=5",
-   "source": "Whoopsee",
-   "publishedAt": "2026-12-27T18:27:27.000Z",
-   "original": "12_things, the perfume brand that challenges the concept of consumption",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "12_things, the perfume brand that challenges the concept of consumption",
-    "en": "12_things, the perfume brand that challenges the concept of consumption"
-   },
-   "summary": {
-    "ar": "12_things, the perfume brand that challenges the concept of consumption",
-    "en": "12_things, the perfume brand that challenges the concept of consumption"
-   }
-  },
-  {
-   "id": "n1xeemr2",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeGIxUFF3SVNtVjlNdGZtc21qa01xVjJnaWZURndhM0R2eVF0a3h0cnFCMGkySmo3T3hQcVBIb3NFY3NWd1FPY0x2bld0U05qeDFPWkswNUh2SS1mZmxiY1pn?oc=5",
-   "source": "Totally The Bomb",
-   "publishedAt": "2026-12-27T15:33:42.000Z",
-   "original": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy",
-    "en": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy"
-   },
-   "summary": {
-    "ar": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy",
-    "en": "Olaplex No.7 Bonding Oil Flora Glaze: $34 Price, Scent Notes and Where to Buy"
-   }
-  },
-  {
-   "id": "n1sjcs7d",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeW4weENrSGlHYTc2Rjk4cXFYOGpKMW9Ha1FITWZad01USm0tNkJCTURSYVk0WlJLOGd4MWoyOXh4QTlOaDQzUEM4UjNnaVJtaFFiMi1XcGx0WUdhWGJEcm4wWUR1cGs5X0tMX2E4OWZwaVJNN2FVUG9SOA?oc=5",
-   "source": "THISDAYLIVE",
-   "publishedAt": "2026-12-27T15:00:53.000Z",
-   "original": "A Memorable Scentiversary Party",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A Memorable Scentiversary Party",
-    "en": "A Memorable Scentiversary Party"
-   },
-   "summary": {
-    "ar": "A Memorable Scentiversary Party",
-    "en": "A Memorable Scentiversary Party"
-   }
-  },
-  {
-   "id": "n1p25qv8",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOThSX2ZaRklwbVlHcUVtMXRtQVEwbGlWaWNIX3hsY0RCenE3enhZYjR1S3I5dXFJV1pnZ0R0MXNpeUdPRHhkczdjZlJMelJkT3ZwYkJ5OVRpZ0h5YXBlVTMtRW9fUVJ2U3lWcEZJanB4RFpadkRhNEdpYmtIVXdYYndZeGt2OURUVU5VTHJiRGtMcG04aXVfZXJraFhMOVprZ2RZaTZFZG82ekRGTzZNOC1MTDVZNnREQ3JHNno1eWNtN1J3OU5wSjNFZ0hQNkx4OU1xWDFseDQ?oc=5",
-   "source": "Grazia",
-   "publishedAt": "2026-12-27T14:30:19.000Z",
-   "original": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années",
-    "en": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années"
-   },
-   "summary": {
-    "ar": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années",
-    "en": "\"Je l'utilise comme déo\" : Axelle Red, ce parfum mixte au jasmin est son préféré depuis des années"
-   }
-  },
-  {
-   "id": "n10o60r5",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXUzY1JGdVl4Z3JNLV9XY2ZDVjFXQjNuQVBpYVkwNTVGYnRlV003TjJOZ19GNEh3Z2F4RFZ4Vi1raVJfRG9HRzhsWFQ5WXhYNUpMZ29nek1tS1p5OW9oNXdBS2dNaG1FR0pMd2oyLWo4YzFKYUpoaGtpSVAxTjJaNlhNaVpxSWxsdDUzcjFYaWhVbng3VXc?oc=5",
-   "source": "Presse-citron",
-   "publishedAt": "2026-12-27T14:07:13.000Z",
-   "original": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment",
-    "en": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment"
-   },
-   "summary": {
-    "ar": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment",
-    "en": "J’ai testé le parfum du pape : voici sa folle histoire et ce qu’il sent vraiment"
-   }
-  },
-  {
-   "id": "n1e672es",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHlKSWx1cWo5dWE0ZkRXNG5aVGhyTjJtclBBVllNdFJKSnYxLWo1N05SRmpGOGlTU0VpbTVmS0ZFM3llNmpJLWNNZ1ZUbGdjUEk2d2FSSkpCcHYtZWZEMW9PV2N1bnlEOGRHOTBfN2RIQmUtU1luVnNMUDJJbm5Bbi1fRktwckVXbWNBaHpDNVhDYko2V0oxaEN0aC15QjZDWHZLOU0zbmRmajJlcm01SkxTUXV5cnc?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-27T12:26:00.000Z",
-   "original": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035",
-    "en": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035"
-   },
-   "summary": {
-    "ar": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035",
-    "en": "Fresh Eau de Toilette Market in Poland: Size, Trends and Forecast to 2035"
-   }
-  },
-  {
-   "id": "n9dws1r",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlI2bWNSZ0NvNEYzNl9KTFNiMm9YTnRrYU1NU2ozYnJ4MVVVNVRtX1ZDZ290Qm5ET24tQ292TW9UR2hzQnlNSkdqS1huZzV2Q3g2dFJqMmxGTDVxcV80ckdzTXZhZU1Qd2VnczlFektuQmRISVFFeVcxMmhRa0RFVE5McTBFbDg?oc=5",
-   "source": "AOL.co.uk",
-   "publishedAt": "2026-12-27T11:41:00.000Z",
-   "original": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices",
-    "en": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices"
-   },
-   "summary": {
-    "ar": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices",
-    "en": "Fragrance Expert Reveals Why Solid Perfume Is Ideal for Planes and Offices"
-   }
-  },
-  {
-   "id": "nrov1iu",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUVmZWxtcWpsOHlEcTBoYXFTZkZwaTZMN3FwcW1QUUpCNVpWRDVfRkx0b2ZiMXdWY2pqZGdCdWVwcDF6U1NBR09GUjk1dU5YMlpEQmp5bjJIVUlpUF9lRHFDR2V1VlBBOUpsTzlqRzN4QUVhMGFMRnl2Q1VPRWd3ZDZmdkRvWVJ3cVltNlZsdFBkbjFNNWNBeA?oc=5",
-   "source": "Parade Magazine",
-   "publishedAt": "2026-12-27T11:41:00.000Z",
-   "original": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices",
-    "en": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices"
-   },
-   "summary": {
-    "ar": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices",
-    "en": "A Fragrance Expert Says This Old-School Perfume Is Perfect for Planes and Offices"
-   }
-  },
-  {
-   "id": "nwbzwrd",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPclRQd1FfaEQwNGlIQ2ZDNHJKdkNDNFhsbjZLcl9iNnY2Tl9vLWRGdUZDNHNSQnhhYVJxdF9FcVJoSmNXcDcyNG8yMUwyV1A0NXFuQjlmNllJMGZCVXEyTFktZndOUHlMODZpQnU4enBQMnZXYk9IcVVoTWNYOUdjT1FTU0hZelRVNDI3dnhBOUdBVFdUV2xZSjlFQ2syMEtRdF93NDZncGp0UmdFaWxnemg2RQ?oc=5",
-   "source": "Northeast News – Northeast India news 24×7",
-   "publishedAt": "2026-12-27T10:17:59.000Z",
-   "original": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum",
-    "en": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum"
-   },
-   "summary": {
-    "ar": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum",
-    "en": "Cherrapunji Gin unveils new Jasmine & Vetiver expression and debut Eau de Parfum"
-   }
-  },
-  {
-   "id": "n14jwra5",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aLUJJZTdrRnJMVnpIWTB6Y1Iwc2lmNFZfS3A5N0dBZXBGeGJrbFRQa3hfaXlyQU02dkxoR0E1TGNzLVJycUdSR3pRM29OSUVM0gFKQVVfeXFMTkdrUko5NHpYaVdGY3ZnUGUtemJBOEtEWXpwTEd3WVZOLTU0bDRnMVdfOGJoVmE3cGRUWVBpVUtkdXA2bEF6STNISnc?oc=5",
-   "source": "هذا اليوم",
-   "publishedAt": "2026-12-27T09:22:02.000Z",
-   "original": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد",
-    "en": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد"
-   },
-   "summary": {
-    "ar": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد",
-    "en": "فيديو | حين يلتقي الصوت بعذوبة العود | حوار الصباح مع المطرب محمود كريم و العازف يوسف محمد"
-   }
-  },
-  {
-   "id": "n1v2wbo1",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWE2MXU4cXFUQ0VuZWl6UHJCZE84bEEzNVJLWDl5R0RHalI5VEJlOU80T2pvSXNZaGxyZUNDLWp5Tk1TY0RseDVLeXpySEhUSGp2a2NfUWI4NEhNTWZSLVV2V3Z6S3pVby1uVXJtMU5aYjZuOVJybHREd1AyQmcxbGhMZDQ0WHlSY2NmMFZ5aWx0ZDJOUWR3U1l1akF2VF9fblhic3Z6MDM1bFEzUU5KMVYwVDA0MFNoTFZpYUtxcUYtOU1qXzRXMDU5Q0ZINXZXUGdCOTZUbTh0UDVTcGlwbnlaOUdyWmM?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-12-27T09:05:53.000Z",
-   "original": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter",
-    "en": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter"
-   },
-   "summary": {
-    "ar": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter",
-    "en": "Kayali bets on smoky oud for its chocolate fragrance that Sephora shoppers can't get enough of this winter"
    }
   }
  ]
