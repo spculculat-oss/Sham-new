@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T00:12:52.942Z",
+ "updatedAt": "2026-12-29T10:47:15.171Z",
  "entries": [
   {
    "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
    "lang": "ar",
    "style": "auto",
-   "answer": "تكلّة الـ 100 زجاجة بتعمل حوالي ‏135 US$ للزيت والكحول مع بعض.\n\nالتفاصيل لكل زجاجة:\n- كمية الزيت (20% من 50 مل) = 10 مل × ‏0.06 US$ = ‏0.56 US$\n- كمية الكحول (80% من 50 مل) = 40 مل × ‏0 US$ = ‏0.15 US$\n- إجمالي تكلفة الزجاجة الواحدة = ‏0.71 US$\n\nإجمالي الـ 100 زجاجة = ‏71.50 US$ زيت + ‏64 US$ كحول = ‏135 US$.\n\nعايز نحسب تكلفة العبوات والرشاشات كمان عشان الصورة تبقى كاملة؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\"}]}\n```",
-   "at": "2026-12-29T00:12:52.942Z",
+   "answer": "التكلفة الإجمالية للـ 100 زجاجة هي ‏205 US$، يعني الزجاجة الواحدة تطلع عليك بـ ‏2.05 US$.\n\nتفاصيل الحسبة لكل زجاجة 50 مل (تركيز 20%):\n- كمية الزيت (10 مل): 10 × 3 = ‏0.56 US$.\n- كمية الكحول (40 مل): 40 × 0.2 = ‏0.15 US$.\n- تكلفة الزيت والكحول معاً للزجاجة الواحدة: ‏0.71 US$.\n- إضافة تكلفة تقديرية للزجاجة والعبوة (‏1.33 US$ للواحدة): المجموع ‏2.05 US$ للزجاجة.\n\nحبايبي، تحب نراجع أسعار الزجاجات والعبوات المتاحة عشان نظبط التكلفة النهائية بدقة أكتر؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"oilCostPerMl\":3,\"alcoholCostPerMl\":0.2,\"bottleCost\":71,\"quantity\":100}]}\n```",
+   "at": "2026-12-29T10:47:15.171Z",
    "hits": 0,
    "source": "probe"
   },
@@ -17,8 +17,8 @@
    "question": "What fixative works best for a citrus cologne, and at what percentage?",
    "lang": "en",
    "style": "auto",
-   "answer": "Ambroxan is the best fixative for a citrus cologne because it anchors the volatile top notes without altering the bright, fresh profile. Use it at 1 percent to 3 percent of the total oil concentrate for a balanced and long-lasting scent.",
-   "at": "2026-12-29T00:12:52.942Z",
+   "answer": "Ambroxan is the best fixative for a citrus cologne because it anchors the volatile top notes without altering the bright, clean character of the scent. Use it at 1 percent to 3 percent of the total oil concentration to ensure lasting power without flattening the citrus profile.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```",
+   "at": "2026-12-29T10:47:15.171Z",
    "hits": 0,
    "source": "probe"
   },
