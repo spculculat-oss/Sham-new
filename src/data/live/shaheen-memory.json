@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T11:14:28.397Z",
+ "updatedAt": "2026-12-29T00:12:52.942Z",
  "entries": [
+  {
+   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "تكلّة الـ 100 زجاجة بتعمل حوالي ‏135 US$ للزيت والكحول مع بعض.\n\nالتفاصيل لكل زجاجة:\n- كمية الزيت (20% من 50 مل) = 10 مل × ‏0.06 US$ = ‏0.56 US$\n- كمية الكحول (80% من 50 مل) = 40 مل × ‏0 US$ = ‏0.15 US$\n- إجمالي تكلفة الزجاجة الواحدة = ‏0.71 US$\n\nإجمالي الـ 100 زجاجة = ‏71.50 US$ زيت + ‏64 US$ كحول = ‏135 US$.\n\nعايز نحسب تكلفة العبوات والرشاشات كمان عشان الصورة تبقى كاملة؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\"}]}\n```",
+   "at": "2026-12-29T00:12:52.942Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "Ambroxan is the best fixative for a citrus cologne because it anchors the volatile top notes without altering the bright, fresh profile. Use it at 1 percent to 3 percent of the total oil concentrate for a balanced and long-lasting scent.",
+   "at": "2026-12-29T00:12:52.942Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|كم يوم اعتق عطر فيه مسك وعنبر وعود",
    "question": "كم يوم أعتق عطر فيه مسك وعنبر وعود؟",
@@ -38,26 +58,6 @@
    "lang": "ar",
    "style": "auto",
    "answer": "أفضل خلطة شتوية دافية بتقوم على مزيج الفانيليا الغنية مع العود الدافئ ولمسة من العنبر والتوابل عشان تدي ثبات عالي وإحساس بالدفء في الجو البارد.\n\nتركيبة تجريبية مقترحة بحجم 50 مل وتركيز 20% (EDP):\n\n### مكونات الخلطة\n* زيت عطرى أساسي (عود وفانيليا وعنبر): 10 مل\n* كحول عطرى 96: 40 مل\n* ماء مقطر: 0 مل\n* مثبت عطرى: 0 مل\n\n```sham-formula\n{\n  \"title\": \"دفء الشتاء\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح شتوي دافئ يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"عود\",\n      \"nameEn\": \"Agarwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"فانيليا\",\n      \"nameEn\": \"Vanilla\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"عنبر\",\n      \"nameEn\": \"Amber\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 20\n    }\n  ]\n}\n```\n\nتحب نضيف للتوابل دي لمسة قرفة ولا تفضلها بالفانيليا الصريحة؟",
-   "at": "2026-12-27T19:40:24.740Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "تكلفة الـ 100 زجاجة بتعمل حوالي ‏735 US$.\n\nالتفاصيل لكل زجاجة 50 مل (بتركيز 20%):\n- كمية الزيت = 10 مل × ‏0.06 US$ = ‏0.56 US$\n- كمية الكحول = 40 مل × ‏0 US$ = ‏0.15 US$\n- تكلفة الزجاجة الواحدة = ‏0.71 US$\n- إجمالي الـ 100 زجاجة = ‏71.50 US$ (وده سعر المواد الخام الأساسية من غير حساب الزجاجات والإكسسوارات).\n\nعايز نحسب تكلفة الزجاجات والعبوات كمان عشان الرقم يطلع مظبوط بالمللّي؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"oilCostPerMl\":3,\"alcoholCostPerMl\":0.2,\"batchSize\":100}]}\n```",
-   "at": "2026-12-27T19:40:24.740Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "Ambrofix works best for citrus colognes because it adds clean, modern ambergris warmth without muddying the bright top notes, and it works wonderfully at a percentage of 0.5 to 1.5 percent of the total oil weight.",
    "at": "2026-12-27T19:40:24.740Z",
    "hits": 0,
    "source": "probe"
