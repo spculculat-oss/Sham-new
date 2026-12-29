@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T00:09:26.218Z",
- "nextUpdateAt": "2026-12-29T12:09:26.218Z",
+ "updatedAt": "2026-12-29T10:46:27.154Z",
+ "nextUpdateAt": "2026-12-29T22:46:27.154Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,11 +10,7 @@
  },
  "sources": [
   {
-   "name": "Layalina Privee",
-   "count": 3
-  },
-  {
-   "name": "ELLE",
+   "name": "Haute Living",
    "count": 2
   },
   {
@@ -22,15 +18,59 @@
    "count": 2
   },
   {
+   "name": "السودان اليوم",
+   "count": 1
+  },
+  {
+   "name": "Passionate In Marketing",
+   "count": 1
+  },
+  {
+   "name": "The Chalkboard Mag",
+   "count": 1
+  },
+  {
+   "name": "昆明信息港",
+   "count": 1
+  },
+  {
+   "name": "Man of Many",
+   "count": 1
+  },
+  {
+   "name": "بوابة مولانا",
+   "count": 1
+  },
+  {
+   "name": "Femina",
+   "count": 1
+  },
+  {
+   "name": "Vogue Philippines",
+   "count": 1
+  },
+  {
+   "name": "Who What Wear",
+   "count": 1
+  },
+  {
+   "name": "Florida Weekly",
+   "count": 1
+  },
+  {
+   "name": "WWD",
+   "count": 1
+  },
+  {
+   "name": "Popbee",
+   "count": 1
+  },
+  {
    "name": "The Philadelphia Tribune",
    "count": 1
   },
   {
    "name": "جريدة البلاد",
-   "count": 1
-  },
-  {
-   "name": "Florida Weekly",
    "count": 1
   },
   {
@@ -46,11 +86,11 @@
    "count": 1
   },
   {
-   "name": "www.thecheckout.eu",
+   "name": "ELLE",
    "count": 1
   },
   {
-   "name": "Haute Living",
+   "name": "www.thecheckout.eu",
    "count": 1
   },
   {
@@ -80,41 +120,243 @@
   {
    "name": "IndexBox",
    "count": 1
-  },
-  {
-   "name": "openPR.com",
-   "count": 1
-  },
-  {
-   "name": "Bois de Jasmin",
-   "count": 1
-  },
-  {
-   "name": "Liverpool Echo",
-   "count": 1
-  },
-  {
-   "name": "British Vogue",
-   "count": 1
-  },
-  {
-   "name": "موقع تاجك",
-   "count": 1
-  },
-  {
-   "name": "Paris Select Book",
-   "count": 1
-  },
-  {
-   "name": "Voyage LA Magazine",
-   "count": 1
-  },
-  {
-   "name": "IDEAT",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "npaefby",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1NheFRJbWxUYkctQzBaQXZHQTNXSmhFa250WFkzeTRSWXdqUlB5VjUwdG1TV0JHbUlSdG95aG5kb0x1eVltM2xzWmdkeWVRWnpHbW96bVhRdFF6U19fMGRzMVRZLXFReU13a3cwNHVaUjZmTEhhR0ZqU3RaZlZVNVZhVUlrUmtnM0pfd2ZDU0pCa1BBc29CSzU1WkNuQ3RmSlZ4MTVPOElSU1I0TVdnMTNnV0U?oc=5",
+   "source": "Haute Living",
+   "publishedAt": "2026-12-29T10:42:56.000Z",
+   "original": "Why Fragrance-Free Skincare Is the New Luxury Standard",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Why Fragrance-Free Skincare Is the New Luxury Standard",
+    "en": "Why Fragrance-Free Skincare Is the New Luxury Standard"
+   },
+   "summary": {
+    "ar": "Why Fragrance-Free Skincare Is the New Luxury Standard",
+    "en": "Why Fragrance-Free Skincare Is the New Luxury Standard"
+   }
+  },
+  {
+   "id": "n14ud8vi",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrYklZc1dyak02ZTdydEcydGpDWjNTMi1fNFZFbmtKNElJcTR4Um5lUTQyQ1Y5b204NHNGWU1HSW1YdVV4UUl4NWlyQkVCVnpkNUszZTN4U0NuNUN4RU03aktHSFUyR2M?oc=5",
+   "source": "السودان اليوم",
+   "publishedAt": "2026-12-29T10:39:10.000Z",
+   "original": "اسم جديد لعطر قديم",
+   "lang": "ar",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "اسم جديد لعطر قديم",
+    "en": "اسم جديد لعطر قديم"
+   },
+   "summary": {
+    "ar": "اسم جديد لعطر قديم",
+    "en": "اسم جديد لعطر قديم"
+   }
+  },
+  {
+   "id": "n1sv2a3d",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXlNX2NjdjJsSmxYMERFMHk3TDd3RnpSeGJOU2ZRM3ZscnhrN3pWSTVveWVjcVNjOTZoQS0xTU80MkZGN0ZuWTc2T0poWFc4YVhWdmpUeXhtemNuOTh0cEN3STRkbjJhdmVuNTVBa1FOWkc2WVMwMHBMMjIwY3RmLXYyd1J6T1BKa190TnlVV2t3VDlfT0hIMERkOFVCUVBuLVZtcXBqZVF6QUFwUDhpTUFNMVVaZlI0djN5blZmZXBXRWFsc2t5UXBfd0htRk5GSGQ4Y1c1U0c5Y25QYnBDVWFB?oc=5",
+   "source": "Passionate In Marketing",
+   "publishedAt": "2026-12-29T09:37:19.000Z",
+   "original": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India",
+   "lang": "en",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India",
+    "en": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India"
+   },
+   "summary": {
+    "ar": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India",
+    "en": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India"
+   }
+  },
+  {
+   "id": "n1c24485",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RWnRFZ2hLVVd3cDlSLTlpUHNiMHU4SUY1Mm9rRlU1bGhEZ2dpVk9yT3dmS1pKbWlZRjRtc2g4N19Nd3U3S2xkdFR3T0t5MzlKcEZZLUVtaw?oc=5",
+   "source": "The Chalkboard Mag",
+   "publishedAt": "2026-12-29T08:39:59.000Z",
+   "original": "Korean Perfume: 5 ELOREA Scents Worth Trying",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Korean Perfume: 5 ELOREA Scents Worth Trying",
+    "en": "Korean Perfume: 5 ELOREA Scents Worth Trying"
+   },
+   "summary": {
+    "ar": "Korean Perfume: 5 ELOREA Scents Worth Trying",
+    "en": "Korean Perfume: 5 ELOREA Scents Worth Trying"
+   }
+  },
+  {
+   "id": "n1qnzbe5",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tTEwwZTQ0WklfM3hzbmFWUUMyVjV5ZmNBVVpwMGROR1cwb2xYbGwxb0p6U3kxOXFrRHVnRGlKOXdvSzlVUjFSdEJrVjZmQTFPWXpneHFXSTBpempsMHhRcjZKaw?oc=5",
+   "source": "昆明信息港",
+   "publishedAt": "2026-12-29T08:17:01.000Z",
+   "original": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming",
+    "en": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming"
+   },
+   "summary": {
+    "ar": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming",
+    "en": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming"
+   }
+  },
+  {
+   "id": "nodx7nn",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HZm4zUU5KcUlxTUZxQm9jcldINmxKclQ0TFcyRlMyWVl1UTMzaG9QR3J5bHd3a2dRQ0dRWk43YXRJaEZ6NGFSQVU3T3FOQWdoek9NanBUNFRmVWVNcF9td2hqcUlZZTA3eE92S0NaeUlPOEFOYjhjMkVEVXBVdXM?oc=5",
+   "source": "Man of Many",
+   "publishedAt": "2026-12-29T08:08:01.000Z",
+   "original": "16 Best Summer Fragrances for Men",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "16 Best Summer Fragrances for Men",
+    "en": "16 Best Summer Fragrances for Men"
+   },
+   "summary": {
+    "ar": "16 Best Summer Fragrances for Men",
+    "en": "16 Best Summer Fragrances for Men"
+   }
+  },
+  {
+   "id": "nh95qxd",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oNU1sc1BzZ0FSbFVmLWRFTVRQUjBQSVRHcEFLWEJZUUJwNWM3RTFaV2FxVUQ2ZVFzMG13LWNaX2RwZlp0MEQtOHh3?oc=5",
+   "source": "بوابة مولانا",
+   "publishedAt": "2026-12-29T07:30:12.000Z",
+   "original": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا",
+    "en": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا"
+   },
+   "summary": {
+    "ar": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا",
+    "en": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا"
+   }
+  },
+  {
+   "id": "n1iyf2ak",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUlWMEx3aGNKd1N5bHRINFBaUWFUMTdERjI0bDhPbjFNOUl3ZmVKOGJLZE5vcjdicnRxczJFdURFZmMxWHRzZ2Z4U2c3WDVsVWttNER5LW5iUlpLOXRzclkwdUxfMmU3d09qOV9hczJoLXFRSk9rUjRUNEdPOTF5eTkzRThYZ2dGcUxQelJZcVlEamFuYzdkYjhDWnBNb3fSAZ4BQVVfeXFMTUFkSE5WZmRySEpOS3AzOWRfcldDcGZiNWhUOFNkclEyVjBIZ2xfdC1jbWQzbEcxakJxSnNyNFBOSmxnVW5JTGdRbDBCaktjRmFIcDlhaWZYbUVrOUgxSGdjNk1HZHVjNXFlTVJwSzhmYXMyVHFYZVpJUEhFS05YRjhHZlRQdVJsR1Zua0ljY0ZyWXhRSUJlcjF0d0VMMGc?oc=5",
+   "source": "Femina",
+   "publishedAt": "2026-12-29T07:19:30.000Z",
+   "original": "9 New Year's Eve Fragrances to Wear Past Midnight",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "9 New Year's Eve Fragrances to Wear Past Midnight",
+    "en": "9 New Year's Eve Fragrances to Wear Past Midnight"
+   },
+   "summary": {
+    "ar": "9 New Year's Eve Fragrances to Wear Past Midnight",
+    "en": "9 New Year's Eve Fragrances to Wear Past Midnight"
+   }
+  },
+  {
+   "id": "n14on26r",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5YUNtN01YYjhQM09oX2pBRFpKVmNkcXMtMTUycHBfM3BLUEJNdG9uQUtMd2JCSmttSGtsU29qSVpqX3VMa055bGhsZ2tqVkJiNUpjTzQyX3hVUXJ2T2owanFBQU5VTjNwVmxNYzRJQmdUTEFzcVAzZ0tB?oc=5",
+   "source": "Vogue Philippines",
+   "publishedAt": "2026-12-29T07:05:17.000Z",
+   "original": "5 Filipino Fragrances and Perfume Brands to Discover",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "5 Filipino Fragrances and Perfume Brands to Discover",
+    "en": "5 Filipino Fragrances and Perfume Brands to Discover"
+   },
+   "summary": {
+    "ar": "5 Filipino Fragrances and Perfume Brands to Discover",
+    "en": "5 Filipino Fragrances and Perfume Brands to Discover"
+   }
+  },
+  {
+   "id": "nicy5li",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2LUVjVHc5VnJfMThxVnp2SFJCeHBObVJZSks1Y0dZeGFMMlpfR194X3VXQzJiUDhDMERFN0huTDM2eWY0NzVvSXZZblF5VTZDWjdhZ3VXeHFSakExSEZqZEYzUUtlNlBVYlVocmlqUWdQMlV4?oc=5",
+   "source": "Who What Wear",
+   "publishedAt": "2026-12-29T06:00:00.000Z",
+   "original": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027",
+    "en": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027"
+   },
+   "summary": {
+    "ar": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027",
+    "en": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027"
+   }
+  },
+  {
+   "id": "n19sh00a",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU3BJRnU4UVE0YmVkSUN2VDBtdzJ2aDk5bmYtMy0zaTc2RlczZkxvZHU4c2hEVldpbXhaSk1Gd0NRY0xLNlBkajQyR0MzQzlHMjFIQWFLb1FscllqTmxfdUtEVkt2SDUtb0ItXzFvMW1SUk9tRllEamZlU3VWeW14THFEM0hBZXRrVUk4RFB2elFUYnhzM1JWTGFMd1RSWFVvam9PSXdVSm1fTkp2LTdjQUd6dUFZVVJYZFptLUkwTFVmRTZueDFtYzFzUDA4QktpZ3lXV1pxVQ?oc=5",
+   "source": "Florida Weekly",
+   "publishedAt": "2026-12-29T05:24:07.000Z",
+   "original": "Aromas of the Past Meet Personalized Scents in Fort Myers",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Aromas of the Past Meet Personalized Scents in Fort Myers",
+    "en": "Aromas of the Past Meet Personalized Scents in Fort Myers"
+   },
+   "summary": {
+    "ar": "Aromas of the Past Meet Personalized Scents in Fort Myers",
+    "en": "Aromas of the Past Meet Personalized Scents in Fort Myers"
+   }
+  },
+  {
+   "id": "neu3t79",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFBpWXJXVjZLMkNVd1lTeWFyeWlCZE9QeFhBRF90MlVzaEJJSXhwSHM1Wi15dWNIdUptQS1yT2U2R0s3SjV6MXJDTnFlV0FhTDVISTBPTkJfMFJqYVRrby1mMjEybVBrb0xrckhhdlNrX0FHSWE3NGw2QjdYTWY1M3Jna2xMcV84OXN3dHBFUTBVbGk0a09iSm1EMWF3TS1z?oc=5",
+   "source": "WWD",
+   "publishedAt": "2026-12-29T05:00:13.000Z",
+   "original": "Drake's Better World Fragrance House Teams With Candlelight Concerts",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Drake's Better World Fragrance House Teams With Candlelight Concerts",
+    "en": "Drake's Better World Fragrance House Teams With Candlelight Concerts"
+   },
+   "summary": {
+    "ar": "Drake's Better World Fragrance House Teams With Candlelight Concerts",
+    "en": "Drake's Better World Fragrance House Teams With Candlelight Concerts"
+   }
+  },
+  {
+   "id": "nyhf4ma",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05UHlFcDQ3LUk5cFV4aFFXRHlEcEx5STlVVlkzX1FvZjNIQWI5Z1JXZ1ppRXB1VGhCeGRnMVNMMFREOS1KSnlNUUM0cGg2Y0pkZnVNcEhBbUtYR0tZcS04eEhFbklWenc3UGVybVVRZ2t6OHhVS1JnemZuRFY?oc=5",
+   "source": "Popbee",
+   "publishedAt": "2026-12-29T04:29:52.000Z",
+   "original": "Wearing Icy Bubbles From a Freshly Opened Can? BORNTOSTANDOUT's New Fragrance COLA ADDICT Even Recreates \"Cola Foam\"",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Wearing Icy Bubbles From a Freshly Opened Can? BORNTOSTANDOUT's New Fragrance COLA ADDICT Even Recreates \"Cola Foam\"",
+    "en": "Wearing Icy Bubbles From a Freshly Opened Can? BORNTOSTANDOUT's New Fragrance COLA ADDICT Even Recreates \"Cola Foam\""
+   },
+   "summary": {
+    "ar": "Wearing Icy Bubbles From a Freshly Opened Can? BORNTOSTANDOUT's New Fragrance COLA ADDICT Even Recreates \"Cola Foam\"",
+    "en": "Wearing Icy Bubbles From a Freshly Opened Can? BORNTOSTANDOUT's New Fragrance COLA ADDICT Even Recreates \"Cola Foam\""
+   }
+  },
   {
    "id": "nyhdn3h",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWURVd0hEcEsxaXo0T1dRWE9WMnFfUmExcEE5cjltdFNMNDVLanhrMjctcXFsOGVLSGU2M1U5QU9CSGFrQ180bGFleDBWcHltUWFucmlTWDU5NmdaMlN3TmVpMmRyMmY1Wld5OFY4eEhpYWhidlJSSGRMRzVPcmt6Y0JIV05WNkN4ZGVkWVpMLXdCRENMUXdBM2FkbUNBalBZOEg3TlVrQW95M1g1UXlIYUppV2RUeE5WNzFKX1ZvSG1OM1psTXdoUzNGNzFjajk4RTRmYUxtVTc4eE9jMEM3ak9qMDB0cFFkeWhsbllWX3c3TGVjc0E1bGllaDZsenlWVWt0blJ3?oc=5",
@@ -149,24 +391,6 @@
    "summary": {
     "ar": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات",
     "en": "العود: مطالبة بتحويل عقار مصنف حديقـة بسماهيـج لمواقف سيـارات"
-   }
-  },
-  {
-   "id": "n19sh00a",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU3BJRnU4UVE0YmVkSUN2VDBtdzJ2aDk5bmYtMy0zaTc2RlczZkxvZHU4c2hEVldpbXhaSk1Gd0NRY0xLNlBkajQyR0MzQzlHMjFIQWFLb1FscllqTmxfdUtEVkt2SDUtb0ItXzFvMW1SUk9tRllEamZlU3VWeW14THFEM0hBZXRrVUk4RFB2elFUYnhzM1JWTGFMd1RSWFVvam9PSXdVSm1fTkp2LTdjQUd6dUFZVVJYZFptLUkwTFVmRTZueDFtYzFzUDA4QktpZ3lXV1pxVQ?oc=5",
-   "source": "Florida Weekly",
-   "publishedAt": "2026-12-28T23:24:07.000Z",
-   "original": "Aromas of the Past Meet Personalized Scents in Fort Myers",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Aromas of the Past Meet Personalized Scents in Fort Myers",
-    "en": "Aromas of the Past Meet Personalized Scents in Fort Myers"
-   },
-   "summary": {
-    "ar": "Aromas of the Past Meet Personalized Scents in Fort Myers",
-    "en": "Aromas of the Past Meet Personalized Scents in Fort Myers"
    }
   },
   {
@@ -209,7 +433,7 @@
    "id": "n1vn5vcc",
    "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPR0dQN19EMGs4RXRqd1hXUlBBREM1UzhybE1yRUp2bTBTcjdQa0k5Z19EU24zeEJWMDBrdjhxUUdFeDg3dVEzQ3lZZjBjQlE5b0V0MjJpWUNqeXhic1hJdUpoQmVDT1h0QUMzNlk1N2ZvR2NiYUhRZTdaT2VJMHhZMUkwVEJWajhob2xkUXB3Ylo1QkJHWF9Sc3phMkxrVnhWa2lSTjI4eVhRUTR4TWZ1NFhWdV9TeFQwRzdrUnFYZlZia0dESkdFNGd3QmJsb1JxdE9NOFc4ZXYwNnhrZnhNYzBSMHdrTlpIZEhYNjZkblN2NFdHWkQ5U3NjOVJfUkNGbVd0alBLekFaVHI1SjdDYmI3Si15TWprVXJfOG5MWDl1cHJjUnFSMjJPZW9oQ0RVdnVaTFU1TEx4c1NLWGRPU09GTnNYUFA2NU1TeWdGWkcyRmpQM2JvUHFPWll5MmpOMUlSbGNQcVRlSXIwS0JpZkpocWVmVEZOMEZKREJvMTc5VEZEbDRHcUpQU240UHZqN0NXeDl6WkdNTDRKNFMzZkwtcmJtbFZqQUtHaE9WOVpENHV2UkJfT3BWdGQzZnFaN0tlMXlGY3g0UDlRTU5mQ05iYXZIVWtrSF9JRlVEX1NZcVhfSkNYako5ZU9RM0V3eXFCaTB4a01EeDh1WFN5RGl6TlB4R2NfZnFwWEdnc3RjOUVBb1VBUGZWSmptMmY5Zm1KOGR2b0tMejhsdDNqTVVyRGY0LThMYzc5X1pKNFY2ZXZVendtQlY3MDVoWmQtdHZrd0piT1RqNzdYTE1j?oc=5",
    "source": "اقتصادكم",
-   "publishedAt": "2026-12-28T19:01:49.000Z",
+   "publishedAt": "2026-12-28T19:19:16.000Z",
    "original": "بوفتاس لـ\"اقتصادكم\": \"سوق العطور على المحك بين إقبال نهاية السنة وتحدي التقليد\"",
    "lang": "ar",
    "category": "market",
@@ -437,222 +661,6 @@
    "summary": {
     "ar": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035",
     "en": "Woody Fragrance Sampler Market in Saudi Arabia: Size, Trends and Forecast to 2035"
-   }
-  },
-  {
-   "id": "n1xfylcj",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONW1uZEhIa2JGZnhDOU9JMWplcjUySGR4YTJ5Q2tXd2I5UlIwU2VQM3o4OHRWQXNUdEFiYWdiNHlXQk82VmF0WjZINUVHbjZrY2stTmtfQTZjRkNoYnN0d3NHa2kzdGFPa1NzV29KT1Y0ZVYyYkI2M0NhM1RQQmtpYjdSU2hoZ1RnVzFlVW1idndwOS1hYXFqQWVaSQ?oc=5",
-   "source": "openPR.com",
-   "publishedAt": "2026-12-28T12:52:06.000Z",
-   "original": "The Crown Choice highlights authentic scents in natural air fresheners",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Crown Choice highlights authentic scents in natural air fresheners",
-    "en": "The Crown Choice highlights authentic scents in natural air fresheners"
-   },
-   "summary": {
-    "ar": "The Crown Choice highlights authentic scents in natural air fresheners",
-    "en": "The Crown Choice highlights authentic scents in natural air fresheners"
-   }
-  },
-  {
-   "id": "n1t1zgrf",
-   "url": "https://boisdejasmin.com/2026/12/recommend-me-a-perfume-december-2026.html",
-   "source": "Bois de Jasmin",
-   "publishedAt": "2026-12-28T12:08:41.000Z",
-   "original": "Recommend Me a Perfume : December 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Recommend Me a Perfume : December 2026",
-    "en": "Recommend Me a Perfume : December 2026"
-   },
-   "summary": {
-    "ar": "As the year draws to a close, I have two pieces of good news to share. My newsletter, Bois de Jasmin Circle, has become one of Substack’s bestselling newsletters. A lovely way to wrap up the year! I started my Substack a year ago as a place to write about perfume, of course, but also […] The post Recommend Me a Perfume : December 2026 appeared first on Bois de Jasmin .",
-    "en": "As the year draws to a close, I have two pieces of good news to share. My newsletter, Bois de Jasmin Circle, has become one of Substack’s bestselling newsletters. A lovely way to wrap up the year! I started my Substack a year ago as a place to write about perfume, of course, but also […] The post Recommend Me a Perfume : December 2026 appeared first on Bois de Jasmin ."
-   }
-  },
-  {
-   "id": "n1ajichx",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUEJOWU1hMUlsYmR6UDc5SEtaejJDejhZVEJjbzhzVTg1Q1E5c3RjVUdHMkR3M0NmbUtVUEZial9KaGg4UDJ4TjlWU0pRbWVTOTltSXpnWmd0ZVAydHVVRHpRSlNKR1NMV2oya2VfSG1mZlNOOTZmaE5pT3V0OHlQWDJXakEwN0p1eDlJM0Vn0gGTAUFVX3lxTE51M1FxWmoxcGZyUnVPczNrUzBYN2xXZVMwSXF0M09jTjVSWTdvZDVhTVFwUDRxb1FieTVzWkItcHJSQ0JnZHBtRC1QbHRwSHNIRTE1YW91RXRjYmVMTUJ3blloakZDb09MZTRKb0xBWHZ2a1FfX2lQSlllSHVaUVZ3bXlGTXd5MG1SLUJ6am5TbDBuTQ?oc=5",
-   "source": "Liverpool Echo",
-   "publishedAt": "2026-12-28T09:05:00.000Z",
-   "original": "I wore this Jo Malone perfume for one day and got so many compliments",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "I wore this Jo Malone perfume for one day and got so many compliments",
-    "en": "I wore this Jo Malone perfume for one day and got so many compliments"
-   },
-   "summary": {
-    "ar": "I wore this Jo Malone perfume for one day and got so many compliments",
-    "en": "I wore this Jo Malone perfume for one day and got so many compliments"
-   }
-  },
-  {
-   "id": "n19zfz6y",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQzIydW1EcW0xcVlydXFQNDlVZk1Ha3gyVXFEMjZVeWhLOWpRSW9DTTJqN3dDcnI0QnF5QnB0NGE2WXY0OHM3LS12d08xNjFlZGNNUEN0clRvMjAyZWZIaVRJNnd6bUxQRjN4b0xvX0I2MXR5d2lZeWJ4OW45QVFER1hUZmFHNGhWSm52Sm5YTHdnTGhFcldkWEpHb2I3dG14elJRMFJ2QTBTTWVLMGt3SEFHU1VxcFBVX2xwYk1TdFZHZ2kwQkNSWlpldm9XeFdPSDlRUkZaMU1sSkExb19RMkg0bnlkYk02dVdpU0ZZczZKOUhJMXBwNDlFRQ?oc=5",
-   "source": "Layalina Privee",
-   "publishedAt": "2026-12-28T07:52:25.000Z",
-   "original": "دليل عطور النيش الفاخرة 2027: خيارات النخبة في الخليج والأسعار",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "دليل عطور النيش الفاخرة 2027: خيارات النخبة في الخليج والأسعار",
-    "en": "دليل عطور النيش الفاخرة 2027: خيارات النخبة في الخليج والأسعار"
-   },
-   "summary": {
-    "ar": "دليل عطور النيش الفاخرة 2027: خيارات النخبة في الخليج والأسعار",
-    "en": "دليل عطور النيش الفاخرة 2027: خيارات النخبة في الخليج والأسعار"
-   }
-  },
-  {
-   "id": "n1vfy00i",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeHZfSW5adk0zZ19sX2MwUTQ4T0RPTjRLd0c1cm5ERTRtR0NoUVE5alB0SVEtVTZRSVQxVEFhLUx6MExOXy05MEpSS0dDeEtlcUd0eEhKWkV0ek0yVmJJendpY2tGSHVtVVNKQUQ2YzF4bTVXdjdFRXhnc2l0X1FLVlBjb250NjdiSDBob0FDNDhUMy1oaUloay1CeXZ6MFVRWEJGb1lqcTQ4dHA3bi05VUNlUk1pLWhBTlJBZlZmaERObW1yTmh3SkllUktWMkFCWG9ZT19uUGFLN0l3ODFCYlhEcjlHZmpHWXlyWElBbE5FTUJ0LTVObTEzMDBBLXROZHcxUXFYUUdFV09uQUxBb1NBUHpjNnd2cWlF?oc=5",
-   "source": "Layalina Privee",
-   "publishedAt": "2026-12-28T07:52:23.000Z",
-   "original": "أفخم عطور العود النسائية والمشتركة 2027 في الخليج | ليالينا بريفيه",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "أفخم عطور العود النسائية والمشتركة 2027 في الخليج | ليالينا بريفيه",
-    "en": "أفخم عطور العود النسائية والمشتركة 2027 في الخليج | ليالينا بريفيه"
-   },
-   "summary": {
-    "ar": "أفخم عطور العود النسائية والمشتركة 2027 في الخليج | ليالينا بريفيه",
-    "en": "أفخم عطور العود النسائية والمشتركة 2027 في الخليج | ليالينا بريفيه"
-   }
-  },
-  {
-   "id": "n1iwwiq8",
-   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOWGFQRjV3b3N3ZWFuUy1KUTFZZTU3ZDRPUFJSNG1TOXRlRjNfU2VBVHQyaGZMbDFLbm9CYng0a0xJV2RTQk1hQllHQkJrbWxqbEk1b1V2Mlk1cm9ISU9hUnlHSU1iN3F6N1JWUEdHbEM1WThnUDhzbDZFNkQxWHhjRUV4QWlCdmNZM2U2ODZRb2QwRF9ZTlQ3elI4ajJJRzBqclkwbklVZ1JrcXMtUzV1WW1RWTdGNWIyWi1KSWIzZjNhcFpVMV9MU2lBQy1jdjVZekFjQ0tDa19aRHE1Uzg0Zy1DNlRrR0Jkdk5qWTRRa3AxdmdZODNHcmhzbUFJNVdNUFpvcllwX2VXYjVSM3hmOWdTdG9TRlY2dFFNUEhQMHB0YmE3NlhXQjAtdzJRQl9xYWV4OXJiQ2MxcWFuaFRXMmdYRVluQU8tcjVUVXczaDVNaU9jRXc?oc=5",
-   "source": "Layalina Privee",
-   "publishedAt": "2026-12-28T07:52:22.000Z",
-   "original": "أبرز دور العطور السعودية والخليجية الفاخرة في 2027: بين الإرث والعالمية",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "أبرز دور العطور السعودية والخليجية الفاخرة في 2027: بين الإرث والعالمية",
-    "en": "أبرز دور العطور السعودية والخليجية الفاخرة في 2027: بين الإرث والعالمية"
-   },
-   "summary": {
-    "ar": "أبرز دور العطور السعودية والخليجية الفاخرة في 2027: بين الإرث والعالمية",
-    "en": "أبرز دور العطور السعودية والخليجية الفاخرة في 2027: بين الإرث والعالمية"
-   }
-  },
-  {
-   "id": "n1senwqv",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yV1pKcVlFOU9YRnZwdnFOaXA5RGVnRXRUTlE0UU9SX3d4UF9ZSndmbXRCazl4TWxHSzJiQTZ1eEZHaWhsa0M0UC1taWdZSDBSS1ZEaGdwR3pWYm5rSXJNclh1V1k2ZDlkUWpHNFB3NERHQjE2?oc=5",
-   "source": "ELLE",
-   "publishedAt": "2026-12-28T07:07:00.000Z",
-   "original": "14 Of The Very Best Perfume Launches In 2026, Including A £22 Expensive-Smelling Scent From M&S",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "14 Of The Very Best Perfume Launches In 2026, Including A £22 Expensive-Smelling Scent From M&S",
-    "en": "14 Of The Very Best Perfume Launches In 2026, Including A £22 Expensive-Smelling Scent From M&S"
-   },
-   "summary": {
-    "ar": "14 Of The Very Best Perfume Launches In 2026, Including A £22 Expensive-Smelling Scent From M&S",
-    "en": "14 Of The Very Best Perfume Launches In 2026, Including A £22 Expensive-Smelling Scent From M&S"
-   }
-  },
-  {
-   "id": "nom842a",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbU5RcDAxZXdyeEJ1RXRvN2FzWjNPLTVsMEt0eFNKUUVyM01XN2dURXllcHZabXY4XzhFcEZ3YjAwQUJJVnJzdXZXaV91MERsanlaLVUtdmc3RGVpVkxSUg?oc=5",
-   "source": "British Vogue",
-   "publishedAt": "2026-12-28T07:00:00.000Z",
-   "original": "Extraits Are The Supercharged Scents Shaking Up The Luxe Fragrance World",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Extraits Are The Supercharged Scents Shaking Up The Luxe Fragrance World",
-    "en": "Extraits Are The Supercharged Scents Shaking Up The Luxe Fragrance World"
-   },
-   "summary": {
-    "ar": "Extraits Are The Supercharged Scents Shaking Up The Luxe Fragrance World",
-    "en": "Extraits Are The Supercharged Scents Shaking Up The Luxe Fragrance World"
-   }
-  },
-  {
-   "id": "n1wx9bx9",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQS245Y1RaT3hvSFRiaDZRZTFvMGUzTExiWGFQdjN0dVVRNG9DWjFSVzYxMkk5bjlGRk9iajE3LU9Dd0tsQjNJdE05UTJpQkVnNWJRRXVTNFRTcmhsV1haUUZqWDcyX3VnUTNGZ292cmdLX2QwUU5ObWJQZDJjSEVnSUZLcG1ZR0Y1Z21fY0owaUtPZkUtYzd2T3dYRldOQS1jcDMzZTdkNG9aSzFRV0l6bkwycmZzenlmSTJfT0ZmM21keFB4amN5UkZSVjY1ZENjY09BcndrbnRpVlZ3UHR6aUZqWUtZdFdJbXVjX00tY0ctT1o4clZiTk45QXhDOEY1alVnSFFrR0g4bGtuR0ZtNi1EUmhTQTl4NnM0aUxGaWxOVkVuTHFmeHFMYi1zTXN4WEtXZmdhSjZtSW1nakZTbmJNMNIByAJBVV95cUxNSUJETGJEeTZXamtySlVHd3Yzb2d3TkR2bkNHMEo1NlY1d0RpQTdmTjFDMFp0TTNJT2kzZF9vVTVkbUN4eG0zeVhhTHFQNy1MWEJGYTNhc2pLVVVkV1dNMGlOSjFTZ2R2UVFsNFZDbjdDcmp3THlHVWU5T01qbHdoSm1fNldvRXBKeTRTMnMyNmpOVmh5SkFzckxNd24xeFBLcElrengtZmFERlBHb2gza3JyOVpRZWllQ3NnMWtuR0dpQnREYWdyT0RHOEFuQ0l3S080enREMFdUQk1hcHFxclVEYVZmTkprc2JiWWpZQWpNVnRmVjI2YjBOZWhCVWkyZUJ5VVFTZlFVMDBLU3BDeFFOTmJPWHVKYllzcXVoT3c2ZUx6TFJHU25MYjVNN3h0UHA4MFZYdXVXcFI1OG9RVVlBczl4VFl1?oc=5",
-   "source": "موقع تاجك",
-   "publishedAt": "2026-12-28T06:18:23.000Z",
-   "original": "عطور فاخرة بروائح مختلفة لتجددي مجموعتكِ في 2027",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "عطور فاخرة بروائح مختلفة لتجددي مجموعتكِ في 2027",
-    "en": "عطور فاخرة بروائح مختلفة لتجددي مجموعتكِ في 2027"
-   },
-   "summary": {
-    "ar": "عطور فاخرة بروائح مختلفة لتجددي مجموعتكِ في 2027",
-    "en": "عطور فاخرة بروائح مختلفة لتجددي مجموعتكِ في 2027"
-   }
-  },
-  {
-   "id": "njaamig",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOHFSSG14VEZrRUNBaGxvWG94cUJ6QTVYUnl2RmxyUThMZm1TZHQycjR4NDdLTFRqT1hKbUczZFpSLXBGT1J6OEQzcGRrbEVuaEJIRXBIbDZEQXJpSzFCRGxfcTJ4dXdiTXljX0JDQ2NlbWtOc0lXSjVSSlZCd3NKYXR1V1oyOUl6bE1FakFUVExla0ctdHk5dXhpbXdIdzA2STJzU2RxbjVMc2NqbUhuM3hHR2ktWk1uaVlrT1liWlJfSThSblRZWlFPaUp5Y1lELTFz?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-12-28T06:00:36.000Z",
-   "original": "Jil Sander parfum lance Olfactory Series 1 : le sésame noir comme première matière de la maison",
-   "lang": "fr",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Jil Sander parfum lance Olfactory Series 1 : le sésame noir comme première matière de la maison",
-    "en": "Jil Sander parfum lance Olfactory Series 1 : le sésame noir comme première matière de la maison"
-   },
-   "summary": {
-    "ar": "Jil Sander parfum lance Olfactory Series 1 : le sésame noir comme première matière de la maison",
-    "en": "Jil Sander parfum lance Olfactory Series 1 : le sésame noir comme première matière de la maison"
-   }
-  },
-  {
-   "id": "n70e102",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSk85eWdKcHZGZU5lMEtCME0yaGFXQTNuVUFoWV9HSmlVRE5yMXNZUEI2YkV5MDhvcHlhVDZJVENyMVhhR09PdEUxZnFmY3NDV2lrdmxFb0trQkk5V3BKbFpUb2d3MUZ5U2Q3eTdVVV9VX19WM2xKVC1qTTZWdTUyUDlCX2xKXy1V?oc=5",
-   "source": "Voyage LA Magazine",
-   "publishedAt": "2026-12-28T06:00:28.000Z",
-   "original": "Meet Mandy Johnson of Caché Sarabi Fragrance House",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Meet Mandy Johnson of Caché Sarabi Fragrance House",
-    "en": "Meet Mandy Johnson of Caché Sarabi Fragrance House"
-   },
-   "summary": {
-    "ar": "Meet Mandy Johnson of Caché Sarabi Fragrance House",
-    "en": "Meet Mandy Johnson of Caché Sarabi Fragrance House"
-   }
-  },
-  {
-   "id": "nozvzee",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVTVJWnJTM1YzOWxQRWtWT3dEZERqWGg1QXBSSWhaRkljR3JZS2JZbU1iSVh3RUdfbGlLWWNEVGZhcTRyMElJNUttVjc1QWJGZ1hyd3ptNGxVck1aaVZxc01JMjZCcHg4NzNXQnFmZXUwRFZXODdiNHlsS1RIb0xLQWZQNXRBcm5ubkVIeTVrQXdaTkJlZ1lQc3ZYN1lBTGRtb1BHTVZMQ191Z2NnVmNFNkYxcTVpdTNaRlROQUdkaDU0czZsbElVa1F0VQ?oc=5",
-   "source": "IDEAT",
-   "publishedAt": "2026-12-28T06:00:00.000Z",
-   "original": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques",
-    "en": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques"
-   },
-   "summary": {
-    "ar": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques",
-    "en": "Vitra, Swiss Style et layering : les inspirations de la maison de parfum Eryon aux flacons graphiques"
    }
   }
  ]
