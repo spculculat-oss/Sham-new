@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T10:35:46.707Z",
- "nextUpdateAt": "2026-12-30T22:35:46.707Z",
+ "updatedAt": "2026-12-30T21:16:16.967Z",
+ "nextUpdateAt": "2026-12-31T09:16:16.967Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,18 +11,58 @@
  "sources": [
   {
    "name": "Now Smell This",
-   "count": 6
+   "count": 5
   },
   {
-   "name": "EIN News",
+   "name": "CaFleureBon",
    "count": 1
   },
   {
-   "name": "Le Parisien",
+   "name": "Cosmopolitan",
+   "count": 1
+  },
+  {
+   "name": "AOL.com",
+   "count": 1
+  },
+  {
+   "name": "صحيفة شفق الإلكترونية",
+   "count": 1
+  },
+  {
+   "name": "Indian Retailer",
+   "count": 1
+  },
+  {
+   "name": "Renewable Energy Magazine",
+   "count": 1
+  },
+  {
+   "name": "Premium Beauty News",
+   "count": 1
+  },
+  {
+   "name": "Marie Claire",
+   "count": 1
+  },
+  {
+   "name": "Prittle Prattle News",
+   "count": 1
+  },
+  {
+   "name": "مباشر بلس",
+   "count": 1
+  },
+  {
+   "name": "EIN Presswire",
    "count": 1
   },
   {
    "name": "NationalWorld",
+   "count": 1
+  },
+  {
+   "name": "Funliday",
    "count": 1
   },
   {
@@ -31,6 +71,10 @@
   },
   {
    "name": "Manila Bulletin",
+   "count": 1
+  },
+  {
+   "name": "Le Parisien",
    "count": 1
   },
   {
@@ -68,53 +112,283 @@
   {
    "name": "ELLE",
    "count": 1
-  },
-  {
-   "name": "Knoxville News Sentinel",
-   "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "Harper's BAZAAR",
-   "count": 1
-  },
-  {
-   "name": "Forbes",
-   "count": 1
-  },
-  {
-   "name": "مصادر نت",
-   "count": 1
-  },
-  {
-   "name": "Auparfum",
-   "count": 1
-  },
-  {
-   "name": "AOL.com",
-   "count": 1
-  },
-  {
-   "name": "Emirates Woman",
-   "count": 1
-  },
-  {
-   "name": "Yahoo",
-   "count": 1
-  },
-  {
-   "name": "Layalina Privee",
-   "count": 1
   }
  ],
  "items": [
   {
-   "id": "n12d5tyj",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUQtR1dMaXd6NHZHYXlZd2ZVeUhZeFlyRlJkNWp2Rk9CWkFkckxuWXJYZlpCREpfbmhmX1Z0LWhPTnFJTnBjTmJ6dDhlbjMyTGtYaVlYWUFheDVmemhaR1pWUzdZTkJoNHA1M080d3FLNzgwUGVjV0hqa3BxSVVlZ3pPRDBYeGNUWnc5aEpKWGpETEthbWF3REF1OWVQVEZ0MW5vSlJrNmN3amlkbUxN?oc=5",
-   "source": "EIN News",
+   "id": "n3rx3vo",
+   "url": "https://cafleurebon.com/the-best-fragrances-of-2026-hernando-ermano-and-olya-part-3-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=the-best-fragrances-of-2026-hernando-ermano-and-olya-part-3-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-30T21:15:57.000Z",
+   "original": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
+    "en": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway"
+   },
+   "summary": {
+    "ar": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nfxmost",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjhDVi1tUWNQbUFHX29LejlWRWQ4cktRbHJmdmNBVlpoTGFVb0pzdTFGcDdVU28yTFkwQVo5Mm11SWFNM080QWV2dXNiR0MxY0ZKVU9SdzdBbEdBcEdSOENEMDh2THIxZTZxeUVzaklGOHFDYnhOUjc3WHJqX29ZZUN1dG8wN2dmQ0pIb1dMaHp3QQ?oc=5",
+   "source": "Cosmopolitan",
+   "publishedAt": "2026-12-30T20:03:29.000Z",
+   "original": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
+    "en": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet"
+   },
+   "summary": {
+    "ar": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
+    "en": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet"
+   }
+  },
+  {
+   "id": "n1r2563p",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQThvYUVOTFFQdWlaVE9ZNUFqQkVHVnRLZFNMQk9LNDVUeXFYR09adHhtd0hXdVdmaGhVVmR0M1FuV0hDM3YxeXJuZjloYVhIdnRXZnhPX1M1TmNKUWxEQmZtVHVoenBoa2VOV0otc3FwaXpBb2xIbE5JdzNDaWVRRTZNOA?oc=5",
+   "source": "AOL.com",
+   "publishedAt": "2026-12-30T18:33:17.000Z",
+   "original": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027",
+    "en": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027"
+   },
+   "summary": {
+    "ar": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027",
+    "en": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027"
+   }
+  },
+  {
+   "id": "nhj4x0t",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtVWFiVkg5bS1yVHB1NzdPeWt0bkRXUDVvTmdGa0ZWN1JNWkg1aFJoUTdHVlN4SXlVb2VId1lXUzRlT2ZZQ0E?oc=5",
+   "source": "صحيفة شفق الإلكترونية",
+   "publishedAt": "2026-12-30T18:15:58.000Z",
+   "original": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق",
+   "lang": "ar",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق",
+    "en": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق"
+   },
+   "summary": {
+    "ar": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق",
+    "en": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق"
+   }
+  },
+  {
+   "id": "n1t6y2kr",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnVPaXpLQUdHX2d1WmxNT3hwQnZDcUFFd0FhOGxqZmtQaEhwRjUySi1XYWNFendTQ2RMZ1ZUY2kyMmNzb0kwdXQ4MEZoTlB0RDVrbjVmQ19EUDNCMlFURWphXzZpSU5lNmhJRnZOY2pzTFN4aTNDSXFXeHdrcnNMNXVqa1RwQXFQUTVjVGdReFlkQnY5amNqTkJoTWRRWHZGMS0zTnQtTlgyUHF0ODVTRGhMNDM?oc=5",
+   "source": "Indian Retailer",
+   "publishedAt": "2026-12-30T17:51:22.000Z",
+   "original": "The House of Creed Brings 265 Years of Perfumery Heritage to India",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The House of Creed Brings 265 Years of Perfumery Heritage to India",
+    "en": "The House of Creed Brings 265 Years of Perfumery Heritage to India"
+   },
+   "summary": {
+    "ar": "The House of Creed Brings 265 Years of Perfumery Heritage to India",
+    "en": "The House of Creed Brings 265 Years of Perfumery Heritage to India"
+   }
+  },
+  {
+   "id": "nzj6a8i",
+   "url": "https://nstperfume.com/2026/12/30/armani-prive-mangue-carnal-new-perfume/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T16:27:23.000Z",
+   "original": "Armani Prive Mangue Carnal ~ new perfume",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Armani Prive Mangue Carnal ~ new perfume",
+    "en": "Armani Prive Mangue Carnal ~ new perfume"
+   },
+   "summary": {
+    "ar": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range...",
+    "en": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range..."
+   }
+  },
+  {
+   "id": "nxt3t0h",
+   "url": "https://nstperfume.com/2026/12/30/the-daily-lemming-1989/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T15:11:03.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "From Dove's newish Capsule Collections, limited edition Retro Groove Antiperspirant & Deodorant Stick (\"Immerse yourself in an irresistible fragrance with notes of vanilla and sea salt\"), $8.69 at Target, where you'll find the same scent in a bunch of other items, plus collections in three other fragrances: Velvet Bloom (Rose Petals & Amber), Pixel Dream […]",
+    "en": "From Dove's newish Capsule Collections, limited edition Retro Groove Antiperspirant & Deodorant Stick (\"Immerse yourself in an irresistible fragrance with notes of vanilla and sea salt\"), $8.69 at Target, where you'll find the same scent in a bunch of other items, plus collections in three other fragrances: Velvet Bloom (Rose Petals & Amber), Pixel Dream […]"
+   }
+  },
+  {
+   "id": "nt3rji9",
+   "url": "https://nstperfume.com/2026/12/30/im-above-the-sky/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T15:02:10.000Z",
+   "original": "I’m above the sky",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "I’m above the sky",
+    "en": "I’m above the sky"
+   },
+   "summary": {
+    "ar": "Olivia Dean for Burberry Her Parfum.",
+    "en": "Olivia Dean for Burberry Her Parfum."
+   }
+  },
+  {
+   "id": "n2s542h",
+   "url": "https://nstperfume.com/2026/12/30/wednesday-scent-of-the-day-12-30-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T14:42:14.000Z",
+   "original": "Wednesday scent of the day 12/30",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Wednesday scent of the day 12/30",
+    "en": "Wednesday scent of the day 12/30"
+   },
+   "summary": {
+    "ar": "It's Hump Day, plus National Bacon Day, the sixth day of Christmas and the fifth day of Kwanzaa. Birthdays: Rudyard Kipling , Paul Bowles , Bo Diddley and Patti Smith . What fragrance are you wearing? I'm wearing Strange Invisible Perfumes Musc Botanique , which I came across while looking for something else. Reminder: on 1/1, Rabbit rabbit rabbit ...",
+    "en": "It's Hump Day, plus National Bacon Day, the sixth day of Christmas and the fifth day of Kwanzaa. Birthdays: Rudyard Kipling , Paul Bowles , Bo Diddley and Patti Smith . What fragrance are you wearing? I'm wearing Strange Invisible Perfumes Musc Botanique , which I came across while looking for something else. Reminder: on 1/1, Rabbit rabbit rabbit ..."
+   }
+  },
+  {
+   "id": "n19qx3rd",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSEJsSDUyRlc3V2ZxZHBUWDNwT2RZUXhhUDM5XzVEUzI0bXk2THpQZFExTEFpU080RjVGbHBIaUd4OWVRMFBJWnZhdXc0QTNKaS1Qd1FNMHhUclVHMkdidHdPOUVaX3NsLXNVM0tqNUhfVC1aZTVXUmhzT3RlWC0xR1NBRkZyR2hoYmxybW5HaDlXVUpTbkQyNXpxMlNCTlF4?oc=5",
+   "source": "Renewable Energy Magazine",
+   "publishedAt": "2026-12-30T14:36:05.000Z",
+   "original": "French Fragrance House to Ship Products Using Wind Power",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "French Fragrance House to Ship Products Using Wind Power",
+    "en": "French Fragrance House to Ship Products Using Wind Power"
+   },
+   "summary": {
+    "ar": "French Fragrance House to Ship Products Using Wind Power",
+    "en": "French Fragrance House to Ship Products Using Wind Power"
+   }
+  },
+  {
+   "id": "nazs23x",
+   "url": "https://nstperfume.com/2026/12/30/a-reflective-space-to-negotiate-our-relationship-with-smell/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T14:26:08.000Z",
+   "original": "A reflective space to negotiate our relationship with smell",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A reflective space to negotiate our relationship with smell",
+    "en": "A reflective space to negotiate our relationship with smell"
+   },
+   "summary": {
+    "ar": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]",
+    "en": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]"
+   }
+  },
+  {
+   "id": "nyma6nj",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CRFoxTUo3Q1Joc0hSa1U1ZGxZSTdkYVZkWkFFTGkwM3RGVm9pVU5KS1VudkdhcV90bXFrYm85ZDJVMkpxU0pZZ2ZmZGE4Q3VBRkNXczJORjVBSDhITl9DTFZONGJFWjNNcXdvakUydzQzdmR5M00yWTVlQW4?oc=5",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-12-30T14:24:03.000Z",
+   "original": "Dove launches limited-edition scent collections spanning hair and body care",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Dove launches limited-edition scent collections spanning hair and body care",
+    "en": "Dove launches limited-edition scent collections spanning hair and body care"
+   },
+   "summary": {
+    "ar": "Dove launches limited-edition scent collections spanning hair and body care",
+    "en": "Dove launches limited-edition scent collections spanning hair and body care"
+   }
+  },
+  {
+   "id": "n1tx2gvc",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wcjVUenVPVXpubEU2STM2LTdhWHg3Q09SZU1LanFfUlBpamdVem5BcnRtWHdUREhfQUpmYnBhV0JjVE05N1AybWhxZHA2YUtwd0czbUllNHZ5VlFhSlJuZV9sTEZndHJBTTNaTGlHSTJqRTlQREE?oc=5",
+   "source": "Marie Claire",
+   "publishedAt": "2026-12-30T13:00:00.000Z",
+   "original": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027",
+    "en": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027"
+   },
+   "summary": {
+    "ar": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027",
+    "en": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027"
+   }
+  },
+  {
+   "id": "n18unw1q",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0ExamZwVm1EMUJfZjU2TlNXdUxJUjlsQmdWRjI5dDM5ZEdMU0JRdXhPdE1ZVDQ3ZFh5ZTVKRlFqcXY5NWpEdzhNT19kQU9OVFBmQmttbkZYVFlTVGNTLU54TGZIM3N4QzZEMlF3czd4X0V6YWFTaDRSVnBoeGtOTnlPM2dqSV9KY1plQ1duUzl2eHlHVlpnbGQ1ZGRDU3NZX2NsVE5iYU91TFRFcjdpWUV2Y3I2cWY0S1d0TzVTUmkzYTRPRjdJ?oc=5",
+   "source": "Prittle Prattle News",
+   "publishedAt": "2026-12-30T11:45:15.000Z",
+   "original": "Review of 89 Fragrance Materials and Adoption of BIS Standards Take Focus at FFDC’s National Seminar in New Delhi",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Review of 89 Fragrance Materials and Adoption of BIS Standards Take Focus at FFDC’s National Seminar in New Delhi",
+    "en": "Review of 89 Fragrance Materials and Adoption of BIS Standards Take Focus at FFDC’s National Seminar in New Delhi"
+   },
+   "summary": {
+    "ar": "Review of 89 Fragrance Materials and Adoption of BIS Standards Take Focus at FFDC’s National Seminar in New Delhi",
+    "en": "Review of 89 Fragrance Materials and Adoption of BIS Standards Take Focus at FFDC’s National Seminar in New Delhi"
+   }
+  },
+  {
+   "id": "n11bgxjj",
+   "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxNSS1TQThhZndlODlycmhCNGFuWlpLUDJYNlNrM012UzhvZmV4SFQ3SzVGczhfc2FfOW5TZW9JZDB1bnlqUFdCYnNTckxQRTJWbXVXN21ZZjI1REszMFlhWGtpNFBDSUVKZnluVFlXZTVOem5IWmJCS3FCWk1KYmdkaWFsTkVzVHBxYTNJb2FEYnQzNG44XzVRWTJkNjJZV09mcTFxVjgtRWdQYWdYT1lpWFdDbU9IRWpOOUU2V0NNLU5UYlo5dVlnUE9fd3pOU1BLOENCZGR2X05hMVhfRUNZdnNHa1VhdHVMNmV5YmxiT1hmc05JS2FJZDJyRWRjdEh1bkh0V1lGeFBldWJ2U3J0aHk3QkpkcnVOclJUSE1CR3B6bU9wczI4TjllOEdQTVdESGdkcDhrWlVoY1FOcmxoZGpOM1dXZUpyMVJJWTQ1WTZWcXdIRFdlWmlEdTIwMFJ1R3RaYXVYbkJES1NTSHdtaU9wa2ViRk9XZ3JkU1drVFRTTVpHb2NWVW9vNTlDeGZ6MFM4MEFIREFld3JleE4wRmRxUFNqanJPbzc0RG0tZ0lTMTA2Mkp2YlVPaVpUdkNHdm85LWhDZU9GUE9uTkdJdGpndld1eHFoSXlPSEpaNXR1WjhjNlYyUkgxUDdMc0YzazV5ZnlWaDkxZGdkbWFmblQ3VmVSZHg3aDYwZ0NGa2EwdWxxeWlMTUtyb0tORHJRT0xybm1uaWZIQUR2bUxhMFRZZm1CdnJDRFE?oc=5",
+   "source": "مباشر بلس",
+   "publishedAt": "2026-12-30T11:45:08.000Z",
+   "original": "تنبيه للمسافرين.. خشب ودهن العود لا يُعفى من التراخيص عند دخول المملكة",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تنبيه للمسافرين.. خشب ودهن العود لا يُعفى من التراخيص عند دخول المملكة",
+    "en": "تنبيه للمسافرين.. خشب ودهن العود لا يُعفى من التراخيص عند دخول المملكة"
+   },
+   "summary": {
+    "ar": "تنبيه للمسافرين.. خشب ودهن العود لا يُعفى من التراخيص عند دخول المملكة",
+    "en": "تنبيه للمسافرين.. خشب ودهن العود لا يُعفى من التراخيص عند دخول المملكة"
+   }
+  },
+  {
+   "id": "njqwv4z",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGxRWll6SDVoRUhFTmRnenNXMzRWS3dBbjYtZWtmaFU5S2RZa3NRR09MT3A3cGNyQkZOYkR0aXczaDJJX1pvamJJSHFpTzF3TnpWTG1JV2hGQnQ0Wnl5Vk42N2Q0c0U3SlV4R0MtQy1pdDJ4eGtCUll6NkhTUkFRNU5vd1lIcmEyVjdvbVFFY2NsbUZJRnp4bVE1b1hpTHQ3ZlFiamdZTklOY1k5djZpWkxpdXI1Zw?oc=5",
+   "source": "EIN Presswire",
    "publishedAt": "2026-12-30T10:26:00.000Z",
    "original": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum",
    "lang": "en",
@@ -127,24 +401,6 @@
    "summary": {
     "ar": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum",
     "en": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum"
-   }
-  },
-  {
-   "id": "n17yd4cv",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3dyRWk1aGxyRlBMNVhqR1YwcFIxU1kyV2h0N2NBREdQUnBrWkNXR1R3bkpVV0xJWkhQY2RvWlN3cU50bjlaRzRTZXhpbi1objdabHdsT29falBSTUhtVlJEOUdlcTA5TU1oUjRkZElBQzQ0UG96ckVtWjFCTjQ1cVVVMDE1cWJnVmJyZ1FNV1VjNXJ3VUNjb3E4Nzgxdm5CRlFTS3FxazJmbTJyVFd4emNnLWtxOGI4dTFtMklDa0J3anNWVDRIcmY4bEtJZ09SbjR4X2tULUpqOTQ5?oc=5",
-   "source": "Le Parisien",
-   "publishedAt": "2026-12-30T08:45:00.000Z",
-   "original": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
-    "en": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?"
-   },
-   "summary": {
-    "ar": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
-    "en": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?"
    }
   },
   {
@@ -166,10 +422,28 @@
    }
   },
   {
+   "id": "niulfk2",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUlnMXUwLVNkM2NKQnRUaHdRU0dSdDUxMjNGMlBCa2l5WGQxdVlTdkxHU2lxRFItTHBzLWN1YWJsZ2syUEhnTHZYaFI0UUlTOHNuSi03TFh6Z05MN0wydTdxNDdIWVFDckZRc29hc1M3Wi1QQVRSeDlJTEFwWGh6dmRlUEJ5VXcwdVBPeWx3OWlpVjRBYVg1TmdGME5NQQ?oc=5",
+   "source": "Funliday",
+   "publishedAt": "2026-12-30T06:05:22.000Z",
+   "original": "Korean Perfumes (2027): 20 Niche Brands Beyond Tamburins in Seoul",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Korean Perfumes (2027): 20 Niche Brands Beyond Tamburins in Seoul",
+    "en": "Korean Perfumes (2027): 20 Niche Brands Beyond Tamburins in Seoul"
+   },
+   "summary": {
+    "ar": "Korean Perfumes (2027): 20 Niche Brands Beyond Tamburins in Seoul",
+    "en": "Korean Perfumes (2027): 20 Niche Brands Beyond Tamburins in Seoul"
+   }
+  },
+  {
    "id": "n1d7fk6d",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0NKeFBTWXl3SWlRLVhkN1JQelZRLWxKa2pNS0F4c2Y4MTJKYmZjUWk4R2paQW5RTFBpcFhRaEd6ZlVYZ3ZLTmY2ZjJ1QWxkaUVCNGRKdi1RR2o4MEVnYkF1R2hLNHZ3ZGxjdl9iTVRYaElhckhMVE93d3MxTl9XcWdMQy1jS3ZOOV94T1VST2stcFlwU1g5a3p6endQLUZ6bTByRS1DVXUtVzN4UW5XWFdJMTIwVXF3QWU3X3ZOTUNxUnFxd2xj?oc=5",
    "source": "Global Cosmetics News",
-   "publishedAt": "2026-12-30T06:00:39.000Z",
+   "publishedAt": "2026-12-30T06:05:09.000Z",
    "original": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
    "lang": "en",
    "category": "industry",
@@ -199,6 +473,24 @@
    "summary": {
     "ar": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible",
     "en": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible"
+   }
+  },
+  {
+   "id": "n17yd4cv",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3dyRWk1aGxyRlBMNVhqR1YwcFIxU1kyV2h0N2NBREdQUnBrWkNXR1R3bkpVV0xJWkhQY2RvWlN3cU50bjlaRzRTZXhpbi1objdabHdsT29falBSTUhtVlJEOUdlcTA5TU1oUjRkZElBQzQ0UG96ckVtWjFCTjQ1cVVVMDE1cWJnVmJyZ1FNV1VjNXJ3VUNjb3E4Nzgxdm5CRlFTS3FxazJmbTJyVFd4emNnLWtxOGI4dTFtMklDa0J3anNWVDRIcmY4bEtJZ09SbjR4X2tULUpqOTQ5?oc=5",
+   "source": "Le Parisien",
+   "publishedAt": "2026-12-30T08:45:00.000Z",
+   "original": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
+    "en": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?"
+   },
+   "summary": {
+    "ar": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
+    "en": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?"
    }
   },
   {
@@ -361,294 +653,6 @@
    "summary": {
     "ar": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual",
     "en": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual"
-   }
-  },
-  {
-   "id": "nrxyczs",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM2J4aGNjMGVjSy0yamlRS181WWVRZ3E0X1U4WTB4T29HVldqTXhRcjBLZ29UWlVZdV9ieDlZbnBCRXJVemdPdGlFVi1iNUNiNEQxNVFZankwbGpaS0NMZXFyYl8waUJ6LW1TUmlSYUNwN0lURndwSDhPR2JMOFR5RkJPWERVR3dNdWxBeTFQVFhSVjJOcU1rWDRNM3p1WXBEZUV6RG1yRFFjTmVncnlzUTJCdDVNeUMyMWN1eEh0dWFlUzBD?oc=5",
-   "source": "Knoxville News Sentinel",
-   "publishedAt": "2026-12-29T21:56:04.000Z",
-   "original": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
-    "en": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards"
-   },
-   "summary": {
-    "ar": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
-    "en": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards"
-   }
-  },
-  {
-   "id": "n18npngx",
-   "url": "https://cafleurebon.com/darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-29T21:14:37.000Z",
-   "original": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway",
-    "en": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway"
-   },
-   "summary": {
-    "ar": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1omokem",
-   "url": "https://nstperfume.com/2026/12/29/chanel-aubazine-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T19:27:51.000Z",
-   "original": "Chanel Aubazine ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Chanel Aubazine ~ new fragrance",
-    "en": "Chanel Aubazine ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Chanel will launch Aubazine, a new addition to the Les Exclusifs collection. Aubazine is named for the French village where Coco Chanel spent part of her childhood (and learned to sew) in the Aubazine Abbey orphanage. The last in the Les Exclusifs series was 2024's Comète ...",
-    "en": "Chanel will launch Aubazine, a new addition to the Les Exclusifs collection. Aubazine is named for the French village where Coco Chanel spent part of her childhood (and learned to sew) in the Aubazine Abbey orphanage. The last in the Les Exclusifs series was 2024's Comète ..."
-   }
-  },
-  {
-   "id": "n1pi5muv",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhUYjlfLXVnT3JOLTQ1c3NaVzZySHh3RzB5S0ZLbjUzWGlhdWFyNklvU3JpVWlnU0tZU3dfeGppeG5jWTdNUHFZQXhVZThHOFJPQTB3ZmVjejJzX0VCdkV6TFM0YW1VMXFHQzgtNFk3R1ZKNUFGTEQ1R1lsRnlQM1ktTXFzbU1lWjE0UGpOZnVVRTlBd3R1aG8tVDQyM2tRYnJEQzJ3TDJWdFlB?oc=5",
-   "source": "Harper's BAZAAR",
-   "publishedAt": "2026-12-29T18:56:44.000Z",
-   "original": "Dior Addict Just Launched Lip Gloss and Fragrance That’s Perfect for Vanilla Lovers",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Dior Addict Just Launched Lip Gloss and Fragrance That’s Perfect for Vanilla Lovers",
-    "en": "Dior Addict Just Launched Lip Gloss and Fragrance That’s Perfect for Vanilla Lovers"
-   },
-   "summary": {
-    "ar": "Dior Addict Just Launched Lip Gloss and Fragrance That’s Perfect for Vanilla Lovers",
-    "en": "Dior Addict Just Launched Lip Gloss and Fragrance That’s Perfect for Vanilla Lovers"
-   }
-  },
-  {
-   "id": "ne1xft",
-   "url": "https://nstperfume.com/2026/12/29/escada-yum-me-pitaya-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T17:43:40.000Z",
-   "original": "Escada Yum Me, Pitaya! ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Escada Yum Me, Pitaya! ~ new fragrance",
-    "en": "Escada Yum Me, Pitaya! ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Escada has introduced Yum Me, Pitaya!, a new limited edition resort/summer fragrance. (Last year's model: Yum Me, Sunny! )...",
-    "en": "Escada has introduced Yum Me, Pitaya!, a new limited edition resort/summer fragrance. (Last year's model: Yum Me, Sunny! )..."
-   }
-  },
-  {
-   "id": "ndzfjt2",
-   "url": "https://nstperfume.com/2026/12/29/the-daily-lemming-1988/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T17:32:21.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "The latest limited edition shower gel from Lush: Daffodil. \"New year, new blooms, new reasons to flower up your shower. Inspired by joyful daffodils displayed during Lunar New Year celebrations, this uplifting fragrance bursts with jasmine, orange flower and neroli for a bright bouquet of floral freshness\". In 3 sizes, $13.50 - $43 at Lush […]",
-    "en": "The latest limited edition shower gel from Lush: Daffodil. \"New year, new blooms, new reasons to flower up your shower. Inspired by joyful daffodils displayed during Lunar New Year celebrations, this uplifting fragrance bursts with jasmine, orange flower and neroli for a bright bouquet of floral freshness\". In 3 sizes, $13.50 - $43 at Lush […]"
-   }
-  },
-  {
-   "id": "ngob2hd",
-   "url": "https://nstperfume.com/2026/12/29/christian-dior-addict-vanilla-glow-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T17:22:43.000Z",
-   "original": "Christian Dior Addict Vanilla Glow ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Christian Dior Addict Vanilla Glow ~ new fragrance",
-    "en": "Christian Dior Addict Vanilla Glow ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Christian Dior has introduced Addict Vanilla Glow, a new flanker to 2002′s Addict . (And see also: Addict Peachy Glow, Addict Purple Glow and Addict Rosy Glow ...)",
-    "en": "Christian Dior has introduced Addict Vanilla Glow, a new flanker to 2002′s Addict . (And see also: Addict Peachy Glow, Addict Purple Glow and Addict Rosy Glow ...)"
-   }
-  },
-  {
-   "id": "nbwm4rd",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT05ZLVNrUXl0WVM1eUlFMks5d2hHMWVYWldlZ0owcXJGQS1YN1otLVVkampVTjFqWEFVNmJmV0h1TXZtd2laeDZpdGF6WFM3aDNSQ1RKdmFaTWhhcjhVVkhSZDg5U1VUU0U1c3Y2c09GejJyOGl0NnZCZmsyZXNsSEJpQzFrOEdEbjc5NlBkMjhLTVFr?oc=5",
-   "source": "Forbes",
-   "publishedAt": "2026-12-29T17:00:00.000Z",
-   "original": "This Fragrance Smells Like A Luxury Ski Vacation In The French Alps",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "This Fragrance Smells Like A Luxury Ski Vacation In The French Alps",
-    "en": "This Fragrance Smells Like A Luxury Ski Vacation In The French Alps"
-   },
-   "summary": {
-    "ar": "This Fragrance Smells Like A Luxury Ski Vacation In The French Alps",
-    "en": "This Fragrance Smells Like A Luxury Ski Vacation In The French Alps"
-   }
-  },
-  {
-   "id": "n1b89uxl",
-   "url": "https://nstperfume.com/2026/12/29/tuesday-scent-of-the-day-12-29-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T16:32:45.000Z",
-   "original": "Tuesday scent of the day 12/29",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Tuesday scent of the day 12/29",
-    "en": "Tuesday scent of the day 12/29"
-   },
-   "summary": {
-    "ar": "It's the last Tuesday of 2026, plus the fifth day of Christmas and the fourth day of Kwanzaa. Birthdays: David Alfaro Siqueiros , Mary Tyler Moore , Marianne Faithfull , Ted Danson . What fragrance are you wearing? I’m in Prada Infusion d’Iris Absolue . Reminder: on 1/1, Rabbit rabbit rabbit ...",
-    "en": "It's the last Tuesday of 2026, plus the fifth day of Christmas and the fourth day of Kwanzaa. Birthdays: David Alfaro Siqueiros , Mary Tyler Moore , Marianne Faithfull , Ted Danson . What fragrance are you wearing? I’m in Prada Infusion d’Iris Absolue . Reminder: on 1/1, Rabbit rabbit rabbit ..."
-   }
-  },
-  {
-   "id": "nxz3yuj",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wd2MtcXAtRUx2TG9qX2NzVkxGWEN1MTl4enlEVTV2Y1pOc3FrWkE4eGdYcUdiRjBFQzFLckpIbVdlRGJMZURyTy1nMHFEVk1VSkRB?oc=5",
-   "source": "مصادر نت",
-   "publishedAt": "2026-12-29T16:04:35.000Z",
-   "original": "لماذا تروق عطور معينة للبعض فيما ينفر منها آخرون؟",
-   "lang": "ar",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "لماذا تروق عطور معينة للبعض فيما ينفر منها آخرون؟",
-    "en": "لماذا تروق عطور معينة للبعض فيما ينفر منها آخرون؟"
-   },
-   "summary": {
-    "ar": "لماذا تروق عطور معينة للبعض فيما ينفر منها آخرون؟",
-    "en": "لماذا تروق عطور معينة للبعض فيما ينفر منها آخرون؟"
-   }
-  },
-  {
-   "id": "n1p23j9",
-   "url": "https://nstperfume.com/2026/12/29/who-you-are-when-youre-wearing-a-perfume/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T16:02:12.000Z",
-   "original": "Who you are when you’re wearing a perfume",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Who you are when you’re wearing a perfume",
-    "en": "Who you are when you’re wearing a perfume"
-   },
-   "summary": {
-    "ar": "But the top fragrance trends of 2027 aren’t just about what you’re wearing, Morgan says; they’re also about who you are when you’re wearing a perfume. Melanie Dir, founder of Gamine, echoes this, noting that “consumers are looking for experiences that feel personal, instinctive, and sometimes even uncomfortable.” Maybe that involves a scent that reminds you […]",
-    "en": "But the top fragrance trends of 2027 aren’t just about what you’re wearing, Morgan says; they’re also about who you are when you’re wearing a perfume. Melanie Dir, founder of Gamine, echoes this, noting that “consumers are looking for experiences that feel personal, instinctive, and sometimes even uncomfortable.” Maybe that involves a scent that reminds you […]"
-   }
-  },
-  {
-   "id": "n1vh5xvd",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTk1KbUVaaU5QQmxTZ3FZSVhZYXZZdVp2VEx6UjMzVVFBVThFQWR0NzFjZk94cElZcGpOaGV5TjlhcnluRk1aSU5XbmFKZW5sQ3hHbkNfWGR6Ukl2SlRRM1FqQ1F5NWxIaGc?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-29T14:27:14.000Z",
-   "original": "Eau des Baux de L'Occitane : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Eau des Baux de L'Occitane : critique et avis",
-    "en": "Eau des Baux de L'Occitane : critique et avis"
-   },
-   "summary": {
-    "ar": "Eau des Baux de L'Occitane : critique et avis",
-    "en": "Eau des Baux de L'Occitane : critique et avis"
-   }
-  },
-  {
-   "id": "n33inuy",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TY0l3ckpXOVNBbnJZS2FYM2JCbldmVlYxaGk5aGMxV1pOVnZBNDZSVHA5VUd5UHlnZ0RvMVhjd1ltMkxlOXJUSXRDNHZqVDllU1ZsOV9NcmFyZHFwU1ROLWdmb0IyY3pWdklWeTBjVUJwdnNoOE9xYlhR?oc=5",
-   "source": "AOL.com",
-   "publishedAt": "2026-12-29T14:11:52.000Z",
-   "original": "The 8 Best Colognes We Tried in 2026",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The 8 Best Colognes We Tried in 2026",
-    "en": "The 8 Best Colognes We Tried in 2026"
-   },
-   "summary": {
-    "ar": "The 8 Best Colognes We Tried in 2026",
-    "en": "The 8 Best Colognes We Tried in 2026"
-   }
-  },
-  {
-   "id": "n1jugf7u",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcHFiVXZZeVZYcUZvWXV6NVVuTWl3WlpDNXBsLVA3TGxDSFVrSFcxM2pOUndxYmdjTHJMRE9lQkZPOFJaQkFTV01qZFJoTVh6MFVVX3pjdVpoVVE2MXV0aFlyMVA1LWctaHpCTlFFY3Y4RU1wekZuQ1B3bDYxdnl6RkJ4WERLUEl2RlRJdExGWThEdDlfUDMybTlwekRIR0U?oc=5",
-   "source": "Emirates Woman",
-   "publishedAt": "2026-12-29T14:09:13.000Z",
-   "original": "Scent Summary: Festive fragrances for all the personalities in your life",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Scent Summary: Festive fragrances for all the personalities in your life",
-    "en": "Scent Summary: Festive fragrances for all the personalities in your life"
-   },
-   "summary": {
-    "ar": "Scent Summary: Festive fragrances for all the personalities in your life",
-    "en": "Scent Summary: Festive fragrances for all the personalities in your life"
-   }
-  },
-  {
-   "id": "nhzwq76",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLUdOczV1NnBEYVhVNXduZVhKd0hBVXVVLUdwOEk3S00zZmxCQk5WT3dQdHhMbWNkc1dxX3Z3eWh6RWpoUnJwdHV5MWZLM2E0T0FKUWd6Tk50THJyYmUxZjc4Q0poTFcyTXRSZ29ob0lZNnQ4Y3Z4SjlRSzM0US1GRG0tZUwwTE1mNkRvSGlCSm5reTR3VDgwV0lEdUVXQ0M5?oc=5",
-   "source": "Yahoo",
-   "publishedAt": "2026-12-29T14:00:00.000Z",
-   "original": "Native Is Turning Lake & Skye's Award-Winning 11 11 Perfume Into Deodorant, Body Wash and More",
-   "lang": "en",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "Native Is Turning Lake & Skye's Award-Winning 11 11 Perfume Into Deodorant, Body Wash and More",
-    "en": "Native Is Turning Lake & Skye's Award-Winning 11 11 Perfume Into Deodorant, Body Wash and More"
-   },
-   "summary": {
-    "ar": "Native Is Turning Lake & Skye's Award-Winning 11 11 Perfume Into Deodorant, Body Wash and More",
-    "en": "Native Is Turning Lake & Skye's Award-Winning 11 11 Perfume Into Deodorant, Body Wash and More"
-   }
-  },
-  {
-   "id": "nhy4xum",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTi1SbVJxZEtEOW1zM1daM3pZVE91R29mQ0djVVBnMG90U2g3Z25ISVZGa1ZIMUZZZW5yeG5BQXRySFZpSEVmYWJyZF83TjBkRm1GenJMVEE4UmxOMVp1Sk9JWFBNNE1qb19QMGd4b1BQbkg3NERZeFc5M2Z3ZDhRYnMzMjJQTnpHNzFV?oc=5",
-   "source": "Layalina Privee",
-   "publishedAt": "2026-12-29T13:48:53.000Z",
-   "original": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide",
-   "lang": "en",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide",
-    "en": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide"
-   },
-   "summary": {
-    "ar": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide",
-    "en": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide"
    }
   }
  ]
