@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T10:36:39.364Z",
+ "updatedAt": "2026-12-30T21:16:54.623Z",
  "entries": [
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "Ambrettolide works best as a fixative for citrus colognes because its clean, subtle musky profile supports volatile citrus notes without muddying them, typically used at 1 to 2 percent of the formula.",
+   "at": "2026-12-30T21:16:54.623Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
+   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "العطر بيطير بسرعة عشان جلدك جاف أو البشرة سخنة بتفرز عرق بيحلل الزيوت العطرية، أو طبيعة العطر نفسه خفيف زي التركيزات الصيفية اللي كلها حمضيات.\n\nعشان تزود الثبات بخطوات بسيطة:\n1. **رطّب جلدك كويس** بمرطب خالي من الريحة أو نقطة فازلين قبل ما ترش، العطر بيمسك في الجلد الرطب أطول بكتير.\n2. **رش على أماكن النبض** زي الرقبة ومعصم الإيد وخلف الودان، الحرارة هناك بتوزع الريحة بالتدريج.\n3. **رش على هدومك** الأنسجة القماشية بتحتفظ بالريحة أيام عكس الجلد.\n4. **ابعد عن الفرك** بعد ما ترش معصمك، سيبه ينشف لوحده من غير ما تحكهم ببعض عشان ما تكسرش جزيئات العطر.\n\nاختار تركيز EDP أو عطور فيها قواعد قوية زي العود والأمبر، ده هيفرق معاك جداً.",
+   "at": "2026-12-30T21:16:54.623Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|كم يوم اعتق عطر فيه مسك وعنبر وعود",
    "question": "كم يوم أعتق عطر فيه مسك وعنبر وعود؟",
@@ -69,26 +89,6 @@
    "style": "auto",
    "answer": "التكلفة الإجمالية للـ 100 زجاجة هي ‏205 US$، يعني الزجاجة الواحدة تطلع عليك بـ ‏2.05 US$.\n\nتفاصيل الحسبة لكل زجاجة 50 مل (تركيز 20%):\n- كمية الزيت (10 مل): 10 × 3 = ‏0.56 US$.\n- كمية الكحول (40 مل): 40 × 0.2 = ‏0.15 US$.\n- تكلفة الزيت والكحول معاً للزجاجة الواحدة: ‏0.71 US$.\n- إضافة تكلفة تقديرية للزجاجة والعبوة (‏1.33 US$ للواحدة): المجموع ‏2.05 US$ للزجاجة.\n\nحبايبي، تحب نراجع أسعار الزجاجات والعبوات المتاحة عشان نظبط التكلفة النهائية بدقة أكتر؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"oilCostPerMl\":3,\"alcoholCostPerMl\":0.2,\"bottleCost\":71,\"quantity\":100}]}\n```",
    "at": "2026-12-29T10:47:15.171Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "Ambroxan is the best fixative for a citrus cologne because it anchors the volatile top notes without altering the bright, clean character of the scent. Use it at 1 percent to 3 percent of the total oil concentration to ensure lasting power without flattening the citrus profile.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"guide\"}]}\n```",
-   "at": "2026-12-29T10:47:15.171Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
-   "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "السبب الأساسي إن جلدك جاف أو حرارته عالية بتخلي العطر يطير بسرعة، أو إنك بترش في أماكن حركة الجلد فيها كتيرة.\n\nعلشان تثبت العطر لفترة أطول:\n1. ركّب العطر بتركيز إكستريه أو زود نسبة الزيت العطري فيه.\n2. رطّب جسمك بكريم مرطب مرادئ من غير ريحة قبل ما ترش العطر.\n3. رش العطر على أماكن النبض زي الرقبة والمعصمين.\n4. وزّع بخة خفيفة على الهدوم لأن النسيج بيحتفظ بالريحة أكتر بكتير من الجلد.\n\nإيه نوع الكريم المرطب اللي بتستخدمه عادة؟",
-   "at": "2026-12-27T10:07:02.183Z",
    "hits": 0,
    "source": "probe"
   }
