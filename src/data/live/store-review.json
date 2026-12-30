@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T12:14:33.086Z",
+ "updatedAt": "2026-12-30T19:53:24.543Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-30T12:13:59.526Z",
+  "at": "2026-12-30T19:52:49.299Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -55,7 +55,7 @@
      "sku": "AFN-214",
      "name": "Lynked Freedom by Afnan 100ml Eau De Parfum",
      "price": 7745,
-     "supplierEgp": 5162.7,
+     "supplierEgp": 5162.26,
      "sizeMl": 100
     },
     {
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 33587
+  "durationMs": 35264
  },
  "items": [
   {
@@ -2399,7 +2399,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/man-black-edition-maison-alhambra-100ml-edp-205.html"
   },
