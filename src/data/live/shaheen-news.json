@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T21:48:15.232Z",
- "nextUpdateAt": "2026-12-30T09:48:15.232Z",
+ "updatedAt": "2026-12-30T10:35:46.707Z",
+ "nextUpdateAt": "2026-12-30T22:35:46.707Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -14,15 +14,67 @@
    "count": 6
   },
   {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
    "name": "EIN News",
    "count": 1
   },
   {
+   "name": "Le Parisien",
+   "count": 1
+  },
+  {
    "name": "NationalWorld",
+   "count": 1
+  },
+  {
+   "name": "Global Cosmetics News",
+   "count": 1
+  },
+  {
+   "name": "Manila Bulletin",
+   "count": 1
+  },
+  {
+   "name": "Popbee",
+   "count": 1
+  },
+  {
+   "name": "WWD",
+   "count": 1
+  },
+  {
+   "name": "openPR.com",
+   "count": 1
+  },
+  {
+   "name": "Masrawy",
+   "count": 1
+  },
+  {
+   "name": "Vietnam.vn",
+   "count": 1
+  },
+  {
+   "name": "내외경제TV",
+   "count": 1
+  },
+  {
+   "name": "Daily Mail",
+   "count": 1
+  },
+  {
+   "name": "The Hans India",
+   "count": 1
+  },
+  {
+   "name": "ELLE",
+   "count": 1
+  },
+  {
+   "name": "Knoxville News Sentinel",
+   "count": 1
+  },
+  {
+   "name": "CaFleureBon",
    "count": 1
   },
   {
@@ -56,61 +108,279 @@
   {
    "name": "Layalina Privee",
    "count": 1
-  },
-  {
-   "name": "The Sun",
-   "count": 1
-  },
-  {
-   "name": "Vietnam.vn",
-   "count": 1
-  },
-  {
-   "name": "Mena FN",
-   "count": 1
-  },
-  {
-   "name": "Haute Living",
-   "count": 1
-  },
-  {
-   "name": "السودان اليوم",
-   "count": 1
-  },
-  {
-   "name": "Passionate In Marketing",
-   "count": 1
-  },
-  {
-   "name": "The Chalkboard Mag",
-   "count": 1
-  },
-  {
-   "name": "昆明信息港",
-   "count": 1
-  },
-  {
-   "name": "Man of Many",
-   "count": 1
-  },
-  {
-   "name": "بوابة مولانا",
-   "count": 1
-  },
-  {
-   "name": "Femina",
-   "count": 1
-  },
-  {
-   "name": "Vogue Philippines",
-   "count": 1
-  },
-  {
-   "name": "Who What Wear",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n12d5tyj",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUQtR1dMaXd6NHZHYXlZd2ZVeUhZeFlyRlJkNWp2Rk9CWkFkckxuWXJYZlpCREpfbmhmX1Z0LWhPTnFJTnBjTmJ6dDhlbjMyTGtYaVlYWUFheDVmemhaR1pWUzdZTkJoNHA1M080d3FLNzgwUGVjV0hqa3BxSVVlZ3pPRDBYeGNUWnc5aEpKWGpETEthbWF3REF1OWVQVEZ0MW5vSlJrNmN3amlkbUxN?oc=5",
+   "source": "EIN News",
+   "publishedAt": "2026-12-30T10:26:00.000Z",
+   "original": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum",
+    "en": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum"
+   },
+   "summary": {
+    "ar": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum",
+    "en": "The Dua Brand Launches Dark Opium, an Amber Vanilla Extrait de Parfum"
+   }
+  },
+  {
+   "id": "n17yd4cv",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3dyRWk1aGxyRlBMNVhqR1YwcFIxU1kyV2h0N2NBREdQUnBrWkNXR1R3bkpVV0xJWkhQY2RvWlN3cU50bjlaRzRTZXhpbi1objdabHdsT29falBSTUhtVlJEOUdlcTA5TU1oUjRkZElBQzQ0UG96ckVtWjFCTjQ1cVVVMDE1cWJnVmJyZ1FNV1VjNXJ3VUNjb3E4Nzgxdm5CRlFTS3FxazJmbTJyVFd4emNnLWtxOGI4dTFtMklDa0J3anNWVDRIcmY4bEtJZ09SbjR4X2tULUpqOTQ5?oc=5",
+   "source": "Le Parisien",
+   "publishedAt": "2026-12-30T08:45:00.000Z",
+   "original": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
+   "lang": "fr",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
+    "en": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?"
+   },
+   "summary": {
+    "ar": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?",
+    "en": "« Le Nez » : c’est quoi ce nouveau concours de parfumeurs de TMC ?"
+   }
+  },
+  {
+   "id": "n8ys0v5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRENkc0NSQ3MwM1BXMnBpNUFRZDlNT2VRa0VrN01sOWxUV1pGa0JQXzdmcG51SGg2UHhDclZqdXlNemJNZkh0bmdyVFA0UTk1aWYyWlFqT1ZET3RNVWRNX2xURVBrd09NeURpbkx3UUJmY3JWdnRoUkNUeDhKcXVSdHhzc3dMa1c5dzJ0bmlpVGhTQk5MZXFpOV9yNFY?oc=5",
+   "source": "NationalWorld",
+   "publishedAt": "2026-12-30T07:14:13.000Z",
+   "original": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle",
+    "en": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle"
+   },
+   "summary": {
+    "ar": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle",
+    "en": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle"
+   }
+  },
+  {
+   "id": "n1d7fk6d",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0NKeFBTWXl3SWlRLVhkN1JQelZRLWxKa2pNS0F4c2Y4MTJKYmZjUWk4R2paQW5RTFBpcFhRaEd6ZlVYZ3ZLTmY2ZjJ1QWxkaUVCNGRKdi1RR2o4MEVnYkF1R2hLNHZ3ZGxjdl9iTVRYaElhckhMVE93d3MxTl9XcWdMQy1jS3ZOOV94T1VST2stcFlwU1g5a3p6endQLUZ6bTByRS1DVXUtVzN4UW5XWFdJMTIwVXF3QWU3X3ZOTUNxUnFxd2xj?oc=5",
+   "source": "Global Cosmetics News",
+   "publishedAt": "2026-12-30T06:00:39.000Z",
+   "original": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
+    "en": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation"
+   },
+   "summary": {
+    "ar": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation",
+    "en": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation"
+   }
+  },
+  {
+   "id": "n1m25qyf",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenJ6TmJrT3g2SFR1bm1JZmZpcllPTk5mQk54ZFJTcE9FYXlGUXdoWnRkV2NYZUVMTi1yVnBCZUtKb2RwSm9vTnZONWR5emw5V0NCUHhtMU5HUmUwdnc4V3pYNlZkUnY5VFh0M09hWU9CdlVjc3ZXbHlQdUFUZ0JybjFhUHdBT3h0QjgwTi1EYnJRY2MxQ0tQUU5xTjlLWVJPeTMxcWd1LUZWMXpY?oc=5",
+   "source": "Manila Bulletin",
+   "publishedAt": "2026-12-30T05:22:24.000Z",
+   "original": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible",
+    "en": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible"
+   },
+   "summary": {
+    "ar": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible",
+    "en": "The Grasse Fragrance Co. celebrates 20 years of making perfumery more accessible"
+   }
+  },
+  {
+   "id": "n1r7clx4",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMnZES21Cc215UTN6ZGIzLUR2eVZQUVhBcFhhTWVvd0lTMjVpQzdtUkFINDhreEhKOFNCUWYwR1lWSTc5cGZOM2lrdjFIWXZubk5wa29PODZVdE8tV2Npc2FYMlB0d2lDSGJxYmh2NmQ1M1Z5dnFNbFduLUcxcFdkV0h2QQ?oc=5",
+   "source": "Popbee",
+   "publishedAt": "2026-12-30T05:12:06.000Z",
+   "original": "Hang Perfume on Your Bag! BorD's Keychain Fragrance Comes in 216 Color Combinations",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Hang Perfume on Your Bag! BorD's Keychain Fragrance Comes in 216 Color Combinations",
+    "en": "Hang Perfume on Your Bag! BorD's Keychain Fragrance Comes in 216 Color Combinations"
+   },
+   "summary": {
+    "ar": "Hang Perfume on Your Bag! BorD's Keychain Fragrance Comes in 216 Color Combinations",
+    "en": "Hang Perfume on Your Bag! BorD's Keychain Fragrance Comes in 216 Color Combinations"
+   }
+  },
+  {
+   "id": "n1fny41h",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFN4SDBYYTRGVFZzMlRWTXY3Ulg1YXJEQ20xeWtWY0t0bEt5UFZ6U1VrNEJ5bEM0OC1pQjYyZkVIalFnTVhNa2hvQjl5NlFtdzVxX0xNcnh0c1dfUTRDcDBtM1loUUphdktzWFZLV193SlZqQzRSd0dPcHZaa3Utb1gyMm5BVmF4MDJjT19ZSllXNmZzcWl6SVFTdl9DQjFFQlZxMG1rUEpoX2d5VlFEY2FRWFZubW1m?oc=5",
+   "source": "WWD",
+   "publishedAt": "2026-12-30T05:02:22.000Z",
+   "original": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+    "en": "Step Into Perfumer Henry Jacques’ New Store in Milan"
+   },
+   "summary": {
+    "ar": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+    "en": "Step Into Perfumer Henry Jacques’ New Store in Milan"
+   }
+  },
+  {
+   "id": "n9e3neu",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2s3VERBX0UzZTZseVFiRDhwbUdVSFFTUk96V2xLQ2JLckdMeHFCNW9lTjNnM3o2UHBnaTBTd2VNVkwzRWxUQkE2VEFyU21jOVpKd29TTUVWYzRmQXBfUC1NZk5yRjRmUnJVbm9scC1CRUp4eUxBbEdweEFQNU42Z0ZmUnE2OWtxZDBoSmpuVVoxRDJFTlY1UWQ0Yw?oc=5",
+   "source": "openPR.com",
+   "publishedAt": "2026-12-30T03:18:07.000Z",
+   "original": "Beyond Fragrance: Scentopia Redefines Personalised Perfumery",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Beyond Fragrance: Scentopia Redefines Personalised Perfumery",
+    "en": "Beyond Fragrance: Scentopia Redefines Personalised Perfumery"
+   },
+   "summary": {
+    "ar": "Beyond Fragrance: Scentopia Redefines Personalised Perfumery",
+    "en": "Beyond Fragrance: Scentopia Redefines Personalised Perfumery"
+   }
+  },
+  {
+   "id": "ngku6a5",
+   "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPMDZ3dFluek1EQ0pOSWRDeW5UXzZ6dUViaktqNl9ET1Rna1ZDTTMzMDVRbWZtTnlFdEFiYjVNT3FkbDMyajlLVmFBSlJHeURQSGk1Y2paMjNOb0w0MVgxZXRfZVJyaENVd1lkWWUzYUJKMTNvYkx2ME9JQUJpZm90YktPYWhOcG9oSWFfWWkteU5yTEJadm5VT2tCYjVZcFpneHNSOVZWaXpwdHBvR0NqbzVIdXgtVDQ5d0ZEYVBXSDhMN2dnNjdET2ctcDBscUktRVRIbkxYWGJTMnZVY3pVclRYYXZNQUFyOHlDV1NXZVE4QWZzdUl5U181MzFXSFJ0Wi13M0NDMUh4dGxpdW11RVJIaDVVa1A5aDJBT2h3Y2hsSVU3aFNsTjhBcjZVbjlOdF9wSTUwM0I0OXg3b3VuWDZCem40blJrOUwwakRRR1hZRjJGQi1xaGFpQjRPWnZDY1pPT2ZpVzFDMVJnRFdiRkQxUnVkWTB0cXVIZzZtVDE5cDNXOG01bUVoR2stdWZqWlhjNW05Y2IzRlRLSVJsU3BoUmgzRnZVSEtoWWt1Nmk3WkZwSk51Y2gyTThXeVYzWUk5Ui1yNTI4UUpZOVBVelVZTU5qR3BFMS0tWmhFOWlOaXB1N0hUdjRxblQ0SmxoZDI1LUhLemJObVZvSkxUc0pVRdIBiARBVV95cUxQSGtUZHFORmNZemRPTDFEYno5UTZJelFCWFBNSWE0ZE5KZkRIUFpWMEdkZzRkUW4yRGZuU3ZkaUw0S0N4eTJ0eEtfdTlTMFVoWFVtdEtFVjd0bXdTekhEUkFJMFVQaDdPSHM4UEYtbXpvQ19aTjBCbmFPYjdEM2dvVF9JZEk1NmFYR2ZPR3pjakRFZzItWEJpcFdqekZZMHlTRGEzZWNpV2FwSkxIT0RLWW1Gek5PYkNzbmFxMC1VM3MzQnl1XzI3TVRUSDQ0dUhPUWlXMlFMY29PWnBjRjBSVUl5SGNlT3RBaFNjWG4wZjhTck16VlpNMjU5U2IyZmdFVnFQSDByR1JWUG56OHlUREFtV19vT25OZzFRMUZvbTlYR1hGZ0RMQTl4X3E5RnJSOWlCLUhMejZDX2thaHpFS3ZqQUw1Q0l4eUN5ejFZUkdOWkRMSlczUmJleWlMZmlnUnBYRzh3Tm13WmxVYXo5VUhJbkI0dzc5M1R2cVltdEFrME4xOVc1bEM3U1FjQ2hicXhxZ0RReW9JUmpZXzlsazgtYzlKdmNVSFFfa0xZczNOc09NbU5ZNFd0ZzRzTHNibVFIQmJlNXEza3ZZRXpUa2Ziam5rWmhnMlF5TlBYQ1ZucVpIOWtHUnVoYjFqT0ZjczQxOUpfYjJtYVBtcGdhUXlncXVVa3JO?oc=5",
+   "source": "Masrawy",
+   "publishedAt": "2026-12-30T03:00:00.000Z",
+   "original": "حصاد الثقافة 2026.. 170 ألف نشاط وتسجيل \"العود والسعفيات\" باليونسكو",
+   "lang": "ar",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "حصاد الثقافة 2026.. 170 ألف نشاط وتسجيل \"العود والسعفيات\" باليونسكو",
+    "en": "حصاد الثقافة 2026.. 170 ألف نشاط وتسجيل \"العود والسعفيات\" باليونسكو"
+   },
+   "summary": {
+    "ar": "حصاد الثقافة 2026.. 170 ألف نشاط وتسجيل \"العود والسعفيات\" باليونسكو",
+    "en": "حصاد الثقافة 2026.. 170 ألف نشاط وتسجيل \"العود والسعفيات\" باليونسكو"
+   }
+  },
+  {
+   "id": "n17k17jz",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDlhdGNLVi11NTV5UVhjYTF2YW1PanJpeXgyMGxDdFBFYWFiN0k1UEZ3bmtLSWJhQll0aWNGaFFzOGNTbW9pVHNoMU1iYmprRUpvNENCVW1EU1R3Mm5HOVBEakVXNFRVd29ORHI5VjBWWXAwWkhRTTNpd2t2ajlxZVpUUm5yYTZYX0daY2k0b3dLLWllQTZqSS04eGZ3RnB6bS1CNA?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-30T02:58:05.000Z",
+   "original": "قدّم اتحاد نقابات العمال في مدينة هو تشي منه البخور تكريماً للأبطال والشهداء في حديقة لي ثي رينغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدّم اتحاد نقابات العمال في مدينة هو تشي منه البخور تكريماً للأبطال والشهداء في حديقة لي ثي رينغ.",
+    "en": "قدّم اتحاد نقابات العمال في مدينة هو تشي منه البخور تكريماً للأبطال والشهداء في حديقة لي ثي رينغ."
+   },
+   "summary": {
+    "ar": "قدّم اتحاد نقابات العمال في مدينة هو تشي منه البخور تكريماً للأبطال والشهداء في حديقة لي ثي رينغ.",
+    "en": "قدّم اتحاد نقابات العمال في مدينة هو تشي منه البخور تكريماً للأبطال والشهداء في حديقة لي ثي رينغ."
+   }
+  },
+  {
+   "id": "ntxbxfv",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSaEpiNl9EN29DZ2U0ZVR3NEpMNTlPTWpiQXFXSTBLYTFkZFBVcVMxd29yaVcxZ3JCRFBKWGZfWjdEaE9kaUZlZnRWRWd3QTUzVFNTSkx5bXpoalgybmM1MlJGVWdSMjdXSUE3aXRQUQ?oc=5",
+   "source": "내외경제TV",
+   "publishedAt": "2026-12-30T02:15:35.000Z",
+   "original": "Two Brands Launch Eight Hwangchil Scents — NBNTV Global",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Two Brands Launch Eight Hwangchil Scents — NBNTV Global",
+    "en": "Two Brands Launch Eight Hwangchil Scents — NBNTV Global"
+   },
+   "summary": {
+    "ar": "Two Brands Launch Eight Hwangchil Scents — NBNTV Global",
+    "en": "Two Brands Launch Eight Hwangchil Scents — NBNTV Global"
+   }
+  },
+  {
+   "id": "n1kvxb5m",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXZjS0c4WDM5UG1HNVFmZFIzTU9qV0pJeDluNzVhWHp5bkJCQlhyOGJMUU5lcWNETmV0bDJlYm95RXVDNVVvaFJKNS1JcGExd0hTeDlBU1RTTVlnYkMyclduUWdjbzBwc1REczBaMnFtN2ZYSnZsdWc0bmhMWnhpRk81N2E1QUJIUF8wMnFISmlMcTdTTWZ6dVV5QUpQdDBBRlZ5Yjc3MU1jbFB6M3ln?oc=5",
+   "source": "Daily Mail",
+   "publishedAt": "2026-12-29T22:45:23.000Z",
+   "original": "Bella Hadid poses topless as she promotes her latest Orebella perfume",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Bella Hadid poses topless as she promotes her latest Orebella perfume",
+    "en": "Bella Hadid poses topless as she promotes her latest Orebella perfume"
+   },
+   "summary": {
+    "ar": "Bella Hadid poses topless as she promotes her latest Orebella perfume",
+    "en": "Bella Hadid poses topless as she promotes her latest Orebella perfume"
+   }
+  },
+  {
+   "id": "no0qrxq",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTUFUYUg0MHgtLWllMzRxX252RnV1RlVWeVlhRkhBdTJFN2hqbHk0VV8yek5kYW44REliV0k1UE5iTjFlTEN4VjBTZThhM3p4Yk1NdFh0S0VqdnlidTBFa0E2a0RPU3RlTExudVE1dDlsWkQ2dFVzUFNqTzNXUktkdXRhbzAtQ2dYMkpBc25JUFRKaFlEZkJRUHp0TDJ5dWdhSUNhZktEd01ySmpMYkthRDVDeHpvZzZJT3hKZDFTZFhsR0JjcVVUT3NMOEbSAdIBQVVfeXFMTmVzSy1QTzJLU1RFT2hDT3l4NHF6cFZIRzNGRkVYajl2cE91cFRVNGpDWXJlOGl2b0xiY0R5Nm5uaF90NFdoNTRWS29LS2phQjFPMVMzMnpuc1hGVS1SWXZCOE52bWdoaXRjclhzd3dGWENVY0tVeElJOWdUNjFRNDBQOE5rc0hxcWhZTlEzcVdZM1ZkN2lKVldQenhaa1IzS0JrakxEdjZORkhZWVVObWVlVGdrN2JxMUhmV0RnMWhFd2plNHBEVXRQay1VOUNSM2VR?oc=5",
+   "source": "The Hans India",
+   "publishedAt": "2026-12-29T22:18:45.000Z",
+   "original": "Beyond florals: How Indian women are redefining their relationship with fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Beyond florals: How Indian women are redefining their relationship with fragrance",
+    "en": "Beyond florals: How Indian women are redefining their relationship with fragrance"
+   },
+   "summary": {
+    "ar": "Beyond florals: How Indian women are redefining their relationship with fragrance",
+    "en": "Beyond florals: How Indian women are redefining their relationship with fragrance"
+   }
+  },
+  {
+   "id": "n1eehds7",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rdFp4dXdfSlY2WXVDZ2tvekRVU3E0UXBzWEpOODFmYUpTb2dXanlCZHo4Tl9Kc3BvOUdaUnNWMGFlR2N3dUE2YTFBaGo2bkhSVjNZOGI5NTg0YlpvNThJV1g4dmNpT0JrcDFDVVV3endMYjNxN1lnVzd3?oc=5",
+   "source": "ELLE",
+   "publishedAt": "2026-12-29T21:59:19.000Z",
+   "original": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual",
+    "en": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual"
+   },
+   "summary": {
+    "ar": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual",
+    "en": "Winter’s Biggest Perfume Trends Are Sweet, Woody, and Surprisingly Sensual"
+   }
+  },
+  {
+   "id": "nrxyczs",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM2J4aGNjMGVjSy0yamlRS181WWVRZ3E0X1U4WTB4T29HVldqTXhRcjBLZ29UWlVZdV9ieDlZbnBCRXJVemdPdGlFVi1iNUNiNEQxNVFZankwbGpaS0NMZXFyYl8waUJ6LW1TUmlSYUNwN0lURndwSDhPR2JMOFR5RkJPWERVR3dNdWxBeTFQVFhSVjJOcU1rWDRNM3p1WXBEZUV6RG1yRFFjTmVncnlzUTJCdDVNeUMyMWN1eEh0dWFlUzBD?oc=5",
+   "source": "Knoxville News Sentinel",
+   "publishedAt": "2026-12-29T21:56:04.000Z",
+   "original": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
+    "en": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards"
+   },
+   "summary": {
+    "ar": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
+    "en": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards"
+   }
+  },
   {
    "id": "n18npngx",
    "url": "https://cafleurebon.com/darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway",
@@ -127,42 +397,6 @@
    "summary": {
     "ar": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog .",
     "en": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n3ifpmr",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWk0dDIzMEVjUXhTYWdPMTg4a0ZQNlJGNzRJLWRpYTRCbzJhSUVfeGNuTlJJUklMMlJyVjNYaFZwWlJNdk0tRmlsYmdIeUY4SEM5alJIVHBzWlozdTByVXJCX0JLeEctZG9FN1FzaW4tSWxfMDVqdWYxTkhOUGFoT0ZJUUQzZzBPVzVpNVlucmhfQ1B4YmJrYkp2cC1CMUxzWk01UmVQZlZmY1J0U1JlM1FzSzEzdw?oc=5",
-   "source": "EIN News",
-   "publishedAt": "2026-12-29T21:06:00.000Z",
-   "original": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
-    "en": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards"
-   },
-   "summary": {
-    "ar": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards",
-    "en": "South Beach Perfumes Launches Rewards Program With Free Fragrance Rewards"
-   }
-  },
-  {
-   "id": "n8ys0v5",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRENkc0NSQ3MwM1BXMnBpNUFRZDlNT2VRa0VrN01sOWxUV1pGa0JQXzdmcG51SGg2UHhDclZqdXlNemJNZkh0bmdyVFA0UTk1aWYyWlFqT1ZET3RNVWRNX2xURVBrd09NeURpbkx3UUJmY3JWdnRoUkNUeDhKcXVSdHhzc3dMa1c5dzJ0bmlpVGhTQk5MZXFpOV9yNFY?oc=5",
-   "source": "NationalWorld",
-   "publishedAt": "2026-12-29T20:30:52.000Z",
-   "original": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle",
-    "en": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle"
-   },
-   "summary": {
-    "ar": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle",
-    "en": "Boots’ £14.99 Arabian-inspired perfume is a full-sized 100ml bottle"
    }
   },
   {
@@ -415,240 +649,6 @@
    "summary": {
     "ar": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide",
     "en": "Best Niche and Oud Perfumes to Buy in Dubai and Riyadh 2027: Longevity & Price Guide"
-   }
-  },
-  {
-   "id": "nx6a8px",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeS1FS1VzV3FfQlIzeTNxcEdscTVQNGhtU1F6Q0dmelNkSXZtUjlDczA2d2xLR3VQSWRLMmtaMVMyOTNidWZKR015VlhEbnhvaF8xY1R6c3JXeUh6MldfWGlucjhISkZNYmhzMkYwWmN6aHVtQUFzbnFYbWV5QkI0eTF1QkxIS19V?oc=5",
-   "source": "The Sun",
-   "publishedAt": "2026-12-29T12:37:31.000Z",
-   "original": "Boots launches new Jawhara fragrance line - shoppers can't believe the price",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Boots launches new Jawhara fragrance line - shoppers can't believe the price",
-    "en": "Boots launches new Jawhara fragrance line - shoppers can't believe the price"
-   },
-   "summary": {
-    "ar": "Boots launches new Jawhara fragrance line - shoppers can't believe the price",
-    "en": "Boots launches new Jawhara fragrance line - shoppers can't believe the price"
-   }
-  },
-  {
-   "id": "n1pqeqkx",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjY3Qy1XR1dsdE0zSHBJS0RfV2lPeTA3bXR6Y0NYOFRWVU5Qa0NpQzdNUUtLNnc1RjRBQUpGX1hGLUk0QW9WdVBUQ2F0dUdzSzZzbFFTZVdoZFprR1FLMFBEZWF4M282ZWVOU0ZoV1R0MkNISFQzSEdIc3VuMmJmVFFuc2lwSTJy?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-29T12:13:11.000Z",
-   "original": "ما الجديد في عطر نيسپا فيرا XX لكسب إعجاب الشباب في عام 2027؟",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "ما الجديد في عطر نيسپا فيرا XX لكسب إعجاب الشباب في عام 2027؟",
-    "en": "ما الجديد في عطر نيسپا فيرا XX لكسب إعجاب الشباب في عام 2027؟"
-   },
-   "summary": {
-    "ar": "ما الجديد في عطر نيسپا فيرا XX لكسب إعجاب الشباب في عام 2027؟",
-    "en": "ما الجديد في عطر نيسپا فيرا XX لكسب إعجاب الشباب في عام 2027؟"
-   }
-  },
-  {
-   "id": "n1hia2l3",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTFidDdZYmVIcm12eGg3Z1otY2JiMWtCbVdrc3J3aHY4dV9qdlB3MUpYTjl3WS1QUHNPUXlEbzBjekQ5M0otajRZbVVldnNsMzJIa0hqM0c3cWpLeXhNZVZ0UU5OenExamx4b3V4TUZQLUJ2VmtaSkRPcWNVVjFhY0tObGp0Ym1QNjFPU2ZMS2hSdWpDMkhNYjBPdi1kQVNKVzNCb0VEcERYSmQyb1NxTEF4NDZralJI?oc=5",
-   "source": "Mena FN",
-   "publishedAt": "2026-12-29T12:08:53.000Z",
-   "original": "Fragrance & Flavour Development Centre Organises National Seminar On Fragrance Regulation",
-   "lang": "en",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance & Flavour Development Centre Organises National Seminar On Fragrance Regulation",
-    "en": "Fragrance & Flavour Development Centre Organises National Seminar On Fragrance Regulation"
-   },
-   "summary": {
-    "ar": "Fragrance & Flavour Development Centre Organises National Seminar On Fragrance Regulation",
-    "en": "Fragrance & Flavour Development Centre Organises National Seminar On Fragrance Regulation"
-   }
-  },
-  {
-   "id": "npaefby",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1NheFRJbWxUYkctQzBaQXZHQTNXSmhFa250WFkzeTRSWXdqUlB5VjUwdG1TV0JHbUlSdG95aG5kb0x1eVltM2xzWmdkeWVRWnpHbW96bVhRdFF6U19fMGRzMVRZLXFReU13a3cwNHVaUjZmTEhhR0ZqU3RaZlZVNVZhVUlrUmtnM0pfd2ZDU0pCa1BBc29CSzU1WkNuQ3RmSlZ4MTVPOElSU1I0TVdnMTNnV0U?oc=5",
-   "source": "Haute Living",
-   "publishedAt": "2026-12-29T10:42:56.000Z",
-   "original": "Why Fragrance-Free Skincare Is the New Luxury Standard",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Why Fragrance-Free Skincare Is the New Luxury Standard",
-    "en": "Why Fragrance-Free Skincare Is the New Luxury Standard"
-   },
-   "summary": {
-    "ar": "Why Fragrance-Free Skincare Is the New Luxury Standard",
-    "en": "Why Fragrance-Free Skincare Is the New Luxury Standard"
-   }
-  },
-  {
-   "id": "n14ud8vi",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrYklZc1dyak02ZTdydEcydGpDWjNTMi1fNFZFbmtKNElJcTR4Um5lUTQyQ1Y5b204NHNGWU1HSW1YdVV4UUl4NWlyQkVCVnpkNUszZTN4U0NuNUN4RU03aktHSFUyR2M?oc=5",
-   "source": "السودان اليوم",
-   "publishedAt": "2026-12-29T10:39:10.000Z",
-   "original": "اسم جديد لعطر قديم",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "اسم جديد لعطر قديم",
-    "en": "اسم جديد لعطر قديم"
-   },
-   "summary": {
-    "ar": "اسم جديد لعطر قديم",
-    "en": "اسم جديد لعطر قديم"
-   }
-  },
-  {
-   "id": "n1sv2a3d",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXlNX2NjdjJsSmxYMERFMHk3TDd3RnpSeGJOU2ZRM3ZscnhrN3pWSTVveWVjcVNjOTZoQS0xTU80MkZGN0ZuWTc2T0poWFc4YVhWdmpUeXhtemNuOTh0cEN3STRkbjJhdmVuNTVBa1FOWkc2WVMwMHBMMjIwY3RmLXYyd1J6T1BKa190TnlVV2t3VDlfT0hIMERkOFVCUVBuLVZtcXBqZVF6QUFwUDhpTUFNMVVaZlI0djN5blZmZXBXRWFsc2t5UXBfd0htRk5GSGQ4Y1c1U0c5Y25QYnBDVWFB?oc=5",
-   "source": "Passionate In Marketing",
-   "publishedAt": "2026-12-29T09:37:19.000Z",
-   "original": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India",
-   "lang": "en",
-   "category": "regulation",
-   "importance": 2,
-   "title": {
-    "ar": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India",
-    "en": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India"
-   },
-   "summary": {
-    "ar": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India",
-    "en": "FFDC Organises National Seminar on Fragrance Regulation, Emphasises BIS Standards and Consumer Safety in India"
-   }
-  },
-  {
-   "id": "n1c24485",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RWnRFZ2hLVVd3cDlSLTlpUHNiMHU4SUY1Mm9rRlU1bGhEZ2dpVk9yT3dmS1pKbWlZRjRtc2g4N19Nd3U3S2xkdFR3T0t5MzlKcEZZLUVtaw?oc=5",
-   "source": "The Chalkboard Mag",
-   "publishedAt": "2026-12-29T08:39:59.000Z",
-   "original": "Korean Perfume: 5 ELOREA Scents Worth Trying",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Korean Perfume: 5 ELOREA Scents Worth Trying",
-    "en": "Korean Perfume: 5 ELOREA Scents Worth Trying"
-   },
-   "summary": {
-    "ar": "Korean Perfume: 5 ELOREA Scents Worth Trying",
-    "en": "Korean Perfume: 5 ELOREA Scents Worth Trying"
-   }
-  },
-  {
-   "id": "n1qnzbe5",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tTEwwZTQ0WklfM3hzbmFWUUMyVjV5ZmNBVVpwMGROR1cwb2xYbGwxb0p6U3kxOXFrRHVnRGlKOXdvSzlVUjFSdEJrVjZmQTFPWXpneHFXSTBpempsMHhRcjZKaw?oc=5",
-   "source": "昆明信息港",
-   "publishedAt": "2026-12-29T08:17:01.000Z",
-   "original": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming",
-    "en": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming"
-   },
-   "summary": {
-    "ar": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming",
-    "en": "Bloom in Kunming, Fragrance for All｜Vietnamese Influencer PewPew Explores Dounan at Night, Showcasing the Charm of \"Asia's Flower Capital\" to Audiences Worldwide_InKunming"
-   }
-  },
-  {
-   "id": "nodx7nn",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HZm4zUU5KcUlxTUZxQm9jcldINmxKclQ0TFcyRlMyWVl1UTMzaG9QR3J5bHd3a2dRQ0dRWk43YXRJaEZ6NGFSQVU3T3FOQWdoek9NanBUNFRmVWVNcF9td2hqcUlZZTA3eE92S0NaeUlPOEFOYjhjMkVEVXBVdXM?oc=5",
-   "source": "Man of Many",
-   "publishedAt": "2026-12-29T08:08:01.000Z",
-   "original": "16 Best Summer Fragrances for Men",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "16 Best Summer Fragrances for Men",
-    "en": "16 Best Summer Fragrances for Men"
-   },
-   "summary": {
-    "ar": "16 Best Summer Fragrances for Men",
-    "en": "16 Best Summer Fragrances for Men"
-   }
-  },
-  {
-   "id": "nh95qxd",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oNU1sc1BzZ0FSbFVmLWRFTVRQUjBQSVRHcEFLWEJZUUJwNWM3RTFaV2FxVUQ2ZVFzMG13LWNaX2RwZlp0MEQtOHh3?oc=5",
-   "source": "بوابة مولانا",
-   "publishedAt": "2026-12-29T07:30:12.000Z",
-   "original": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا",
-    "en": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا"
-   },
-   "summary": {
-    "ar": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا",
-    "en": "تسجيل العود والسعفيات باليونسكو يعزز حضور التراث المصري غير المادي عالميا"
-   }
-  },
-  {
-   "id": "n1iyf2ak",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUlWMEx3aGNKd1N5bHRINFBaUWFUMTdERjI0bDhPbjFNOUl3ZmVKOGJLZE5vcjdicnRxczJFdURFZmMxWHRzZ2Z4U2c3WDVsVWttNER5LW5iUlpLOXRzclkwdUxfMmU3d09qOV9hczJoLXFRSk9rUjRUNEdPOTF5eTkzRThYZ2dGcUxQelJZcVlEamFuYzdkYjhDWnBNb3fSAZ4BQVVfeXFMTUFkSE5WZmRySEpOS3AzOWRfcldDcGZiNWhUOFNkclEyVjBIZ2xfdC1jbWQzbEcxakJxSnNyNFBOSmxnVW5JTGdRbDBCaktjRmFIcDlhaWZYbUVrOUgxSGdjNk1HZHVjNXFlTVJwSzhmYXMyVHFYZVpJUEhFS05YRjhHZlRQdVJsR1Zua0ljY0ZyWXhRSUJlcjF0d0VMMGc?oc=5",
-   "source": "Femina",
-   "publishedAt": "2026-12-29T07:19:30.000Z",
-   "original": "9 New Year's Eve Fragrances to Wear Past Midnight",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "9 New Year's Eve Fragrances to Wear Past Midnight",
-    "en": "9 New Year's Eve Fragrances to Wear Past Midnight"
-   },
-   "summary": {
-    "ar": "9 New Year's Eve Fragrances to Wear Past Midnight",
-    "en": "9 New Year's Eve Fragrances to Wear Past Midnight"
-   }
-  },
-  {
-   "id": "n14on26r",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5YUNtN01YYjhQM09oX2pBRFpKVmNkcXMtMTUycHBfM3BLUEJNdG9uQUtMd2JCSmttSGtsU29qSVpqX3VMa055bGhsZ2tqVkJiNUpjTzQyX3hVUXJ2T2owanFBQU5VTjNwVmxNYzRJQmdUTEFzcVAzZ0tB?oc=5",
-   "source": "Vogue Philippines",
-   "publishedAt": "2026-12-29T07:05:17.000Z",
-   "original": "5 Filipino Fragrances and Perfume Brands to Discover",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "5 Filipino Fragrances and Perfume Brands to Discover",
-    "en": "5 Filipino Fragrances and Perfume Brands to Discover"
-   },
-   "summary": {
-    "ar": "5 Filipino Fragrances and Perfume Brands to Discover",
-    "en": "5 Filipino Fragrances and Perfume Brands to Discover"
-   }
-  },
-  {
-   "id": "nicy5li",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2LUVjVHc5VnJfMThxVnp2SFJCeHBObVJZSks1Y0dZeGFMMlpfR194X3VXQzJiUDhDMERFN0huTDM2eWY0NzVvSXZZblF5VTZDWjdhZ3VXeHFSakExSEZqZEYzUUtlNlBVYlVocmlqUWdQMlV4?oc=5",
-   "source": "Who What Wear",
-   "publishedAt": "2026-12-29T06:00:00.000Z",
-   "original": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027",
-    "en": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027"
-   },
-   "summary": {
-    "ar": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027",
-    "en": "Perfumers Confirm: These Are the 7 Fragrance Trends Set to Take Over in 2027"
    }
   }
  ]
