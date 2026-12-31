@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T10:38:51.095Z",
- "nextUpdateAt": "2026-12-31T22:38:51.095Z",
+ "updatedAt": "2026-12-31T21:20:45.487Z",
+ "nextUpdateAt": "2027-01-01T09:20:45.487Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,11 +11,11 @@
  "sources": [
   {
    "name": "Now Smell This",
-   "count": 5
+   "count": 8
   },
   {
-   "name": "Auparfum",
-   "count": 2
+   "name": "CaFleureBon",
+   "count": 6
   },
   {
    "name": "Biba Magazine",
@@ -66,10 +66,6 @@
    "count": 1
   },
   {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
    "name": "Programme TV Ouest-France",
    "count": 1
   },
@@ -84,33 +80,261 @@
   {
    "name": "Cosmopolitan",
    "count": 1
-  },
-  {
-   "name": "AOL.com",
-   "count": 1
-  },
-  {
-   "name": "صحيفة شفق الإلكترونية",
-   "count": 1
-  },
-  {
-   "name": "Indian Retailer",
-   "count": 1
-  },
-  {
-   "name": "Renewable Energy Magazine",
-   "count": 1
-  },
-  {
-   "name": "Premium Beauty News",
-   "count": 1
-  },
-  {
-   "name": "Marie Claire",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "npdmvts",
+   "url": "https://nstperfume.com/2026/12/31/the-daily-lemming-1990/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-31T20:33:18.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "From d'Annam, a Vietnamese Coffee Egg Candle: \"...honors Vietnam's delightful brew, crafted from dark-roasted Robusta beans, which exude a bold, caramel-chocolate richness and a pronounced bitterness that harmonizes exquisitely with creamy condensed milk\", $65 at Ministry of Scent, where the 190g refill is $35.",
+    "en": "From d'Annam, a Vietnamese Coffee Egg Candle: \"...honors Vietnam's delightful brew, crafted from dark-roasted Robusta beans, which exude a bold, caramel-chocolate richness and a pronounced bitterness that harmonizes exquisitely with creamy condensed milk\", $65 at Ministry of Scent, where the 190g refill is $35."
+   }
+  },
+  {
+   "id": "n1xujt0e",
+   "url": "https://cafleurebon.com/dissident-parfums-umbra-veris-alexandre-makhloufi-and-headspace-santal-julian-rasquient-perfumes-plus-perfumes-for-new-years-eve-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=dissident-parfums-umbra-veris-alexandre-makhloufi-and-headspace-santal-julian-rasquient-perfumes-plus-perfumes-for-new-years-eve-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-31T20:10:22.000Z",
+   "original": "Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway",
+    "en": "Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway"
+   },
+   "summary": {
+    "ar": "Headspace Santal by Julien Rasquinet and Dissident Parfums Umbra Veris by Alexandre Makhloufi are two perfumes to ring in the New Year The post Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Headspace Santal by Julien Rasquinet and Dissident Parfums Umbra Veris by Alexandre Makhloufi are two perfumes to ring in the New Year The post Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n17wdiqd",
+   "url": "https://nstperfume.com/2026/12/31/ralph-lauren-ralphs-club-new-york-absolu-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-31T19:58:45.000Z",
+   "original": "Ralph Lauren Ralph’s Club New York Absolu ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Ralph Lauren Ralph’s Club New York Absolu ~ new fragrance",
+    "en": "Ralph Lauren Ralph’s Club New York Absolu ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Ralph Lauren has launched Ralph's Club New York Absolu, a new fragrance for men. Ralph's Club New York Absolu is a flanker to 2025's Ralph's Club New York , which was a flanker to 2021's Ralph Club ...",
+    "en": "Ralph Lauren has launched Ralph's Club New York Absolu, a new fragrance for men. Ralph's Club New York Absolu is a flanker to 2025's Ralph's Club New York , which was a flanker to 2021's Ralph Club ..."
+   }
+  },
+  {
+   "id": "nruo6cr",
+   "url": "https://nstperfume.com/2026/12/31/jo-malone-myrrh-oud-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-31T17:48:47.000Z",
+   "original": "Jo Malone Myrrh & Oud ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Jo Malone Myrrh & Oud ~ new fragrance",
+    "en": "Jo Malone Myrrh & Oud ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Jo Malone has launched Myrrh & Oud, a new unisex fragrance in the Cologne Intense Collection. (And see also: 2017's Myrrh & Tonka ...)",
+    "en": "Jo Malone has launched Myrrh & Oud, a new unisex fragrance in the Cologne Intense Collection. (And see also: 2017's Myrrh & Tonka ...)"
+   }
+  },
+  {
+   "id": "n1q6fuy6",
+   "url": "https://nstperfume.com/2026/12/31/thursday-scent-of-the-day-12-31-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-31T15:39:06.000Z",
+   "original": "Thursday scent of the day 12/31",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Thursday scent of the day 12/31",
+    "en": "Thursday scent of the day 12/31"
+   },
+   "summary": {
+    "ar": "It's Almost-Friday and New Year’s Eve aka Almost-2027 (stay safe!), plus the seventh day of Christmas and the sixth day of Kwanzaa. Birthdays: Henri Matisse , Elizabeth Arden , Simon Wiesenthal , Odetta , Donna Summer . What fragrance are you wearing? I’m wearing my usual New Year's Eve fragrance, Hermès Eau de Néroli Doré . Reminder: on 1/1, Rabbit rabbit rabbit ...",
+    "en": "It's Almost-Friday and New Year’s Eve aka Almost-2027 (stay safe!), plus the seventh day of Christmas and the sixth day of Kwanzaa. Birthdays: Henri Matisse , Elizabeth Arden , Simon Wiesenthal , Odetta , Donna Summer . What fragrance are you wearing? I’m wearing my usual New Year's Eve fragrance, Hermès Eau de Néroli Doré . Reminder: on 1/1, Rabbit rabbit rabbit ..."
+   }
+  },
+  {
+   "id": "n1bu26dv",
+   "url": "https://cafleurebon.com/the-best-fragrances-of-2026-hernando-ermano-and-olya-plus-part-3-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=the-best-fragrances-of-2026-hernando-ermano-and-olya-plus-part-3-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-30T21:15:57.000Z",
+   "original": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
+    "en": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway"
+   },
+   "summary": {
+    "ar": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "nzj6a8i",
+   "url": "https://nstperfume.com/2026/12/30/armani-prive-mangue-carnal-new-perfume/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T16:27:23.000Z",
+   "original": "Armani Prive Mangue Carnal ~ new perfume",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Armani Prive Mangue Carnal ~ new perfume",
+    "en": "Armani Prive Mangue Carnal ~ new perfume"
+   },
+   "summary": {
+    "ar": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range...",
+    "en": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range..."
+   }
+  },
+  {
+   "id": "nt3rji9",
+   "url": "https://nstperfume.com/2026/12/30/im-above-the-sky/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T15:02:10.000Z",
+   "original": "I’m above the sky",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "I’m above the sky",
+    "en": "I’m above the sky"
+   },
+   "summary": {
+    "ar": "Olivia Dean for Burberry Her Parfum.",
+    "en": "Olivia Dean for Burberry Her Parfum."
+   }
+  },
+  {
+   "id": "nazs23x",
+   "url": "https://nstperfume.com/2026/12/30/a-reflective-space-to-negotiate-our-relationship-with-smell/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-30T14:26:08.000Z",
+   "original": "A reflective space to negotiate our relationship with smell",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "A reflective space to negotiate our relationship with smell",
+    "en": "A reflective space to negotiate our relationship with smell"
+   },
+   "summary": {
+    "ar": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]",
+    "en": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]"
+   }
+  },
+  {
+   "id": "n18npngx",
+   "url": "https://cafleurebon.com/darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-29T21:14:37.000Z",
+   "original": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway",
+    "en": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway"
+   },
+   "summary": {
+    "ar": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n1omokem",
+   "url": "https://nstperfume.com/2026/12/29/chanel-aubazine-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2026-12-29T19:27:51.000Z",
+   "original": "Chanel Aubazine ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Chanel Aubazine ~ new fragrance",
+    "en": "Chanel Aubazine ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Chanel will launch Aubazine, a new addition to the Les Exclusifs collection. Aubazine is named for the French village where Coco Chanel spent part of her childhood (and learned to sew) in the Aubazine Abbey orphanage. The last in the Les Exclusifs series was 2024's Comète ...",
+    "en": "Chanel will launch Aubazine, a new addition to the Les Exclusifs collection. Aubazine is named for the French village where Coco Chanel spent part of her childhood (and learned to sew) in the Aubazine Abbey orphanage. The last in the Les Exclusifs series was 2024's Comète ..."
+   }
+  },
+  {
+   "id": "n1ipdwbv",
+   "url": "https://cafleurebon.com/top-10-fragrances-of-2026-nicoleta-oli-and-sandi-plus-part-2-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-fragrances-of-2026-nicoleta-oli-and-sandi-plus-part-2-giveaways",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-28T21:03:45.000Z",
+   "original": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways",
+    "en": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways"
+   },
+   "summary": {
+    "ar": "The Top 10 Perfumes of 2026 highlight the fragrances that stood out this year, from independent creations to memorable niche releases The post Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "The Top 10 Perfumes of 2026 highlight the fragrances that stood out this year, from independent creations to memorable niche releases The post Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n1lyz0f1",
+   "url": "https://cafleurebon.com/aedes-de-venustas-la-selection-collection-de-parfums-winner/?utm_source=rss&utm_medium=rss&utm_campaign=aedes-de-venustas-la-selection-collection-de-parfums-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-27T20:47:12.000Z",
+   "original": "Aedes de Venustas La Sélection Collection de Parfums Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Aedes de Venustas La Sélection Collection de Parfums Winner",
+    "en": "Aedes de Venustas La Sélection Collection de Parfums Winner"
+   },
+   "summary": {
+    "ar": "Aedes de Venustas La Sélection Collection de Parfums is a set of fourteen Eau de Parfum sprays that reveals a distinct facet of the house. The post Aedes de Venustas La Sélection Collection de Parfums Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Aedes de Venustas La Sélection Collection de Parfums is a set of fourteen Eau de Parfum sprays that reveals a distinct facet of the house. The post Aedes de Venustas La Sélection Collection de Parfums Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
+   "id": "n1pg2zwm",
+   "url": "https://cafleurebon.com/top-ten-fragrances-of-2026-michelyn-ida-and-j-wearescentient-plus-part-1-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=top-ten-fragrances-of-2026-michelyn-ida-and-j-wearescentient-plus-part-1-giveaways",
+   "source": "CaFleureBon",
+   "publishedAt": "2026-12-26T21:11:40.000Z",
+   "original": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways",
+    "en": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways"
+   },
+   "summary": {
+    "ar": "Discover the Top Ten Fragrances of 2026, selected for originality, olfactive storytelling, and distinction in niche and artisan perfumery. The post Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Discover the Top Ten Fragrances of 2026, selected for originality, olfactive storytelling, and distinction in niche and artisan perfumery. The post Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
   {
    "id": "n1yundq9",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdUd0YzE2ZG1pTXFuSmt3cDJrZC1TZ1JuemNCc1NQMDV0djhsNUdYMXV2QWpZRVRiTTlFRkdLdHk0ekl2V2VDejVscHM3WF8xVVBNcVJkVDF6TGprYUc2NXlxSXVGcXRFOGZzVWpmVm93QkVURUxDUThGSHo1SDY4cXUwU1VQZHZzNFljRS1Sd0xMRnYtdUxfb1NxTzVGZ2hoWUJnNzRpekpYN3JRZVg1Mk1GVUZnemFreU5qeFh2dXFsY2RTWUxsZkdZcC1MbjlZcERXMkZwQVBFS0xTMThUYmE2NGpINFppNGU5OW9adTN0NTlJblE1Ug?oc=5",
@@ -328,24 +552,6 @@
    }
   },
   {
-   "id": "n1bu26dv",
-   "url": "https://cafleurebon.com/the-best-fragrances-of-2026-hernando-ermano-and-olya-plus-part-3-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=the-best-fragrances-of-2026-hernando-ermano-and-olya-plus-part-3-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-30T21:15:57.000Z",
-   "original": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
-    "en": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway"
-   },
-   "summary": {
-    "ar": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
    "id": "nncduqb",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPd2RDSjJRVWQxeDlXVDE2TmVWSklkTzNXYWxKeWxsUjBvNnZtZFZlbVEtSXg5cTFaajItY2dUQUxpM19Wd2NLSV9vcG5yRFFjNm11TjdYT1R5MW9zeVpyQlFURk5KblJ2dUVQai0xS0lRT0t5VGxTT2MyWXlSOXdNYVNBc3lhX2Npd3haZ0lCUmkwc09pRTBqbEVWR3dyaElfVWZYakl1V183Z01OU3AzWWFfYm5LMWRuaTJpdUpvdHpWeFpQOU9iQXA0S2tmMTZwY0FnMmFhOG1OYXdValA4bHNkV1hZaEpxWnQ3TGo0VzU2X1JhUzVXZFVwNEVIYUk?oc=5",
    "source": "Programme TV Ouest-France",
@@ -415,240 +621,6 @@
    "summary": {
     "ar": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
     "en": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet"
-   }
-  },
-  {
-   "id": "n1r2563p",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQThvYUVOTFFQdWlaVE9ZNUFqQkVHVnRLZFNMQk9LNDVUeXFYR09adHhtd0hXdVdmaGhVVmR0M1FuV0hDM3YxeXJuZjloYVhIdnRXZnhPX1M1TmNKUWxEQmZtVHVoenBoa2VOV0otc3FwaXpBb2xIbE5JdzNDaWVRRTZNOA?oc=5",
-   "source": "AOL.com",
-   "publishedAt": "2026-12-30T18:33:17.000Z",
-   "original": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027",
-    "en": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027"
-   },
-   "summary": {
-    "ar": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027",
-    "en": "Sugar-Bomb Perfumes Are Fading—Here’s What Scents Are Replacing Them in 2027"
-   }
-  },
-  {
-   "id": "n53l08m",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2Yk5pMENGVWxEaWVJSF83Z3oyZ2EtbW9wWlV2UTNtMlNkT2M3Ry1qR081N1VKQ3JtVDVmeDBqUGhzdkhpaW9YNmVXdW9JdVRVR2VVV0ZZS2NLbXRPcFVRMlFxS3h6QUo5ZVNqSi1PYw?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-30T18:23:35.000Z",
-   "original": "Eau de Narcisse Bleu d’Hermès : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Eau de Narcisse Bleu d’Hermès : critique et avis",
-    "en": "Eau de Narcisse Bleu d’Hermès : critique et avis"
-   },
-   "summary": {
-    "ar": "Eau de Narcisse Bleu d’Hermès : critique et avis",
-    "en": "Eau de Narcisse Bleu d’Hermès : critique et avis"
-   }
-  },
-  {
-   "id": "nvv1de5",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ROGhIeV90SEx6Vlh4ZXRCQ0wxSmQtc3RHQ0tuMEZJTnRQdjJFQzVBN0FZc3JOcWxIcnZ4SDRFMTRvSFhFa2xkaFZUVjJ6c1dZcjBrX3lJczJ1WmJ3eXpDREJR?oc=5",
-   "source": "Auparfum",
-   "publishedAt": "2026-12-30T18:21:56.000Z",
-   "original": "Dior Homme Parfum de Dior : critique et avis",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Dior Homme Parfum de Dior : critique et avis",
-    "en": "Dior Homme Parfum de Dior : critique et avis"
-   },
-   "summary": {
-    "ar": "Dior Homme Parfum de Dior : critique et avis",
-    "en": "Dior Homme Parfum de Dior : critique et avis"
-   }
-  },
-  {
-   "id": "nhj4x0t",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtVWFiVkg5bS1yVHB1NzdPeWt0bkRXUDVvTmdGa0ZWN1JNWkg1aFJoUTdHVlN4SXlVb2VId1lXUzRlT2ZZQ0E?oc=5",
-   "source": "صحيفة شفق الإلكترونية",
-   "publishedAt": "2026-12-30T18:15:58.000Z",
-   "original": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق",
-   "lang": "ar",
-   "category": "events",
-   "importance": 2,
-   "title": {
-    "ar": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق",
-    "en": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق"
-   },
-   "summary": {
-    "ar": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق",
-    "en": "ماجد المزيرعي: 25 عاماً من الشغف بالعود الطبيعي تقود «كومباس» إلى معرض طويق"
-   }
-  },
-  {
-   "id": "n1t6y2kr",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnVPaXpLQUdHX2d1WmxNT3hwQnZDcUFFd0FhOGxqZmtQaEhwRjUySi1XYWNFendTQ2RMZ1ZUY2kyMmNzb0kwdXQ4MEZoTlB0RDVrbjVmQ19EUDNCMlFURWphXzZpSU5lNmhJRnZOY2pzTFN4aTNDSXFXeHdrcnNMNXVqa1RwQXFQUTVjVGdReFlkQnY5amNqTkJoTWRRWHZGMS0zTnQtTlgyUHF0ODVTRGhMNDM?oc=5",
-   "source": "Indian Retailer",
-   "publishedAt": "2026-12-30T17:51:22.000Z",
-   "original": "The House of Creed Brings 265 Years of Perfumery Heritage to India",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The House of Creed Brings 265 Years of Perfumery Heritage to India",
-    "en": "The House of Creed Brings 265 Years of Perfumery Heritage to India"
-   },
-   "summary": {
-    "ar": "The House of Creed Brings 265 Years of Perfumery Heritage to India",
-    "en": "The House of Creed Brings 265 Years of Perfumery Heritage to India"
-   }
-  },
-  {
-   "id": "nzj6a8i",
-   "url": "https://nstperfume.com/2026/12/30/armani-prive-mangue-carnal-new-perfume/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T16:27:23.000Z",
-   "original": "Armani Prive Mangue Carnal ~ new perfume",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Armani Prive Mangue Carnal ~ new perfume",
-    "en": "Armani Prive Mangue Carnal ~ new perfume"
-   },
-   "summary": {
-    "ar": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range...",
-    "en": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range..."
-   }
-  },
-  {
-   "id": "nxt3t0h",
-   "url": "https://nstperfume.com/2026/12/30/the-daily-lemming-1989/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T15:11:03.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "ingredients",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "From Dove's newish Capsule Collections, limited edition Retro Groove Antiperspirant & Deodorant Stick (\"Immerse yourself in an irresistible fragrance with notes of vanilla and sea salt\"), $8.69 at Target, where you'll find the same scent in a bunch of other items, plus collections in three other fragrances: Velvet Bloom (Rose Petals & Amber), Pixel Dream […]",
-    "en": "From Dove's newish Capsule Collections, limited edition Retro Groove Antiperspirant & Deodorant Stick (\"Immerse yourself in an irresistible fragrance with notes of vanilla and sea salt\"), $8.69 at Target, where you'll find the same scent in a bunch of other items, plus collections in three other fragrances: Velvet Bloom (Rose Petals & Amber), Pixel Dream […]"
-   }
-  },
-  {
-   "id": "nt3rji9",
-   "url": "https://nstperfume.com/2026/12/30/im-above-the-sky/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T15:02:10.000Z",
-   "original": "I’m above the sky",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "I’m above the sky",
-    "en": "I’m above the sky"
-   },
-   "summary": {
-    "ar": "Olivia Dean for Burberry Her Parfum.",
-    "en": "Olivia Dean for Burberry Her Parfum."
-   }
-  },
-  {
-   "id": "n2s542h",
-   "url": "https://nstperfume.com/2026/12/30/wednesday-scent-of-the-day-12-30-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T14:42:14.000Z",
-   "original": "Wednesday scent of the day 12/30",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Wednesday scent of the day 12/30",
-    "en": "Wednesday scent of the day 12/30"
-   },
-   "summary": {
-    "ar": "It's Hump Day, plus National Bacon Day, the sixth day of Christmas and the fifth day of Kwanzaa. Birthdays: Rudyard Kipling , Paul Bowles , Bo Diddley and Patti Smith . What fragrance are you wearing? I'm wearing Strange Invisible Perfumes Musc Botanique , which I came across while looking for something else. Reminder: on 1/1, Rabbit rabbit rabbit ...",
-    "en": "It's Hump Day, plus National Bacon Day, the sixth day of Christmas and the fifth day of Kwanzaa. Birthdays: Rudyard Kipling , Paul Bowles , Bo Diddley and Patti Smith . What fragrance are you wearing? I'm wearing Strange Invisible Perfumes Musc Botanique , which I came across while looking for something else. Reminder: on 1/1, Rabbit rabbit rabbit ..."
-   }
-  },
-  {
-   "id": "n19qx3rd",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSEJsSDUyRlc3V2ZxZHBUWDNwT2RZUXhhUDM5XzVEUzI0bXk2THpQZFExTEFpU080RjVGbHBIaUd4OWVRMFBJWnZhdXc0QTNKaS1Qd1FNMHhUclVHMkdidHdPOUVaX3NsLXNVM0tqNUhfVC1aZTVXUmhzT3RlWC0xR1NBRkZyR2hoYmxybW5HaDlXVUpTbkQyNXpxMlNCTlF4?oc=5",
-   "source": "Renewable Energy Magazine",
-   "publishedAt": "2026-12-30T14:36:05.000Z",
-   "original": "French Fragrance House to Ship Products Using Wind Power",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "French Fragrance House to Ship Products Using Wind Power",
-    "en": "French Fragrance House to Ship Products Using Wind Power"
-   },
-   "summary": {
-    "ar": "French Fragrance House to Ship Products Using Wind Power",
-    "en": "French Fragrance House to Ship Products Using Wind Power"
-   }
-  },
-  {
-   "id": "nazs23x",
-   "url": "https://nstperfume.com/2026/12/30/a-reflective-space-to-negotiate-our-relationship-with-smell/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T14:26:08.000Z",
-   "original": "A reflective space to negotiate our relationship with smell",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A reflective space to negotiate our relationship with smell",
-    "en": "A reflective space to negotiate our relationship with smell"
-   },
-   "summary": {
-    "ar": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]",
-    "en": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]"
-   }
-  },
-  {
-   "id": "nyma6nj",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CRFoxTUo3Q1Joc0hSa1U1ZGxZSTdkYVZkWkFFTGkwM3RGVm9pVU5KS1VudkdhcV90bXFrYm85ZDJVMkpxU0pZZ2ZmZGE4Q3VBRkNXczJORjVBSDhITl9DTFZONGJFWjNNcXdvakUydzQzdmR5M00yWTVlQW4?oc=5",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-12-30T14:24:03.000Z",
-   "original": "Dove launches limited-edition scent collections spanning hair and body care",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Dove launches limited-edition scent collections spanning hair and body care",
-    "en": "Dove launches limited-edition scent collections spanning hair and body care"
-   },
-   "summary": {
-    "ar": "Dove launches limited-edition scent collections spanning hair and body care",
-    "en": "Dove launches limited-edition scent collections spanning hair and body care"
-   }
-  },
-  {
-   "id": "n1tx2gvc",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wcjVUenVPVXpubEU2STM2LTdhWHg3Q09SZU1LanFfUlBpamdVem5BcnRtWHdUREhfQUpmYnBhV0JjVE05N1AybWhxZHA2YUtwd0czbUllNHZ5VlFhSlJuZV9sTEZndHJBTTNaTGlHSTJqRTlQREE?oc=5",
-   "source": "Marie Claire",
-   "publishedAt": "2026-12-30T13:00:00.000Z",
-   "original": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027",
-    "en": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027"
-   },
-   "summary": {
-    "ar": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027",
-    "en": "Your Perfume Is About to Get a Whole Lot More Interesting in 2027"
    }
   }
  ]
