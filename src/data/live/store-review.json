@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T01:18:09.708Z",
+ "updatedAt": "2026-12-31T09:50:34.890Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-31T01:17:33.733Z",
+  "at": "2026-12-31T09:49:50.513Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35998
+  "durationMs": 44404
  },
  "items": [
   {
@@ -3083,8 +3083,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/ejaazi-by-lattafa-perfume-100-ml-for-men-266.html"
   },
