@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T19:53:24.543Z",
+ "updatedAt": "2026-12-31T01:18:09.708Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-30T19:52:49.299Z",
+  "at": "2026-12-31T01:17:33.733Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.938,
+    "rate": 12.8534,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.938,
+  "rate": 12.8534,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 35264
+  "durationMs": 35998
  },
  "items": [
   {
@@ -2663,8 +2663,7 @@
    "name": "La Voie by Maison Alhambra 100ml for Her",
    "status": "warn",
    "issues": [
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/la-voie-by-maison-alhambra-100ml-for-her-228.html"
   },
@@ -2675,8 +2674,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/emeer-by-lattafa-woody-scent-100ml-229.html"
   },
