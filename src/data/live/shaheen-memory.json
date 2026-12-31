@@ -1,7 +1,37 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T21:16:54.623Z",
+ "updatedAt": "2026-12-31T10:39:47.265Z",
  "entries": [
+  {
+   "id": "ar|auto|صمم لي عطر شرقي بالعود والورد 50 مل تركيز edp",
+   "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "تمام يا غالي، ولا يهمك. ده مقترح لعطر شرقي فخم بيجمع بين دفء العود وجاذبية الورد، في زجاجة 50 مل وبتركيز عطر مركز بنسبة 20 بالمئة.\n\n### تركيبة العطر التجريبية (50 مل - EDP 20%)\n\n| المكون / النوتة | التصنيف | نسبة زيت العطر |\n|:--- |:--- |:--- |\n| زيت العود الهندي | قاعدة العطر | 45% |\n| زيت الورد الطائفي | قلب العطر | 40% |\n| زهور إبرة الراعي | قمة العطر | 15% |\n\n### كميات التحضير\n- كمية الزيت العطري = 10 مل\n- كمية الكحول (96%) = 40 مل\n- إجمالي الزجاجة = 50 مل\n\n```sham-formula\n{\n  \"title\": \"عود وورد شرقي فاخر\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح شرقي كلاسيكي يحتاج مراجعة السلامة واختبار التوافق\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"زيت العود الهندي\",\n      \"nameEn\": \"Indian Agarwood Oil\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 45\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"زيت الورد الطائفي\",\n      \"nameEn\": \"Taif Rose Oil\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"زهور إبرة الراعي\",\n      \"nameEn\": \"Geranium Oil\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 15\n    }\n  ]\n}\n```\n\nتحب نضيف لمسة مسك خفيفة تفتح الورد ولا نثبت القاعدة أكتر بالصندل؟",
+   "at": "2026-12-31T10:39:47.265Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
+   "question": "ايه أفضل خلطة شتوية دافية؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "أفضل خلطة شتوية دافية بتقوم على أساس من العود والفانيليا ومعاهم لمسة عنبرية عشان تديك ثبات وفخامة تناسب الجو البارد.\n\n### مقترح خلطة شتوية دافية (لإجمالي 50 مل، تركيز 20%)\nكمية الزيت العطري = 10 مل\nكمية الكحول (96%) = 40 مل\n\n| المكون العطري | فئة النوتة | النسبة من الزيت | الكمية بالمللي |\n|:--- |:--- |:--- |:--- |\n| عود هندي | قاعدة | 40% | 4 مل |\n| فانيليا مدغشقر | قاعدة | 30% | 3 مل |\n| عنبر أبيض | قلب | 20% | 2 مل |\n| قرفة | مقدمة | 10% | 1 مل |\n\n```sham-formula\n{\"title\":\"خلطة شتوية دافية\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"عود هندي\",\"nameEn\":\"Indian Agarwood\",\"category\":\"base\",\"percentageOfOil\":40},{\"id\":\"note-2\",\"nameAr\":\"فانيليا مدغشقر\",\"nameEn\":\"Madagascar Vanilla\",\"category\":\"base\",\"percentageOfOil\":30},{\"id\":\"note-3\",\"nameAr\":\"عبر أبيض\",\"nameEn\":\"White Amber\",\"category\":\"heart\",\"percentageOfOil\":20},{\"id\":\"note-4\",\"nameAr\":\"قرفة\",\"nameEn\":\"Cinnamon\",\"category\":\"top\",\"percentageOfOil\":10}]}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nتحب نزود لمسة زهرية ناعمة تكسر حدة القرفة شوية، ولا تفضلها شرقية بحتة؟",
+   "at": "2026-12-31T10:39:47.265Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "إجمالي تكلفة المية زجاجة بيطلع ‏77 US$ تقريباً.\n\nتفاصيل الحسبة لكل زجاجة (50 مل بتركيز 20%):\n- كمية الزيت (10 مل) = 10 × 3 = ‏0.56 US$.\n- كمية الكحول بنسبة 96% (40 مل) = 40 × 0.2 = ‏0.15 US$.\n- إجمالي زجاجة واحدة = 30 + 8 = ‏0.71 US$.\n- إجمالي المية زجاجة = 38 × 100 = ‏71.50 US$.\n- نضيف ‏5.65 US$ تقريباً حق زجاجات وفواغات (‏0.06 US$ للواحدة).\n- المجموع النهائي = ‏77 US$.\n\n{\"tools\":[{\"tool\":\"costing\"}]}",
+   "at": "2026-12-31T10:39:47.265Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
    "question": "What fixative works best for a citrus cologne, and at what percentage?",
@@ -59,36 +89,6 @@
    "style": "auto",
    "answer": "تحط 166.7 مل مية على 333.3 مل من الكحول.\n\n```sham-tool\n{\"tools\":[{\"tool\":\"alcohol\",\"alcoholFrom\":96,\"alcoholTo\":80,\"finalVolumeMl\":500}]}\n```",
    "at": "2026-12-29T21:48:58.772Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|صمم لي عطر شرقي بالعود والورد 50 مل تركيز edp",
-   "question": "صمم لي عطر شرقي بالعود والورد 50 مل تركيز EDP",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "عطر شرقي فخم يجمع بين دفء العود ورقة الورد الطائفي، ومناسب جداً للسهرات والمناسبات الخاصة.\n\n### تركيبة عطر ليالي الشرق (50 مل - EDP 20%)\n\n| المكون | التصنيف | النسبة من الزيت | الكمية بالمليلتر |\n|:--- |:--- |:--- |:--- |\n| زيت العود الهندي | القاعدة | 45% | 4.5 مل |\n| زيت الورد الطائفي | القلب | 35% | 3.5 مل |\n| مسك الطهارة الأبيض | القاعدة | 10% | 1.0 مل |\n| نفحات العنبر الخشبي | المقدمة | 10% | 1.0 مل |\n\n**طريقة التحضير:**\n- كمية الزيوت العطرية الإجمالية = 10 مل\n- كمية الكحول العطري (تركيز 96) = 40 مل\n- كمية الماء المقطر والمثبت = 0 مل\n\n```sham-formula\n{\n  \"title\": \"ليالي الشرق\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"زيت العود الهندي\",\n      \"nameEn\": \"Indian Agarwood Oil\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 45\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"زيت الورد الطائفي\",\n      \"nameEn\": \"Taif Rose Oil\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 35\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"مسك الطهارة الأبيض\",\n      \"nameEn\": \"White Musk\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 10\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"نفحات العنبر الخشبي\",\n      \"nameEn\": \"Woody Amber\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nتحب نزود لمسة بخورية خفيفة في القاعدة ولا نخلي الورد طاغي أكتر؟",
-   "at": "2026-12-29T21:48:58.772Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
-   "question": "ايه أفضل خلطة شتوية دافية؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "أفضل خلطة شتوية دافية بتقوم على مزيج الفانيليا الغنية مع العود الدافئ ولمسة من العنبر عشان تديك ثبات وحضور قوي في الجو البارد.\n\n### مقترحات تركيز الزيوت العطرية\n| المكون | النوتة | النسبة من الزيت |\n|:--- |:--- |:--- |\n| عود هندي | القاعدة (Base) | 35% |\n| عنبر أبيض | القاعدة (Base) | 30% |\n| فانيليا مدغشقر | القلب (Heart) | 25% |\n| قرفة | القمة (Top) | 10% |\n\n```sham-formula\n{\n  \"title\": \"دفء الشتاء\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 25,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح شتوي دافئ يحتاج مراجعة السلامة\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"عود هندي\",\n      \"nameEn\": \"Indian Agarwood\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 35\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"عنبر أبيض\",\n      \"nameEn\": \"White Amber\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 30\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"فانيليا مدغشقر\",\n      \"nameEn\": \"Madagascar Vanilla\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 25\n    },\n    {\n      \"id\": \"note-4\",\n      \"nameAr\": \"قرفة\",\n      \"nameEn\": \"Cinnamon\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 10\n    }\n  ]\n}\n```\n\nتحب نضيف لمسة زهرية خفيفة عشان تكسر حدة العود ولا تفضلها خشبية بحتة؟",
-   "at": "2026-12-29T21:48:58.772Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "التكلفة الإجمالية للـ 100 زجاجة هي ‏205 US$، يعني الزجاجة الواحدة تطلع عليك بـ ‏2.05 US$.\n\nتفاصيل الحسبة لكل زجاجة 50 مل (تركيز 20%):\n- كمية الزيت (10 مل): 10 × 3 = ‏0.56 US$.\n- كمية الكحول (40 مل): 40 × 0.2 = ‏0.15 US$.\n- تكلفة الزيت والكحول معاً للزجاجة الواحدة: ‏0.71 US$.\n- إضافة تكلفة تقديرية للزجاجة والعبوة (‏1.33 US$ للواحدة): المجموع ‏2.05 US$ للزجاجة.\n\nحبايبي، تحب نراجع أسعار الزجاجات والعبوات المتاحة عشان نظبط التكلفة النهائية بدقة أكتر؟\n\n```sham-tool\n{\"tools\":[{\"tool\":\"costing\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"oilCostPerMl\":3,\"alcoholCostPerMl\":0.2,\"bottleCost\":71,\"quantity\":100}]}\n```",
-   "at": "2026-12-29T10:47:15.171Z",
    "hits": 0,
    "source": "probe"
   }
