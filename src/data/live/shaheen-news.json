@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T21:20:45.487Z",
- "nextUpdateAt": "2027-01-01T09:20:45.487Z",
+ "updatedAt": "2027-01-01T10:55:33.337Z",
+ "nextUpdateAt": "2027-01-01T22:55:33.337Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -18,71 +18,193 @@
    "count": 6
   },
   {
-   "name": "Biba Magazine",
-   "count": 1
-  },
-  {
-   "name": "Layalina Privee",
-   "count": 1
-  },
-  {
-   "name": "Paris Select Book",
-   "count": 1
-  },
-  {
-   "name": "Facebook",
-   "count": 1
-  },
-  {
-   "name": "Woman & Home",
-   "count": 1
-  },
-  {
-   "name": "Metro Mode",
-   "count": 1
-  },
-  {
-   "name": "MediaNews4U",
-   "count": 1
-  },
-  {
    "name": "Vietnam.vn",
+   "count": 2
+  },
+  {
+   "name": "Howl.Link",
    "count": 1
   },
   {
-   "name": "Robinhood",
+   "name": "매일경제",
    "count": 1
   },
   {
-   "name": "DW.com",
+   "name": "Popbee",
    "count": 1
   },
   {
-   "name": "خبر برس",
+   "name": "AllHipHop",
    "count": 1
   },
   {
-   "name": "Experience AlUla",
+   "name": "stupidDOPE",
    "count": 1
   },
   {
-   "name": "Programme TV Ouest-France",
+   "name": "EUPHORIA. Magazine",
    "count": 1
   },
   {
-   "name": "https://www.irishsun.com/",
+   "name": "Réalités Magazine",
    "count": 1
   },
   {
-   "name": "Yahoo",
+   "name": "Esquire",
    "count": 1
   },
   {
-   "name": "Cosmopolitan",
+   "name": "IndexBox",
+   "count": 1
+  },
+  {
+   "name": "Premium Beauty News",
+   "count": 1
+  },
+  {
+   "name": "TRBusiness",
+   "count": 1
+  },
+  {
+   "name": "صحيفة المرصد",
+   "count": 1
+  },
+  {
+   "name": "Luxus Magazine",
+   "count": 1
+  },
+  {
+   "name": "Biba Magazine",
    "count": 1
   }
  ],
  "items": [
+  {
+   "id": "nqnq09",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSnBYUDJ4TmhvQWc5dnlYbVZkSmY1RU13Z1Y1bmx3bUVyd2xfd0V0c2M1VDZMVkhKZ0pzbUtRVEpReU1aZ0JHaE5BbzlwcFlRMi05YU1UVV9OaTdOYU1wdk43ZGJoaEpIUFVuM1UzTVE5dXMxVmo2bGFqRzlGYmw4NWpwa0ZvYm5ncVNhcEsyNFFBR3pWbkVwWGtzckRvQl9fa2tySHhZdWs1aXNHUEtHLWRzNHRlRkNuTlljei1LMngtZjFWZHFpZGpCMmhhOG5DangyMC1aVFdkN242RDBYcDZWdw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2027-01-01T09:57:15.000Z",
+   "original": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون.",
+    "en": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون."
+   },
+   "summary": {
+    "ar": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون.",
+    "en": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون."
+   }
+  },
+  {
+   "id": "n1smuvwx",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBrd2E5c2JINl9ROGZmVzNHaEhSSktPYUkyX1lCUGl2cE5Jb19TVDY0SGhqVGhkYy0wWmFZ?oc=5",
+   "source": "Howl.Link",
+   "publishedAt": "2027-01-01T08:44:13.000Z",
+   "original": "«الضيمران».. عطر جبال الباحة الذي يبشّر بوفرة الأمطار – واتس المملكة",
+   "lang": "ar",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "«الضيمران».. عطر جبال الباحة الذي يبشّر بوفرة الأمطار – واتس المملكة",
+    "en": "«الضيمران».. عطر جبال الباحة الذي يبشّر بوفرة الأمطار – واتس المملكة"
+   },
+   "summary": {
+    "ar": "«الضيمران».. عطر جبال الباحة الذي يبشّر بوفرة الأمطار – واتس المملكة",
+    "en": "«الضيمران».. عطر جبال الباحة الذي يبشّر بوفرة الأمطار – واتس المملكة"
+   }
+  },
+  {
+   "id": "nycwegx",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83VkVJRDlIaG9NMzJsOUYxbVJKUHo2bTBrVVFtZXM3NDdXcmZFSXV3ejdXU0N2S0JHdndGSXJ1SE93bFZpRVhfQlBIVVFhQ2MtSU5j?oc=5",
+   "source": "매일경제",
+   "publishedAt": "2027-01-01T07:54:41.000Z",
+   "original": "Luxury Car Brands Turn to Scent to Win Over Buyers",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Luxury Car Brands Turn to Scent to Win Over Buyers",
+    "en": "Luxury Car Brands Turn to Scent to Win Over Buyers"
+   },
+   "summary": {
+    "ar": "Luxury Car Brands Turn to Scent to Win Over Buyers",
+    "en": "Luxury Car Brands Turn to Scent to Win Over Buyers"
+   }
+  },
+  {
+   "id": "n1bm6dw9",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWw4TlFVWkVRODNBdWNITFFCNXdFdUxzSnlIajRwczJpYnFoZmhPMllWVzB1TnR3ekpURkNNay0tQ2VtekxTTzByai1OdlVFTGR1Vmlub19lTU43UVh2YnpJNnNEa2RhdFIwZnZiR2tYclQteHRBZllYY183ZThiWVRNNFl6OFR0NzZ4dm5sSVJWYUprYmZTa1YtU2Z3Z01aQkl1aXVyTE1mdl9OWVlWcFZjOA?oc=5",
+   "source": "Popbee",
+   "publishedAt": "2027-01-01T05:00:47.000Z",
+   "original": "MOTON launches limited-edition magical girl fragrance spray collection.",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "MOTON launches limited-edition magical girl fragrance spray collection.",
+    "en": "MOTON launches limited-edition magical girl fragrance spray collection."
+   },
+   "summary": {
+    "ar": "MOTON launches limited-edition magical girl fragrance spray collection.",
+    "en": "MOTON launches limited-edition magical girl fragrance spray collection."
+   }
+  },
+  {
+   "id": "n1f06cku",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWdLZFRFRVRqZXpuSXFpcGJLdkUxbzhoS05DZnUtMFU0T2NnTFl0UEJ5eDNuZi02Z3BnU0oyRmVVUFVqSG5YMWkwRWk1dG8xQjNlUG1jZ3E1cnlyMUZfcDVaZ0NvWEo5TlJoOGFVSGRmSlEzZ1MwYnhwcUo5TVFWWGdwSlRFMGJnWFR6NkhxOHBlZDQ?oc=5",
+   "source": "AllHipHop",
+   "publishedAt": "2027-01-01T04:01:51.000Z",
+   "original": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal",
+    "en": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal"
+   },
+   "summary": {
+    "ar": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal",
+    "en": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal"
+   }
+  },
+  {
+   "id": "nxkp96p",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTFJZd0JkZU5TSzk1bkx2QXA0RDZ4WDd0NDJndG4ySThCYVo1QnNDdzkyWWZvMnZYMVRMdzNQT3Z1YzJIOTZ3amI2SEliY1hIaTZkYWx3b2V2enB3QklOeEI1c3dvd1FLNk4wM2dhVEEtODNxNlVPVw?oc=5",
+   "source": "stupidDOPE",
+   "publishedAt": "2026-12-31T23:33:33.000Z",
+   "original": "Vera Wang: The 1990 Madison Avenue Bridal House Reset by a New Owner and a First Fragrance in 20 Years",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Vera Wang: The 1990 Madison Avenue Bridal House Reset by a New Owner and a First Fragrance in 20 Years",
+    "en": "Vera Wang: The 1990 Madison Avenue Bridal House Reset by a New Owner and a First Fragrance in 20 Years"
+   },
+   "summary": {
+    "ar": "Vera Wang: The 1990 Madison Avenue Bridal House Reset by a New Owner and a First Fragrance in 20 Years",
+    "en": "Vera Wang: The 1990 Madison Avenue Bridal House Reset by a New Owner and a First Fragrance in 20 Years"
+   }
+  },
+  {
+   "id": "n9nmrd7",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVNQUEQ5dUNhX05KRDR4TXNPUUNQaGdxRkdzRUdlbzd3eGtSNXd4TlIzcm1wSTVmOGNFM2M1WG1iWWU1c2NCd3h4WS1sX2hBZDlYT3NxUzZNQkliRlJHV0wyOGpVMHg0SFJEWS1tYVRuN2Q1XzVBanJKUjRDZk90bGRTcTZZTWNndUU1S2R0WHYwaTh0QmMyMllqVzJ4Tld1V0xScW1kVHdUYmRDdkh0VnJJM2NKaDM3QmZfRmIzMXlyVUlyaUpJaHVvUQ?oc=5",
+   "source": "EUPHORIA. Magazine",
+   "publishedAt": "2026-12-31T21:00:00.000Z",
+   "original": "Radiant Baby, but Make It Perfume: Louis Vuitton x Keith Haring Lands New Year’s Day",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Radiant Baby, but Make It Perfume: Louis Vuitton x Keith Haring Lands New Year’s Day",
+    "en": "Radiant Baby, but Make It Perfume: Louis Vuitton x Keith Haring Lands New Year’s Day"
+   },
+   "summary": {
+    "ar": "Radiant Baby, but Make It Perfume: Louis Vuitton x Keith Haring Lands New Year’s Day",
+    "en": "Radiant Baby, but Make It Perfume: Louis Vuitton x Keith Haring Lands New Year’s Day"
+   }
+  },
   {
    "id": "npdmvts",
    "url": "https://nstperfume.com/2026/12/31/the-daily-lemming-1990/",
@@ -120,6 +242,24 @@
    }
   },
   {
+   "id": "nfkhwht",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0NLc3F5WXRMdk13VW10QU5GTlFuMWNzd20wRUFXWE12cE5BQVhFZE11X1VkR2l2SUJwdXAxUnJjUlB2Z054S2ZYcXBQMmdINGhWN19oTUpSQnVHYlZlaWI5a21SMWprTmROZGc0SnBEVWtad3B1THp3LWZ6Z0RrckhRcjBDU0J4?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2026-12-31T20:02:15.000Z",
+   "original": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ.",
+    "en": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ."
+   },
+   "summary": {
+    "ar": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ.",
+    "en": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ."
+   }
+  },
+  {
    "id": "n17wdiqd",
    "url": "https://nstperfume.com/2026/12/31/ralph-lauren-ralphs-club-new-york-absolu-new-fragrance/",
    "source": "Now Smell This",
@@ -135,6 +275,24 @@
    "summary": {
     "ar": "Ralph Lauren has launched Ralph's Club New York Absolu, a new fragrance for men. Ralph's Club New York Absolu is a flanker to 2025's Ralph's Club New York , which was a flanker to 2021's Ralph Club ...",
     "en": "Ralph Lauren has launched Ralph's Club New York Absolu, a new fragrance for men. Ralph's Club New York Absolu is a flanker to 2025's Ralph's Club New York , which was a flanker to 2021's Ralph Club ..."
+   }
+  },
+  {
+   "id": "njb1jcz",
+   "url": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxPVnFnd0gyODF3Yl9wd3k0QlhXUVZrY1ZUc1RBczVoTTR2c01kTnJnX0hVbkZMOGtOcWJ5SzhmZFM2d0t6ZTVnVFFCbXA5RWJTWjhydDZYTnpzcG4tN1BxYmpITjJsYWRweUNyT1JhdUtsYURacXA4SVFsR01tY21SZ2doUDFMaERFQlZXNWtkU0VBekxzajdWYmRxZDV0Yk0yNmxkODREcDI1LWNvei1TdS04TURuVVZEMUpVeE45YW9JWjRJLXEzbGp2YUVfZDlwa0xnSUY3Ukk0UHRaUjVRblA5T3IxRlB4MUVtdjBYV0NHQ2tOT0pPQVZENGVxU2hhczBJNlF2ZXd2YUxuUlJ6aUR6LW04WGg2UzJVVWJzX0JjbkJuRnNwdENWOF9nc1RDblppc3pHNElsclBmNlRyMndSbGMyNGQxZXFXam1sbF90N2w2MUFya2tVV0h6YmVHOVNYZ0paSHNCalpoM3VXcHQycjF0dXhVVlJVcG5sMVFYNGQ4bFpib1gwUDg3VTY2SmpkVC1veUwtbFJTNU1xS2pXT0I4ZF9nVlh5ZUZUX3hNYjJuS2x4dTZfTF9KRWZ1R2V2SEhnLTVHQ0xsajJvS0RsZGhPY1k0XzdIM0NtcVFuU3ZHcTVaQXI1OTBOUlhLbU1TeWhKWmVUS0swb3VqRFVCckZ0NUczbWtvOF9BWnpzWlVTa1Y3UHQxLTk1dzliZ3RfV1FFUy1KQlhkYzE1YjhFY3hfYnkzSFc4bGdUbm5rZnhSTHFzcm1UOEt4ck53OTZqblpoT3UxQ1NXcWFxOXA5YW11bnpDUTJ3NUlwbUUwUktPalpPc1JNMWJBTEJtX0Rvcng4UFhqemw5M2p1QUVBakszRWdDZmpCX044OHZ4QklFT3R3U2tndWRDbVdCeXhkSjVyckhXa0tXUDlmTVoxaGZBZFk0dmZydTN0TDF5X25NbFo0?oc=5",
+   "source": "Réalités Magazine",
+   "publishedAt": "2026-12-31T18:53:12.000Z",
+   "original": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة",
+    "en": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة"
+   },
+   "summary": {
+    "ar": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة",
+    "en": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة"
    }
   },
   {
@@ -156,6 +314,42 @@
    }
   },
   {
+   "id": "nx5z83x",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW1LbzRNLTZOZGV0RUsyVmpBbE9tYUlld255MlFwREJqVzdIUmdrc3JNRmw3bk1XWEhlcnFOcDlsSlNVd1lQaEVsaTNuT2JYaEZHb19ZR2p4eFdQWW0xZFBGb3luMjU2bXJLZFI2aG5JbE1EUnFaYnRLWGl4MkpOWFk4akxUYi1nMDdPc2R3?oc=5",
+   "source": "Esquire",
+   "publishedAt": "2026-12-31T16:19:01.000Z",
+   "original": "The 8 Best Colognes That Were Released in December",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The 8 Best Colognes That Were Released in December",
+    "en": "The 8 Best Colognes That Were Released in December"
+   },
+   "summary": {
+    "ar": "The 8 Best Colognes That Were Released in December",
+    "en": "The 8 Best Colognes That Were Released in December"
+   }
+  },
+  {
+   "id": "n1wu29o8",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0Y3cmYxQUUxeE41Z19zMDkxUHhDNEFtclpTMFV0eU1SZWdvUHBFMWlybS03U2w3U1JvalFYeVBGNWhrbDRCWnBOWm9ZSHUzTmt5M3Q3aEprYVhmVFhVQVcxZjVoaGg3N2RmTk9mUDlNNTk1YUxQYWpjQTJDRlp3b0N1c3RwREtYdmxBb3lNWkliRmdTbGFtdncxTTg5RlJ2cEd5VUZxQUN0VDhxZzJva19Jbw?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2026-12-31T16:06:19.000Z",
+   "original": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035",
+    "en": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035"
+   },
+   "summary": {
+    "ar": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035",
+    "en": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035"
+   }
+  },
+  {
    "id": "n1q6fuy6",
    "url": "https://nstperfume.com/2026/12/31/thursday-scent-of-the-day-12-31-2/",
    "source": "Now Smell This",
@@ -171,6 +365,78 @@
    "summary": {
     "ar": "It's Almost-Friday and New Year’s Eve aka Almost-2027 (stay safe!), plus the seventh day of Christmas and the sixth day of Kwanzaa. Birthdays: Henri Matisse , Elizabeth Arden , Simon Wiesenthal , Odetta , Donna Summer . What fragrance are you wearing? I’m wearing my usual New Year's Eve fragrance, Hermès Eau de Néroli Doré . Reminder: on 1/1, Rabbit rabbit rabbit ...",
     "en": "It's Almost-Friday and New Year’s Eve aka Almost-2027 (stay safe!), plus the seventh day of Christmas and the sixth day of Kwanzaa. Birthdays: Henri Matisse , Elizabeth Arden , Simon Wiesenthal , Odetta , Donna Summer . What fragrance are you wearing? I’m wearing my usual New Year's Eve fragrance, Hermès Eau de Néroli Doré . Reminder: on 1/1, Rabbit rabbit rabbit ..."
+   }
+  },
+  {
+   "id": "n15hipp8",
+   "url": "https://www.premiumbeautynews.com/en/amcor-develops-pocket-sized,28763",
+   "source": "Premium Beauty News",
+   "publishedAt": "2026-12-31T14:34:27.000Z",
+   "original": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki",
+    "en": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki"
+   },
+   "summary": {
+    "ar": "The manufacturer of packaging solutions has developed a compact, easy-to-use spray dispenser for Pocki, a Slovakian start-up specialising in moisturising hand sanitisers. The innovation combines portability and controlled dispensing to support the brand's positioning as an everyday lifestyle accessory. The project builds on Amcor's expertise in airless and lotion pump technologies. Founded in 2020 by Slovakian company Sanitizer, Pocki offers a range of fragranced moisturising hand... - Industry ",
+    "en": "The manufacturer of packaging solutions has developed a compact, easy-to-use spray dispenser for Pocki, a Slovakian start-up specialising in moisturising hand sanitisers. The innovation combines portability and controlled dispensing to support the brand's positioning as an everyday lifestyle accessory. The project builds on Amcor's expertise in airless and lotion pump technologies. Founded in 2020 by Slovakian company Sanitizer, Pocki offers a range of fragranced moisturising hand... - Industry "
+   }
+  },
+  {
+   "id": "nnb9phq",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWtBQlpQdFhPQmhMY1FpLWgtVDNteVN6SmM1S1J1Z1FkZEQzc3FXdGtCNmEyZGpxVnFmZmhKbFVQbmxaQ25aNmk0Qkt3WXA0dVB0Y00tWl9LYW5jT09WaEl0OVRSZFJJM29sSWo3RWhlUGV0MFByNlA1WXBUQ3hNME5YS1BBdW93R0ZBOWZvekVlR3hHWENFLTM3VlhjM0ZWYWJBd1RVemRlZ1hkdlc5WlZHa3lSNDF6?oc=5",
+   "source": "TRBusiness",
+   "publishedAt": "2026-12-31T14:17:00.000Z",
+   "original": "Kilian Paris mixes fragrance and cocktail culture at JFK",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Kilian Paris mixes fragrance and cocktail culture at JFK",
+    "en": "Kilian Paris mixes fragrance and cocktail culture at JFK"
+   },
+   "summary": {
+    "ar": "Kilian Paris mixes fragrance and cocktail culture at JFK",
+    "en": "Kilian Paris mixes fragrance and cocktail culture at JFK"
+   }
+  },
+  {
+   "id": "nfk4ah2",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xTnlIUWZHMVhfNkN6TTRHTFV1cWlFZG54U2ljY3NxN081Rklkc2R6OTVwMlRoUWM1eTM1dV9UR3ZCclhQRjlQRFF2NA?oc=5",
+   "source": "صحيفة المرصد",
+   "publishedAt": "2026-12-31T14:11:09.000Z",
+   "original": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
+    "en": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا"
+   },
+   "summary": {
+    "ar": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
+    "en": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا"
+   }
+  },
+  {
+   "id": "n5n3er7",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbVZVYzNGb3BDQmhfQVpnbnJuLUxkYVlBdmdzdGozeTNCSDBPVFZqa3hpVkZXSzJkWXRrTnA3MU5heGtndXZTZlJ4UlpPZTJSVXVGOGZHa0tOYVhWRkpBTG9Jajh6S2dmWlIxV0VxVUllTGFzOWJlOHJOTFlVWHNXcXlRLTZRVUR0SlFaUlRRMHhMUDhoOVdkNUlTM0tjaW5GZF92cA?oc=5",
+   "source": "Luxus Magazine",
+   "publishedAt": "2026-12-31T13:46:00.000Z",
+   "original": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance",
+    "en": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance"
+   },
+   "summary": {
+    "ar": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance",
+    "en": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance"
    }
   },
   {
@@ -351,276 +617,6 @@
    "summary": {
     "ar": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027",
     "en": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027"
-   }
-  },
-  {
-   "id": "ndb86oj",
-   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNdHlBYWszTXQwd1c0eGlxa0l0ekVXUDlMZklwYXlMQk1tRGRmOGs4NmxaQThiOGtuLWpGMmFxTk93V2E3Zk1IOUJUSkJuOTlSMXgxUGZJN1hHMEZKUDZUVFg5VEpzM2xIdkFhNGVoRENZUXgxVHBwUmZkQ0dVR3hyVkN0clVBTzlRMTJ6enh1UjgwSnNkWGVSMjE5c3lfeTdScWp0M3NZZm9lQVM0ZUVFNjZyNjFab3NmZ0h5dEdNTDhDaWxCZXVldk5VWDEwTEhkcFYyN2x6MDVSR3R6bzJ2aG14LXJOT2YwMEJPb0lkUUNxZm1OSDFVdzY2LUxhTzJDbGRHVU5xbnJSbzNNQ2JJTXc0WkVweVlnVVRQYnhyTGd6ak9QMkgxWlZKcHI2MDd6QTNsVHdzOUJSWUR3TFZQeDBXQklWdk1HV09xbjlIcmRxVTl3emtQTA?oc=5",
-   "source": "Layalina Privee",
-   "publishedAt": "2026-12-31T09:10:08.000Z",
-   "original": "عطور تنعش حواسك ليلة رأس السنة 2027.. روائح آسرة لبداية عام جديد | ليالينا بريفيه",
-   "lang": "ar",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "عطور تنعش حواسك ليلة رأس السنة 2027.. روائح آسرة لبداية عام جديد | ليالينا بريفيه",
-    "en": "عطور تنعش حواسك ليلة رأس السنة 2027.. روائح آسرة لبداية عام جديد | ليالينا بريفيه"
-   },
-   "summary": {
-    "ar": "عطور تنعش حواسك ليلة رأس السنة 2027.. روائح آسرة لبداية عام جديد | ليالينا بريفيه",
-    "en": "عطور تنعش حواسك ليلة رأس السنة 2027.. روائح آسرة لبداية عام جديد | ليالينا بريفيه"
-   }
-  },
-  {
-   "id": "n125ywnb",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemN5ak1GdXVEREpNSzI5YklTakFVaGVHdHV3Uy1FYlVpT1kxWjNQdWd0RTU4c2Z6SGhJQm1xQnRjd2drTHo3a2szVDRMa0lpSkdVdXprT3hxYWx5UG4zQTJxV1N0VFhULTRfbGtLVWkyT25BcG9zQUNPQXNTRVV1c3JGVGxoTmlYbEtlYnFEZ0VLM0ZxM2dlcXcyd29PaG1YME9vSjRiWnFNbFlCRnEyVHcxaFJBVFRrT21ZdWJ0UkF5WEN2SkZxck8tVEZuVWVKQ1NNZWtLRFY2LXhWQjJn?oc=5",
-   "source": "Paris Select Book",
-   "publishedAt": "2026-12-31T08:54:17.000Z",
-   "original": "Karine Dubreuil creates an alcohol-free eau de parfum for Petit Bateau, rated 100 out of 100 by Yuka",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Karine Dubreuil creates an alcohol-free eau de parfum for Petit Bateau, rated 100 out of 100 by Yuka",
-    "en": "Karine Dubreuil creates an alcohol-free eau de parfum for Petit Bateau, rated 100 out of 100 by Yuka"
-   },
-   "summary": {
-    "ar": "Karine Dubreuil creates an alcohol-free eau de parfum for Petit Bateau, rated 100 out of 100 by Yuka",
-    "en": "Karine Dubreuil creates an alcohol-free eau de parfum for Petit Bateau, rated 100 out of 100 by Yuka"
-   }
-  },
-  {
-   "id": "n1omd2w6",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZVR3ajlVM1Zpa1E3alNWOEg4Qi1DUGhlNHVRb202dHV2UWpleU1yUEFKSUo2UmVLX2lzeHc0Zk9LSFdOZ0l3ZUtxTHlkOGdXVkJneENfcktySmNhZ3FJNGlIS0hlWE5wUmtYUk1kZmg4bmdEaFN6ZGlxZGdPMFNVMkpWOFNFSWQ4WVZwci00UmFjVmdqbVNxa1hkcTFQMXJCc0pEenlPbE9VTzdaOEV4ZVlHckIxWVFIZUNDaVAzQ1hscWxaYXNvdC1HRWN1U2hINHlTSnZfZEE3QQ?oc=5",
-   "source": "Facebook",
-   "publishedAt": "2026-12-31T07:42:34.000Z",
-   "original": "Bringing fragrance and elegance to the runway! USSBA, the Official Gifting Partner of Zee Media Fashion Week 2026, added a touch of luxury with its premium, vegan and paraben-free fragrances. Featuring four signature fragrances – Lustra, Luminari, Fleuris and Olivine – the brand made its presence fe",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Bringing fragrance and elegance to the runway! USSBA, the Official Gifting Partner of Zee Media Fashion Week 2026, added a touch of luxury with its premium, vegan and paraben-free fragrances. Featuring four signature fragrances – Lustra, Luminari, Fleuris and Olivine – the brand made its presence fe",
-    "en": "Bringing fragrance and elegance to the runway! USSBA, the Official Gifting Partner of Zee Media Fashion Week 2026, added a touch of luxury with its premium, vegan and paraben-free fragrances. Featuring four signature fragrances – Lustra, Luminari, Fleuris and Olivine – the brand made its presence fe"
-   },
-   "summary": {
-    "ar": "Bringing fragrance and elegance to the runway! USSBA, the Official Gifting Partner of Zee Media Fashion Week 2026, added a touch of luxury with its premium, vegan and paraben-free fragrances. Featuring four signature fragrances – Lustra, Luminari, Fleuris and Olivine – the brand made its presence fe",
-    "en": "Bringing fragrance and elegance to the runway! USSBA, the Official Gifting Partner of Zee Media Fashion Week 2026, added a touch of luxury with its premium, vegan and paraben-free fragrances. Featuring four signature fragrances – Lustra, Luminari, Fleuris and Olivine – the brand made its presence fe"
-   }
-  },
-  {
-   "id": "norjepa",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiMVdNdjI0UmwzR2pnRVpkNGYxeG9tc29XWTFsRnYzalFGblBBSU9BTTJkRmFKemh0QTA5OVNHZ1k4QVJBTXFlSjdsTHNZRHF4MXQ4bERCY09mTGVLOFNKSmg3VUg?oc=5",
-   "source": "Woman & Home",
-   "publishedAt": "2026-12-31T07:07:38.000Z",
-   "original": "What perfume should I be wearing in 2027? Take our scent discovery quiz to find your perfect fragrance match",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "What perfume should I be wearing in 2027? Take our scent discovery quiz to find your perfect fragrance match",
-    "en": "What perfume should I be wearing in 2027? Take our scent discovery quiz to find your perfect fragrance match"
-   },
-   "summary": {
-    "ar": "What perfume should I be wearing in 2027? Take our scent discovery quiz to find your perfect fragrance match",
-    "en": "What perfume should I be wearing in 2027? Take our scent discovery quiz to find your perfect fragrance match"
-   }
-  },
-  {
-   "id": "n10if4vj",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVjBPektQbEYzekJ5WmFESU83UkJYWjVrSFdRLUdTa01MZlFTTklfaU5GbkhsSUVobFVXTV9KTElPbC1LSjgzVHdqRnhVRU9iaFJNbzlEaC0zby1TbjBZaEpEejBITG55V3ptNnFjRjBfTHFXSEM0T0VxWnMzQnJRUVBIejN1VmQyVFE?oc=5",
-   "source": "Metro Mode",
-   "publishedAt": "2026-12-31T07:05:28.000Z",
-   "original": "YSL Libre – the story behind the beloved hit fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "YSL Libre – the story behind the beloved hit fragrance",
-    "en": "YSL Libre – the story behind the beloved hit fragrance"
-   },
-   "summary": {
-    "ar": "YSL Libre – the story behind the beloved hit fragrance",
-    "en": "YSL Libre – the story behind the beloved hit fragrance"
-   }
-  },
-  {
-   "id": "n15sy6y",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxORXlEMWVCeVI0V21TeUZpbzk4djEzb0R6ZThDeUI1UHg2Z0N0cVN6SjMyM0lQY0N6akRfVHVlLXF5OVVueHV1LXdQU0JYSkhtRjJOS0FpSGhsUHBNVDRzWkdfQ0o2Rk9zMDVPeWJ0OXdrM2FtRUJFNDdnbEplV0VZcFFxQkFIVll2VUZMTGFsRGIyMXNIQ3hIeDFYQUU1TnVoNjIxY2ltT1FfY3dWUUxNQmRRVTg2RWwzRXVVYXc4VDNUaVA4VDdfSHN2RllBM1dIT09DdFVJSlNSelE2UUtEZkM1dHAtN0JPYU1aUUR6N3hhTHYyd2dZN0JFdG1zSklodWhNS1M2Q3I0aHpSMVZxcWVRTHpJN1hveVE?oc=5",
-   "source": "MediaNews4U",
-   "publishedAt": "2026-12-31T05:16:59.000Z",
-   "original": "One of the biggest lessons this year is the shift in how the Indian consumer thinks about fragrance: Rajat Khullar, Durgesh Agarwal and Kushal Aggarwal, Bla Bli Blu",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "One of the biggest lessons this year is the shift in how the Indian consumer thinks about fragrance: Rajat Khullar, Durgesh Agarwal and Kushal Aggarwal, Bla Bli Blu",
-    "en": "One of the biggest lessons this year is the shift in how the Indian consumer thinks about fragrance: Rajat Khullar, Durgesh Agarwal and Kushal Aggarwal, Bla Bli Blu"
-   },
-   "summary": {
-    "ar": "One of the biggest lessons this year is the shift in how the Indian consumer thinks about fragrance: Rajat Khullar, Durgesh Agarwal and Kushal Aggarwal, Bla Bli Blu",
-    "en": "One of the biggest lessons this year is the shift in how the Indian consumer thinks about fragrance: Rajat Khullar, Durgesh Agarwal and Kushal Aggarwal, Bla Bli Blu"
-   }
-  },
-  {
-   "id": "n1bf82gt",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95Y3dyTDE3dWNRYjdKTW5xZkpRdDdJUGk0bVVTVG9BSEFwbFNBZjdpZ0t1Q0oyWGxiOXNoYkVRSl90eHJid0FIWWROS0EzZ3ZwU3R2cVcwQnpjV1NhYThZdHBlaU4?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-31T03:00:56.000Z",
-   "original": "منشأة لصنع البخور خلال موسم الذروة",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "منشأة لصنع البخور خلال موسم الذروة",
-    "en": "منشأة لصنع البخور خلال موسم الذروة"
-   },
-   "summary": {
-    "ar": "منشأة لصنع البخور خلال موسم الذروة",
-    "en": "منشأة لصنع البخور خلال موسم الذروة"
-   }
-  },
-  {
-   "id": "n8gvy3v",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZW9uZEMxMy1CN2RvN3lnR1FLcmJQNlp5YjVPRDFhX2liMlFDeTlfZzRPbUpaUURKYzZhQmVPa1NlVVVJbDhBdDNUSUwtd2tpdGl5SHY0a1hMNXhkRU1FblFITDJUeC01NkFRMUZQZnJDYm5JbUxubmJEYlJvX29YdEF3N2FmbUZrV1lidmpfNC1yaHBhZ2xUZEw4TUxMRzZEcXg3X01DZndYQWRoYnkzcnBuNVZFQi1WZUsyS0RBVHFOUQ?oc=5",
-   "source": "Robinhood",
-   "publishedAt": "2026-12-31T02:51:32.000Z",
-   "original": "January 2, 2027: Mustafa Fragrance House Strikers vs Majees Titans Cricket Prediction Market",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "January 2, 2027: Mustafa Fragrance House Strikers vs Majees Titans Cricket Prediction Market",
-    "en": "January 2, 2027: Mustafa Fragrance House Strikers vs Majees Titans Cricket Prediction Market"
-   },
-   "summary": {
-    "ar": "January 2, 2027: Mustafa Fragrance House Strikers vs Majees Titans Cricket Prediction Market",
-    "en": "January 2, 2027: Mustafa Fragrance House Strikers vs Majees Titans Cricket Prediction Market"
-   }
-  },
-  {
-   "id": "n1obdy8l",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HNllCQm1xc0NMeVJsaGFMcmRZdGRTYU1XQVU2aFBwME03NE9oblk2dHMxWHFyQXpVVXpmTVVhX056VVdSWlNRd0xpUTRJOGpTdjJlV3dJZXJHLXFGWWpjRmRYdG5kN3FxUmdzMlo5RkRtcXBwYk83ZC02dw?oc=5",
-   "source": "DW.com",
-   "publishedAt": "2026-12-31T01:50:50.000Z",
-   "original": "Chanel No. 5: the cult perfume turns 100",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Chanel No. 5: the cult perfume turns 100",
-    "en": "Chanel No. 5: the cult perfume turns 100"
-   },
-   "summary": {
-    "ar": "Chanel No. 5: the cult perfume turns 100",
-    "en": "Chanel No. 5: the cult perfume turns 100"
-   }
-  },
-  {
-   "id": "n1xv4tk5",
-   "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxQNzlSbWY2U1A3NEhGV0JXeFpaUlJzMUlDcHgtZEpGSTFsYmJGMlgwOEljTjJUZHdUVVViV2sxSklKaWtOZ0ZOaG9TeEJDWjB3bmtvajlFbXMtYUdRaDh3Yi16UVN5cXVFMVVjaTJ5NjVYYUVrZ3g5MG50Y0dhcV9icXRtVDhMTkwwal94V0Nwa2ZvdnduTVo2Z1IxbVV6azVrbGhUUHRRTXI1eXFlZXV0QS1Fb3J0ZDNrbktvWHJpT0l0ODBaQUZqc2RrSnVTSzRsYjE4VmJOS0YtLW5vT0pEWWxfYUMyeE1DcDB0MzV5TTF5c0o2U3ZNYnJnR3ljZmktV2ZDRjlKRmRKWjBJZWlTWXNJS2RxbTk0LThweEcydnZEUnlWeVlLb3NlM0U5a0pUVzU5bE81MF9PQjRGSWdWdW5rX0x2Z0pQbWI3c2FKdmpPVEFYdTdDbnF4MnoxSUtXMWFlY1hRc2NRdV9YaFhtVTJvN3JOWktqZ3lzVzNZeW5lclZCdUVYSUl6bU1ZWURKUWFaWlEteEtiRmxielIxRVY4aGZGbF8yczJ6WEhKT3Y4eFJ3eU1neFI5QnhHV3lwTXZlZXV4MkhLbVgyemVFXzMwNFpWczJqS01DaXAyWW1uRkt0elljelRIci1ZWWtBQzg2WV9QUnlLdWtsbzZzRDFrbE1MaUVuekZUQ25KeW45bjRNbVF6TFVlRkNPQ3c4Mmw0?oc=5",
-   "source": "خبر برس",
-   "publishedAt": "2026-12-31T00:28:01.000Z",
-   "original": "تصنيف ملف \"العود\" ضمن التراث الثقافي غير المادي للإنسانية لدى اليونسكو",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "تصنيف ملف \"العود\" ضمن التراث الثقافي غير المادي للإنسانية لدى اليونسكو",
-    "en": "تصنيف ملف \"العود\" ضمن التراث الثقافي غير المادي للإنسانية لدى اليونسكو"
-   },
-   "summary": {
-    "ar": "تصنيف ملف \"العود\" ضمن التراث الثقافي غير المادي للإنسانية لدى اليونسكو",
-    "en": "تصنيف ملف \"العود\" ضمن التراث الثقافي غير المادي للإنسانية لدى اليونسكو"
-   }
-  },
-  {
-   "id": "n13ma6bf",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JVW82aC0tMjhJUmMzOEVlMFN2MjVoc3hTUjVmcGlCbHp3bHBWdDdQTXVYaUVGdUFnVWdxLXl3QUNyMEdZaXFRZXhmWjVaMkFnZmxIUzRIWW9jQzdlaXkzWmUxMC1uVzNKV2kzZ3oyTGRyZw?oc=5",
-   "source": "Experience AlUla",
-   "publishedAt": "2026-12-30T21:40:54.000Z",
-   "original": "بيت البخور | جدول الفعاليات | استكشف العلا",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بيت البخور | جدول الفعاليات | استكشف العلا",
-    "en": "بيت البخور | جدول الفعاليات | استكشف العلا"
-   },
-   "summary": {
-    "ar": "بيت البخور | جدول الفعاليات | استكشف العلا",
-    "en": "بيت البخور | جدول الفعاليات | استكشف العلا"
-   }
-  },
-  {
-   "id": "nncduqb",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPd2RDSjJRVWQxeDlXVDE2TmVWSklkTzNXYWxKeWxsUjBvNnZtZFZlbVEtSXg5cTFaajItY2dUQUxpM19Wd2NLSV9vcG5yRFFjNm11TjdYT1R5MW9zeVpyQlFURk5KblJ2dUVQai0xS0lRT0t5VGxTT2MyWXlSOXdNYVNBc3lhX2Npd3haZ0lCUmkwc09pRTBqbEVWR3dyaElfVWZYakl1V183Z01OU3AzWWFfYm5LMWRuaTJpdUpvdHpWeFpQOU9iQXA0S2tmMTZwY0FnMmFhOG1OYXdValA4bHNkV1hZaEpxWnQ3TGo0VzU2X1JhUzVXZFVwNEVIYUk?oc=5",
-   "source": "Programme TV Ouest-France",
-   "publishedAt": "2026-12-30T21:06:08.000Z",
-   "original": "Le Nez : qui sera le meilleur apprenti parfumeur ? S01E01 mercredi 30 décembre 2026 sur TMC : résumé et diffusions",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Le Nez : qui sera le meilleur apprenti parfumeur ? S01E01 mercredi 30 décembre 2026 sur TMC : résumé et diffusions",
-    "en": "Le Nez : qui sera le meilleur apprenti parfumeur ? S01E01 mercredi 30 décembre 2026 sur TMC : résumé et diffusions"
-   },
-   "summary": {
-    "ar": "Le Nez : qui sera le meilleur apprenti parfumeur ? S01E01 mercredi 30 décembre 2026 sur TMC : résumé et diffusions",
-    "en": "Le Nez : qui sera le meilleur apprenti parfumeur ? S01E01 mercredi 30 décembre 2026 sur TMC : résumé et diffusions"
-   }
-  },
-  {
-   "id": "n5zzc0j",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamg4bzJzUE44b2QzeUk5UW1xWmhXbWdSWG1KUUZXdkxSeHR3Skl1djBQRlVQUTJOYlYzUmM4cnFjWUpUaGxYQU5uUTVKYUphRmtVRkJrck1xOHJOYk5OeTVvRElCMzgxeVJlc3VPZkJiM1E3X3NXOGVsV0xQUlFkdWxWWjRTejExT0RJM1BUcE00LW1mNXFPcGU0bS00TlFzdjg4aTJRTUJfVWRnLVE?oc=5",
-   "source": "https://www.irishsun.com/",
-   "publishedAt": "2026-12-30T20:37:00.000Z",
-   "original": "Christmas Gifts for Her: Why Niche Perfume Leaves a Lasting Impression",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Christmas Gifts for Her: Why Niche Perfume Leaves a Lasting Impression",
-    "en": "Christmas Gifts for Her: Why Niche Perfume Leaves a Lasting Impression"
-   },
-   "summary": {
-    "ar": "Christmas Gifts for Her: Why Niche Perfume Leaves a Lasting Impression",
-    "en": "Christmas Gifts for Her: Why Niche Perfume Leaves a Lasting Impression"
-   }
-  },
-  {
-   "id": "n90rea7",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTZRMjZoYUg2bTh1YnJpRHg5Wk9FMDg2NmhaYzBBWGNMVnp1U3VrYm81YjhWVHFUU0ljdnRiQnZ1QUMtMFlUQ2pYRklQRVFueTdrUFJBSEkzM2R2bzhwWHY1NUxNMkJKMXZyRExsR1R0VWpuV252REtxNXAwY2RoandUUmIteEV1YkxPVjVCeVd0cGwwR0JTNzhEbmx3STJISmc?oc=5",
-   "source": "Yahoo",
-   "publishedAt": "2026-12-30T20:25:44.000Z",
-   "original": "Experts Say These Are the Best 2027 Perfume Trends to Keep on Your Radar",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Experts Say These Are the Best 2027 Perfume Trends to Keep on Your Radar",
-    "en": "Experts Say These Are the Best 2027 Perfume Trends to Keep on Your Radar"
-   },
-   "summary": {
-    "ar": "Experts Say These Are the Best 2027 Perfume Trends to Keep on Your Radar",
-    "en": "Experts Say These Are the Best 2027 Perfume Trends to Keep on Your Radar"
-   }
-  },
-  {
-   "id": "nfxmost",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjhDVi1tUWNQbUFHX29LejlWRWQ4cktRbHJmdmNBVlpoTGFVb0pzdTFGcDdVU28yTFkwQVo5Mm11SWFNM080QWV2dXNiR0MxY0ZKVU9SdzdBbEdBcEdSOENEMDh2THIxZTZxeUVzaklGOHFDYnhOUjc3WHJqX29ZZUN1dG8wN2dmQ0pIb1dMaHp3QQ?oc=5",
-   "source": "Cosmopolitan",
-   "publishedAt": "2026-12-30T20:03:29.000Z",
-   "original": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
-    "en": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet"
-   },
-   "summary": {
-    "ar": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet",
-    "en": "Winter Fragrance Trends Are Getting Cozy, Nostalgic, and Way Less Sweet"
    }
   }
  ]
