@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T23:53:10.697Z",
+ "updatedAt": "2027-01-01T07:36:41.860Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2026-12-31T23:52:32.992Z",
+  "at": "2027-01-01T07:36:01.560Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -21,7 +21,7 @@
    {
     "id": "shamperfume",
     "currency": "MYR",
-    "rate": 12.8534,
+    "rate": 12.7781,
     "rateFrom": "open.er-api.com",
     "sitemapProducts": 1048,
     "listingPages": 44,
@@ -37,7 +37,7 @@
     "gone": 15
    }
   ],
-  "rate": 12.8534,
+  "rate": 12.7781,
   "prices": {
    "count": 1063,
    "min": 505,
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 37725
+  "durationMs": 40339
  },
  "items": [
   {
@@ -1015,7 +1015,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/hawas-love-for-her-by-rasasi-100ml-edp-80.html"
   },
@@ -1425,7 +1426,8 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر"
+    "المورد لم ينشر نوتات العطر",
+    "غير متوفر عند المورد"
    ],
    "page": "p/atlas-glacial-valley-by-lattafa-55ml-unisex-117.html"
   },
@@ -3685,8 +3687,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/jasoor-by-lattafa-perfumes-100-ml-unisex-320.html"
   },
