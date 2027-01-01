@@ -1,7 +1,37 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T10:56:17.236Z",
+ "updatedAt": "2027-01-01T21:41:15.032Z",
  "entries": [
+  {
+   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
+   "question": "ايه أفضل خلطة شتوية دافية؟",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "أحلى خلطة شتوية دافية هي مزيج العود مع العنبر وفانيليا البوربون، وعشان تاخد طابع فخم وثابت، بنعتمد على قاعدة خشبية دافية تكسر برودة الجو. دي تركيبة تجريبية مقترحة لزجاجة بحجم 50 مل بتركيز ماء عطر (EDP) بنسبة 20%:\n\n| المكون | النوتة | نسبة الزيت | الكمية بالمل |\n|:--- |:--- |:--- |:--- |\n| عود هندي | قاعدة | 40% | 4 مل |\n| عنبر أبيض | قاعدة | 30% | 3 مل |\n| فانيليا بوربون | قلب | 20% | 2 مل |\n| هيل أبيض | قمة | 10% | 1 مل |\n\nكمية الكحول 96 = 40 مل، وكمية الزيت العطري الإجمالية = 10 مل، ومده التعتيق المقترحة = 30 يوم.\n\n```sham-formula\n{\n  \"title\": \"خلطة الشتاء الدافئة\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح دافئ وفخم يناسب الأجواء الباردة\",\n  \"pyramidNotes\": [\n    {\"id\": \"note-1\", \"nameAr\": \"عود هندي\", \"nameEn\": \"Indian Agarwood\", \"category\": \"base\", \"percentageOfOil\": 40},\n    {\"id\": \"note-2\", \"nameAr\": \"عنبر أبيض\", \"nameEn\": \"White Amber\", \"category\": \"base\", \"percentageOfOil\": 30},\n    {\"id\": \"note-3\", \"nameAr\": \"فانيليا بوربون\", \"nameEn\": \"Bourbon Vanilla\", \"category\": \"heart\", \"percentageOfOil\": 20},\n    {\"id\": \"note-4\", \"nameAr\": \"هيل أبيض\", \"nameEn\": \"White Cardamom\", \"category\": \"top\", \"percentageOfOil\": 10}\n  ]\n}\n```\n\nتحب نضيف لمسة زهور بيضاء خفيفة في القمة تكسر ثقل العود ولا نخليها شرقية صريحة؟",
+   "at": "2027-01-01T21:41:15.032Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
+   "lang": "ar",
+   "style": "auto",
+   "answer": "تكلفة الـ 100 زجاجة بتعمل حوالي ‏79 US$، وتفاصيل الحساب لكل زجاجة كالتالي:\n\n- كمية الزيت (20% من 50 مل) = 10 مل × ‏0.06 US$ = ‏0.56 US$.\n- كمية الكحول (80% من 50 مل) = 40 مل × ‏0 US$ = ‏0.15 US$.\n- إجمالي الزجاجة الواحدة = ‏0.71 US$.\n- إجمالي الـ 100 زجاجة = ‏71.50 US$.\n- ضيف عليهم تقريباً ‏7.50 US$ تمن الزجاجات الفاضية والبخاخات.\n\nإجمالي التكلفة النهائية تقريباً ‏79 US$.\n\nتحب نحسب التكلفة لو زودنا نسبة التركيز لـ 25%؟",
+   "at": "2027-01-01T21:41:15.032Z",
+   "hits": 0,
+   "source": "probe"
+  },
+  {
+   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
+   "question": "What fixative works best for a citrus cologne, and at what percentage?",
+   "lang": "en",
+   "style": "auto",
+   "answer": "Ambrettolide works best as a fixative for citrus colognes because it adds a clean, subtle muskiness without muddying the bright top notes, typically used at 1 to 2 percent of the oil concentrate.\n\n```sham-formula\n{\"title\":\"Citrus Cologne Fixative Guide\",\"author\":\"Master Shahin — Experimental Guide\",\"concentrationPercent\":15,\"concentrationType\":\"edc\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":1.5,\"macerationDays\":14,\"summary\":\"Citrus cologne formula featuring Ambrettolide as a fixative\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"البرغموت\",\"nameEn\":\"Bergamot\",\"category\":\"top\",\"percentageOfOil\":50},{\"id\":\"note-2\",\"nameAr\":\"الليمون\",\"nameEn\":\"Lemon\",\"category\":\"top\",\"percentageOfOil\":30},{\"id\":\"note-3\",\"nameAr\":\"أمبريتولايد\",\"nameEn\":\"Ambrettolide\",\"category\":\"base\",\"percentageOfOil\":20}]}\n```\n\nWould you prefer a synthetic musk like Ambrettolide or a natural resin-based fixative for your citrus blend?",
+   "at": "2027-01-01T21:41:15.032Z",
+   "hits": 0,
+   "source": "probe"
+  },
   {
    "id": "ar|auto|ليه العطر بيختفي بسرعة علي جلدي؟ وازود الثبات ازاي",
    "question": "ليه العطر بيختفي بسرعة على جلدي؟ وأزود الثبات ازاي؟",
@@ -59,36 +89,6 @@
    "style": "auto",
    "answer": "تمام يا غالي، ولا يهمك. ده مقترح لعطر شرقي فخم بيجمع بين دفء العود وجاذبية الورد، في زجاجة 50 مل وبتركيز عطر مركز بنسبة 20 بالمئة.\n\n### تركيبة العطر التجريبية (50 مل - EDP 20%)\n\n| المكون / النوتة | التصنيف | نسبة زيت العطر |\n|:--- |:--- |:--- |\n| زيت العود الهندي | قاعدة العطر | 45% |\n| زيت الورد الطائفي | قلب العطر | 40% |\n| زهور إبرة الراعي | قمة العطر | 15% |\n\n### كميات التحضير\n- كمية الزيت العطري = 10 مل\n- كمية الكحول (96%) = 40 مل\n- إجمالي الزجاجة = 50 مل\n\n```sham-formula\n{\n  \"title\": \"عود وورد شرقي فاخر\",\n  \"author\": \"شاهين — مقترح تجريبي\",\n  \"concentrationPercent\": 20,\n  \"concentrationType\": \"edp\",\n  \"bottleVolumeMl\": 50,\n  \"alcoholPercentage\": 96,\n  \"waterPercent\": 0,\n  \"fixativePercent\": 0,\n  \"macerationDays\": 30,\n  \"summary\": \"مقترح شرقي كلاسيكي يحتاج مراجعة السلامة واختبار التوافق\",\n  \"pyramidNotes\": [\n    {\n      \"id\": \"note-1\",\n      \"nameAr\": \"زيت العود الهندي\",\n      \"nameEn\": \"Indian Agarwood Oil\",\n      \"category\": \"base\",\n      \"percentageOfOil\": 45\n    },\n    {\n      \"id\": \"note-2\",\n      \"nameAr\": \"زيت الورد الطائفي\",\n      \"nameEn\": \"Taif Rose Oil\",\n      \"category\": \"heart\",\n      \"percentageOfOil\": 40\n    },\n    {\n      \"id\": \"note-3\",\n      \"nameAr\": \"زهور إبرة الراعي\",\n      \"nameEn\": \"Geranium Oil\",\n      \"category\": \"top\",\n      \"percentageOfOil\": 15\n    }\n  ]\n}\n```\n\nتحب نضيف لمسة مسك خفيفة تفتح الورد ولا نثبت القاعدة أكتر بالصندل؟",
    "at": "2026-12-31T10:39:47.265Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|ايه افضل خلطة شتوية دافية",
-   "question": "ايه أفضل خلطة شتوية دافية؟",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "أفضل خلطة شتوية دافية بتقوم على أساس من العود والفانيليا ومعاهم لمسة عنبرية عشان تديك ثبات وفخامة تناسب الجو البارد.\n\n### مقترح خلطة شتوية دافية (لإجمالي 50 مل، تركيز 20%)\nكمية الزيت العطري = 10 مل\nكمية الكحول (96%) = 40 مل\n\n| المكون العطري | فئة النوتة | النسبة من الزيت | الكمية بالمللي |\n|:--- |:--- |:--- |:--- |\n| عود هندي | قاعدة | 40% | 4 مل |\n| فانيليا مدغشقر | قاعدة | 30% | 3 مل |\n| عنبر أبيض | قلب | 20% | 2 مل |\n| قرفة | مقدمة | 10% | 1 مل |\n\n```sham-formula\n{\"title\":\"خلطة شتوية دافية\",\"author\":\"شاهين — مقترح تجريبي\",\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"bottleVolumeMl\":50,\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0,\"macerationDays\":30,\"summary\":\"مقترح يحتاج مراجعة السلامة\",\"pyramidNotes\":[{\"id\":\"note-1\",\"nameAr\":\"عود هندي\",\"nameEn\":\"Indian Agarwood\",\"category\":\"base\",\"percentageOfOil\":40},{\"id\":\"note-2\",\"nameAr\":\"فانيليا مدغشقر\",\"nameEn\":\"Madagascar Vanilla\",\"category\":\"base\",\"percentageOfOil\":30},{\"id\":\"note-3\",\"nameAr\":\"عبر أبيض\",\"nameEn\":\"White Amber\",\"category\":\"heart\",\"percentageOfOil\":20},{\"id\":\"note-4\",\"nameAr\":\"قرفة\",\"nameEn\":\"Cinnamon\",\"category\":\"top\",\"percentageOfOil\":10}]}\n```\n\n```sham-tool\n{\"tools\":[{\"tool\":\"concentration\",\"bottleVolumeMl\":50,\"concentrationPercent\":20,\"concentrationType\":\"edp\",\"alcoholPercentage\":96,\"waterPercent\":0,\"fixativePercent\":0},{\"tool\":\"maceration\",\"macerationDays\":30}]}\n```\n\nتحب نزود لمسة زهرية ناعمة تكسر حدة القرفة شوية، ولا تفضلها شرقية بحتة؟",
-   "at": "2026-12-31T10:39:47.265Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "ar|auto|احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "question": "احسب تكلفة 100 زجاجة 50 مل تركيز 20% لو الزيت 3 جنيه للمل والكحول 0.2 جنيه للمل",
-   "lang": "ar",
-   "style": "auto",
-   "answer": "إجمالي تكلفة المية زجاجة بيطلع ‏77 US$ تقريباً.\n\nتفاصيل الحسبة لكل زجاجة (50 مل بتركيز 20%):\n- كمية الزيت (10 مل) = 10 × 3 = ‏0.56 US$.\n- كمية الكحول بنسبة 96% (40 مل) = 40 × 0.2 = ‏0.15 US$.\n- إجمالي زجاجة واحدة = 30 + 8 = ‏0.71 US$.\n- إجمالي المية زجاجة = 38 × 100 = ‏71.50 US$.\n- نضيف ‏5.65 US$ تقريباً حق زجاجات وفواغات (‏0.06 US$ للواحدة).\n- المجموع النهائي = ‏77 US$.\n\n{\"tools\":[{\"tool\":\"costing\"}]}",
-   "at": "2026-12-31T10:39:47.265Z",
-   "hits": 0,
-   "source": "probe"
-  },
-  {
-   "id": "en|auto|what fixative works best for a citrus cologne, and at what percentage",
-   "question": "What fixative works best for a citrus cologne, and at what percentage?",
-   "lang": "en",
-   "style": "auto",
-   "answer": "Ambrettolide works best as a fixative for citrus colognes because its clean, subtle musky profile supports volatile citrus notes without muddying them, typically used at 1 to 2 percent of the formula.",
-   "at": "2026-12-30T21:16:54.623Z",
    "hits": 0,
    "source": "probe"
   }
