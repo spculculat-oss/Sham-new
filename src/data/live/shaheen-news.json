@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T10:55:33.337Z",
- "nextUpdateAt": "2027-01-01T22:55:33.337Z",
+ "updatedAt": "2027-01-01T21:40:18.422Z",
+ "nextUpdateAt": "2027-01-02T09:40:18.422Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -11,15 +11,35 @@
  "sources": [
   {
    "name": "Now Smell This",
-   "count": 8
-  },
-  {
-   "name": "CaFleureBon",
    "count": 6
   },
   {
    "name": "Vietnam.vn",
+   "count": 5
+  },
+  {
+   "name": "IndexBox",
    "count": 2
+  },
+  {
+   "name": "صحيفة شفق الإلكترونية",
+   "count": 1
+  },
+  {
+   "name": "تليجراف مصر",
+   "count": 1
+  },
+  {
+   "name": "https://www.youlyou.com/",
+   "count": 1
+  },
+  {
+   "name": "Coveteur",
+   "count": 1
+  },
+  {
+   "name": "tefassil.mr",
+   "count": 1
   },
   {
    "name": "Howl.Link",
@@ -46,15 +66,15 @@
    "count": 1
   },
   {
+   "name": "CaFleureBon",
+   "count": 1
+  },
+  {
    "name": "Réalités Magazine",
    "count": 1
   },
   {
    "name": "Esquire",
-   "count": 1
-  },
-  {
-   "name": "IndexBox",
    "count": 1
   },
   {
@@ -68,17 +88,189 @@
   {
    "name": "صحيفة المرصد",
    "count": 1
-  },
-  {
-   "name": "Luxus Magazine",
-   "count": 1
-  },
-  {
-   "name": "Biba Magazine",
-   "count": 1
   }
  ],
  "items": [
+  {
+   "id": "n1va808b",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TQ2FDWXc1cllkb2d2ak1MQldhNGpXT0NtUG5FM0NuaDNhZ0wxTnV5a0dtdDZMdmY4Y1lzbk9WajFnbE81TWc?oc=5",
+   "source": "صحيفة شفق الإلكترونية",
+   "publishedAt": "2027-01-01T20:11:52.000Z",
+   "original": "صلاح الشطي يفتتح النسخة الثانية عشرة من معرض العطور عبر العصور بالرياض.. وجهة تجمع أصالة العود وفخامة العطور..",
+   "lang": "ar",
+   "category": "events",
+   "importance": 2,
+   "title": {
+    "ar": "صلاح الشطي يفتتح النسخة الثانية عشرة من معرض العطور عبر العصور بالرياض.. وجهة تجمع أصالة العود وفخامة العطور..",
+    "en": "صلاح الشطي يفتتح النسخة الثانية عشرة من معرض العطور عبر العصور بالرياض.. وجهة تجمع أصالة العود وفخامة العطور.."
+   },
+   "summary": {
+    "ar": "صلاح الشطي يفتتح النسخة الثانية عشرة من معرض العطور عبر العصور بالرياض.. وجهة تجمع أصالة العود وفخامة العطور..",
+    "en": "صلاح الشطي يفتتح النسخة الثانية عشرة من معرض العطور عبر العصور بالرياض.. وجهة تجمع أصالة العود وفخامة العطور.."
+   }
+  },
+  {
+   "id": "n1msozb3",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SczQtR1pXYXJjbjRPcVhTYXB1LWc0SlRKdmpGWnJfTGZ4TmltRzRDNFc4YXZsSjlGNGRtXzdKS0FKRmhxVVBLTm1DSkF3cjNKTWZQOQ?oc=5",
+   "source": "تليجراف مصر",
+   "publishedAt": "2027-01-01T19:10:46.000Z",
+   "original": "حريق غرفة أطفال ببورسعيد بسبب البخور.. الحماية المدنية تسيطر على النيران قبل امتدادها للشقق المجاورة",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "حريق غرفة أطفال ببورسعيد بسبب البخور.. الحماية المدنية تسيطر على النيران قبل امتدادها للشقق المجاورة",
+    "en": "حريق غرفة أطفال ببورسعيد بسبب البخور.. الحماية المدنية تسيطر على النيران قبل امتدادها للشقق المجاورة"
+   },
+   "summary": {
+    "ar": "حريق غرفة أطفال ببورسعيد بسبب البخور.. الحماية المدنية تسيطر على النيران قبل امتدادها للشقق المجاورة",
+    "en": "حريق غرفة أطفال ببورسعيد بسبب البخور.. الحماية المدنية تسيطر على النيران قبل امتدادها للشقق المجاورة"
+   }
+  },
+  {
+   "id": "n48e5v",
+   "url": "https://nstperfume.com/2027/01/01/cartier-oud-et-creme-new-fragrance/",
+   "source": "Now Smell This",
+   "publishedAt": "2027-01-01T18:55:28.000Z",
+   "original": "Cartier Oud et Creme ~ new fragrance",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Cartier Oud et Creme ~ new fragrance",
+    "en": "Cartier Oud et Creme ~ new fragrance"
+   },
+   "summary": {
+    "ar": "Cartier has launched Oud Et Crème, a new fragrance in the brand's luxury Les Heures Voyageuses oud series...",
+    "en": "Cartier has launched Oud Et Crème, a new fragrance in the brand's luxury Les Heures Voyageuses oud series..."
+   }
+  },
+  {
+   "id": "ncuw50w",
+   "url": "https://nstperfume.com/2027/01/01/chloe-nomade-the-degypte-new-perfume/",
+   "source": "Now Smell This",
+   "publishedAt": "2027-01-01T17:56:15.000Z",
+   "original": "Chloe Nomade The d’Egypte ~ new perfume",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Chloe Nomade The d’Egypte ~ new perfume",
+    "en": "Chloe Nomade The d’Egypte ~ new perfume"
+   },
+   "summary": {
+    "ar": "Chloé has introduced Nomade Thé d'Égypte, a new flanker to 2018's Nomade . Nomade Thé d'Égypte follows Nomade Lumière d'Égypte , Nomade Jardin d'Égypte and Nomade Nuit d’Egypte ...",
+    "en": "Chloé has introduced Nomade Thé d'Égypte, a new flanker to 2018's Nomade . Nomade Thé d'Égypte follows Nomade Lumière d'Égypte , Nomade Jardin d'Égypte and Nomade Nuit d’Egypte ..."
+   }
+  },
+  {
+   "id": "n17fhabu",
+   "url": "https://nstperfume.com/2027/01/01/friday-scent-of-the-day-1-1-2/",
+   "source": "Now Smell This",
+   "publishedAt": "2027-01-01T16:28:57.000Z",
+   "original": "Friday scent of the day 1/1",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Friday scent of the day 1/1",
+    "en": "Friday scent of the day 1/1"
+   },
+   "summary": {
+    "ar": "Rabbit rabbit rabbit ! Adios, 2026! Welcome to January and welcome to 2027. It’s also the 8th day of Christmas and the last day of Kwanzaa. Plus, Public Domain Day , Euro Day and National Bloody Mary Day. Our community project for today: wear a perfume that will bring you good luck in 2027. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I'm hoping for a calm but happy year in what has become my traditional",
+    "en": "Rabbit rabbit rabbit ! Adios, 2026! Welcome to January and welcome to 2027. It’s also the 8th day of Christmas and the last day of Kwanzaa. Plus, Public Domain Day , Euro Day and National Bloody Mary Day. Our community project for today: wear a perfume that will bring you good luck in 2027. What fragrance did you pick? As always, do chime in with your scent of the day even if you’re not participating in the community project. I'm hoping for a calm but happy year in what has become my traditional"
+   }
+  },
+  {
+   "id": "nerb4zm",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1aThtLXFzOFdINkpSY3FoYWdocmxDUmpoLW80SlRjV2NpYlJMaElpNVVRcklPaTVpemM0UXJmYWdOVEdM?oc=5",
+   "source": "https://www.youlyou.com/",
+   "publishedAt": "2027-01-01T14:12:41.000Z",
+   "original": "أبرزها البخور والعطور.. استشاري مناعة يحذر من عادات منزلية تزيد الحساسية",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "أبرزها البخور والعطور.. استشاري مناعة يحذر من عادات منزلية تزيد الحساسية",
+    "en": "أبرزها البخور والعطور.. استشاري مناعة يحذر من عادات منزلية تزيد الحساسية"
+   },
+   "summary": {
+    "ar": "أبرزها البخور والعطور.. استشاري مناعة يحذر من عادات منزلية تزيد الحساسية",
+    "en": "أبرزها البخور والعطور.. استشاري مناعة يحذر من عادات منزلية تزيد الحساسية"
+   }
+  },
+  {
+   "id": "ni1m7f1",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90T2JjVGc4STluVVUwNnBONlpVMmllZllkY0U2TUhVak4tSW5WN3YtelVvWjR3TnByM0FWemt3YzZfRWQxamhqZmRQVWQxOGhXd3F4WA?oc=5",
+   "source": "Coveteur",
+   "publishedAt": "2027-01-01T14:00:00.000Z",
+   "original": "The Top 8 Fragrance Trends of 2027: Gourmand Riche, Gothic Greens & More",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Top 8 Fragrance Trends of 2027: Gourmand Riche, Gothic Greens & More",
+    "en": "The Top 8 Fragrance Trends of 2027: Gourmand Riche, Gothic Greens & More"
+   },
+   "summary": {
+    "ar": "The Top 8 Fragrance Trends of 2027: Gourmand Riche, Gothic Greens & More",
+    "en": "The Top 8 Fragrance Trends of 2027: Gourmand Riche, Gothic Greens & More"
+   }
+  },
+  {
+   "id": "nrh6yih",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2pBZ0hSWkZqcWlPNzZqMHlqcjNwMWZvSEUyek1RYlNYUURpSHREOGVqYVkyTEdPbEtLUS1VMngyMndVcnRFSkJIRlN1ak9zN3pKbDlDTkhfNTdUOXJHbnBsZ2ZOVFpDUXZPWldEVHo3YVN5OXd0Zm5MbllGNTNDSEtyaHREZzhqbVI1c0JlekprNXEyOGFONmtfWHpRMFpUQWdnbFJkTThxMmt4T2lfXy1SaEhqczZpX1lGRlMwV0NJQXFTMzRoOW5Ncw?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2027-01-01T13:38:05.000Z",
+   "original": "قدمت الكتيبة 162 البخور في نصب شهداء غاك ما التذكاري ونصب كام ران التذكاري للسجناء السياسيين.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قدمت الكتيبة 162 البخور في نصب شهداء غاك ما التذكاري ونصب كام ران التذكاري للسجناء السياسيين.",
+    "en": "قدمت الكتيبة 162 البخور في نصب شهداء غاك ما التذكاري ونصب كام ران التذكاري للسجناء السياسيين."
+   },
+   "summary": {
+    "ar": "قدمت الكتيبة 162 البخور في نصب شهداء غاك ما التذكاري ونصب كام ران التذكاري للسجناء السياسيين.",
+    "en": "قدمت الكتيبة 162 البخور في نصب شهداء غاك ما التذكاري ونصب كام ران التذكاري للسجناء السياسيين."
+   }
+  },
+  {
+   "id": "n10mnh08",
+   "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNTVBJOFhiWUt1OUdjeXVDbWlGS3dibzBGVmx6Zl9JOHBPODdlU19mU3hsa1VoUE1Hck51THNtRkpMZUtZQzRTXzNtbXRTOXZoSG9MbjZMM1ZkT3ZTUWdyUm8zbkJEenlwWHhCNldyZzJNSks3UmU1cXAxZHhDM1c0ZlJBVF9iaWVjT2VqQzhJV0RhWjd4RDB2VnBJT3NGaUdjVkV0aWY1SU54alJPSUNSZWV2cEtNaDFPNEdPc1p2TnhXSjYyN0F1eFN6cnZjNmMzVURDa21TTWhUeWQ5UXZLVmRNazF4ZDlFeDdUSi1ER09uM3kyb29iR1E4bmM4Zi1xVHBVZDBhZldHNXY5TEh2NVFOeTZVTG55c3lobHpaZXdkemZDekVMSDljakRiQzYzdk93c3FTa0NvTHdiSE40V0NreW5vRDZnTEVZU2J0dDBUQmNIU3V2dWFLTWZUVG5EVjRJc281QUk1ZU16Z3JlVTh3am0zSGZuUVFYU0Uta3lvTHN0S2V1d2k2MkVVTzYtV1B3bFVVZUFud0Z5bVhyU3FXS1RxNVdldDNoUGtzbEpnSnBFOFYyZzJEV3ZiQ3UwRERHVERjTGxpaDFKS3NXOGRYODI0Y0lqRDJhVlJTblNCOTVMWWpGdFNnSlRZWWRTSEVEV1ZwM0tuS3J6enMxcC1nVEtDU2ZZbHozdnhST2otU3FWZnpiSm5UbTAzR2xvZFJNd005ZFdLT2VRd3lyU1d2aWExek5jUHVzRUdkejRDUURXcGlMQ3VJYV8zRERqM19WUC1aV1BEamg1Mmk1SDJB?oc=5",
+   "source": "tefassil.mr",
+   "publishedAt": "2027-01-01T10:54:39.000Z",
+   "original": "رئيس الجمهورية يصدر قانونا يشدد عقوبات جرائم المخدرات إلى السجن المؤبد في حالة العودة",
+   "lang": "ar",
+   "category": "regulation",
+   "importance": 2,
+   "title": {
+    "ar": "رئيس الجمهورية يصدر قانونا يشدد عقوبات جرائم المخدرات إلى السجن المؤبد في حالة العودة",
+    "en": "رئيس الجمهورية يصدر قانونا يشدد عقوبات جرائم المخدرات إلى السجن المؤبد في حالة العودة"
+   },
+   "summary": {
+    "ar": "رئيس الجمهورية يصدر قانونا يشدد عقوبات جرائم المخدرات إلى السجن المؤبد في حالة العودة",
+    "en": "رئيس الجمهورية يصدر قانونا يشدد عقوبات جرائم المخدرات إلى السجن المؤبد في حالة العودة"
+   }
+  },
+  {
+   "id": "n1nrsokm",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSW5SZ2JHQ2ROTHJUWjE3cVFTcGdIQWZJVW1fdDhhQmVvakxLZ0JLVkp5UGM4MHh6QUVORTI2ZE9lblRMckg2YmJSZy1ydWZCdWZfV0lqX1pPTjlRTHdaUFBUYjRybDRiMzdQR1NkVUExNnpEczZUQmlBUndHbUMyZmZVMGRaX2NGSlZZaURFMDJnNkxIdGduUjZ2QlU3aWZYOWlrUWJpaGhsZUFuSkp5Wi1DTkpLV3hKOHc2THg2cURuazdHWERzX0FXY3l6enF3THBqXzJob3pNbHIyNk1aWmR3?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2027-01-01T10:28:07.000Z",
+   "original": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ.",
+    "en": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ."
+   },
+   "summary": {
+    "ar": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ.",
+    "en": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ."
+   }
+  },
   {
    "id": "nqnq09",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSnBYUDJ4TmhvQWc5dnlYbVZkSmY1RU13Z1Y1bmx3bUVyd2xfd0V0c2M1VDZMVkhKZ0pzbUtRVEpReU1aZ0JHaE5BbzlwcFlRMi05YU1UVV9OaTdOYU1wdk43ZGJoaEpIUFVuM1UzTVE5dXMxVmo2bGFqRzlGYmw4NWpwa0ZvYm5ncVNhcEsyNFFBR3pWbkVwWGtzckRvQl9fa2tySHhZdWs1aXNHUEtHLWRzNHRlRkNuTlljei1LMngtZjFWZHFpZGpCMmhhOG5DangyMC1aVFdkN242RDBYcDZWdw?oc=5",
@@ -95,6 +287,24 @@
    "summary": {
     "ar": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون.",
     "en": "قدم وفد من قيادة حرس الحدود البخور لإحياء ذكرى الشهداء الأبطال وقدم 250 هدية في لانغ سون."
+   }
+  },
+  {
+   "id": "nsbjsrc",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05X2dPREltZjlZOFFvN0hfOHpndThMUFBWZ21mcW5ENUtXOUU1VDlMVE9SdHQ5eFpMWlRod2o0RFN1VmticnJuQ2k1N0piZ1B1elJXS3piWkdGS3dOMlAtRU9hUjl5dnd2b3hlb3lvbFg?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2027-01-01T09:29:03.000Z",
+   "original": "قرية فوك تراش للبخور خلال موسم تيت.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "قرية فوك تراش للبخور خلال موسم تيت.",
+    "en": "قرية فوك تراش للبخور خلال موسم تيت."
+   },
+   "summary": {
+    "ar": "قرية فوك تراش للبخور خلال موسم تيت.",
+    "en": "قرية فوك تراش للبخور خلال موسم تيت."
    }
   },
   {
@@ -167,6 +377,24 @@
    "summary": {
     "ar": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal",
     "en": "Drake’s Fragrance Brand Lands 34-Show Candlelight Concert Deal"
+   }
+  },
+  {
+   "id": "n1m46eol",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWlRfdnN3ZFd0YWNUemttY2pLcWN5Y0hOTFpaZVFteVNVdWJxWWR5bWJTRDdtRXFMeUVCT0ZLRE1YQ2FhTE00d3dveUdMbUVuVkZYUmowbzlDZFd4SWpsSEctTmRpRU1JMWF3eWhOdlR6VjRJN2pOVHppUDhaS1lRRTFFRGpGVjVpWmZCS2VjZ0N6bUtIMjFKWGpIZHp6UXpRVGVhaGdhTnJaVjJvdkdBeGpaeHpFeEtwNjRWWGZhZ2h2U3JvNkhQLTdhb09ZeXI1bkNldW9DdVk4NUpNVTlN?oc=5",
+   "source": "IndexBox",
+   "publishedAt": "2027-01-01T02:01:22.000Z",
+   "original": "Woody Perfume Gift Set Market Outlook Points Higher Toward 2035 as Premium Storytelling Supports Gifting Demand - News and Statistics",
+   "lang": "en",
+   "category": "market",
+   "importance": 2,
+   "title": {
+    "ar": "Woody Perfume Gift Set Market Outlook Points Higher Toward 2035 as Premium Storytelling Supports Gifting Demand - News and Statistics",
+    "en": "Woody Perfume Gift Set Market Outlook Points Higher Toward 2035 as Premium Storytelling Supports Gifting Demand - News and Statistics"
+   },
+   "summary": {
+    "ar": "Woody Perfume Gift Set Market Outlook Points Higher Toward 2035 as Premium Storytelling Supports Gifting Demand - News and Statistics",
+    "en": "Woody Perfume Gift Set Market Outlook Points Higher Toward 2035 as Premium Storytelling Supports Gifting Demand - News and Statistics"
    }
   },
   {
@@ -350,24 +578,6 @@
    }
   },
   {
-   "id": "n1q6fuy6",
-   "url": "https://nstperfume.com/2026/12/31/thursday-scent-of-the-day-12-31-2/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-31T15:39:06.000Z",
-   "original": "Thursday scent of the day 12/31",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Thursday scent of the day 12/31",
-    "en": "Thursday scent of the day 12/31"
-   },
-   "summary": {
-    "ar": "It's Almost-Friday and New Year’s Eve aka Almost-2027 (stay safe!), plus the seventh day of Christmas and the sixth day of Kwanzaa. Birthdays: Henri Matisse , Elizabeth Arden , Simon Wiesenthal , Odetta , Donna Summer . What fragrance are you wearing? I’m wearing my usual New Year's Eve fragrance, Hermès Eau de Néroli Doré . Reminder: on 1/1, Rabbit rabbit rabbit ...",
-    "en": "It's Almost-Friday and New Year’s Eve aka Almost-2027 (stay safe!), plus the seventh day of Christmas and the sixth day of Kwanzaa. Birthdays: Henri Matisse , Elizabeth Arden , Simon Wiesenthal , Odetta , Donna Summer . What fragrance are you wearing? I’m wearing my usual New Year's Eve fragrance, Hermès Eau de Néroli Doré . Reminder: on 1/1, Rabbit rabbit rabbit ..."
-   }
-  },
-  {
    "id": "n15hipp8",
    "url": "https://www.premiumbeautynews.com/en/amcor-develops-pocket-sized,28763",
    "source": "Premium Beauty News",
@@ -419,204 +629,6 @@
    "summary": {
     "ar": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
     "en": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا"
-   }
-  },
-  {
-   "id": "n5n3er7",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbVZVYzNGb3BDQmhfQVpnbnJuLUxkYVlBdmdzdGozeTNCSDBPVFZqa3hpVkZXSzJkWXRrTnA3MU5heGtndXZTZlJ4UlpPZTJSVXVGOGZHa0tOYVhWRkpBTG9Jajh6S2dmWlIxV0VxVUllTGFzOWJlOHJOTFlVWHNXcXlRLTZRVUR0SlFaUlRRMHhMUDhoOVdkNUlTM0tjaW5GZF92cA?oc=5",
-   "source": "Luxus Magazine",
-   "publishedAt": "2026-12-31T13:46:00.000Z",
-   "original": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance",
-    "en": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance"
-   },
-   "summary": {
-    "ar": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance",
-    "en": "The little story of… Chanel No. 19: Gabrielle Chanel’s Final Fragrance"
-   }
-  },
-  {
-   "id": "n1bu26dv",
-   "url": "https://cafleurebon.com/the-best-fragrances-of-2026-hernando-ermano-and-olya-plus-part-3-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=the-best-fragrances-of-2026-hernando-ermano-and-olya-plus-part-3-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-30T21:15:57.000Z",
-   "original": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway",
-    "en": "The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway"
-   },
-   "summary": {
-    "ar": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "The Best Perfumes of 2026 showcase how perfumers bring fresh ideas and contemporary interpretations to familiar fragrance families The post The Best Fragrances of 2026 (Hernando, Ermano and Olya) + Part 3 giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nzj6a8i",
-   "url": "https://nstperfume.com/2026/12/30/armani-prive-mangue-carnal-new-perfume/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T16:27:23.000Z",
-   "original": "Armani Prive Mangue Carnal ~ new perfume",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Armani Prive Mangue Carnal ~ new perfume",
-    "en": "Armani Prive Mangue Carnal ~ new perfume"
-   },
-   "summary": {
-    "ar": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range...",
-    "en": "Giorgio Armani has introduced Mangue Carnal, the latest fragrance in the Terres Précieuses series in the Armani Privé fragrance range..."
-   }
-  },
-  {
-   "id": "nt3rji9",
-   "url": "https://nstperfume.com/2026/12/30/im-above-the-sky/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T15:02:10.000Z",
-   "original": "I’m above the sky",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "I’m above the sky",
-    "en": "I’m above the sky"
-   },
-   "summary": {
-    "ar": "Olivia Dean for Burberry Her Parfum.",
-    "en": "Olivia Dean for Burberry Her Parfum."
-   }
-  },
-  {
-   "id": "nazs23x",
-   "url": "https://nstperfume.com/2026/12/30/a-reflective-space-to-negotiate-our-relationship-with-smell/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-30T14:26:08.000Z",
-   "original": "A reflective space to negotiate our relationship with smell",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "A reflective space to negotiate our relationship with smell",
-    "en": "A reflective space to negotiate our relationship with smell"
-   },
-   "summary": {
-    "ar": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]",
-    "en": "One of Sniff’s greatest strengths is its cross-cultural methodology, which encourages us to look critically at our own responses to the smells around us, challenging the misconception that our smell preferences are innate. For example, Tullett explores the significance of yak butter to Tibetan culture, which fragranced Tibetan temples, homes, and bodies in a ‘penetrating […]"
-   }
-  },
-  {
-   "id": "n18npngx",
-   "url": "https://cafleurebon.com/darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=darren-alan-perfumes-winter-apothika-review-darren-2026-plus-midwinter-giveaway",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-29T21:14:37.000Z",
-   "original": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway",
-    "en": "Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway"
-   },
-   "summary": {
-    "ar": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Darren Alan Perfumes Winter Apothika is original and soothing chasing away the winter doldrums: gentle, compelling, and comforting. The post Darren Alan Perfumes Winter Apothika Review (Darren Alan) 2026 + Midwinter Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1omokem",
-   "url": "https://nstperfume.com/2026/12/29/chanel-aubazine-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-29T19:27:51.000Z",
-   "original": "Chanel Aubazine ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Chanel Aubazine ~ new fragrance",
-    "en": "Chanel Aubazine ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Chanel will launch Aubazine, a new addition to the Les Exclusifs collection. Aubazine is named for the French village where Coco Chanel spent part of her childhood (and learned to sew) in the Aubazine Abbey orphanage. The last in the Les Exclusifs series was 2024's Comète ...",
-    "en": "Chanel will launch Aubazine, a new addition to the Les Exclusifs collection. Aubazine is named for the French village where Coco Chanel spent part of her childhood (and learned to sew) in the Aubazine Abbey orphanage. The last in the Les Exclusifs series was 2024's Comète ..."
-   }
-  },
-  {
-   "id": "n1ipdwbv",
-   "url": "https://cafleurebon.com/top-10-fragrances-of-2026-nicoleta-oli-and-sandi-plus-part-2-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-fragrances-of-2026-nicoleta-oli-and-sandi-plus-part-2-giveaways",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-28T21:03:45.000Z",
-   "original": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways",
-    "en": "Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways"
-   },
-   "summary": {
-    "ar": "The Top 10 Perfumes of 2026 highlight the fragrances that stood out this year, from independent creations to memorable niche releases The post Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "The Top 10 Perfumes of 2026 highlight the fragrances that stood out this year, from independent creations to memorable niche releases The post Top 10 Fragrances of 2026 (Nicoleta, Oli and Sandi) + Part 2 Giveaways appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1lyz0f1",
-   "url": "https://cafleurebon.com/aedes-de-venustas-la-selection-collection-de-parfums-winner/?utm_source=rss&utm_medium=rss&utm_campaign=aedes-de-venustas-la-selection-collection-de-parfums-winner",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-27T20:47:12.000Z",
-   "original": "Aedes de Venustas La Sélection Collection de Parfums Winner",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Aedes de Venustas La Sélection Collection de Parfums Winner",
-    "en": "Aedes de Venustas La Sélection Collection de Parfums Winner"
-   },
-   "summary": {
-    "ar": "Aedes de Venustas La Sélection Collection de Parfums is a set of fourteen Eau de Parfum sprays that reveals a distinct facet of the house. The post Aedes de Venustas La Sélection Collection de Parfums Winner appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Aedes de Venustas La Sélection Collection de Parfums is a set of fourteen Eau de Parfum sprays that reveals a distinct facet of the house. The post Aedes de Venustas La Sélection Collection de Parfums Winner appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1pg2zwm",
-   "url": "https://cafleurebon.com/top-ten-fragrances-of-2026-michelyn-ida-and-j-wearescentient-plus-part-1-giveaways/?utm_source=rss&utm_medium=rss&utm_campaign=top-ten-fragrances-of-2026-michelyn-ida-and-j-wearescentient-plus-part-1-giveaways",
-   "source": "CaFleureBon",
-   "publishedAt": "2026-12-26T21:11:40.000Z",
-   "original": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways",
-    "en": "Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways"
-   },
-   "summary": {
-    "ar": "Discover the Top Ten Fragrances of 2026, selected for originality, olfactive storytelling, and distinction in niche and artisan perfumery. The post Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways appeared first on ÇaFleureBon Perfume Blog .",
-    "en": "Discover the Top Ten Fragrances of 2026, selected for originality, olfactive storytelling, and distinction in niche and artisan perfumery. The post Top Ten Fragrances of 2026 (Michelyn, Ida and J Wearescentient) + Part 1 Giveaways appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "n1yundq9",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdUd0YzE2ZG1pTXFuSmt3cDJrZC1TZ1JuemNCc1NQMDV0djhsNUdYMXV2QWpZRVRiTTlFRkdLdHk0ekl2V2VDejVscHM3WF8xVVBNcVJkVDF6TGprYUc2NXlxSXVGcXRFOGZzVWpmVm93QkVURUxDUThGSHo1SDY4cXUwU1VQZHZzNFljRS1Sd0xMRnYtdUxfb1NxTzVGZ2hoWUJnNzRpekpYN3JRZVg1Mk1GVUZnemFreU5qeFh2dXFsY2RTWUxsZkdZcC1MbjlZcERXMkZwQVBFS0xTMThUYmE2NGpINFppNGU5OW9adTN0NTlJblE1Ug?oc=5",
-   "source": "Biba Magazine",
-   "publishedAt": "2026-12-31T10:00:09.000Z",
-   "original": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027",
-   "lang": "fr",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027",
-    "en": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027"
-   },
-   "summary": {
-    "ar": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027",
-    "en": "Si vous aimez les parfums qui sentent le propre, cette nouvelle tendance olfactive devrait vous séduire en 2027"
    }
   }
  ]
