@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T07:02:14.684Z",
+ "updatedAt": "2027-01-02T15:48:35.239Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2027-01-02T07:01:40.969Z",
+  "at": "2027-01-02T15:47:54.979Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -40,7 +40,7 @@
   "rate": 12.7807,
   "prices": {
    "count": 1063,
-   "min": 505,
+   "min": 500,
    "median": 2695,
    "max": 7760,
    "top": [
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 33742
+  "durationMs": 40282
  },
  "items": [
   {
