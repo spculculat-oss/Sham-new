@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T21:40:18.422Z",
- "nextUpdateAt": "2027-01-02T09:40:18.422Z",
+ "updatedAt": "2027-01-02T10:12:35.805Z",
+ "nextUpdateAt": "2027-01-02T22:12:35.805Z",
  "intervalHours": 12,
  "editor": "feeds",
  "digest": {
@@ -10,16 +10,32 @@
  },
  "sources": [
   {
-   "name": "Now Smell This",
-   "count": 6
-  },
-  {
    "name": "Vietnam.vn",
    "count": 5
   },
   {
-   "name": "IndexBox",
+   "name": "Now Smell This",
+   "count": 4
+  },
+  {
+   "name": "https://www.youlyou.com/",
    "count": 2
+  },
+  {
+   "name": "CaFleureBon",
+   "count": 2
+  },
+  {
+   "name": "Belfast Telegraph",
+   "count": 1
+  },
+  {
+   "name": "DD News",
+   "count": 1
+  },
+  {
+   "name": "THISDAYLIVE",
+   "count": 1
   },
   {
    "name": "صحيفة شفق الإلكترونية",
@@ -30,15 +46,23 @@
    "count": 1
   },
   {
-   "name": "https://www.youlyou.com/",
-   "count": 1
-  },
-  {
    "name": "Coveteur",
    "count": 1
   },
   {
+   "name": "Steady",
+   "count": 1
+  },
+  {
+   "name": "yespress.io",
+   "count": 1
+  },
+  {
    "name": "tefassil.mr",
+   "count": 1
+  },
+  {
+   "name": "صحيفة المرصد",
    "count": 1
   },
   {
@@ -58,44 +82,150 @@
    "count": 1
   },
   {
+   "name": "IndexBox",
+   "count": 1
+  },
+  {
    "name": "stupidDOPE",
    "count": 1
   },
   {
    "name": "EUPHORIA. Magazine",
    "count": 1
-  },
-  {
-   "name": "CaFleureBon",
-   "count": 1
-  },
-  {
-   "name": "Réalités Magazine",
-   "count": 1
-  },
-  {
-   "name": "Esquire",
-   "count": 1
-  },
-  {
-   "name": "Premium Beauty News",
-   "count": 1
-  },
-  {
-   "name": "TRBusiness",
-   "count": 1
-  },
-  {
-   "name": "صحيفة المرصد",
-   "count": 1
   }
  ],
  "items": [
   {
+   "id": "nvzvpti",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRpVzg4VjhQSXR3T29yellKME1NeThySm14azNKenU3cllKNFRHdzc1Z0cwZmJTSUMxbXRuZzJ3aWhNMlYzbzFQVEdUZWp4NWM2V3V1QlRqbGFPWTYzdFlfME5yNGZ0M0N1LVZFUThnYUItalFiSmMwTTI3Zm9vdzQ0bzNDQWxtM1hrU1RqbWJwcERnbEozMjVIdG81dmZ1SmdvTzRaaUdJRFVVMFZ5eFNXcWpjNzR2S1F4aU5ua25hLWduWG1n?oc=5",
+   "source": "Belfast Telegraph",
+   "publishedAt": "2027-01-02T08:00:00.000Z",
+   "original": "Scents and scents-ability: The best new fragrances tested",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Scents and scents-ability: The best new fragrances tested",
+    "en": "Scents and scents-ability: The best new fragrances tested"
+   },
+   "summary": {
+    "ar": "Scents and scents-ability: The best new fragrances tested",
+    "en": "Scents and scents-ability: The best new fragrances tested"
+   }
+  },
+  {
+   "id": "n1qafnih",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXp1WGdxR0E5LXZTbllEZ25mZVlDQk42OVdEQVlmVXFITEtqa2toNExxY1ZwNlZ6RFo0cFFpcWVTczZ0U205SkxuM1Jxay1OdnBtMG5pcHhTell3U2ZhZmtZNzlDcU9LOWtoS3dNd09IUnZZbFJHZjFVV0hzQmJlWXlTYnJxeW5RZ05tWXFSRy1lUVViMndDSWctbE1kVWlyYnpfX3lMMVJHWk00cm9vZlkzdDlROUFpWmR3ektuRVc2dTA?oc=5",
+   "source": "DD News",
+   "publishedAt": "2027-01-02T04:47:34.000Z",
+   "original": "Northeast holds key to India’s agarwood export push as government unveils roadmap for global markets",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "Northeast holds key to India’s agarwood export push as government unveils roadmap for global markets",
+    "en": "Northeast holds key to India’s agarwood export push as government unveils roadmap for global markets"
+   },
+   "summary": {
+    "ar": "Northeast holds key to India’s agarwood export push as government unveils roadmap for global markets",
+    "en": "Northeast holds key to India’s agarwood export push as government unveils roadmap for global markets"
+   }
+  },
+  {
+   "id": "nwacew4",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDZKaVVteWc5dzB6V1NJa1VHYVYwOWh6UFlOUmhtdTBoeVpVYVowb0NCWGhnYWcxRVdmYzF5TkRxa1ZucDZLNUNtMm9pY1hCSE9WY1k1cFJUbG4zelhIdjRnN2Nrb3ZDZG5iNi0zeFo1SmRqZkR1QndGMC1NdGR1WE5n?oc=5",
+   "source": "Vietnam.vn",
+   "publishedAt": "2027-01-02T03:16:14.000Z",
+   "original": "تقديم البخور والزهور تخليداً لذكرى الإمبراطور كوانغ ترونغ.",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "تقديم البخور والزهور تخليداً لذكرى الإمبراطور كوانغ ترونغ.",
+    "en": "تقديم البخور والزهور تخليداً لذكرى الإمبراطور كوانغ ترونغ."
+   },
+   "summary": {
+    "ar": "تقديم البخور والزهور تخليداً لذكرى الإمبراطور كوانغ ترونغ.",
+    "en": "تقديم البخور والزهور تخليداً لذكرى الإمبراطور كوانغ ترونغ."
+   }
+  },
+  {
+   "id": "nhr7o8i",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9kWUl3aGxJMHRZWG1rbEZGX0ZmLXduVEhUc2kxTXY4OWQ0NHhhdm85b3hUSHl0YVQtS0o5Q0lXaC0wS3lH?oc=5",
+   "source": "https://www.youlyou.com/",
+   "publishedAt": "2027-01-02T03:00:00.000Z",
+   "original": "فانيليا وإسبريسو وكراميل المملح.. عطور 2027 خارج التوقعات",
+   "lang": "ar",
+   "category": "ingredients",
+   "importance": 2,
+   "title": {
+    "ar": "فانيليا وإسبريسو وكراميل المملح.. عطور 2027 خارج التوقعات",
+    "en": "فانيليا وإسبريسو وكراميل المملح.. عطور 2027 خارج التوقعات"
+   },
+   "summary": {
+    "ar": "فانيليا وإسبريسو وكراميل المملح.. عطور 2027 خارج التوقعات",
+    "en": "فانيليا وإسبريسو وكراميل المملح.. عطور 2027 خارج التوقعات"
+   }
+  },
+  {
+   "id": "nywpcov",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFQxSXBQRVhxZkFkOU9Yc3JyaGpLZVd6djNPWTdpZFlVbWtwakUwQi1qbmxNQ245WGxqUlpXc25Xek1LeFhGakE1TlhUTXd4SEFsNEdyWkg5a3RseVg1b3B2SXRZUTNVM1EwZmp3NXVzejlJU2FMNnRLakFWOE8wLWJTZEQ2MkhwVHNZNUV6V0k0Ql92Qjl5alhLSlJleG1FallrZXVEcGdTMnNEX1Q4?oc=5",
+   "source": "THISDAYLIVE",
+   "publishedAt": "2027-01-02T01:23:26.000Z",
+   "original": "ALPAC London Launches Lagos-Inspired Fragrances, Targets Premium Market",
+   "lang": "en",
+   "category": "launch",
+   "importance": 2,
+   "title": {
+    "ar": "ALPAC London Launches Lagos-Inspired Fragrances, Targets Premium Market",
+    "en": "ALPAC London Launches Lagos-Inspired Fragrances, Targets Premium Market"
+   },
+   "summary": {
+    "ar": "ALPAC London Launches Lagos-Inspired Fragrances, Targets Premium Market",
+    "en": "ALPAC London Launches Lagos-Inspired Fragrances, Targets Premium Market"
+   }
+  },
+  {
+   "id": "ny902th",
+   "url": "https://nstperfume.com/2027/01/01/the-daily-lemming-1991/",
+   "source": "Now Smell This",
+   "publishedAt": "2027-01-01T22:09:25.000Z",
+   "original": "The daily lemming",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The daily lemming",
+    "en": "The daily lemming"
+   },
+   "summary": {
+    "ar": "A (splurge) lemming for fans of Misfit Arquiste: the limited edition products from Laundry Sauce. Shown are the \"luxury scented\" dryer sheets, currently $19.98 for a box of 69 (and yes, that is how I display my dryer sheets too).",
+    "en": "A (splurge) lemming for fans of Misfit Arquiste: the limited edition products from Laundry Sauce. Shown are the \"luxury scented\" dryer sheets, currently $19.98 for a box of 69 (and yes, that is how I display my dryer sheets too)."
+   }
+  },
+  {
+   "id": "n53ho36",
+   "url": "https://cafleurebon.com/fleurit-parfums-gateau-des-anges-and-discovery-set-winner/?utm_source=rss&utm_medium=rss&utm_campaign=fleurit-parfums-gateau-des-anges-and-discovery-set-winner",
+   "source": "CaFleureBon",
+   "publishedAt": "2027-01-01T21:47:42.000Z",
+   "original": "Fleurit Parfums GÂTEAU DES ANGES and Discovery Set Winner",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "Fleurit Parfums GÂTEAU DES ANGES and Discovery Set Winner",
+    "en": "Fleurit Parfums GÂTEAU DES ANGES and Discovery Set Winner"
+   },
+   "summary": {
+    "ar": "Fleurit Parfums GÂTEAU DES ANGES is one of the brand’s best sellers, composed in France and blended and bottled in Los Angeles. The post Fleurit Parfums GÂTEAU DES ANGES and Discovery Set Winner appeared first on ÇaFleureBon Perfume Blog .",
+    "en": "Fleurit Parfums GÂTEAU DES ANGES is one of the brand’s best sellers, composed in France and blended and bottled in Los Angeles. The post Fleurit Parfums GÂTEAU DES ANGES and Discovery Set Winner appeared first on ÇaFleureBon Perfume Blog ."
+   }
+  },
+  {
    "id": "n1va808b",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TQ2FDWXc1cllkb2d2ak1MQldhNGpXT0NtUG5FM0NuaDNhZ0wxTnV5a0dtdDZMdmY4Y1lzbk9WajFnbE81TWc?oc=5",
    "source": "صحيفة شفق الإلكترونية",
-   "publishedAt": "2027-01-01T20:11:52.000Z",
+   "publishedAt": "2027-01-01T20:46:26.000Z",
    "original": "صلاح الشطي يفتتح النسخة الثانية عشرة من معرض العطور عبر العصور بالرياض.. وجهة تجمع أصالة العود وفخامة العطور..",
    "lang": "ar",
    "category": "events",
@@ -236,6 +366,42 @@
    }
   },
   {
+   "id": "n1kridl",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hcy1NY3ZyLWhnUHZobW9lZEwwbkw0dk15dmxaUFd1ZXVlZS04VTlaZDR4WnE4S1dENENXa0hCZWJURDM5c0hCZ190T1RhVmJ4Q1p5c0tlaFJrLUtuMVhaTWkxQ21wNy04M2R4N1p0bjNfVnRMek8tcEZLbEI?oc=5",
+   "source": "Steady",
+   "publishedAt": "2027-01-01T13:28:50.000Z",
+   "original": "[NEW] Intense Oud Coupon Code ⟦ADYANTADYANT⟧ – Save 40% Instantly at Checkout",
+   "lang": "en",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "[NEW] Intense Oud Coupon Code ⟦ADYANTADYANT⟧ – Save 40% Instantly at Checkout",
+    "en": "[NEW] Intense Oud Coupon Code ⟦ADYANTADYANT⟧ – Save 40% Instantly at Checkout"
+   },
+   "summary": {
+    "ar": "[NEW] Intense Oud Coupon Code ⟦ADYANTADYANT⟧ – Save 40% Instantly at Checkout",
+    "en": "[NEW] Intense Oud Coupon Code ⟦ADYANTADYANT⟧ – Save 40% Instantly at Checkout"
+   }
+  },
+  {
+   "id": "nggpv60",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8teXZmYVdkSVYyYWVTZHRuQkVLYzJmXzN5YUNJR3lNOXhQNU1LYnhPa01fUEZ1UU1Mb0ZJTVVDSmtHUHJTZXh1RDdaNDJIOXF3?oc=5",
+   "source": "yespress.io",
+   "publishedAt": "2027-01-01T12:45:05.000Z",
+   "original": "The Fragrance Group - Luxury fragrance developer",
+   "lang": "en",
+   "category": "industry",
+   "importance": 2,
+   "title": {
+    "ar": "The Fragrance Group - Luxury fragrance developer",
+    "en": "The Fragrance Group - Luxury fragrance developer"
+   },
+   "summary": {
+    "ar": "The Fragrance Group - Luxury fragrance developer",
+    "en": "The Fragrance Group - Luxury fragrance developer"
+   }
+  },
+  {
    "id": "n10mnh08",
    "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNTVBJOFhiWUt1OUdjeXVDbWlGS3dibzBGVmx6Zl9JOHBPODdlU19mU3hsa1VoUE1Hck51THNtRkpMZUtZQzRTXzNtbXRTOXZoSG9MbjZMM1ZkT3ZTUWdyUm8zbkJEenlwWHhCNldyZzJNSks3UmU1cXAxZHhDM1c0ZlJBVF9iaWVjT2VqQzhJV0RhWjd4RDB2VnBJT3NGaUdjVkV0aWY1SU54alJPSUNSZWV2cEtNaDFPNEdPc1p2TnhXSjYyN0F1eFN6cnZjNmMzVURDa21TTWhUeWQ5UXZLVmRNazF4ZDlFeDdUSi1ER09uM3kyb29iR1E4bmM4Zi1xVHBVZDBhZldHNXY5TEh2NVFOeTZVTG55c3lobHpaZXdkemZDekVMSDljakRiQzYzdk93c3FTa0NvTHdiSE40V0NreW5vRDZnTEVZU2J0dDBUQmNIU3V2dWFLTWZUVG5EVjRJc281QUk1ZU16Z3JlVTh3am0zSGZuUVFYU0Uta3lvTHN0S2V1d2k2MkVVTzYtV1B3bFVVZUFud0Z5bVhyU3FXS1RxNVdldDNoUGtzbEpnSnBFOFYyZzJEV3ZiQ3UwRERHVERjTGxpaDFKS3NXOGRYODI0Y0lqRDJhVlJTblNCOTVMWWpGdFNnSlRZWWRTSEVEV1ZwM0tuS3J6enMxcC1nVEtDU2ZZbHozdnhST2otU3FWZnpiSm5UbTAzR2xvZFJNd005ZFdLT2VRd3lyU1d2aWExek5jUHVzRUdkejRDUURXcGlMQ3VJYV8zRERqM19WUC1aV1BEamg1Mmk1SDJB?oc=5",
    "source": "tefassil.mr",
@@ -269,6 +435,24 @@
    "summary": {
     "ar": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ.",
     "en": "قام رئيس لجنة التفتيش المركزية تران سي ثانه بتقديم البخور إحياءً لذكرى الرئيس هو تشي منه والأمين العام لي هونغ فونغ."
+   }
+  },
+  {
+   "id": "n1qpeomu",
+   "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxNWnVCb1dSc09LNy1MMzR1R0RORGk3MktlU0lkMGlvQlBiY2RMX2c3TlJ5aUgyWGlHc1NrQ0lnRW41a19RdnZQR01OYzFtYlFZdmo2N1BId1hTUmZmZzRJbnBGbFdoZFNzX2pCc3cwN1VvcVVtTTdDYWFvQVlxdjNpNFVtY0xJaG9aa0puYzRLS3JJLXJ6d1JCX1NXeVZjWmJCOWptbTRzVDUteFhFUzFaTWdkMFpoNm9YTkE3aFZGc3VocE0xZzEtNUZuSUk5MVZYWThNeWphTjN5UnRrTzBnN1ltcnZKNXNGTU5nRm5KcllfNVg0cTRYRXd3eWh4cTRqZ0ZvcG9pcjliTC1KZkFPLWNiUDJDSWswQ2dZX1A0WElrcmVrYW0xZDlQcm5MbEdHQV9jZS1oQUVPUnJfZWY3SEpUT3dCMC1ndWpGYlRjbUVIMFBOQ0NqcVp6NGtlT2NMYTNCR2VWdW8zOXlTV1QtQTBjTXVOYkdRdVBBdmNXRGRXRGhWM0xaNE9yYkdLNjFROGlucUFaQlMyZGV1TlBGUWl2eFhVS2JRM2ZpZnVNSUR2Y3BrWjQySk4zNFhsYmg0SzZhUjJNeWcwaVZtUUNjdnYxNjRRZzdnY3YtazhVTVQyckp5T3NHRndLXzRGZ01ZMzBKVWoyUzY0UkliQ3V1M0NYVG4wM1ZXcTU3c2Z1TlNZWTFJZElSUkZZdE5QQjFQdXhaMEV5akZhR2J0Nl9CMUZjYlNXOExfYTg2UkFfZGtyaGt1WXdlbjViUGM0ZXB4V1drZEZBbkxjc2VybGZwdFRxZFItdEZmVlpxMm1VT1BFOHdvakpaZ0lQakJCSnFyamM5bGwxTmYtWlVkUF9ObHlyNlFRTks4SVBLYTh3RXU0QkNjaGVidEpHbw?oc=5",
+   "source": "صحيفة المرصد",
+   "publishedAt": "2027-01-01T10:20:02.000Z",
+   "original": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر",
+   "lang": "ar",
+   "category": "culture",
+   "importance": 2,
+   "title": {
+    "ar": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر",
+    "en": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر"
+   },
+   "summary": {
+    "ar": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر",
+    "en": "بالفيديو.. الإعلامي إبراهيم الفريان يتفاعل مع الطرب وعزف العود في صالون نجيب محفوظ بمصر"
    }
   },
   {
@@ -434,24 +618,6 @@
    }
   },
   {
-   "id": "npdmvts",
-   "url": "https://nstperfume.com/2026/12/31/the-daily-lemming-1990/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-31T20:33:18.000Z",
-   "original": "The daily lemming",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The daily lemming",
-    "en": "The daily lemming"
-   },
-   "summary": {
-    "ar": "From d'Annam, a Vietnamese Coffee Egg Candle: \"...honors Vietnam's delightful brew, crafted from dark-roasted Robusta beans, which exude a bold, caramel-chocolate richness and a pronounced bitterness that harmonizes exquisitely with creamy condensed milk\", $65 at Ministry of Scent, where the 190g refill is $35.",
-    "en": "From d'Annam, a Vietnamese Coffee Egg Candle: \"...honors Vietnam's delightful brew, crafted from dark-roasted Robusta beans, which exude a bold, caramel-chocolate richness and a pronounced bitterness that harmonizes exquisitely with creamy condensed milk\", $65 at Ministry of Scent, where the 190g refill is $35."
-   }
-  },
-  {
    "id": "n1xujt0e",
    "url": "https://cafleurebon.com/dissident-parfums-umbra-veris-alexandre-makhloufi-and-headspace-santal-julian-rasquient-perfumes-plus-perfumes-for-new-years-eve-giveaway/?utm_source=rss&utm_medium=rss&utm_campaign=dissident-parfums-umbra-veris-alexandre-makhloufi-and-headspace-santal-julian-rasquient-perfumes-plus-perfumes-for-new-years-eve-giveaway",
    "source": "CaFleureBon",
@@ -467,168 +633,6 @@
    "summary": {
     "ar": "Headspace Santal by Julien Rasquinet and Dissident Parfums Umbra Veris by Alexandre Makhloufi are two perfumes to ring in the New Year The post Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway appeared first on ÇaFleureBon Perfume Blog .",
     "en": "Headspace Santal by Julien Rasquinet and Dissident Parfums Umbra Veris by Alexandre Makhloufi are two perfumes to ring in the New Year The post Dissident Parfums Umbra Veris (Alexandre Makhloufi) and Headspace Santal (Julian Rasquient) + Perfumes for New Year’s Eve Giveaway appeared first on ÇaFleureBon Perfume Blog ."
-   }
-  },
-  {
-   "id": "nfkhwht",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0NLc3F5WXRMdk13VW10QU5GTlFuMWNzd20wRUFXWE12cE5BQVhFZE11X1VkR2l2SUJwdXAxUnJjUlB2Z054S2ZYcXBQMmdINGhWN19oTUpSQnVHYlZlaWI5a21SMWprTmROZGc0SnBEVWtad3B1THp3LWZ6Z0RrckhRcjBDU0J4?oc=5",
-   "source": "Vietnam.vn",
-   "publishedAt": "2026-12-31T20:02:15.000Z",
-   "original": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ.",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ.",
-    "en": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ."
-   },
-   "summary": {
-    "ar": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ.",
-    "en": "رحلة العودة إلى جذور مفتشية مقاطعة فينه لونغ."
-   }
-  },
-  {
-   "id": "n17wdiqd",
-   "url": "https://nstperfume.com/2026/12/31/ralph-lauren-ralphs-club-new-york-absolu-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-31T19:58:45.000Z",
-   "original": "Ralph Lauren Ralph’s Club New York Absolu ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Ralph Lauren Ralph’s Club New York Absolu ~ new fragrance",
-    "en": "Ralph Lauren Ralph’s Club New York Absolu ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Ralph Lauren has launched Ralph's Club New York Absolu, a new fragrance for men. Ralph's Club New York Absolu is a flanker to 2025's Ralph's Club New York , which was a flanker to 2021's Ralph Club ...",
-    "en": "Ralph Lauren has launched Ralph's Club New York Absolu, a new fragrance for men. Ralph's Club New York Absolu is a flanker to 2025's Ralph's Club New York , which was a flanker to 2021's Ralph Club ..."
-   }
-  },
-  {
-   "id": "njb1jcz",
-   "url": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxPVnFnd0gyODF3Yl9wd3k0QlhXUVZrY1ZUc1RBczVoTTR2c01kTnJnX0hVbkZMOGtOcWJ5SzhmZFM2d0t6ZTVnVFFCbXA5RWJTWjhydDZYTnpzcG4tN1BxYmpITjJsYWRweUNyT1JhdUtsYURacXA4SVFsR01tY21SZ2doUDFMaERFQlZXNWtkU0VBekxzajdWYmRxZDV0Yk0yNmxkODREcDI1LWNvei1TdS04TURuVVZEMUpVeE45YW9JWjRJLXEzbGp2YUVfZDlwa0xnSUY3Ukk0UHRaUjVRblA5T3IxRlB4MUVtdjBYV0NHQ2tOT0pPQVZENGVxU2hhczBJNlF2ZXd2YUxuUlJ6aUR6LW04WGg2UzJVVWJzX0JjbkJuRnNwdENWOF9nc1RDblppc3pHNElsclBmNlRyMndSbGMyNGQxZXFXam1sbF90N2w2MUFya2tVV0h6YmVHOVNYZ0paSHNCalpoM3VXcHQycjF0dXhVVlJVcG5sMVFYNGQ4bFpib1gwUDg3VTY2SmpkVC1veUwtbFJTNU1xS2pXT0I4ZF9nVlh5ZUZUX3hNYjJuS2x4dTZfTF9KRWZ1R2V2SEhnLTVHQ0xsajJvS0RsZGhPY1k0XzdIM0NtcVFuU3ZHcTVaQXI1OTBOUlhLbU1TeWhKWmVUS0swb3VqRFVCckZ0NUczbWtvOF9BWnpzWlVTa1Y3UHQxLTk1dzliZ3RfV1FFUy1KQlhkYzE1YjhFY3hfYnkzSFc4bGdUbm5rZnhSTHFzcm1UOEt4ck53OTZqblpoT3UxQ1NXcWFxOXA5YW11bnpDUTJ3NUlwbUUwUktPalpPc1JNMWJBTEJtX0Rvcng4UFhqemw5M2p1QUVBakszRWdDZmpCX044OHZ4QklFT3R3U2tndWRDbVdCeXhkSjVyckhXa0tXUDlmTVoxaGZBZFk0dmZydTN0TDF5X25NbFo0?oc=5",
-   "source": "Réalités Magazine",
-   "publishedAt": "2026-12-31T18:53:12.000Z",
-   "original": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة",
-    "en": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة"
-   },
-   "summary": {
-    "ar": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة",
-    "en": "الفنان الفلسطيني وسام جُبران : أطمح إلى أن يكون “مجتمع العود” عالميا… وثلاثي جبران في حالة بحث مستمرة"
-   }
-  },
-  {
-   "id": "nruo6cr",
-   "url": "https://nstperfume.com/2026/12/31/jo-malone-myrrh-oud-new-fragrance/",
-   "source": "Now Smell This",
-   "publishedAt": "2026-12-31T17:48:47.000Z",
-   "original": "Jo Malone Myrrh & Oud ~ new fragrance",
-   "lang": "en",
-   "category": "launch",
-   "importance": 2,
-   "title": {
-    "ar": "Jo Malone Myrrh & Oud ~ new fragrance",
-    "en": "Jo Malone Myrrh & Oud ~ new fragrance"
-   },
-   "summary": {
-    "ar": "Jo Malone has launched Myrrh & Oud, a new unisex fragrance in the Cologne Intense Collection. (And see also: 2017's Myrrh & Tonka ...)",
-    "en": "Jo Malone has launched Myrrh & Oud, a new unisex fragrance in the Cologne Intense Collection. (And see also: 2017's Myrrh & Tonka ...)"
-   }
-  },
-  {
-   "id": "nx5z83x",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW1LbzRNLTZOZGV0RUsyVmpBbE9tYUlld255MlFwREJqVzdIUmdrc3JNRmw3bk1XWEhlcnFOcDlsSlNVd1lQaEVsaTNuT2JYaEZHb19ZR2p4eFdQWW0xZFBGb3luMjU2bXJLZFI2aG5JbE1EUnFaYnRLWGl4MkpOWFk4akxUYi1nMDdPc2R3?oc=5",
-   "source": "Esquire",
-   "publishedAt": "2026-12-31T16:19:01.000Z",
-   "original": "The 8 Best Colognes That Were Released in December",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "The 8 Best Colognes That Were Released in December",
-    "en": "The 8 Best Colognes That Were Released in December"
-   },
-   "summary": {
-    "ar": "The 8 Best Colognes That Were Released in December",
-    "en": "The 8 Best Colognes That Were Released in December"
-   }
-  },
-  {
-   "id": "n1wu29o8",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0Y3cmYxQUUxeE41Z19zMDkxUHhDNEFtclpTMFV0eU1SZWdvUHBFMWlybS03U2w3U1JvalFYeVBGNWhrbDRCWnBOWm9ZSHUzTmt5M3Q3aEprYVhmVFhVQVcxZjVoaGg3N2RmTk9mUDlNNTk1YUxQYWpjQTJDRlp3b0N1c3RwREtYdmxBb3lNWkliRmdTbGFtdncxTTg5RlJ2cEd5VUZxQUN0VDhxZzJva19Jbw?oc=5",
-   "source": "IndexBox",
-   "publishedAt": "2026-12-31T16:06:19.000Z",
-   "original": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035",
-   "lang": "en",
-   "category": "market",
-   "importance": 2,
-   "title": {
-    "ar": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035",
-    "en": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035"
-   },
-   "summary": {
-    "ar": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035",
-    "en": "Fragrance Free Mouthwash Market Wellness Routines Broaden Daily Demand Through 2035"
-   }
-  },
-  {
-   "id": "n15hipp8",
-   "url": "https://www.premiumbeautynews.com/en/amcor-develops-pocket-sized,28763",
-   "source": "Premium Beauty News",
-   "publishedAt": "2026-12-31T14:34:27.000Z",
-   "original": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki",
-    "en": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki"
-   },
-   "summary": {
-    "ar": "The manufacturer of packaging solutions has developed a compact, easy-to-use spray dispenser for Pocki, a Slovakian start-up specialising in moisturising hand sanitisers. The innovation combines portability and controlled dispensing to support the brand's positioning as an everyday lifestyle accessory. The project builds on Amcor's expertise in airless and lotion pump technologies. Founded in 2020 by Slovakian company Sanitizer, Pocki offers a range of fragranced moisturising hand... - Industry ",
-    "en": "The manufacturer of packaging solutions has developed a compact, easy-to-use spray dispenser for Pocki, a Slovakian start-up specialising in moisturising hand sanitisers. The innovation combines portability and controlled dispensing to support the brand's positioning as an everyday lifestyle accessory. The project builds on Amcor's expertise in airless and lotion pump technologies. Founded in 2020 by Slovakian company Sanitizer, Pocki offers a range of fragranced moisturising hand... - Industry "
-   }
-  },
-  {
-   "id": "nnb9phq",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWtBQlpQdFhPQmhMY1FpLWgtVDNteVN6SmM1S1J1Z1FkZEQzc3FXdGtCNmEyZGpxVnFmZmhKbFVQbmxaQ25aNmk0Qkt3WXA0dVB0Y00tWl9LYW5jT09WaEl0OVRSZFJJM29sSWo3RWhlUGV0MFByNlA1WXBUQ3hNME5YS1BBdW93R0ZBOWZvekVlR3hHWENFLTM3VlhjM0ZWYWJBd1RVemRlZ1hkdlc5WlZHa3lSNDF6?oc=5",
-   "source": "TRBusiness",
-   "publishedAt": "2026-12-31T14:17:00.000Z",
-   "original": "Kilian Paris mixes fragrance and cocktail culture at JFK",
-   "lang": "en",
-   "category": "industry",
-   "importance": 2,
-   "title": {
-    "ar": "Kilian Paris mixes fragrance and cocktail culture at JFK",
-    "en": "Kilian Paris mixes fragrance and cocktail culture at JFK"
-   },
-   "summary": {
-    "ar": "Kilian Paris mixes fragrance and cocktail culture at JFK",
-    "en": "Kilian Paris mixes fragrance and cocktail culture at JFK"
-   }
-  },
-  {
-   "id": "nfk4ah2",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xTnlIUWZHMVhfNkN6TTRHTFV1cWlFZG54U2ljY3NxN081Rklkc2R6OTVwMlRoUWM1eTM1dV9UR3ZCclhQRjlQRFF2NA?oc=5",
-   "source": "صحيفة المرصد",
-   "publishedAt": "2026-12-31T14:11:09.000Z",
-   "original": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
-   "lang": "ar",
-   "category": "culture",
-   "importance": 2,
-   "title": {
-    "ar": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
-    "en": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا"
-   },
-   "summary": {
-    "ar": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا",
-    "en": "بالفيديو.. مختص بالعطور: العود دخيل على ثقافتنا السعودية ولا يمثلنا"
    }
   }
  ]
