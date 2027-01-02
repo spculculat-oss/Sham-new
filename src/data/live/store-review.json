@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T00:05:52.827Z",
+ "updatedAt": "2027-01-02T07:02:14.684Z",
  "reviewer": "مراجع الصفحات",
  "summary": {
   "total": 1114,
@@ -12,7 +12,7 @@
   "brokenImages": 0
  },
  "import": {
-  "at": "2027-01-02T00:05:15.111Z",
+  "at": "2027-01-02T07:01:40.969Z",
   "markup": 1.5,
   "pricing": {
    "markup": 1.5
@@ -81,7 +81,7 @@
     }
    ]
   },
-  "durationMs": 37745
+  "durationMs": 33742
  },
  "items": [
   {
@@ -4240,8 +4240,7 @@
    "status": "warn",
    "issues": [
     "وصف المورد قصير",
-    "المورد لم ينشر نوتات العطر",
-    "غير متوفر عند المورد"
+    "المورد لم ينشر نوتات العطر"
    ],
    "page": "p/yara-eau-de-parfum-50ml-by-ard-al-zaafaran-370.html"
   },
